@@ -1,0 +1,7 @@
+Attack
+Ability
+Item
+Examine
+Defend
+Charge
+Escape

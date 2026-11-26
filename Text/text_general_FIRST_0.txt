@@ -8,11 +8,11 @@ You see lots of books.
 Locked!
 Status
 Items
-Equip
-Ability
+Equipment
+Abilities
 Tactics
-Config
-Camp
+Settings
+Make Camp
                                 Yes   No
 Not available on this CD-ROM.
 You don't need any more rest.

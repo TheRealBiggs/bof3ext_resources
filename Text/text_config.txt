@@ -19,9 +19,9 @@ Stereo
 Mono
 Off
 On
-Speak
-Move
-Action
+Confirm / Talk
+Run
+Cancel / Action
 Menu
-View
-Change
+Move Camera
+Cycle Character

@@ -1,0 +1,246 @@
+[
+    {
+        "description": "intro tapestry - first",
+        "id": "96f5dcc40868e231_c7df5ac187f9bee5_663f7f98da5a769a_256x192_8",
+        "texture": "tapestry_1.png",
+        "rect": [ 0, 0, 1024, 768 ]
+    },
+    {
+        "description": "intro tapestry - second",
+        "id": "88e42ac0ce1994d0_e4fd829348d7c2ba_301f9a64bc9f027f_256x192_8",
+        "texture": "tapestry_2.png",
+        "rect": [ 0, 0, 1024, 768 ]
+    },
+    {
+        "description": "intro tapestry - third",
+        "id": "11e8527e787c282f_5efceea772d188b5_442c63ab2fbd3462_256x192_8",
+        "texture": "tapestry_3.png",
+        "rect": [ 0, 0, 1024, 768 ]
+    },
+    {
+        "description": "intro tapestry - last",
+        "id": "2cbe34ed8af880f9_ee293d2edaf96382_663f7f98da5a769a_256x192_8",
+        "texture": "tapestry_4.png",
+        "rect": [ 0, 0, 1024, 768 ]
+    },
+
+    {
+        "description": "title logo - breath of fire - left",
+        "id": "fcd2f830909203f4_025d6bbdd5030441_2f100376b40203b9_224x128_8",
+        "texture": "title_1.png",
+        "rect": [ 0, 0, 896, 512 ]
+    },
+    {
+        "description": "title logo - breath of fire - right",
+        "id": "1c2ed566b5d0e474_eea8236a19915967_568e61e9f0ac0b39_96x128_8",
+        "texture": "title_1.png",
+        "rect": [ 896, 0, 384, 512 ]
+    },
+    {
+        "description": "title text - press start button",
+        "id": "4ac58e24c4e5be00_fdffdb0b4ade6b7f_a298b37194d811d8_224x16_8",
+        "texture": "title_1.png",
+        "rect": [ 1172, 0, 896, 64 ]
+    },
+    {
+        "description": "title text - capcom co.,ltd.1997",
+        "id": "070774f5ff582810_dbc2ad21c15400d7_f98666aa193cbe28_144x16_8",
+        "texture": "title_1.png",
+        "rect": [ 1472, 64, 576, 64 ]
+    },
+    {
+        "description": "title text - all rights reserved.",
+        "id": "070774f5ff582810_98a00a6f98f26086_f98666aa193cbe28_144x16_8",
+        "texture": "title_1.png",
+        "rect": [ 1472, 128, 576, 64 ]
+    },
+    {
+        "description": "title text - (R)",
+        "id": "2cef47902af23d7d_e9cae4dbde778ddd_6bb87b607d93eab4_10x10_4",
+        "texture": "title_1.png",
+        "rect": [ 2008, 196, 40, 40 ]
+    },
+
+    {
+        "description": "title logo white - breath of fire - left",
+        "id": "32ca85c293c428df_025d6bbdd5030441_2197532a02b85425_224x128_8",
+        "texture": "title_1_white.png",
+        "rect": [ 0, 0, 896, 512 ]
+    },
+    {
+        "description": "title logo white - breath of fire - left",
+        "id": "b66e3860fcf9615f_eea8236a19915967_26f8834ced84d6a5_96x128_8",
+        "texture": "title_1_white.png",
+        "rect": [ 896, 0, 384, 512 ]
+    },
+
+    {
+        "description": "title logo - III - left",
+        "id": "d6ff71a28b40aef5_942b332d754b42f7_21e4b9cf38799952_240x160_8",
+        "texture": "title_2.png",
+        "rect": [ 0, 0, 960, 640 ]
+    },
+    {
+        "description": "title logo - III - left",
+        "id": "3778355d09bef105_021143b8b333d307_5b40d5d79a243922_48x48_8",
+        "texture": "title_2.png",
+        "rect": [ 960, 448, 192, 192 ]
+    },
+
+    {
+        "description": "demo logo",
+        "id": "ffcbe88a7a189420_8b9461690d042b13_87ec8d982e112e5d_128x80_8",
+        "texture": "logo_small.png",
+        "rect": [ 0, 0, 512, 320 ]
+    },
+
+    {
+        "description": "start text - new game",
+        "id": "4a3a4fcd650a3f23_b401c47372f8707f_db33aba33338b5c9_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 0, 1016, 128 ]
+    },
+    {
+        "description": "start text - load game",
+        "id": "921629bba8fbc97f_047cf93e0da06424_db33aba33338b5c9_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 128, 1016, 128 ]
+    },
+    {
+        "description": "start text - options",
+        "id": "921629bba8fbc97f_b401c47372f8707f_db33aba33338b5c9_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 256, 1016, 128 ]
+    },
+    {
+        "description": "start text white - new game",
+        "id": "0c75e10daccc92bd_b401c47372f8707f_f1b231a514d756d7_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 384, 1016, 128 ]
+    },
+    {
+        "description": "start text white - load game",
+        "id": "0bb6693d504f4391_047cf93e0da06424_f1b231a514d756d7_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 512, 1016, 128 ]
+    },
+    {
+        "description": "start text white - options",
+        "id": "0bb6693d504f4391_b401c47372f8707f_f1b231a514d756d7_254x32_4",
+        "texture": "start.png",
+        "rect": [ 0, 640, 1016, 128 ]
+    },
+
+    {
+        "description": "symbol - overworld exclamation",
+        "id": "77d2c4c83729f5ed_d2404433efc5594a_6eda320ec2d5d4b0_16x16_8",
+        "texture": "symbols.png",
+        "rect": [ 0, 0, 64, 64 ]
+    },
+    {
+        "description": "symbol - overworld question",
+        "id": "716f534fccbc8255_51f21cf4b2bd5d5e_6eb2b051e5f89253_16x16_8",
+        "texture": "symbols.png",
+        "rect": [ 64, 0, 64, 64 ]
+    },
+
+    {
+        "description": "dialogue - next page arrow",
+        "id": "3dadff7d445b494a_6d38b000a55470a1_93f1f7258a08c466_8x8_4",
+        "texture": "dialogue_marker.png",
+        "rect": [ 0, 0, 32, 32 ]
+    },
+
+    {
+        "description": "menu icon - items",
+        "id": "717c41e2f58e0d18_e522de2cfc3cef13_86556159b58ec593_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 0, 0, 72, 72 ]
+    },
+    {
+        "description": "menu icon - abilities",
+        "id": "717c41e2f58e0d18_e80a6d8cba527083_9530afc6985cfabb_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 80, 0, 72, 72 ]
+    },
+    {
+        "description": "menu icon - equipment",
+        "id": "717c41e2f58e0d18_778338e3ee0815dd_86556159b58ec593_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 160, 0, 72, 72 ]
+    },
+    {
+        "description": "menu icon - tactics",
+        "id": "717c41e2f58e0d18_d38fda7cb852b986_9530afc6985cfabb_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 0, 80, 72, 72 ]
+    },
+    {
+        "description": "menu icon - status",
+        "id": "717c41e2f58e0d18_45c3013105b47cff_86556159b58ec593_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 80, 80, 72, 72 ]
+    },
+    {
+        "description": "menu icon - settings",
+        "id": "717c41e2f58e0d18_98e80e6fb7ff64ff_9530afc6985cfabb_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 160, 80, 72, 72 ]
+    },
+    {
+        "description": "menu icon - camp",
+        "id": "717c41e2f58e0d18_d2ba5831e44f3721_9530afc6985cfabb_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 0, 160, 72, 72 ]
+    },
+
+    {
+        "description": "battle icon - examine",
+        "id": "717c41e2f58e0d18_00c1df6c40e74e9c_9530afc6985cfabb_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 80, 160, 72, 72 ]
+    },
+    {
+        "description": "battle icon - defend",
+        "id": "717c41e2f58e0d18_1f91ecbc095c4631_86556159b58ec593_16x16_4",
+        "texture": "menu_icons.png",
+        "rect": [ 160, 160, 72, 72 ]
+    },
+
+    {
+        "description": "battle icon (large) - items",
+        "id": "7b8ccbefa8b99b9c_b228747bbe38bc89_dda92c8d0153eea5_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 0, 0, 96, 96 ]
+    },
+    {
+        "description": "battle icon (large) - abilities",
+        "id": "7b8ccbefa8b99b9c_31ad90c098701b66_0e602c93a9a993e1_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 104, 0, 96, 96 ]
+    },
+    {
+        "description": "battle icon (large) - attack",
+        "id": "7b8ccbefa8b99b9c_9ed0499d1692917a_dda92c8d0153eea5_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 208, 0, 96, 96 ]
+    },
+    {
+        "description": "battle icon (large) - examine",
+        "id": "7b8ccbefa8b99b9c_c342b8a3aecf5942_0e602c93a9a993e1_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 312, 0, 96, 96 ]
+    },
+    {
+        "description": "battle icon (large) - charge",
+        "id": "7b8ccbefa8b99b9c_f2c4245b70c92000_dda92c8d0153eea5_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 0, 104, 96, 96 ]
+    },
+    {
+        "description": "battle icon (large) - defend",
+        "id": "7b8ccbefa8b99b9c_e2fbf6dfa08915dd_dda92c8d0153eea5_24x24_4",
+        "texture": "menu_icons_large.png",
+        "rect": [ 104, 104, 96, 96 ]
+    }
+]
