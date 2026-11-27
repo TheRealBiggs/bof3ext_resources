@@ -1,0 +1,10 @@
+Normal
+Normal
+Attack
+Defense
+Normal
+Attack
+Defense
+Chain
+Magic
+Refuge
