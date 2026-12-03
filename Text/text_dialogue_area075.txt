@@ -35,7 +35,7 @@ Foreman{{NLINE}}"Still, you look{{NLINE}}pretty buff...{{NPAGE}}Mind if I see fo
 {{TXTBX,06}}Rei{{NLINE}}"Don't that just{{NLINE}}beat all...{{NPAGE}}Aren't you happy now,{{NLINE}}big fella? You proved{{NLINE}}yourself to them?
 {{TXTBX,06}}Momo{{NLINE}}"Garr wouldn't have{{NLINE}}had to prove himself{{NPAGE}}to me...I already{{NLINE}}know what he can do!
 {{TXTBX,06}}Nina{{NLINE}}"Quite a catch, eh{{NLINE}}Garr?
-{{TXTBX,06}}{{NLINE}}"pukkipuuu!
+{{TXTBX,06}}Peco{{NLINE}}"pukkipuuu!
 {{TXTBX,06}}Foreman{{NLINE}}"Thanks a lot...{{NPAGE}}I never would've{{NLINE}}guessed we'd pull{{NPAGE}}something like that{{NLINE}}up...
 Garr{{NLINE}}"Think nothing of{{NLINE}}it...{{NPAGE}}More importantly...
 {{TXTBX,06}}Foreman{{NLINE}}"Oh yeah, of course!{{NPAGE}}If you can kill{{NLINE}}something like that,{{NLINE}}you can sure go in{{NPAGE}}the freighter! No{{NLINE}}problem, no sir!{{NPAGE}}Take whatever you{{NLINE}}need, as much as you{{NLINE}}want!

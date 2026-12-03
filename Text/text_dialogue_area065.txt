@@ -11,7 +11,7 @@ Where Momo's rocket{{NLINE}}'landed'
 There's a narrow road{{NLINE}}running along the base{{NLINE}}of the mountains
 A mysterious-looking{{NLINE}}forest
 There's a large bridge{{NLINE}}connecting east and{{NLINE}}west
-{{SYM89}} West--Central Wyndia
+↙ West--Central Wyndia
 The legendary{{NLINE}}Yggdrasil stands{{NLINE}}quietly...
 A famous spot where{{NLINE}}everyone catches the{{NLINE}}'big ones'.{{NPAGE}}{{COLRS,4}}Target fish:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
 A famous spot where{{NLINE}}everyone catches the{{NLINE}}'big ones'.{{NPAGE}}{{COLRS,4}}Target fish:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}

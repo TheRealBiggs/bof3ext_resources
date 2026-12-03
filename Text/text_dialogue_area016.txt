@@ -1,7 +1,7 @@
 You hear an ominous{{NLINE}}voice...
 For some reason, you{{NLINE}}don't feel like{{NLINE}}climbing it...
 {{INSTS}} {{NLINE}}    Cedar Woods{{INSTE}}
-{{SYM89}}West{{NLINE}}   Dauna Mine
+↙West{{NLINE}}   Dauna Mine
   Yraall Region
 A lively and lush{{NLINE}}forest...Used for game{{NLINE}}hunting by locals
 The road up to Mt.{{NLINE}}Glaus is scenic...{{NPAGE}}But watch out for the{{NLINE}}monsters!

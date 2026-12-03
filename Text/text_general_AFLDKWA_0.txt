@@ -120,7 +120,7 @@ No special effects.
 No special effects.
 Point member's Power is raised
 All members' Defense is raised
-All Speeds@Point member's Speed
+All Speeds=Point member's Speed
 Rear member's Magic is raised
 HP recoved each turn
 Memory Card
@@ -217,9 +217,9 @@ Memory Card is full!{{NLINE}}At least 1 open block{{NLINE}}is needed to save.
 No Memory Card inserted.{{NLINE}}Capcom recommends the{{NLINE}}use of a Memory Card
 You were stung by a{{NLINE}}caterpillar!
 No items
-{{COLRS,6}}{{SYM82}}{{COLRE}}button@End
-{{COLRS,6}}{{SYM82}}{{COLRE}}button@End
-{{COLRS,6}}{{SYM82}}{{COLRE}}button@Cancel
+{{COLRS,6}}{{SYM82}}{{COLRE}}button=End
+{{COLRS,6}}{{SYM82}}{{COLRE}}button=End
+{{COLRS,6}}{{SYM82}}{{COLRE}}button=Cancel
 Flameblock
 Frostblock
 Thunderblock

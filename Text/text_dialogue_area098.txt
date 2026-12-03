@@ -5,7 +5,7 @@ The characters are{{NLINE}}too difficult for{{NLINE}}{{CHRTR}} to understand
 {{TXTBX,05}}Nina{{NLINE}}"The one she told{{NLINE}}us to come to?
 {{TXTBX,05}}Rei{{NLINE}}"But there's nobody{{NLINE}}here, is there?
 {{TXTBX,05}}Momo{{NLINE}}"This is the cave{{NLINE}}in the volcano, right?
-{{TXTBX,05}}{{NLINE}}"......{{NPAGE}}Did you really think{{NLINE}} would say{{NLINE}}something?
+{{TXTBX,05}}Peco{{NLINE}}"......{{NPAGE}}Did you really think{{NLINE}}Peco would say{{NLINE}}something?
 {{TXTBX,04}}"There you are, my{{NLINE}}little dragon...
 {{TXTBX,06}}Deis{{NLINE}}"Don't be frightened{{NPAGE}}This is what I really{{NLINE}}look like...{{NPAGE}}Were you expecting me{{NLINE}}to show up naked{{NLINE}}again?
 {{TXTBX,06}}Deis{{NLINE}}"In that form...{{NPAGE}}The one I was{{NLINE}}imprisoned in...{{NPAGE}}I'm not able to{{NLINE}}fully utilize my{{NLINE}}powers, see...{{CHOIC,0,1,That's too bad,I like you this way}}

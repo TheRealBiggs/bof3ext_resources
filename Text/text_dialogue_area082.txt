@@ -51,13 +51,13 @@ Garr{{NLINE}}"And together...{{NPAGE}}We will learn{{NLINE}}the truth about{{NLI
 {{TXTBX,05}}Nina{{NLINE}}"Did you meet{{NLINE}}God, Garr?
 {{TXTBX,05}}Momo{{NLINE}}"Well, what happened?{{NLINE}}Did you see God?
 {{TXTBX,05}}Rei{{NLINE}}"Are you OK? What{{NLINE}}happened with God?
-{{TXTBX,05}}{{NLINE}}"pukakyuru?
+{{TXTBX,05}}Peco{{NLINE}}"pukakyuru?
 {{TXTBX,06}}Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...God is...{{NPAGE}}No, before that...
 {{TXTBX,06}}Garr{{NLINE}}"Before we meet with{{NLINE}}God,{{NPAGE}}we have to find{{NLINE}}someone...His name{{NLINE}}is {{COLRS,2}}Gaist{{COLRE}}...{{NPAGE}}Like me, he is{{NLINE}}a...{{PAUSE}}Guardian
 {{TXTBX,05}}Nina{{NLINE}}"A Guardian?{{NPAGE}}You mean just like{{NLINE}}you, Garr?
 {{TXTBX,05}}Momo{{NLINE}}"You mean there are{{NLINE}}other Guardians?
 {{TXTBX,05}}Rei{{NLINE}}"Another Guardian?{{NLINE}}What for?
-{{TXTBX,05}}{{NLINE}}"puroppuu?
+{{TXTBX,05}}Peco{{NLINE}}"puroppuu?
 {{TXTBX,06}}Garr{{NLINE}}"I don't know exactly{{NLINE}}what we should do, but{{NPAGE}}we should be able to{{NLINE}}find out something{{NPAGE}}about {{COLRS,2}}Gaist{{COLRE}} if we{{NLINE}}ask at Urkan Tapa...
 There's a woman{{NLINE}}lying beyond the{{NLINE}}veil of light...
 Watchman{{NLINE}}"What happened?{{NPAGE}}Guardian, I thought{{NLINE}}you were going to{{NLINE}}enter the Stone Sleep?

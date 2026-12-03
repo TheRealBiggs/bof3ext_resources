@@ -17,7 +17,7 @@ Mutant{{NLINE}}"Hey! {{PAUSE}}Wrong way!
 {{TXTBX,06}}"{{SOUND,04}}pukyukyuuuuu!
 "{{SOUND,05}}pukkyupkkyuuuu!{{NPAGE}}{{COLRS,6}}It looks like he's{{COLRE}}{{NLINE}}{{COLRS,6}}angry about something{{COLRE}}
 {{TXTBX,06}}Momo{{NLINE}}"W...{{PAUSE}}wait, Ryu!{{NPAGE}}The mutant entrusted{{NLINE}}this...baby...to us!
-{{TXTBX,01}} {{NLINE}} joined the party{{NPAGE}}Please choose 3{{NLINE}}party members
+{{TXTBX,01}} {{NLINE}}Peco joined the party{{NPAGE}}Please choose 3{{NLINE}}party members
 "That mutant was{{NLINE}}created from some{{NLINE}}failed experiment?{{NPAGE}}And that's why he{{NLINE}}has to be killed?{{NPAGE}}It's all a little{{NLINE}}over my head...
 "I suppose if we{{NLINE}}made a big deal{{NLINE}}out of the discovery{{NPAGE}}things might get a{{NLINE}}little rough for{{NLINE}}him...
 Momo{{NLINE}}"What?
@@ -29,7 +29,7 @@ Momo{{NLINE}}"I think I{{NLINE}}understand...{{NPAGE}}He left you to us as{{NLIN
 {{TXTBX,06}}Nina{{NLINE}}"He can't talk,{{NLINE}}can he, Momo?
 Momo{{NLINE}}"Looks that way
 Momo{{NLINE}}"But...I'd bet{{NLINE}}anything{{NPAGE}}That the mutant wanted{{NLINE}}us to take him with{{NLINE}}us--don't you think?
-{{TXTBX,06}}Nina{{NLINE}}"Why don't we call{{NLINE}}him...{{PAUSE}}?{{NPAGE}}I mean, he does look{{NLINE}}like an onion, right?
+{{TXTBX,06}}Nina{{NLINE}}"Why don't we call{{NLINE}}him...{{PAUSE}}Peco?{{NPAGE}}I mean, he does look{{NLINE}}like an onion, right?
 {{TXTBX,06}}Mutant{{NLINE}}"Mutant plant?{{NLINE}}Am I a mutant?
 {{TXTBX,05}}Momo{{NLINE}}"No!{{NLINE}}Well...um, actually,{{NPAGE}}some might call you{{NLINE}}that, but I think{{NLINE}}you're wonderful!{{NPAGE}}It would be a{{NLINE}}shame to dispose of{{NLINE}}a specimen like you...
 {{TXTBX,06}}Mutant{{NLINE}}"'Dispose'...{{NPAGE}}You mean you're going{{NLINE}}to kill me?{{NPAGE}}Please...don't...{{NLINE}}please...stop...

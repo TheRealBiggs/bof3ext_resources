@@ -16,25 +16,25 @@ Nina{{NLINE}}"No way!{{NPAGE}}Let us all go! I{{NLINE}}won't let you hurt{{NLINE
 {{TXTBX,05}}Balio{{NLINE}}"All right, Princess,{{NLINE}}we'll let you enter{{NPAGE}}I'll even let you{{NLINE}}loose until the{{NLINE}}Contest starts{{NPAGE}}You can train, or{{NLINE}}buy weapons, or{{NLINE}}whatever you want
 {{TXTBX,05}}Balio{{NLINE}}"All right, Princess,{{NLINE}}we'll let you enter{{NPAGE}}I'll even let you{{NLINE}}loose until the{{NLINE}}Contest starts{{NPAGE}}You can train, or{{NLINE}}buy weapons, or{{NLINE}}whatever you want
 {{TXTBX,05}}Balio{{NLINE}}"But don't even think{{NLINE}}about running away...{{NPAGE}}We've got the road{{NLINE}}guarded tight...{{NPAGE}}And we'll keep one{{NLINE}}of you here as a{{NLINE}}hostage
-{{TXTBX,06}}Sunder{{NLINE}}"Boy, you sure are{{NLINE}}clever, bro...{{NPAGE}}I never would've{{NLINE}}thought of that...{{NPAGE}}OK, so if we have{{NLINE}}Ryu and the Princess{{NLINE}}enter the Contest,{{NPAGE}}who stays behind{{NLINE}}as a hostage?{{CHOIC,0,1,Momo,}}
+{{TXTBX,06}}Sunder{{NLINE}}"Boy, you sure are{{NLINE}}clever, bro...{{NPAGE}}I never would've{{NLINE}}thought of that...{{NPAGE}}OK, so if we have{{NLINE}}Ryu and the Princess{{NLINE}}enter the Contest,{{NPAGE}}who stays behind{{NLINE}}as a hostage?{{CHOIC,0,1,Momo,Peco}}
 {{TXTBX,05}}Balio{{NLINE}}"All right, then,{{NLINE}}it's decided...
 {{TXTBX,05}}Balio{{NLINE}}"All right, then,{{NLINE}}it's decided...
 {{TXTBX,06}}Balio{{NLINE}}"All right, Ryu{{NPAGE}}We're counting on{{NLINE}}you to put up a{{NLINE}}good fight for us{{NPAGE}}After all, you{{NLINE}}gave us enough{{NLINE}}trouble
 {{TXTBX,06}}Balio{{NLINE}}"If you lose, it's{{NLINE}}the end for you...{{NPAGE}}And you won't get away{{NLINE}}from us again--got it?
 Sunder{{NLINE}}"You want to change{{NLINE}}hostages?
-Sunder{{NLINE}}"OK, who stays?{{CHOIC,1,1,Momo,}}
+Sunder{{NLINE}}"OK, who stays?{{CHOIC,1,1,Momo,Peco}}
 "Are you ready?{{CHOIC,5,0,Yes,Not yet}}
 "What? You want to{{NLINE}}change hostages?{{NPAGE}}Can't you make{{NLINE}}up your mind?
 Momo{{NLINE}}"Don't worry about{{NLINE}}me...{{NPAGE}}You can go on without{{NLINE}}me...{{NPAGE}}Even though they said{{NLINE}}they'll do {{SYM81}}{{SYM81}} and{{NLINE}}then {{SYM81}}{{SYM81}} to me,{{NPAGE}}and after that they'll{{NLINE}}{{SYM81}}{{SYM81}}{{SYM81}} me...I don't{{NLINE}}think they'll kill me{{NPAGE}}But what does {{SYM81}}{{SYM81}}{{NLINE}}and {{SYM81}}{{SYM81}}{{SYM81}} mean,{{NLINE}}anyway?
 Momo{{NLINE}}"Don't worry about{{NLINE}}me...{{NPAGE}}You can go on without{{NLINE}}me...{{NPAGE}}Even though they said{{NLINE}}they'll do {{SYM81}}{{SYM81}} and{{NLINE}}then {{SYM81}}{{SYM81}} to me,{{NPAGE}}and after that they'll{{NLINE}}{{SYM81}}{{SYM81}}{{SYM81}} me...I don't{{NLINE}}think they'll kill me{{NPAGE}}But what does {{SYM81}}{{SYM81}}{{NLINE}}and {{SYM81}}{{SYM81}}{{SYM81}} mean,{{NLINE}}anyway?
-{{NLINE}}"pukyu?{{NPAGE}}{{COLRS,6}}It's kind of odd to{{COLRE}}{{NLINE}}{{COLRS,6}}think of an onion{{COLRE}}{{NLINE}}{{COLRS,6}}as a hostage...{{COLRE}}
+Peco{{NLINE}}"pukyu?{{NPAGE}}{{COLRS,6}}It's kind of odd to{{COLRE}}{{NLINE}}{{COLRS,6}}think of an onion{{COLRE}}{{NLINE}}{{COLRS,6}}as a hostage...{{COLRE}}
 "Who do you want{{NLINE}}to leave as a{{NLINE}}hostage?{{CHOIC,3,1,Nina,Momo}}
 "Who do you want{{NLINE}}to leave as a{{NLINE}}hostage?{{CHOIC,3,1,Nina,Momo}}
-"Who stays as a{{NLINE}}hostage, then?{{CHOIC,4,1,Nina,}}
+"Who stays as a{{NLINE}}hostage, then?{{CHOIC,4,1,Nina,Peco}}
 Sunder{{NLINE}}"Are you happy{{NLINE}}now!?
 Balio{{NLINE}}"Hurry up...{{NPAGE}}You never know{{NLINE}}when we might{{NLINE}}change our minds
 Balio{{NLINE}}"All right, then...{{NPAGE}}Ryu, Nina, and{{NLINE}}Momo are going to{{NLINE}}fight, right?{{CHOIC,5,0,Right,Wrong}}
-Balio{{NLINE}}"All right, then...{{NPAGE}}Ryu, Nina, and{{NLINE}} are going to{{NLINE}}fight, right?{{CHOIC,6,0,Right,Wrong}}
+Balio{{NLINE}}"All right, then...{{NPAGE}}Ryu, Nina, and{{NLINE}}Peco are going to{{NLINE}}fight, right?{{CHOIC,6,0,Right,Wrong}}
 Balio{{NLINE}}"OK, go tell Sunder{{NLINE}}you want to change{{NPAGE}}hostages, then...{{NLINE}}Just remember that{{NPAGE}}Ryu and Nina have{{NLINE}}to enter, OK?
 Balio{{NLINE}}"No good!{{NPAGE}}The Princess has{{NLINE}}to be in the{{NLINE}}Contest!{{NPAGE}}Go tell Sunder{{NLINE}}you want to{{NLINE}}change hostages
 "Let me know when{{NLINE}}you're ready...{{NPAGE}}I'll get you into{{NLINE}}the first match{{CHOIC,7,1,Ready,Thanks}}

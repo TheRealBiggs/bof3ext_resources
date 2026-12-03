@@ -305,7 +305,7 @@ Turn one target into egg
 Flame attack vs all targets
 Attack; induces confusion
 Attack; non-elemental
-Target@fatal wound;user@death
+Target=fatal wound;user=death
 Dispels all support magic
 Fatally wounds random targets
 Displays enemies' Data
@@ -355,7 +355,7 @@ Change into dragon form
 Attack; extra damage to devils
 Increases chance of finding item
 Turns single target into undead
-Damage@HP;user fatally wounded
+Damage=HP;user fatally wounded
 Raises Int when used; max. {{SYM81}}2
 Take a practice swing
 Attack vs one target; non-lethal

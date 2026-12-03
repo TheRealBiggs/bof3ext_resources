@@ -143,7 +143,7 @@ Use the Directional button
 to move the cursor
 Use the {{COLRS,1}}{{SYM81}}{{COLRE}}button to
 reel in the fish
-Line length @ 60M
+Line length = 60M
 Line breaks beyond 60M
 Move rod
 Type of animal{{NLINE}}that floats and is{{NLINE}}easily caught{{NLINE}}Av. Length:  20CM

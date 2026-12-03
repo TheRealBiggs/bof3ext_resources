@@ -52,18 +52,18 @@ Understood...{{NLINE}}All right then, I'm{{NLINE}}off!
 "OK, Ryu!{{NLINE}}Go get 'em!
 "All right, Miss Nina{{NLINE}}Good luck!
 "You're next,{{NLINE}}Ms. Momo!
-"Step right up, !{{NPAGE}}Can he even understand{{NLINE}}what I'm saying?
+"Step right up, Peco!{{NPAGE}}Can he even understand{{NLINE}}what I'm saying?
 It's Ryu's turn...
 Nina{{NLINE}}"Here goes...{{NPAGE}}Don't worry...I've{{NLINE}}been practicing too...{{NLINE}}I'll be OK!
 Momo{{NLINE}}"...{{PAUSE}}My turn, huh!
 Momo{{NLINE}}"Well, I'm off then...{{NPAGE}}But don't get your{{NLINE}}hopes up too high
 Nina{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}...
-{{NLINE}}"{{EFCTS}}Puk{{EFCTE,08}}kyuuu!
-{{COLRS,6}}Looks like  is{{COLRE}}{{NLINE}}{{COLRS,6}}ready to fight...{{COLRE}}
+Peco{{NLINE}}"{{EFCTS}}Puk{{EFCTE,08}}kyuuu!
+{{COLRS,6}}Looks like Peco is{{COLRE}}{{NLINE}}{{COLRS,6}}ready to fight...{{COLRE}}
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS Ryu!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS Nina!
 Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS Momo!
-"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS !
+"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS Peco!
 "Take your places{{NLINE}}please!
 "Congratulations!{{NPAGE}}And the winner of{{NLINE}}the first match is...{{NLINE}}Ryu and his team!
 "Congratulations!{{NPAGE}}And the winner of{{NLINE}}the first match is...{{NLINE}}Ryu and his team!
@@ -74,11 +74,11 @@ Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Claw VS Momo!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Cawer VS Ryu!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Cawer VS Nina!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Cawer VS Momo!
-"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Cawer VS !
+"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Cawer VS Peco!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Patrio VS Ryu!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Patrio VS Nina!
 "Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Patrio VS Momo!
-"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Patrio VS !
+"Ladies & gentlemen!{{NPAGE}}In this round...{{NLINE}}Patrio VS Peco!
 {{TXTBX,06}}Man's voice{{NLINE}}"Excuse me...{{NLINE}}May I come in?
 {{TXTBX,06}}Man's voice{{NLINE}}"Excuse me...{{NLINE}}May I come in?
 {{TXTBX,06}}Man's voice{{NLINE}}"Excuse me...{{NLINE}}May I come in?
