@@ -1,0 +1,82 @@
+"Dat hier is Einöde.{{NLINE}}Nur 'n winzich{{NLINE}}kleenes Kaff.{{NPAGE}}Mer sinn alle Fischer{{NLINE}}hier, unn mer essen{{NLINE}}au nur Fisch."
+"Dat hier is Einöde.{{NLINE}}Nur 'n winzich{{NLINE}}kleenes Kaff.{{NPAGE}}Mer sinn alle Fischer{{NLINE}}hier, unn mer essen{{NLINE}}au nur Fisch."
+"Ihr seed Gildleute?{{NLINE}}Ihr seed neue, oder{{NLINE}}nich?"
+"De Gildleute koofen{{NLINE}}de Fisch{{NLINE}}hier{{NPAGE}}unn bringen uns Brot{{NLINE}}unn annere Sachn, die{{NLINE}}mer broochen."
+"Des Schiff!{{NLINE}}Des Schiff!"
+"Irgndwann geh ich{{NLINE}}uffs Ⅰußere{{NLINE}}Määr...{{NPAGE}}Wie de Legendäre{{NLINE}}Seemann!"
+"Gibt es denn ein{{NLINE}}Schiff, das die Ⅰußere{{NLINE}}See befahren kann?"
+"Was jenseits der{{NLINE}}Ⅰußeren See{{NLINE}}liegt?{{NPAGE}}Wer weiß? Uns inte-{{NLINE}}ressiert nur, wo wir{{NLINE}}fischen können."
+"Zzz, zzz."
+"Wuff!"
+"Bell!"
+"Miau!"
+{{EFCTS}}Quiek, quiek, quiek.{{EFCTE}}{{EFCTX,02}}
+{{EFCTS}}Kratz, kratz.{{EFCTE}}{{EFCTX,02}}
+"Wenn sie hier auf{{NLINE}}der Inneren See{{NLINE}}blieben, gäb's keine{{NPAGE}}Probleme. Warum{{NLINE}}wollen die Leute im-{{NPAGE}}mer hinaus auf die{{NLINE}}Ⅰußere See?"
+"Papa fuhr hinaus{{NLINE}}auf's Meer."
+"Seit kurzem mag der{{NLINE}}Bürgermeister keinen{{NPAGE}}Fisch mehr. Ich sorge{{NLINE}}mich. Er wird immer{{NLINE}}schwächer."
+"Pah! Fisch ist für{{NLINE}}Katzen, sage ich!{{NPAGE}}Keine Nahrung für{{NLINE}}Menschen!"
+"Quiek, quiek!"
+"Ich bin zufrieden mit{{NLINE}}den Dingen, aber..."
+"...wenn ich könnte,{{NLINE}}würde ich in die{{NLINE}}große Stadt gehen{{NPAGE}}und hart arbeiten, um{{NLINE}}meiner Mama das{{NLINE}}Leben zu erleichtern."
+"Quiek!"
+"Selbst an so einem{{NLINE}}Ort haben wir{{NLINE}}ein Gasthaus!"
+"Willkommen, Herr!{{NLINE}}Brauchen Sie eine{{NPAGE}}Angelausrüstung?{{NLINE}}Wir führen sie!"
+"Wir mögen am Meer{{NLINE}}sein, doch die Waffen{{NLINE}}rosten garantiert nie."
+"Der Besitzer des{{NLINE}}Gasthofs sieht aus,{{NPAGE}}als hätte er etwas{{NLINE}}von unserem Blut in{{NPAGE}}sich. Entweder das,{{NLINE}}oder er hat zu-{{NLINE}}viel Fisch gegessen!"
+"Der Legendäre{{NLINE}}Seemann? Er ist der{{NPAGE}}einzige, der die{{NLINE}}Ⅰußere See erkunde-{{NLINE}}te, zurückkam und{{NPAGE}}davon erzählte. Der{{NLINE}}Bürgermeister kennt{{NLINE}}alle Stories über ihn."
+"Der hier hörte die{{NLINE}}Story des Legendären{{NLINE}}Seemanns.{{NPAGE}}Und er prägte sie{{NLINE}}sich ein, um auf die{{NLINE}}Ⅰußere See zu fahren.{{NPAGE}}Aber jeder weiß, daß{{NLINE}}ein Schiff für die{{NLINE}}Innere See nicht auf{{NPAGE}}der Ⅰußeren See be-{{NLINE}}stehen kann!"
+"Hm? Der Legendäre{{NLINE}}Seemann?{{NPAGE}}Es gibt keinen Matro-{{NLINE}}sen auf der Welt, der{{NLINE}}die Story nicht kennt.{{NPAGE}}Der Bürgermeister{{NLINE}}scheint eine Menge{{NLINE}}über ihn zu wissen."
+"Ihr Typen wollt die{{NLINE}}Ⅰußere See überque-{{NPAGE}}ren? Warum wollt Ihr{{NLINE}}so etwas Gefährliches{{NLINE}}unternehmen?"
+"Der Bürgermeister{{NLINE}}kommt ursprünglich aus{{NLINE}}{{COLRS,2}}Mittel{{COLRE}}{{COLRS,2}}wyndia{{COLRE}}.{{NPAGE}}Vielleicht hat er{{NLINE}}Sehnsucht nach der{{NLINE}}Küche Wyndias?"
+Bürgermeister:{{NLINE}}"Hä? {{COLRS,2}}Legendärer{{COLRE}}{{NLINE}}{{COLRS,2}}Seemann{{COLRE}}?{{NPAGE}}Wenn ich die Story{{NLINE}}nochmals erzähle,{{NLINE}}gebt Ihr mir noch mehr{{NPAGE}}von diesem ekligen{{NLINE}}Fisch, was!?"
+"Es ist wohl besser,{{NLINE}}in die Metropole zu{{NPAGE}}wollen, als auf die{{NLINE}}Ⅰußere See."
+"Ich verstehe den{{NLINE}}Bürgermeister. So{{NPAGE}}ein Kaff, und dann{{NLINE}}noch täglich Fisch!{{NPAGE}}Ich? Ich gehe in die{{NLINE}}Stadt und besorge{{NPAGE}}soviel Brot, wie ich{{NLINE}}essen kann!"
+"Unser Standardessen{{NLINE}}ist Fisch, ja, aber{{NPAGE}}der Bürgermeister mag{{NLINE}}ihn nicht mehr, seit er{{NLINE}}krank wurde.{{NPAGE}}Jetzt redet er kaum{{NLINE}}noch mit jemandem."
+Bürgermeister:{{NLINE}}"Wenn es hier nur{{NLINE}}Fisch zu essen gibt,{{NPAGE}}nun, dann bleibe ich{{NLINE}}hier sitzen und{{NLINE}}verhungere eben!"{{NPAGE}}"Streut meine Asche{{NLINE}}in den {{COLRS,2}}Maekyssfluß{{COLRE}},{{NLINE}}wenn ich tot bin!"
+"Streut meine Asche{{NLINE}}in den {{COLRS,2}}Maekyssfluß{{COLRE}},{{NLINE}}wenn ich tot bin!"
+Gibt es nichts,{{NLINE}}was ihn etwas{{NLINE}}aufheitern könnte?"
+"Des Bürgermeisters{{NLINE}}Wache paßt gut auf.{{NPAGE}}Man kommt also nicht{{NLINE}}an ihn heran?"
+"Uh-huh, uh-huh!"
+"Was!?{{NLINE}}Ihm Fisch geben!?{{NPAGE}}{{PAUSE}}Dem Bürgermeister?"
+"Hmmm, aber wird{{NLINE}}es funktionieren?{{NPAGE}}Wir werden es erst{{NLINE}}wissen, wenn wir es{{NLINE}}versuchen. Also los!"
+Zutaten wählen!
+Shisu zubereiten!
+Shisuzubereitung Stop!
+Das brauchst Du nicht!
+Keine Zutaten!
+Du brauchst erst den Reis!
+Du brauchst erst die Makrele!
+Reis und Makrele zusammentun!
+"Hmmm,{{NLINE}}hat nicht so geklappt,{{NLINE}}wie wir dachten, hä?{{NPAGE}}Nicht aufgeben!{{NLINE}}Weiter geht's!"
+{{TXTBX,80}}Du hast versagt!{{NPAGE}}Du hast das Wohlwol-{{NPAGE}}len des Bürgermei-{{NLINE}}sters nicht erlangt!
+"Möchtest Du es{{NLINE}}erneut versuchen?"{{CHOIC,0,0,Ja,Nein}}
+"Dann viel Glück!"
+"Wirklich?{{NPAGE}}Ich glaube, wenn{{NLINE}}Ihr ihn dazu bringt,{{NLINE}}Fisch zu essen,{{NPAGE}}dann könnt Ihr{{NLINE}}sein Wohlwollen{{NLINE}}erlangen."
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}Bäh!"
+Der Bürgermeister{{NLINE}}scheint wenig{{NLINE}}beeindruckt zu sein.{{NPAGE}}Ryu beschließt, das{{NLINE}}von ihm zubereitete{{NLINE}}Shisu zu probieren.
+Argh, ekelhaft!{{NLINE}}Kein Wunder, daß es{{NLINE}}schief ging!
+{{TXTBX,05}}"Es scheint nicht{{NLINE}}geklappt zu haben.{{NPAGE}}Wir müssen es einfach{{NLINE}}weiter versuchen!"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"...{{PAUSE}}Was ist das!?"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Das, das ist{{NLINE}}{{COLRS,2}}Shisu{{COLRE}}!"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}Boah!{{NPAGE}}...{{PAUSE}}Das Faulkraut{{NLINE}}gibt der Sache{{NLINE}}echt den Kick!"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Nun,{{NPAGE}}bei dem ganzen Streß,{{NLINE}}den Ihr mit dem{{NLINE}}Shisu hattet,{{NPAGE}}muß ich mich wohl{{NLINE}}revangieren,{{NLINE}}ja? Haha!"
+{{TXTBX,80}}Ryus Shisu-Plan ging{{NLINE}}auf! Der Bürgermeister{{NLINE}}ist wieder wohlauf!
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Hmmm, die Ⅰußere{{NLINE}}See?"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Und ich soll Euch{{NLINE}}von dem 'Legendären{{NPAGE}}Seemann' erzählen?"
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Normalerweise{{NPAGE}}würde ich Euch raten,{{NLINE}}Euch so dumme Ideen{{NPAGE}}aus dem Kopf zu{{NLINE}}schlagen, aber..."
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"...ich schulde{{NPAGE}}Euch was für{{NLINE}}das Shisu, oder?"
+Bürgermeister:{{NLINE}}"Hier, nehmt dies!"{{NPAGE}} {{NLINE}}{{INSTS}}Ihr erhaltet die{{NLINE}}'Seekarte'!{{INSTE}}
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Sie zeigt alle{{NLINE}}Meeresströmungen der{{NPAGE}}Gegend. Mit ihr müß-{{NLINE}}tet Ihr eigentlich an{{NLINE}}den Klippen östlich{{NPAGE}}von hier vorbeige-{{NLINE}}langen."
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Dort findet Ihr{{NLINE}}den{{NPAGE}}Legendären Seemann."
+{{TXTBX,06}}Bürgermeister:{{NLINE}}"Ⅱstlich des Dorfes{{NPAGE}}müßt Ihr intensiv{{NLINE}}suchen."
+"Die Klippen liegen{{NLINE}}östlich des{{NLINE}}Dorfes.{{NPAGE}}Habt Ihr sie gefunden?{{NPAGE}}Ach, übrigens...{{NLINE}}danke für das Shisu!"
+"Dank Euch ist der{{NLINE}}Bürgermeister wieder{{NLINE}}wohlauf.{{NPAGE}}Vielen Dank.{{NPAGE}}Bitte nehmt dies als{{NLINE}}Zeichen unserer{{NLINE}}Dankbarkeit."{{NPAGE}} {{NLINE}}{{INSTS}}Du erhältst {{PRMTR,0}}.{{INSTE}}
+"Aber ist das Shisu{{NLINE}}wirklich so gut?{{NLINE}}Hmmm."
+"Der Bürgermeister{{NLINE}}erzählte Dir{{NPAGE}}vom Legendären{{NLINE}}Seemann? Gut, gut."
+"Ihr meint, der{{NLINE}}Legendäre Seemann{{NLINE}}existiert wirklich!?{{NPAGE}}Den würde ich auch{{NLINE}}gern treffen!"
+"Ich glaub's nicht,{{NLINE}}daß der Bürgermeister{{NLINE}}Fisch aß, wo er ihn{{NPAGE}}doch so sehr haßt.{{NLINE}}Was ist eigentlich in{{NLINE}}dem Shisu drin?"
+"Wie gut, daß er{{NLINE}}wieder wohlauf ist!"
+Lee:{{NLINE}}"Ihr seid spät dran!{{NLINE}}Hatte das Warten{{NPAGE}}satt. Doch ich wußte,{{NLINE}}daß Ihr mich finden{{NPAGE}}würdet. Wir sehen uns{{NLINE}}in Wyndia!"
+Lee:{{NLINE}}"Ihr seid spät dran!{{NLINE}}Hatte das Warten{{NPAGE}}satt. Doch ich wußte,{{NLINE}}daß Ihr mich finden{{NPAGE}}würdet. Wir sehen uns{{NLINE}}in Wyndia!"
+Lee:{{NLINE}}"Ihr seid spät dran!{{NLINE}}Hatte das Warten{{NPAGE}}satt. Doch ich wußte,{{NLINE}}daß Ihr mich finden{{NPAGE}}würdet. Wir sehen uns{{NLINE}}in Wyndia!"

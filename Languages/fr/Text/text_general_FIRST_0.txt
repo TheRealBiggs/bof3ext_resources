@@ -1,0 +1,308 @@
+Y a-t-il quelque chose ici?
+Rien!
+Vous trouvez:{{NLINE}}{{PRMTR,0}}
+Vous trouvez:{{NLINE}}{{PRMTR,0}}{{NPAGE}}Mais vous ne pouvez{{NLINE}}plus rien porter!
+Ça sent le brûlé...
+Vous avez {{PRMTR,0}} Zenny!
+Voici beaucoup de livres
+Fermé!
+Etat
+Objets
+Equipement
+Capacités
+Tactique
+Config.
+Camp
+                          Oui Non
+Pas sur le CD-ROM
+Repos inutile
+Etat {{PRMTR,0}}
+Utiliser un objet
+Classer les objets
+Laisser un objet
+Voir objets importants
+Sélectionner fenêtre de tri
+Trier quoi?
+Utilise {{PRMTR,0}} pour...
+Tu laisses vraiment {{PRMTR,0}}?
+Charger
+Sauvegarder
+Voulez-vous sauvegarder?
+Retirer équipement de {{PRMTR,0}}
+Modifier formation au combat.
+Changer de partenaires
+Changement impossible
+Equiper partenaire
+Optimiser équipement
+Equipement de {{PRMTR,0}}
+Optimiser équipement pour {{PRMTR,0}}
+Voir genèse
+Nombre emmené
+Nombre équipé
+Equipement pour vitesse
+Enlever équipement
+Equiper {{PRMTR,0}} pour vitesse
+Utiliser capacité spéciale
+Classer capacités spéciales
+Retour capacité dans liste
+Capacités spéciales de {{PRMTR,0}}
+Mettre {{PRMTR,0}} sur...
+Ajouter à liste capacités?
+Voir profil maître
+Profil de {{PRMTR,0}}
+Maître: {{PRMTR,0}}
+Pas assez d'encre magique!
+Utiliser encre magique?
+Equiper {{PRMTR,0}}
+Equiper {{PRMTR,0}}
+Equiper {{PRMTR,0}}
+Equiper {{PRMTR,0}}
+Modifier équipe 
+Normal
+Normal
+Normal
+Attaque
+Défense
+Rang
+Magie
+Abri
+Choisir formation
+Acheter un objet
+Acheter un objet
+Vendre un objet
+Acheter combien?
+Acheter {{PRMTR,0}}?
+Equiper {{PRMTR,0}}?
+Equiper qui avec {{PRMTR,0}}?
+Quel accessoire prendre?
+{{PRMTR,0}} équipé
+Trop d'objets à porter!
+{{PRMTR,0}} vendu
+{{PRMTR,0}} invendable!
+Vendre combien?
+Vendre {{PRMTR,0}}?
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+Changement partenaires possible
+{{PRMTR,0}} impossible à enlever
+Qui veux être vacciné?
+Qui veux être vacciné?
+Plus serait dangereux
+Augmente résistance contre feu
+Augmente résistance contre gel
+Augmente résistance contre élec.
+Augmente résistance contre terre
+Augmente résistance contre vent
+Augmente résistance contre magie
+Augmente résistance contre état
+Augmente résistance contre mort
+C'est ce que tu veux?
+Dommage pas assez de Zenny
+Prêt? Allons-y!
+Ouah!
+Pas mal, non?
+Voilà! Prudence!
+Vérifier liste capacités
+Modifier capacités
+Capacités: {{PRMTR,0}}
+Pas d'effets spéciaux
+Pas d'effets spéciaux
+Force partenaires augmentée
+Défense partenaires augmentée
+Vitesse adv= vitesse partenaires
+Magie partenaires augmentée.
+Nouveau PV à chaque partie
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Carte mémoire
+Créer nouveau fichier
+Arrêter
+Pas de carte mémoire
+Carte mémoire non activée
+Pas de fichier
+Carte mémoire pleine
+Nouveau fichier impossible
+L'activation a échoué!
+Erreur: réessayer
+Sauvegarde complète
+Créer fichier
+Activer carte mémoire?
+Continuer?
+Oui
+Non
+Activation complète
+Fichier créé
+Pas de fichier sauvegarde
+Sauvegarder: quelle carte?
+Sauvegarde en cours...
+Formatage en cours...
+Création fichier en cours...
+Contrôle carte mémoire...
+Mémoriser où?
+Contrôle fichier...
+Mémoriser jeu?
+Repos?
+{{PRMTR,0}} Zenny/nuitée
+Pas assez de Zenny
+Enregistrer livre des hôtes?
+Bonne nuit!
+Refaites-nous l'honneur
+NOUVEAU JEU
+CHARGER JEU
+Contrôle carte mémoire...
+Carte mémoire
+A partir de quelle carte?
+Contrôle fichier...
+Quel fichier charger?
+Chargement fichier en cours...
+Oui
+Non
+Chargement en cours...
+Chargement complet
+Pas de carte mémoire
+Carte mémoire non activée
+Ouverture fichier impossible!
+Carte mémoire pleine!
+Erreur: réessayer
+Pas de fichier
+Fichier défectueux
+Charger le jeu?
+Choisir un nom
+Nom par défaut: Ryu
+Fermer configuration
+Choisir par défaut
+Régler vitesse texte
+Choisir couleur fenêtre
+Choisir arrière-plan
+Choisir stéréo/mono
+Marcher/Courir
+Affectation des touches
+Parler/observer
+Courir, quand sous pression
+Exécute action
+Ouvre sous-fenêtre
+Change angle de vision
+Change disposition équipe
+Marcher, quand sous pression
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Que souhaitez-vous{{NLINE}}faire?
+Repos
+Sauvegarder
+Sortir
+Bonjour...{{NLINE}}Sauvegarder?{{CHOIC,128,0,Oui,Non}}
+Carte mémoire pleine!{{NLINE}}1 bloc libre est{{NLINE}}au moins nécessaire
+Carte mémoire pleine!{{NLINE}}1 bloc libre est{{NLINE}}au moins nécessaire
+Pas de carte mémoire!{{NLINE}}Capcom recommande{{NLINE}}une carte mémoire
+Une chenille l'a{{NLINE}}piquée!
+Pas d'objets
+{{COLRS,6}}{{SYM82}}{{COLRE}}=fin
+{{COLRS,6}}{{SYM82}}{{COLRE}}=fin
+{{COLRS,6}}{{SYM82}}{{COLRE}}=interruption
+Contre feu
+Contre gel
+Paratonnerre
+Contre terre
+Contre vent
+Anti esprits
+Contre modif
+Contre mort
+Résultat
+Résultat
+Boucl. eff.
+Dommage subi
+Dommage infligé
+Défense
+MAXPV
+Force
+Force
+PTS
+Au but
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Je sens quelque chose...{{NLINE}}de très{{NLINE}}puissant... la race?
+Ryu entend la voix{{NLINE}}de la race, scellée{{NLINE}}dans le Chrys
+Ils ont trouvé le{{NLINE}}{{PRMTR,0}} gène!
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PC  +1{{COLRE}}   {{COLRS,2}}For -1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}   {{COLRS,2}}Déf -1{{COLRE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PC  +1{{COLRE}}?  {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}   {{COLRS,2}}For -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}{{NLINE}}{{COLRS,2}}faible contre feu{{COLRE}}{{NLINE}}
+{{COLRS,3}}For +1{{COLRE}}   {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}{{COLRS,3}}Act +1{{COLRE}}   {{COLRS,2}}PC  -2{{COLRE}}{{NLINE}}{{COLRS,3}}exactit.{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +4{{COLRE}}   {{COLRS,2}}Act -3{{COLRE}}{{NLINE}}{{COLRS,3}}For +1{{COLRE}}   {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +3{{COLRE}}{{NLINE}}
+{{COLRS,3}}?????{{COLRE}}    {{COLRS,2}}?????{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PV  +4{{COLRE}}   {{COLRS,2}}For  -1{{COLRE}}{{NLINE}}{{COLRS,3}}PC  +3{{COLRE}}   {{COLRS,2}}Déf -1{{COLRE}}{{NLINE}}         {{COLRS,2}}Act -1{{COLRE}}{{NLINE}}         {{COLRS,2}}Int -1{{COLRE}}
+{{COLRS,3}}PC  +1{{COLRE}}   {{COLRS,2}}For -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +1{{COLRE}}{{NLINE}}{{COLRS,3}}cap.guér.élev.{{COLRE}}{{NLINE}}
+{{COLRS,3}}PC  +4{{COLRE}}   {{COLRS,2}}For -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +4{{COLRE}}   {{COLRS,2}}Déf -2{{COLRE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PC  +3{{COLRE}}   {{COLRS,2}}PV -3{{COLRE}}{{NLINE}}{{COLRS,3}}For +1{{COLRE}}   {{COLRS,2}}Déf -3{{COLRE}}{{NLINE}}{{COLRS,3}}Act +1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +3{{COLRE}}
+{{COLRS,3}}PV  +2{{COLRE}}   {{COLRS,2}}PC -2{{COLRE}}{{NLINE}}{{COLRS,3}}For +2{{COLRE}}   {{COLRS,2}}Act -1{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +1{{COLRE}}   {{COLRS,2}}Int -1{{COLRE}}{{NLINE}}
+{{COLRS,3}}For  +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}Déf +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}Int +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PV  +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}For +2{{COLRE}}  {{COLRS,2}}PV  -6{{COLRE}}{{NLINE}}{{COLRS,3}}Déf +2{{COLRE}}  {{COLRS,2}}PC  -6{{COLRE}}{{NLINE}}{{COLRS,3}}Act +1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}
+{{COLRS,3}}Act +2{{COLRE}}  {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}         {{COLRS,2}}For -1{{COLRE}}{{NLINE}}         {{COLRS,2}}Déf -1{{COLRE}}{{NLINE}}
+Bunyan
+Mygas
+Yggdrasil
+D'lonzo
+Livide
+Durandal
+Giotto
+Hondara
+Emitai
+Deis
+Hachio
+Bais
+Lang
+Lee
+Wynn
+Ladon
+Meryleep
+Sylvain des Bois de cèdres
+Yraall magicien voyageur
+Arbre sacré à l'est de Vaure
+Voleuse de chats : café
+Aubergiste de Genmel
+Voyageur région château Vaure
+Pêcheur solitaire côte de Rhapale
+Prêtre Urkan Tapa
+Apprenti sorcier colline d'Erg
+Vieille sorcière grotte des Eons
+Meilleur cuisinier du monde Vaure
++ âgé des quatre frères Vaure
++ jeune des quatre frères Vaure
++ âgée des quatre soeurs Vaure
++ jeune des soeurs Vaure
+Roi des Dragons Dragnier
+Elfe voyageuse est de Vaure
+

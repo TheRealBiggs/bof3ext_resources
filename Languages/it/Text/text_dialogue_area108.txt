@@ -1,0 +1,34 @@
+Sembra possiate riposare{{NLINE}}qui…{{NPAGE}}Vuoi riposare?{{CHOIC,1,1,Sì,No}}
+Sembra possiate riposare{{NLINE}}qui…{{NPAGE}}Vuoi riposare?{{CHOIC,1,1,Sì,No}}
+Non potrai passare{{NLINE}}finché non te ne sarai{{NLINE}}occupato.
+Forse Garr sarebbe in{{NLINE}}grado di spingerlo…{{NPAGE}}A quanto pare è carico{{NLINE}}di esplosivi…
+Ti senti in forze e{{NLINE}}pieno di energia dopo{{NLINE}}aver riposato!
+{{TXTBX,05}}Garr{{NLINE}}"Adesso la via è libera…
+{{TXTBX,81}}Cosa credi di fare…{{NLINE}}Guardiano!
+{{TXTBX,81}}…{{PAUSE}}…{{PAUSE}}…Ryu…
+Garr{{NLINE}}"Come conosci il suo nome?
+{{TXTBX,83}}Ryu…{{NLINE}}Perché lo hai lasciato in{{NLINE}}vita…?{{NPAGE}}Perché lasci che il nostro{{NLINE}}nemico viva!?
+Garr{{NLINE}}"Un drago…?
+{{TXTBX,83}}Lo senti, Guardiano?{{NPAGE}}Senti il sangue che hai{{NLINE}}versato gridare vendetta!?
+{{TXTBX,05}}Drago zombi{{NLINE}}"Guardiano…{{NPAGE}}Son passati… quanti?{{NLINE}}400 anni?{{NPAGE}}Tu, che tentasti di{{NLINE}}sterminarci…{{NPAGE}}Dove stai portando{{NLINE}}Ryu?
+Garr{{NLINE}}"Lo sto… portando ad{{NLINE}}incontrare la Dea…
+{{TXTBX,05}}Drago zombi{{NLINE}}"Perché?{{NPAGE}}Per fare dell'ultimo drago{{NLINE}}un'offerta sacrificale?
+Garr{{NLINE}}"Per fugare il dubbio che{{NLINE}}mi attanaglia…{{NPAGE}}La guerra intrapresa{{NLINE}}400 anni fa aveva ragion{{NLINE}}d'essere…?
+{{TXTBX,05}}Drago zombi{{NLINE}}"Ah! Ryu… uccidilo!{{NPAGE}}Vendica la nostra gente!!{{NPAGE}}Un genocidio!{{NLINE}}I Guardiani ci hanno{{NLINE}}sterminati!
+{{TXTBX,05}}Drago zombi{{NLINE}}"No!? Perché no!?{{NPAGE}}Non lo disprezzi?{{NLINE}}Non lo odi?
+{{TXTBX,81}} {{NLINE}}{{INSTS}}Non odiare!{{INSTE}}{{DURTN,48}}
+{{TXTBX,05}}Drago zombi{{NLINE}}"Silenzio!{{NPAGE}}Non hai alcun diritto!
+{{TXTBX,05}}Drago zombi{{NLINE}}"Traditrice!{{NPAGE}}Perché devi sempre{{NLINE}}interferire?
+{{TXTBX,05}}Drago zombi{{NLINE}}"Perché devi sempre{{NLINE}}reprimerci!?
+Un potere malefico fluisce{{NLINE}}in Ryu!{{NPAGE}}…{{PAUSE}}…Scopri il potere del{{NLINE}}{{COLRS,2}}Gene Ombra{{COLRE}}!
+{{TXTBX,80}} {{NLINE}}Quello non era un drago.
+{{TXTBX,05}}Garr{{NLINE}}"Sei della Stirpe…?
+{{TXTBX,80}} {{NLINE}}Un vero drago…
+Una sensazione di calore{{NLINE}}ed amore fluisce in Ryu!{{NPAGE}}…{{PAUSE}}…Scopri il potere del{{NLINE}}{{COLRS,2}}Gene Fusione{{COLRE}}!
+{{TXTBX,06}}Garr{{NLINE}}"Ryu… chi era quella…?
+Garr{{NLINE}}"Un vero drago…{{NPAGE}}Ha detto questo, giusto?{{NLINE}}Cosa avrà voluto dire?
+Garr{{NLINE}}"Mmmm…{{PAUSE}} nemmeno tu lo{{NLINE}}sai, eh?
+Questo è il P2.{{NLINE}}Vuoi prendere il{{NLINE}}montacarichi?{{CHOIC,0,1,Vai a P1,Vai a P3,Esci}}
+Questo è il P2.{{NLINE}}Vuoi prendere il{{NLINE}}montacarichi?{{CHOIC,0,1,Vai a P1,Vai a P3,Esci}}
+Questo è il P2.{{NLINE}}Vuoi prendere il{{NLINE}}montacarichi?{{CHOIC,0,1,Vai a P1,Vai a P3,Esci}}
+C'è un diario…{{NLINE}}Vuoi salvare?{{CHOIC,2,0,Sì,No}}

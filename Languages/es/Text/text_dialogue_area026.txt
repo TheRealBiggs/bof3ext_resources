@@ -1,0 +1,156 @@
+Rei{{NLINE}}"Es un gallinero... {{NPAGE}}Pero no creo que {{NLINE}}podamos colarnos {{NLINE}}desde aquí... 
+{{TXTBX,05}}Teepo{{NLINE}}¿Estás bien, Rei?
+Rei{{NLINE}}"¿Dejar libres..{{PAUSE}}{{NLINE}}a las gallinas?
+{{TXTBX,05}}Teepo{{NLINE}}"¡Eh, buena idea,{{NLINE}}Ryu!{{NPAGE}}Si las gallinas se{{NLINE}}escapan ahora por{{NLINE}}la noche..
+Rei{{NLINE}}"...¡los guardias{{NLINE}}estarán ocupados{{NPAGE}}corriendo tras ellas{{NLINE}}para atraparlas!{{NPAGE}}...{{PAUSE}}...{{PAUSE}}¡Intentémoslo!
+{{TXTBX,06}}Rei{{NLINE}}"¡Ryu, asusta a las {{NLINE}}gallinas!   
+{{TXTBX,06}}Rei{{NLINE}}"Qué mono...{{NPAGE}}Pero, ¿podrías espantar{{NLINE}}a las gallinas..{{PAUSE}}..{{PAUSE}}{{NLINE}}..{{PAUSE}}..por favor?
+{{TXTBX,05}}Teepo{{NLINE}}"Pínchalas con tu{{NLINE}}espada.
+{{TXTBX,05}}Teepo{{NLINE}}"Oye...estos bichos{{NLINE}}parecen sabrosos...
+{{TXTBX,06}}Rei{{NLINE}}"Cuidado...{{NPAGE}}Si estás demasiado{{NLINE}}cerca, tu espada se{{NLINE}}atascará
+{{TXTBX,03}}Rei{{NLINE}}"¡Suficiente!{{NPAGE}}Venid hacia aquí--{{NLINE}}¡rápido! 
+{{TXTBX,03}}Voz de guardia{{NLINE}}"¡Guau! {{NLINE}}{{EFCTS}}¿Qué pasa {{PAUSE}}aquí?{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,05}}Voz de Mina {{NLINE}}"{{EFCTS}}¡eeeeeeeeeek!{{EFCTE}}{{EFCTX,17}}
+{{TXTBX,06}}Voz de guardia {{NLINE}}"¡Las gallinas! {{NLINE}}¡Se escapan! 
+{{TXTBX,03}}Voz de guardias{{NLINE}}"¡Cerrad las puertas!{{NPAGE}}¡Coged a las gallinas!
+{{TXTBX,05}}Voz de guardia{{NLINE}}"Rocky ha hecho de las{{NLINE}}suyas...
+{{TXTBX,00}}Teepo{{NLINE}}"Jo, ha funcionado{{NLINE}}mejor de lo que {{NPAGE}}esperaba...¡Ahora{{NLINE}}deberíamos poder {{NLINE}}colarnos en la casa{{NPAGE}}sin ningún problema!
+{{TXTBX,05}}Guardia{{NLINE}}"{{EFCTS}}¡Eh, tú!{{EFCTE}}{{EFCTX,02}}{{NLINE}}¿¡Qué haces ahí!? 
+{{TXTBX,04}}Guardia{{NLINE}}"¡Ups! Ja ja..{{NPAGE}}Supongo que me habéis{{NLINE}}visto, ¿no?{{NPAGE}}Decidme, ¿quienes sois?{{NPAGE}}Oh, sois..{{PAUSE}}{{NLINE}}¿¡ladrones!?
+{{TXTBX,05}}"cooc cooc  
+{{TXTBX,05}}"......{{NLINE}}(parece paralizada{{NLINE}}de terror...   )
+{{TXTBX,05}}"cooc... {{NLINE}}(esta somnolienta)
+{{TXTBX,81}} {{NLINE}}Has sido expulsado... {{DURTN,48}}
+"¿Qué hace aquí esta{{NLINE}}cartera?{{NPAGE}}¡Encuentras la {{COLRS,2}}cartera{{COLRE}}!
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,05}}Teepo{{NLINE}}"¿Qué hacemos, Rei? {{NLINE}}   
+{{TXTBX,06}}Rei{{NLINE}}"Yo me asomaré a{{NLINE}}ver... 
+Rei{{NLINE}}"Están todos vigilando{{NLINE}}la puerta.
+{{TXTBX,05}}Teepo{{NLINE}}"¿Y si lo dejamos? 
+Rei{{NLINE}}"..No..{{NPAGE}}Entraremos por la{{NLINE}}fuerza...
+{{TXTBX,05}}Teepo{{NLINE}}"{{COLRS,2}}Por la fuerza{{COLRE}}...{{NPAGE}}Es decir...¿luchando?
+Rei{{NLINE}}"No...{{PAUSE}}Yo les{{NLINE}}distraeré..{{NPAGE}}Mientras vayan a{{NLINE}}por mí, vosotros{{NLINE}}os colaréis...{{NPAGE}}Yo treparé hasta{{NLINE}}el tejado. Allí nos{{NLINE}}veremos, ¿vale?
+Teepo{{NLINE}}"No te preocupes...{{NLINE}}Todo irá bien...{{NPAGE}}Rei es rápido{{NLINE}}huyendo... 
+Teepo{{NLINE}}"¡Vamos, Ryu!  
+{{TXTBX,06}}Rei{{NLINE}}"....Bien, allá{{NLINE}}voy...  
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+¿Quieres salir fuera? {{NLINE}}   {{CHOIC,0,0,Sí ,No}}
+Tras arreglar la pared,{{NLINE}}Ryu y sus amigos{{NLINE}}salen de la mansión
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,03}}Guardia {{NLINE}}"Yo me encargo de {{NLINE}}vigilar el exterior{{NPAGE}}de la mansión... {{NLINE}}no me importa lo {{NLINE}}que ocurra ahí {{NPAGE}}dentro. No me pagan{{NLINE}}lo suficiente para{{NLINE}}preocuparme, ¿sabes?
+{{TXTBX,05}}Doncella{{NLINE}}"Espera..No..{{NLINE}}{{PAUSE}}Aquí..no..
+{{TXTBX,03}}Sirviente{{NLINE}}"¡Maldito McNeil!{{NPAGE}}"¡Haz esto!{{NLINE}}¡Haz lo otro! 
+{{TXTBX,05}}Sirviente{{NLINE}}"¡Oh no!{{NLINE}}¡Mina está en apuros!{{NPAGE}}{{PAUSE}}{{PAUSE}}{{PAUSE}}Será mejor que vaya{{NLINE}}a ver...
+Sirviente{{NLINE}}"Estoy en mi periodo{{NLINE}}de descanso..{{NPAGE}}Así que haz lo que{{NLINE}}quieras..{{NPAGE}}(sigh){{NLINE}}Ojalá pudiese dejar{{NLINE}}este trabajo...
+Sirviente{{NLINE}}"La comida favorita{{NLINE}}del Sr. McNeil son{{NPAGE}}los huevos...{{NPAGE}}Por eso tiene un{{NLINE}}gallinero.
+Hombre misterioso{{NLINE}}"Maldición..{{NLINE}}Cuántos guardias...{{NPAGE}}¡No puedo entrar!
+Sirviente{{NLINE}}"Un amigo mio fue{{NLINE}}despedido...{{NPAGE}}Dejó escapar por{{NLINE}}accidente a una de{{NLINE}}las gallinas...{{NPAGE}}Será mejor que{{NLINE}}esté alerta..
+Hombre misterioso{{NLINE}}"¿Qué ocurre?{{NLINE}}¿A dónde han ido?
+Doncella{{NLINE}}"¿Qué fue ese ruido?{{NLINE}}Sonó como un animal
+Guardia{{NLINE}}"Ojalá encontrase otro{{NLINE}}trabajo mejor...
+Sirviente{{NLINE}}"N-no fui yo... 
+Sirviente{{NLINE}}"¡Oh, Mina y las{{NLINE}}gallinas!{{NPAGE}}Será mejor que vaya{{NLINE}}a ver si ocurre algo
+{{TXTBX,05}}Sirviente {{NLINE}}"¡Oh! ¡No puedo seguir{{NLINE}}viendo esto!{{NPAGE}}Pero...¡tengo que{{NLINE}}mirar!
+Sirviente{{NLINE}}"¡Van a despedir a {{NLINE}}muchos por esto! 
+Doncella {{NLINE}}"¡Para! ¡Deja{{PAUSE}} de{{NLINE}}picotearme {{PAUSE}}así!
+Hombre misterioso {{NLINE}}"¿Que fue esa voz que{{NLINE}}acabo de oir?{{NPAGE}}¡Si este lugar está {{NLINE}}encantado, me largo!
+Sirviente{{NLINE}}"coc-coc-coc..{{NLINE}}Aquí, gallinita..
+Guardia{{NLINE}}"¡Un gallo gigante{{NLINE}}ha aparecido!{{NPAGE}}¿Por qué me tienen{{NLINE}}que pasar a mí{{NLINE}}estas cosas? 
+Guardia{{NLINE}}"¡Guau!{{NPAGE}}...¡Oh, es solo un{{NLINE}}niño!...Pensé que{{NLINE}}eras aquel tigre
+Guardia {{NLINE}}"¿Es cierto lo que {{NLINE}}dicen de que ver {{NPAGE}}un tigre por la noche{{NLINE}}trae mala suerte? 
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+Es comida para aves 
+¿Agua para las aves?
+Guardia{{NLINE}}"¿¡Quién eres!?
+Guardia{{NLINE}}"¿¡Quién eres!?
+Guardia{{NLINE}}"¿¡Quién eres!?
+Guardia{{NLINE}}"Oh, sólo es{{NLINE}}Rei...
+Guardia{{NLINE}}"Hey, si venciste al{{NLINE}}Nue..{{NPAGE}}no tengo ninguna{{NLINE}}posibilidad contra{{NLINE}}ti, ¿verdad?
+Rei{{NLINE}}"Eres un tipo listo...{{NPAGE}}Vamos a pasar, ¿de{{NLINE}}acuerdo?  
+Guardia{{NLINE}}"..{{PAUSE}}..{{PAUSE}}..50 zennys{{CHOIC,1,0,Sí,¡No!  }}
+Guardia{{NLINE}}"Je je... gracias {{NPAGE}}Nuestro sueldo no {{NLINE}}llega a tanto.  
+Guardia{{NLINE}}"Seguid adelante..{{NLINE}}Yo no he visto nada
+Guardia{{NLINE}}"Pues...¡haré sonar{{NLINE}}la alarma! 
+Guardia{{NLINE}}"¿No os queda más{{NLINE}}dinero?{{NPAGE}}Bueno, si me traéis{{NLINE}}algo de dinero, os {{NLINE}}dejaré pasar...  
+Guardia{{NLINE}}"Entonces...¿me daréis{{NLINE}}esos 50 zennys?  {{CHOIC,1,0,Vale  ,No }}
+"Verás, McNeil es un{{NLINE}}avaro...y si no te{{NLINE}}pagan lo suficiente,{{NPAGE}}no tienes ganas de {{NLINE}}trabajar duro, ¿sabes?{{NPAGE}}Pero hay guardias{{NLINE}}que sí se toman en{{NLINE}}serio su trabajo.{{NPAGE}}¡Tened cuidado!
+Guardia{{NLINE}}"Lo siento, pero {{NLINE}}necesito 50 zennys más.{{NPAGE}}Si me descubren, tendré{{NLINE}}problemas, sabes... {{NLINE}}  {{CHOIC,1,0,Sí,No}}
+"Estoy intentando{{NLINE}}colarme...{{NPAGE}}No le digas al guardia{{NLINE}}que me viste, ¿vale?{{NPAGE}}{{COLRS,2}}¡El hombre te da {{COLRE}}{{NLINE}}{{COLRS,4}}50 zennys!{{COLRE}}
+"No puedo darte nada{{NLINE}}más  
+Guardia{{NLINE}}¡ALTO!{{EFCTX,09}}
+Guardia{{NLINE}}"...es lo que debería{{NLINE}}deciros, pero{{NPAGE}}si vais por un lugar {{NLINE}}donde yo no os vea, os{{NLINE}}ignoraré 
+"Que quede entre {{NLINE}}nosotros... {{NPAGE}}Los guardias que {{NLINE}}tienen el uniforme del{{NLINE}}mismo color que yo...{{NPAGE}}Bien...son igual de{{NLINE}}vagos que yo 
+"Perdí mi cartera{{NLINE}}mientras patrullaba..{{NPAGE}}No quiero hacer{{NLINE}}nada hasta que la{{NLINE}}encuentre...{{NPAGE}}¿Lo has entendido?
+"¡Eh! ¡Es mi cartera!{{NPAGE}}¡La estuve buscando por{{NLINE}}todas partes! 
+"No debería hacer esto,{{NLINE}}pero ya que encontraste{{NLINE}}mi cartera...{{NPAGE}}Os dejaré pasar, ¿de{{NLINE}}acuerdo?
+Si la golpeases con {{NLINE}}algo, deberías poder {{NLINE}}hacerla sonar  
+{{TXTBX,03}}Guardia{{NLINE}}"¡Hora del relevo..!
+{{TXTBX,06}}Guardia{{NLINE}}"No sé..{{NPAGE}}Veréis, si os dejo{{NLINE}}pasar por aquí..{{NPAGE}}verán que yo no{{NLINE}}estaba haciendo mi{{NLINE}}trabajo, ¿verdad?
+{{TXTBX,06}}Guardia{{NLINE}}"Odio tener que {{NLINE}}pediros esto, pero..{{NPAGE}}¿Podríais ir a la{{NLINE}}puerta y deshaceros{{NLINE}}del perro que la {{NPAGE}}está vigilando?
+{{TXTBX,05}}Guardia{{NLINE}}"De esa forma...{{NPAGE}}Parecerá que fue{{NLINE}}culpa del perro, y no{{NLINE}}mía. ¿De acuerdo?
+Rei {{NLINE}}"¿No es esto el colmo?{{NPAGE}}¡Son todos una tropa{{NLINE}}de vagos!  {{NLINE}}   
+Guardia  {{NLINE}}"Encargaos del perro.  
+"Veis, de esta forma,{{NLINE}}el perro se llevará{{NLINE}}la bronca, no yo...{{NPAGE}}Ya podéis pasar. 
+{{TXTBX,05}}Teepo{{NLINE}}"Ja ja ja{{NPAGE}}Esto no está bien,{{NLINE}}Rei, abusar de un {{NLINE}}pobre perrito como éste
+Rei{{NLINE}}"¿Dirías lo mismo si{{NLINE}}te hubiera mordido{{NPAGE}}el trasero mientras{{NLINE}}intentabas trepar por {{NLINE}}el muro, {{PAUSE}}Teepo?  
+{{TXTBX,05}}Rei{{NLINE}}"Mejor esto que otro{{NLINE}}Nue..{{NPAGE}}Bueno, ¡hagámoslo!
+"Ni se os ocurra{{NLINE}}intentar entrar por{{NLINE}}la puerta principal...{{NPAGE}}Al contrario que yo,{{NLINE}}los guardias de allí{{NLINE}}son muy estrictos
+"Si pudiese estar con {{NLINE}}Mina... {{NPAGE}}¡Pero no puedo moverme{{NLINE}}de este lugar! 
+"¡Espera! ¿¡Qué hace {{NLINE}}Mina allí!?  {{NPAGE}}¡Será mejor que vaya {{NLINE}}a ver si está bien! 
+"No sé...  {{NLINE}}    
+"M-M{{PAUSE}}-Mina...  {{NPAGE}}¿N-n-no querrías pasar {{NLINE}}un r-r{{PAUSE}}-rato conmigo?  {{NLINE}} 
+"Qué estará haciendo{{NLINE}}Mina ahora...{{PAUSE}}¿qué?
+"¿¡Dices que Mina está{{NLINE}}con otro hombre!? {{NPAGE}}¡Es terrible!  {{NLINE}}¡No puedo creerlo! 
+"¡Mina! ¿Querrás salir {{NLINE}}conmigo después?  {{NLINE}}   
+Rei{{NLINE}}"Es un gallinero..
+{{TXTBX,06}}Teepo {{NLINE}}"Ya que no podemos{{NLINE}}entrar en la casa {{NPAGE}}con esos guardias, ¿qué{{NLINE}}tal si robamos algunos{{NLINE}}huevos y nos vamos?
+Rei  {{NLINE}}"Um...no deberíamos...{{NPAGE}}¿No te parece que  {{NLINE}}estás cayendo un  {{NLINE}}poco bajo, Teepo?  
+Teepo{{NLINE}}"¡Ah!{{PAUSE}} ¡Rei!
+{{TXTBX,06}}Teepo {{NLINE}}"Q{{PAUSE}}-quizás debería {{NLINE}}devolverlos, ¿eh, Rei?
+{{TXTBX,06}}Rei {{NLINE}}"Me parece que eso no{{NLINE}}le hará feliz... 
+"{{EFCTS}}cooc-coooc-cooc-coooc{{EFCTE}}{{EFCTX,17}}
+"Primero matan al{{NLINE}}perro, ahora se {{NLINE}}escapan las gallinas...{{NPAGE}}¡Vaya noche!
+"Vaya, estos tipos se{{NLINE}}lo toman en serio..{{NPAGE}}Ya han bloqueado{{NLINE}}todas las puertas
+"¡Mina! ¿Por qué no{{NLINE}}sales conmigo en vez{{NLINE}}de estar ahí con {{NPAGE}}las gallinas?
+"Oh, Mina...Estás tan{{NLINE}}hermosa cuando juegas{{NLINE}}con las gallinas...
+"¡Me volveré loca si  {{NLINE}}no dejas de picotearme {{NLINE}}{{PAUSE}}así!   
+"Aah...  {{NPAGE}}Qué hermosa es...   
+Teepo{{NLINE}}"Usemos a las{{NLINE}}gallinas otra vez...{{NPAGE}}¡Ryu, tócalas con tu{{NLINE}}espada!
+Rei {{NLINE}}"¡Hey! ¡Aún no hemos{{NLINE}}terminado!  
+Rei{{NLINE}}"¡Shh! Creo que{{NLINE}}hay alguien ahí..

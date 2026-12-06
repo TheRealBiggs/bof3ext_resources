@@ -1,0 +1,25 @@
+{{TXTBX,81}} {{NLINE}}     Mont Glos...{{DURTN,64}}
+Une trace de sang...{{NLINE}}Ça doit être le sang{{NLINE}}du monstre.
+...La trace de sang{{NLINE}}s'arrête ici.
+Teepo{{NLINE}}Hé!{{NPAGE}}Je crois que je l'ai!
+Teepo{{NLINE}}"Il doit avoir{{NLINE}}sauté dans l'eau{{NPAGE}}pour s'enfuir...{{NLINE}}Oui,...{{PAUSE}} exact!"
+Rei{{NLINE}}"...Tu as sûrement{{NLINE}}raison. Et{{NPAGE}}{{PAUSE}}comment est-ce qu'on{{NLINE}}l'attrape maintenant?"
+Teepo{{NLINE}}"......{{PAUSE}}...Je n'en{{NLINE}}ai aucune idée."
+Teepo{{NLINE}}"Ça y est je{{NLINE}}le tiens!"
+Teepo{{NLINE}}"On saute ici dans{{NPAGE}}l'eau et on se laisse{{NLINE}}porter jusqu'à{{NLINE}}l'endroit que nous{{NPAGE}}avons vu avant.{{NLINE}}D'accord...{{PAUSE}}!"
+Rei{{NLINE}}"Hmmmmm.{{NLINE}}Qu'en dis-tu,  Ryu?{{NPAGE}}Je crois que Teepo a{{NLINE}}raison!{{CHOIC,0,1,Oui,Non}}
+Rei{{NLINE}}"Ok, Ryu{{NPAGE}}Tu sautes{{NLINE}}le premier!"
+Teepo{{NLINE}}"Géronimo!!!"
+Le courant est assez{{NLINE}}fort.{{NPAGE}}Veux-tu{{NLINE}}sauter?{{CHOIC,1,0,Oui,Non}}
+{{TXTBX,04}}Teepo{{NLINE}}"Ha, ha ...{{PAUSE}}tu vois,{{NLINE}}je te l'avais dit!"
+{{TXTBX,05}}Rei{{NLINE}}"Oh, oh...{{PAUSE}}{{NPAGE}}Que se serait-il passé{{NLINE}}si nous avions{{NLINE}}continué plus loin?"
+{{TXTBX,05}}Rei{{NLINE}}"Je crois que ça{{NLINE}}a marché. Allons-y!"
+Rei{{NLINE}}"C'est lui!
+{{TXTBX,03}}Teepo{{NLINE}}"Il a l'air assez{{NLINE}}fatigué.{{NPAGE}}C'est pourtant{{NLINE}}facile, Rei?"
+{{TXTBX,03}}Rei{{NLINE}}"Je l'espère..."
+{{TXTBX,03}}Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Il est{{NLINE}}mort."
+"Il est mort{{NLINE}}debout, un peu comme{{NLINE}}s'il avait voulu{{NPAGE}}protéger la grotte{{NLINE}}derrière lui."
+Il... il y a des{{NLINE}}jeunes, mais on {{NLINE}}dirait, qu'ils sont{{NPAGE}}morts depuis{{NPAGE}}longtemps... Nue ne{{NLINE}}savait sûrement pas{{NLINE}}qu'ils étaient déjà{{NPAGE}}morts, elle a continué{{NLINE}}à leur apporter de{{NLINE}}quoi manger!"
+Teepo{{NLINE}}"..Bon sang, {{PAUSE}} ce{{NLINE}}n'était pas très{{NPAGE}}malin, hein, Rei?{{NLINE}}Je veux dire, {{PAUSE}}{{PAUSE}} les{{NLINE}}jeunes étaient déjà{{NPAGE}}morts..."
+Rei{{NLINE}}"Ça alors,{{NLINE}}c'est à vous en{{NPAGE}}couper le {{NLINE}}souffle...{{PAUSE}}{{PAUSE}}"
+On dirait que{{NLINE}}tu veux sauter.{{NPAGE}}Le courant va{{NLINE}}t'emporter!{{NPAGE}}Veux-tu{{NLINE}}sauter?{{CHOIC,2,0,Oui,Non}}

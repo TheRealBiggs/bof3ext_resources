@@ -1,0 +1,4 @@
+Power
+Defence
+Intellect
+Agility

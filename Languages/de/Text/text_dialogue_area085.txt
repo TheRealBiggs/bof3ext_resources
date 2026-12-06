@@ -1,0 +1,21 @@
+Garr:{{NLINE}}"Tut mir leid,{{NPAGE}}aber könnten Ryu{{NLINE}}und ich allein{{NLINE}}weitergehen?"
+Garr:{{NLINE}}"Tut mir leid,{{NPAGE}}aber könnten Ryu{{NLINE}}und ich allein{{NLINE}}weitergehen?"
+Garr:{{NLINE}}"Wir müssen uns immer{{NLINE}}noch um eine wichtige{{NPAGE}}Sache kümmern."
+ {{NLINE}}     Wächter Gaist{{NLINE}}        234
+ {{NLINE}}     Wächter Gaw{{NLINE}}        198
+ {{NLINE}}     Wächter Gatz{{NLINE}}        201
+ {{NLINE}}     Wächter Garr{{NLINE}}        299
+Garr:{{NLINE}}"Das sind unsere Na-{{NPAGE}}men. Aber wir tragen{{NLINE}}noch einen anderen{{NLINE}}Namen: Drachentöter."
+{{TXTBX,05}}Garr:{{NLINE}}"Die Zahl unter meinem{{NLINE}}Namen ist die Anzahl{{NPAGE}}der Drachen, die ich{{NLINE}}im Krieg getötet{{NLINE}}habe."
+{{TXTBX,05}}Garr:{{NLINE}}"...Ryu{{NPAGE}}Laßt mich Euch{{NLINE}}erzählen, was Eurem{{NPAGE}}Volk zustieß und was{{NLINE}}mit der Brut geschah."
+{{TXTBX,05}}Garr:{{NLINE}}"Vor fast 400 Jahren{{NPAGE}}versuchte die boshaf-{{NLINE}}te Brut, die Welt{{NPAGE}}zu erobern und löste{{NLINE}}so einen fürchter-{{NLINE}}lichen Krieg aus."
+{{TXTBX,05}}Garr:{{NLINE}}"Die Brut war stark{{NLINE}}und furchteinflößend.{{NPAGE}}Wir, die Urkanier,{{NLINE}}flehten unseren Gott{{NLINE}}um Schutz vor dem{{NPAGE}}mächtigen Bösen an."
+{{TXTBX,05}}Garr:{{NLINE}}"Unsere Gottheit{{NLINE}}verlieh uns Wächtern{{NPAGE}}ihre heilige Macht{{NLINE}}zur Bekämpfung der{{NLINE}}Brut. Nach einem{{NPAGE}}heftigen Kampf wurden{{NLINE}}die letzten Mitglie-{{NPAGE}}der der Brut bezwun-{{NLINE}}gen und ihre Gebeine{{NLINE}}hier begraben."
+{{TXTBX,05}}Garr:{{NLINE}}"Ryu...{{NPAGE}}Du bist der letzte{{NLINE}}der Brut."
+{{TXTBX,05}}Garr:{{NLINE}}"Wenn ich mich Deiner{{NLINE}}angenommen habe,{{NPAGE}}ist meine Aufgabe{{NLINE}}erfüllt.{{NPAGE}}Sei darauf gefaßt,{{NLINE}}Ryu!"
+{{TXTBX,05}}Garr:{{NLINE}}"Uff!{{PAUSE}}...{{PAUSE}}... Wie{{NPAGE}}ich es erwartet habe!{{NPAGE}}Wir waren keine Geg-{{NLINE}}ner für die mächtige{{NLINE}}Brut, aber{{PAUSE}} warum{{PAUSE}}?"
+{{TXTBX,05}}Garr:{{NLINE}}"Was?{{NPAGE}}Warum erledigst Du{{NLINE}}mich nicht?"
+{{TXTBX,81}}{{INSTS}} {{NLINE}}        N E I N  {{INSTE}}{{DURTN,48}}
+{{TXTBX,81}}{{INSTS}} {{NLINE}}   Er ist kein Feind!{{INSTE}}{{DURTN,64}}
+{{TXTBX,05}}Garr:{{NLINE}}"Kaiser...{{PAUSE}} Drache?"
+{{TXTBX,81}} {{NLINE}}   Dein eigen Blut!

@@ -1,0 +1,77 @@
+{{TXTBX,05}}Momo:{{NLINE}}"Schau Dir dieses{{NLINE}}Zeug an!!"
+{{TXTBX,05}}Momo:{{NLINE}}"He, Ryu,{{NPAGE}}was meinst Du, wozu{{NLINE}}das ganze dient?"
+{{TXTBX,05}}Momo:{{NLINE}}"Ob das zum{{NLINE}}Werk gehört?{{NPAGE}}Ist es das geheime{{NLINE}}Forschungslabor{{NLINE}}des Direktors?{{NPAGE}}Aber diese{{NLINE}}Maschine...?{{NLINE}}Murmel, murmel..."
+{{TXTBX,05}}Momo:{{NLINE}}"Seeehr beeindruckend!{{NPAGE}}Ob der Direktor das{{NLINE}}wohl alles selbst{{NLINE}}gebaut hat? Oder{{NPAGE}}gab es etwa einen{{NLINE}}weiteren Ingenieur?"
+{{TXTBX,05}}Momo:{{NLINE}}"Ingenieur!?"
+{{TXTBX,05}}Momo:{{NLINE}}"Warte einen Moment!{{NPAGE}}Mmmm...{{PAUSE}}...{{PAUSE}}...{{NLINE}}Oh, vergiß es!{{NPAGE}}Los, wir schauen{{NLINE}}uns ein wenig{{NLINE}}um!"
+{{TXTBX,05}}Momo:{{NLINE}}"Von hieraus sollten{{NLINE}}wir nach unten kommen."
+Es sieht ziemlich{{NLINE}}kompliziert aus.{{NPAGE}}Zu kompliziert, als{{NLINE}}daß {{CHRTR}}{{NLINE}}es verstehen könnte.
+Es sieht ziemlich{{NLINE}}kompliziert aus.{{NPAGE}}Zu kompliziert, als{{NLINE}}daß {{CHRTR}}{{NLINE}}es verstehen könnte.
+Es sieht ziemlich{{NLINE}}kompliziert aus.{{NPAGE}}Zu kompliziert, als{{NLINE}}daß {{CHRTR}}{{NLINE}}es verstehen könnte.
+Es sieht ziemlich{{NLINE}}kompliziert aus.{{NPAGE}}Zu kompliziert, als{{NLINE}}daß {{CHRTR}}{{NLINE}}es verstehen könnte.
+"Ausgeschaltet! Das{{NLINE}}bringt uns nichts!"
+"Wir sollten nun die{{NLINE}}Türen mit einer 1 drauf{{NLINE}}öffnen können."
+"Wir kennen das{{NLINE}}Paßwort noch nicht,{{NPAGE}}sollten aber irgendwo{{NLINE}}einen Hinweis finden."
+Die Tür ist elek-{{NLINE}}tronisch verriegelt.
+"Da steht:{{NPAGE}}Eingabecode am Haupt-{{NLINE}}monitor eingeben."
+"Ach, ich weiß, was{{NLINE}}das ist! Ein Relikt{{NLINE}}aus der Technoära!{{NPAGE}}Und diese Zahl..."
+Momo:{{NLINE}}"...ist dieselbe,{{NLINE}}wie an der Tür,{{NPAGE}}richtig!?"
+Momo:{{NLINE}}"Mit anderen Worten:{{NPAGE}}Das ist ein Schlüssel.{{NLINE}}Ein Schlüssel{{NLINE}}aus der Technoära!"
+Momo:{{NLINE}}"Wenn wir das {{COLRS,2}}Paßwort{{COLRE}}{{NLINE}}hier eingeben,{{NPAGE}}öffnen sich die Türen{{NLINE}}mit derselben Zahl."
+Momo:{{NLINE}}"Möchte jemand{{NPAGE}}versuchen, das Paßwort{{NLINE}}zu erraten?"
+Momo:{{NLINE}}"Ohne das{{NLINE}}Paßwort{{NPAGE}}werden wir die{{NLINE}}Türen niemals{{NLINE}}öffnen können!"
+Momo:{{NLINE}}"Aber gewöhnlich wäh-{{NLINE}}len die Leute als{{NPAGE}}Paßwort etwas wie den{{NLINE}}den Namen eines Freun-{{NLINE}}des oder so."
+Momo:{{NLINE}}"Wie{{NPAGE}}{{COLRS,2}}P E L E T{{COLRE}} oder so."
+Momo:{{NLINE}}"Das ist vielleicht{{NLINE}}zu offensichtlich."
+Momo:{{NLINE}}"Ich glaube es nicht!{{NLINE}}{{PAUSE}}Sie ist offen!"
+Momo:{{NLINE}}"Jetzt kommen{{NLINE}}wir weiter!{{NPAGE}}Los, weiter geht's!"
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ {{NLINE}}{{INSTS}}Reparaturhinweise{{INSTE}}{{NPAGE}}"Einheit 3" inaktiv:{{NLINE}}Immer Druckmesser{{NLINE}}justieren!
+ Hauptventil: {{COLRS,2}}AUS{{COLRE}}{{NLINE}} Krys-Druck: 0
+Krys-Kammer{{NLINE}}Versorgungseinheit 1-5
+  Einheit 1{{NLINE}}Krys-Druck: 21
+  Einheit 2{{NLINE}}Krys-Druck: 39
+  Einheit 3{{NLINE}}Krys-Druck: 18
+  Einheit 4{{NLINE}}Krys-Druck: 55
+  Einheit 5{{NLINE}}Krys-Druck: 42
+Da steht:{{NPAGE}}"Der Druckmesser{{NLINE}}der Krys-Kammer."{{NPAGE}}Es ist zu{{NLINE}}schwierig, ihn{{NLINE}}zu verstehen.{{NPAGE}}Vielleicht ist der{{NLINE}}Druckmesser diese{{NLINE}}Maschine hier?
+"Es ist erforderlich,{{NLINE}}die Druckmesser der{{NLINE}}Reihe nach anzuord-{{NPAGE}}nen, beginnend beim{{NLINE}}niedrigsten Druck."
+Die Druckmesser an-{{NLINE}}schauen und sie in{{NPAGE}}aufsteigender{{NLINE}}Reihenfolge anordnen!?{{NPAGE}}Könnte das ein Hinweis{{NLINE}}zum letzten Paßwort{{NLINE}}sein?
+Krys-Gas entweicht{{NLINE}}aus dem Raum.{{NPAGE}}Passiert da drin{{NLINE}}etwa etwas?
+Irgend etwas ist{{NLINE}}mit diesem Raum.{{NPAGE}}Laßt ihn uns zuerst{{NLINE}}untersuchen!
+Momo:{{NLINE}}"Himmel! Es mutiert!!!"{{DURTN,64}}
+Nina:{{NLINE}}"Ein...Mutant!?"{{DURTN,64}}
+Rei:{{NLINE}}"Das ist also ein{{NLINE}}Mutant?"{{DURTN,64}}
+Nina:{{NLINE}}"Ein Mutant?"{{DURTN,64}}
+Kann es sein, daß die-{{NLINE}}ses Werk zur experi-{{NPAGE}}mentellen Erzeugung{{NLINE}}von Mutanten benutzt{{NPAGE}}wird? Ist Momos Vater{{NLINE}}etwa daran beteiligt?
+Palet:{{NLINE}}"Hi, hi, hi,{{NLINE}}bald, Mutter, bald{{NPAGE}}kann ich Dich wieder{{NLINE}}zum Leben erwecken."
+Palet:{{NLINE}}"Mit diesem Elixier,{{NLINE}}das ich aus Krys-Erz{{NPAGE}}und Yggdrasilsaft ge-{{NLINE}}braut habe, kann ich{{NPAGE}}Dich wieder zum Leben{{NLINE}}erwecken!"
+Palet:{{NLINE}}"Bis zur Perfektion{{NLINE}}habe ich immer wie-{{NPAGE}}der Versuche durch-{{NLINE}}geführt. Wir wollen{{NLINE}}doch nicht, daß Du{{NPAGE}}als gemeiner Mutant{{NLINE}}zurückkommst, oder?"
+Palet:{{NLINE}}"Hi, hi, hi!{{NPAGE}}Keine Angst, Mutter!{{NLINE}}Ich sorge dafür, daß{{NLINE}}Du nicht wie eine{{NPAGE}}häßliche Zwiebel, oder{{NLINE}}so etwas, aussiehst!"
+{{TXTBX,06}}Palet:{{NLINE}}"Was!? Wer bist Du!?{{NPAGE}}...{{PAUSE}}Momo!?"
+Momo:{{NLINE}}"Endlich haben wir{{NLINE}}Sie gefunden, Direktor!{{NPAGE}}Würden Sie uns nun{{NLINE}}erzählen, was hier{{NLINE}}vor sich geht?{{NPAGE}}Was ist das für ein{{NLINE}}Ort? Warum verließen{{NLINE}}Sie einfach das Werk?"
+{{TXTBX,05}}Palet:{{NLINE}}"{{EFCTS}}W{{EFCTE}}{{EFCTX,02}}, was meinst{{NLINE}}Du, Momo?{{NPAGE}}Ich...{{PAUSE}}ich habe an{{NLINE}}einer neuen Sorte{{NPAGE}}angereicherten Korns{{NLINE}}gearbeitet."
+Momo:{{NLINE}}"Lügner!{{NPAGE}}Wir haben gehört, wie{{NLINE}}Sie darüber sprachen,{{NPAGE}}Ihre tote Mutter{{NLINE}}wiederzubeleben."
+{{TXTBX,05}}Palet:{{NLINE}}"Wwwas?{{NPAGE}}Ich, ich wollte nur...{{NLINE}}Meine M-M-M-Mutter..."
+Momo:{{NLINE}}"Ihre Experimente,{{NPAGE}}bei denen Sie Krys{{NLINE}}benutzten, verursa-{{NPAGE}}chen die Mutanten,{{NLINE}}nicht wahr? Ihre{{NPAGE}}Versuche, Ihre tote{{NPAGE}}Mutter wieder zum{{NLINE}}Leben zu erwecken!"
+{{TXTBX,05}}Palet:{{NLINE}}"Schweig!{{NPAGE}}Was weißt Du schon!{{NLINE}}Warum ist es okay,{{NLINE}}Krys zu nutzen, um{{NPAGE}}neues Leben mit Hilfe{{NLINE}}des angereicherten{{NLINE}}Korns zu erschaffen,{{NPAGE}}aber nicht, um meiner{{NLINE}}Mutter neues Le-{{NLINE}}ben zu schenken!?"
+{{TXTBX,05}}Palet:{{NLINE}}"Außerdem war{{NPAGE}}es Dein Vater {{NPAGE}}Repsol, der diese{{NLINE}}Maschinerie als erster{{NLINE}}in Gang setzte!"
+{{TXTBX,05}}Palet:{{NLINE}}"Dein Vater...{{NPAGE}}Er war derjenige, der{{NLINE}}zum Yggdrasil ging,{{NLINE}}den Saft holte{{NPAGE}}und ihn in die Maschine{{NLINE}}füllte, weil er hoffte,{{NPAGE}}seine tote Frau wieder{{NLINE}}zum Leben erwecken zu{{NLINE}}können!"
+Momo:{{NLINE}}"Was!?"
+{{TXTBX,05}}Palet:{{NLINE}}"Es war eine große{{NLINE}}Entdeckung!{{NPAGE}}Wir konnten die{{NLINE}}Essenz dieses nutz-{{NLINE}}losen Baums Yggdrasil{{NPAGE}}mit dem Krys ver-{{NLINE}}binden, um neues{{NLINE}}Leben zu schaffen!"
+{{TXTBX,05}}Palet:{{NLINE}}"Und, und dennoch hat{{NLINE}}der Dummkopf Repsol{{NPAGE}}gesagt, es verstoße{{NLINE}}gegen die Gesetze{{NLINE}}der Natur.{{NPAGE}}Es sei falsch, und{{NLINE}}dann stoppte er die{{NLINE}}Experimente einfach!"
+{{TXTBX,05}}Palet:{{NLINE}}"Warum? Was ist{{NLINE}}daran falsch? Jeder,{{NPAGE}}der einen seiner Lie-{{NLINE}}ben verlor, wünscht{{NLINE}}sich seine Rückkehr!"
+{{TXTBX,05}}Palet:{{NLINE}}"Ich höre nicht auf!{{NPAGE}}Ich kann nicht! Wen{{NLINE}}juckt's, was der Baum{{NPAGE}}sagt! Gegen die Natur?{{NPAGE}}Ist es nicht natür-{{NLINE}}lich, unsere Ressour-{{NLINE}}cen zu nutzen?"
+{{TXTBX,05}}Palet:{{NLINE}}"Hi, hi, hi!{{NLINE}}Siehst Du das?{{NPAGE}}Das haben wir{{NLINE}}aus Yggdrasil{{NLINE}}extrahiert:{{NPAGE}}die Essenz{{NLINE}}des Bewußtseins{{NLINE}}selbst."
+{{TXTBX,05}}Palet:{{NLINE}}"Ich werde mich{{NLINE}}jetzt verwandeln.{{NPAGE}}Ich kann dann meine{{NLINE}}Mutter vor allem, was{{NPAGE}}uns bedroht, schützen.{{NLINE}}Vor Dir zum Beispiel!{{NPAGE}}Bwah, ha, ha, ha, ha!"
+Momo:{{NLINE}}"Ich habe mich{{NLINE}}schon oft gefragt,{{PAUSE}}{{NPAGE}}wie es wäre, wenn{{NLINE}}mein Vater noch{{NLINE}}leben würde?"
+Momo:{{NLINE}}"Deshalb..."
+Momo:{{NLINE}}"{{PAUSE}}Ich{{NLINE}}weiß nicht,{{NPAGE}}irgendwie fühle ich{{NLINE}}mich erleichtert,{{NLINE}}wenn ich höre, daß er{{NPAGE}}seine Versuche{{NLINE}}nicht fortführen{{NLINE}}konnte."
+Momo:{{NLINE}}"Wißt Ihr,{{NPAGE}}Palets Mutter ist be-{{NLINE}}stimmt nicht froh, so{{NPAGE}}an Maschinen an-{{NLINE}}geschlossen zu sein."
+Momo:{{NLINE}}"Richtig?{{NPAGE}}Laßt uns gehen!"
+Beim Abschalten{{NLINE}}wird die Versorgung{{NLINE}}mit Krys unterbro-{{NPAGE}}chen. Palets Mut-{{NLINE}}ter wird dann endlich{{NLINE}}in Frieden ruhen.{{CHOIC,0,1,Abschalten,Aufrechterhalten}}
+Du hast das Gefühl,{{NLINE}}etwas vergessen{{NLINE}}zu haben.

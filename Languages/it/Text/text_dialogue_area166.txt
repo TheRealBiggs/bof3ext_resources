@@ -1,0 +1,5 @@
+È chiusa con una{{NLINE}}serratura elettronica!{{NPAGE}}Neanche Rei riuscirebbe{{NLINE}}ad aprirla!
+È chiusa con una{{NLINE}}serratura elettronica!{{NPAGE}}Neanche Rei riuscirebbe{{NLINE}}ad aprirla!
+C'è un letto!{{NLINE}}Dovresti poter riposare{{NLINE}}qui dentro.{{NPAGE}}Vuoi riposarti?{{CHOIC,0,0,Sì,No}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,1,2,Cambia i membri,Tomo Abilità,Lista dei Maestri,Salva,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,1,2,Cambia i membri,Tomo Abilità,Lista dei Maestri,Salva,Esci}}

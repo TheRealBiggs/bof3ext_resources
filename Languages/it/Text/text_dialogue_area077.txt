@@ -1,0 +1,40 @@
+I dipendenti del faro sono{{NLINE}}pregati di leggere…{{CHOIC,0,2,1. Chrysm,2. La caldaia,3. La valvola,4. L'interruttore,5. Varie,Basta leggere}}
+I dipendenti del faro sono{{NLINE}}pregati di leggere…{{CHOIC,0,2,1. Chrysm,2. La caldaia,3. La valvola,4. L'interruttore,5. Varie,Basta leggere}}
+Ci sono altri minerali di{{NLINE}}chrysm stoccati fuori dal{{NLINE}}faro.
+La caldaia nel{{NLINE}}seminterrato può essere{{NLINE}}accesa inserendovi dei{{NPAGE}}minerali di chrysm.
+Aprire la valvola primaria{{NLINE}}solo dopo la stabilizzazione{{NLINE}}della pressione.{{NPAGE}}Solo allora il chrysm{{NLINE}}vaporizzato inizierà{{NLINE}}a fluire nei condotti.
+L'interruttore regola in{{NLINE}}quali condotti fare fluire{{NLINE}}il chrysm.
+Se il chrysm termina, è{{NLINE}}possibile acquistarlo dal{{NLINE}}negozio di Rhapala che{{NPAGE}}vende chrysm.
+{{COLRS,4}}Apertura della valvola{{COLRE}}{{NPAGE}}1. Attendere che la{{NLINE}}curva sul grafico della{{NLINE}}pressione si stabilizzi.{{NPAGE}}2. Quando la pressione{{NLINE}}raggiunge l'apice nel{{NLINE}}grafico centrale, tirare{{NPAGE}}la leva.{{NPAGE}}3. Se la pressione non è{{NLINE}}sufficiente o se non è{{NLINE}}stabilizzata, la caldaia{{NPAGE}}si bloccherà.{{NPAGE}}Nel caso, si prega di{{NLINE}}inserire un altro minerale{{NLINE}}e ricominciare dall'inizio.
+Portello utilizzato per{{NLINE}}inserire i minerali di{{NLINE}}chrysm nella caldaia.
+Sembra che i minerali{{NLINE}}vadano inseriti qui.{{NPAGE}}Vuoi inserire del minerale?{{CHOIC,1,0,Sì,No}}
+La caldaia è attiva…
+{{CHRTR}} inserisce del{{NLINE}}minerale di chrysm nella{{NLINE}}caldaia!
+È l'interruttore della{{NLINE}}valvola principale.
+La valvola principale si è{{NLINE}}aperta!
+…Ooops!{{NPAGE}}La caldaia si è bloccata!
+C'è qualcosa laggiù…
+Nina{{NLINE}}"C{{PAUSE}}-che cos'è quello?{{NPAGE}}Sembra qualcosa di{{NLINE}}strano…
+Momo{{NLINE}}"Che cos'è?{{PAUSE}}{{NLINE}}È così cariiiino!!
+Garr{{NLINE}}"Che cos'è?
+Che cos'è?{{NPAGE}}Sembra vivo, ma non si{{NLINE}}muove…
+Momo{{NLINE}}"Beh, qualsiasi cosa sia…{{NPAGE}}Non sembra pericoloso,{{NLINE}}{{PAUSE}}vero?
+Nina{{NLINE}}"Non…{{PAUSE}} non mi piace…{{NPAGE}}Lasciamolo stare e{{NLINE}}proseguiamo, ok?
+Garr{{NLINE}}"Non sembra un mostro…
+{{TXTBX,05}}Garr{{NLINE}}"Ho appena detto…{{NPAGE}}Che non sembrava un{{NLINE}}mostro…?
+{{TXTBX,05}}Nina{{NLINE}}"È strano…{{NLINE}}C'è qualcosa che non va…
+{{TXTBX,05}}Momo{{NLINE}}"Ora che lo guardo meglio…{{PAUSE}}{{NLINE}}Non è affatto carino…
+Sembra l'interruttore della{{NLINE}}luce del faro…{{NPAGE}}Ma non funzionerà finché{{NLINE}}la valvola principale non{{NLINE}}sarà aperta…
+Con questo interruttore{{NLINE}}si può accendere la luce{{NLINE}}del faro…
+{{TXTBX,03}}"{{EFCTS}}Noooooo!{{EFCTE}}{{EFCTX,0A}}
+{{TXTBX,06}}"Spegnete il faro!!
+"Ho detto, spegnetelo!
+"Oh, noooo! {{PAUSE}}{{NLINE}}E adesso come faremo!?
+"Dopo tutta la fatica{{NLINE}}per farlo sorvegliare{{NLINE}}da Gazer…{{NPAGE}}Ora non possiamo più{{NLINE}}spegnerlo!!{{NPAGE}}Vi odio!
+"Idioti!{{NLINE}}È tutta colpa vostra!{{NPAGE}}Farete meglio a rimediare!{{NPAGE}}Ecco, prendete questa!
+{{TXTBX,05}}"Se la userete nei campi{{NLINE}}fioriti che troverete in{{NLINE}}giro, potrete venire nel{{NPAGE}}nostro mondo…{{NPAGE}}Vi ritroverete in grossi{{NLINE}}guai se non lo farete,{{NLINE}}avete capito bene?
+Nina{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Abbiamo fatto{{NLINE}}qualcosa di sbagliato?
+Momo{{NLINE}}"Che cosa è successo…{{PAUSE}}?
+Garr{{NLINE}}"……?
+L'interruttore è{{NLINE}}incastrato, non c'è{{NLINE}}modo di spegnerlo…
+ {{NLINE}}Ricevi Tiara Fatata!

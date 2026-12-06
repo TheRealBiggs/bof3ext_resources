@@ -1,0 +1,242 @@
+{{TXTBX,06}}Momo{{NLINE}}"Ehi… qualcuno ha visto{{NLINE}}Honey?
+{{TXTBX,06}}Momo{{NLINE}}"Ehi… qualcuno ha visto{{NLINE}}Honey?
+{{TXTBX,06}}Momo{{NLINE}}"Dove si sarà cacciata{{NLINE}}adesso?
+{{TXTBX,06}}Momo{{NLINE}}"Honeeeeey, dooooveee{{NLINE}}seeeiiii?
+{{TXTBX,03}}Nina{{NLINE}}"…Ryu?{{NLINE}}Garr?
+{{TXTBX,06}}Momo{{NLINE}}"Nina!{{PAUSE}} Cosa ci fai qui?
+{{TXTBX,05}}Nina{{NLINE}}"Momo!{{NPAGE}}Si tratta di Honey…{{PAUSE}}{{NLINE}}Lei… lei è…
+Momo{{NLINE}}"Mmmmm…{{NPAGE}}Sembra abbia esaurito il{{NLINE}}chrysm…{{NPAGE}}Perché non la porti{{NLINE}}dentro la tenda?
+Garr{{NLINE}}"Lascia che se ne occupi{{NLINE}}Momo.{{NPAGE}}Lei sa cos'è meglio per{{NLINE}}Honey…
+Garr{{NLINE}}"Inoltre…{{NPAGE}}C'è qualcosa di cui vorrei{{NLINE}}parlarti.
+Garr{{NLINE}}"Quando giungeremo nelle{{NLINE}}terre orientali…{{NPAGE}}Apprenderai tutto sulla{{NLINE}}Stirpe…
+Garr{{NLINE}}"Tuttavia…{{NPAGE}}C'è la possibilità che{{NLINE}}sopraggiunga la tua{{NLINE}}morte subito dopo…
+Nina{{NLINE}}"Morte…{{PAUSE}} vuoi dire che{{NLINE}}Ryu potrebbe morire…!?
+Nina{{NLINE}}"Perché dici una cosa del{{NLINE}}genere!?{{NPAGE}}Non dovrebbe solo{{NLINE}}apprendere delle cose{{NLINE}}in più sui draghi?
+Garr{{NLINE}}"Devi comprendere che…{{NLINE}}Quando ci si confronta{{NPAGE}}con qualcosa di così{{NLINE}}potente da poter{{NLINE}}distruggere il mondo…
+Garr{{NLINE}}"…bisogna essere pronti{{NLINE}}ad ogni eventualità.
+Nina{{NLINE}}"Ryu non è un drago{{NLINE}}cattivo come quelli…{{NPAGE}}Ha sempre usato il suo{{NLINE}}potere per proteggemi,{{NLINE}}lui è un drago buono!
+Nina{{NLINE}}"Verrò…{{PAUSE}} verrò con voi!
+Nina{{NLINE}}"Non voglio che Ryu si{{NLINE}}ritrovi a morire da solo{{NPAGE}}da qualche parte… senza{{NLINE}}di me!{{NPAGE}}Ryu non è un drago{{NLINE}}malvagio!
+{{TXTBX,06}}Momo{{NLINE}}"Mi vorreste dire che dopo{{NLINE}}tanta strada, non c'è{{NPAGE}}uno straccio di nave!?
+Garr{{NLINE}}"Non possiamo nemmeno{{NLINE}}usare la via di terra…{{NPAGE}}A quanto pare siamo{{NLINE}}bloccati qui.
+{{TXTBX,06}}Momo{{NLINE}}"Forse se riparassimo il{{NLINE}}faro…{{NPAGE}}La nave potrebbe{{NLINE}}attraccare al molo.
+Garr{{NLINE}}"Non credo che la gilda ne{{NLINE}}consentirebbe l'accesso a{{NPAGE}}chiunque per quanto{{NLINE}}possa essere bravo con{{NLINE}}le macchine…
+{{TXTBX,06}}Momo{{NLINE}}"Beh, allora siamo bloccati{{NLINE}}qui!
+{{TXTBX,05}}Nina{{NLINE}}"Ditemi…{{NPAGE}}Non credete che a Shadis{{NLINE}}piaccia Beyd?
+{{TXTBX,06}}Momo{{NLINE}}"Beh…{{PAUSE}} forse potrebbe{{NLINE}}piacerle…{{NPAGE}}Ma che importanza potrà{{NLINE}}mai avere per noi?
+{{TXTBX,05}}Nina{{NLINE}}"E Beyd è innamorato di{{NLINE}}Shadis, vero?
+{{TXTBX,05}}Nina{{NLINE}}"Ma è troppo timido per{{NLINE}}dichiararsi…
+{{TXTBX,05}}Nina{{NLINE}}"Trovato!{{NPAGE}}Andrò da Beyd e gli{{NLINE}}suggerirò cosa dirle!{{NLINE}}Voglio dire, se non{{NPAGE}}farà nulla, non sarebbe {{NLINE}}giusto verso Shadis,{{NLINE}}non credete?
+{{TXTBX,06}}Garr{{NLINE}}"Posso sembrare diverso…{{NLINE}}Ma sono uno di loro…{{NPAGE}}Anch'io sono un Urkan.
+{{TXTBX,06}}Garr{{NLINE}}"Tra gli Urkan, i guerrieri{{NLINE}}della Dea sono 'Guardiani'…{{NPAGE}}Essi, me compreso, hanno{{NLINE}}l'onere di proteggere tutti{{NLINE}}dal male e dal pericolo.
+{{TXTBX,04}}Nina{{NLINE}}"Ryu, Garr…{{NPAGE}}Siete ancora svegli?
+{{TXTBX,06}}Garr{{NLINE}}"A proposito di quello che{{NLINE}}ti ho detto…{{NPAGE}}Che potresti morire…
+{{TXTBX,06}}Garr{{NLINE}}"Oh, non importa…{{NPAGE}}Lo capirai… quando{{NLINE}}saremo lì…
+{{TXTBX,05}}Garr{{NLINE}}"Non riesci a dormire?
+{{TXTBX,05}}Garr{{NLINE}}"Devo chiederti scusa,{{NLINE}}Ryu…
+{{TXTBX,05}}Garr{{NLINE}}"Non solo per avere{{NLINE}}cercato di ucciderti…{{NPAGE}}Ma anche perché non so{{NLINE}}se sia stato giusto{{NLINE}}portarti con me…
+Garr{{NLINE}}"Portarti con me in questo{{NLINE}}modo…{{NPAGE}}Alla ricerca della Dea…
+Garr{{NLINE}}"Ma… perché la Dea ha{{NLINE}}ritenuto opportuno{{NPAGE}}cercare di distruggere la{{NLINE}}Stirpe…{{NPAGE}}Questa è una domanda{{NLINE}}di cui hai il diritto di{{NLINE}}conoscere la risposta.
+Garr{{NLINE}}"Dopo aver lasciato la{{NLINE}}montagna, ci dirigeremo{{NPAGE}}ad oriente, verso Wyndia,{{NLINE}}e poi attraverseremo le{{NLINE}}terre orientali fino alla{{NPAGE}}Torre Angelica…
+{{TXTBX,05}}Nina{{NLINE}}"…Momo?
+{{TXTBX,06}}Momo{{NLINE}}"Eh? Cosa c'è?
+{{TXTBX,05}}Nina{{NLINE}}"Grazie per il tuo aiuto,{{NLINE}}Momo…{{NPAGE}}Grazie a te, siamo riusciti{{NLINE}}a risolvere il problema al{{NLINE}}vivaio.
+{{TXTBX,06}}Momo{{NLINE}}"Oh, quello?{{NPAGE}}Beh, pare che mio padre{{NLINE}}fosse coinvolto con il{{NLINE}}vivaio, perciò prima o poi{{NPAGE}}avrei dovuto fare{{NLINE}}qualcosa…
+{{TXTBX,06}}Momo{{NLINE}}"Mio padre…{{NPAGE}}Riparò quella macchina{{NLINE}}perché voleva riportare{{NLINE}}in vita mia madre…{{NPAGE}}Ma si licenziò ed iniziò a{{NLINE}}lavorare allo sviluppo delle{{NLINE}}colture potenziate.
+{{TXTBX,05}}Nina{{NLINE}}"Mi domando…{{NPAGE}}Come mai tuo padre{{NLINE}}ha abbandonato i suoi{{NLINE}}esperimenti?
+{{TXTBX,06}}Momo{{NLINE}}"Penso abbia compreso{{NLINE}}che…{{NPAGE}}Non ci fosse nulla di più{{NLINE}}innaturale e sbagliato del{{NLINE}}riportare in vita i morti.
+{{TXTBX,06}}Momo{{NLINE}}"Amava le macchine…{{NPAGE}}E forse non sapeva molto{{NLINE}}di tutto il resto…{{NPAGE}}Ma non era stupido!
+{{TXTBX,05}}Nina{{NLINE}}"Beh… in ogni caso…{{NLINE}}Grazie!{{NPAGE}}Ora Ryu potrà ricevere{{NLINE}}il perdono reale e dirigersi{{NLINE}}verso le terre orientali…
+{{TXTBX,06}}Momo{{NLINE}}"Stavo pensando…{{NPAGE}}Magari potrei accodarmi{{NLINE}}nel vostro viaggio verso{{NLINE}}oriente…
+{{TXTBX,06}}Momo{{NLINE}}"Non ho alcun motivo di{{NLINE}}rimanere al vivaio…{{NPAGE}}E poi non ho ancora{{NLINE}}visto che tipo di navi{{NLINE}}impiegano a Raphala!
+Nina{{NLINE}}"E questo è tutto.
+{{TXTBX,05}}Rei{{NLINE}}"Beh… immagino ciò implichi{{NLINE}}il non poter più contare{{NPAGE}}su qualsiasi forma d'aiuto{{NLINE}}da parte del Re di Wyndia…
+Nina{{NLINE}}"Mi spiace…{{NPAGE}}Non so a cosa stessi{{NLINE}}pensando…
+{{TXTBX,06}}Garr{{NLINE}}"Non ci pensare…{{NPAGE}}Ad ogni modo, meglio se{{NLINE}}arriviamo al ponte prima{{NLINE}}degli uomini del Re…
+ {{NLINE}}Scegli i membri del gruppo.
+{{TXTBX,01}}Il giorno dopo…{{NLINE}}Nina andò a trovare{{NLINE}}Beyd…
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+ {{NLINE}}Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Riposiamoci…

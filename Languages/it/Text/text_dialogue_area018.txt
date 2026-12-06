@@ -1,0 +1,43 @@
+Nord… Villaggio McNeil{{NLINE}}Est… Wyndia{{NLINE}}Ovest… Miniera Dauna
+Il ponte è inagibile.{{NLINE}}Non puoi attraversarlo…
+Autunno
+{{TXTBX,03}}"Fermi, fermi, FERMI!{{DURTN,32}}
+{{TXTBX,03}}"Chi vi ha dato il permesso{{NLINE}}di usare questa strada!?{{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"Ehi Rei…{{NPAGE}}Forse ci conviene finirla{{NLINE}}qui per oggi…?
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"Forza Ryu…{{NLINE}}Andiamo a casa…
+{{TXTBX,06}}Rei{{NLINE}}"Un momento! Aspetta!{{NLINE}}Si chiama davvevo Ryu?{{NPAGE}}Come facevi a saperlo,{{NLINE}}Teepo?
+{{TXTBX,05}}Teepo{{NLINE}}"Io… io non lo so!{{NPAGE}}Ho solo pensato che il{{NLINE}}suo nome fosse quello…
+{{TXTBX,06}}Rei{{NLINE}}"Dimmi, ti chiami davvero{{NLINE}}Ryu?
+{{TXTBX,06}}Rei{{NLINE}}"Hmmmm…{{NPAGE}}Sono successe molte cose{{NLINE}}strane oggi…
+"Che avete in mente?{{NLINE}}Una rapina? Toglietevelo{{NLINE}}dalla testa!{{NPAGE}}Nessuno con un becco di{{NLINE}}un quattrino passerà mai{{NLINE}}da questa strada!
+"Che avete in mente?{{NLINE}}Una rapina? Toglietevelo{{NLINE}}dalla testa!{{NPAGE}}Nessuno con un becco di{{NLINE}}un quattrino passerà mai{{NLINE}}da questa strada!
+Teepo{{NLINE}}"Qui è dove lavoriamo di{{NLINE}}solito, la Via Yraall…
+{{TXTBX,01}}Teepo{{NLINE}}"Questa strada porta fino{{NLINE}}a Wyndia…{{DURTN,48}}
+{{TXTBX,06}}Teepo{{NLINE}}"Un giorno, lasceremo{{NLINE}}questo posto ed andremo{{NPAGE}}in una grande città, come{{NLINE}}Wyndia ad esempio…{{NLINE}}Vero, Rei?
+Rei{{NLINE}}"Beh…{{PAUSE}} invece di pensare{{NLINE}}a queste cose…{{NPAGE}}Perché non pensiamo a{{NLINE}}come trovare qualcosa{{NLINE}}da mettere sotto i denti?
+Rei{{NLINE}}"Dovremmo nasconderci{{NLINE}}mentre aspettiamo che{{NPAGE}}arrivi qualcuno…{{NPAGE}}Dietro quegli alberi{{NLINE}}sembra perfetto ad{{NLINE}}esempio…
+"Sono spiacente, ma{{NLINE}}dovrete aspettare qui…
+"Siamo stati assegnati qui{{NLINE}}dal Castello di Wyndia…{{NPAGE}}Il Re ci ha ordinato di{{NLINE}}contenere l'area.
+Non potete passare da{{NLINE}}qui…
+"Mi dispiace, signori…{{NPAGE}}Dobbiamo chiedervi di{{NLINE}}attendere qua per il{{NLINE}}momento…
+"Stiamo indagando su delle{{NLINE}}voci secondo cui qualcuno{{NLINE}}del Villaggio McNeil abbia{{NPAGE}}lucrato al mercato nero{{NLINE}}contrabbandando scorte{{NLINE}}alimentari…
+"Nessuno ha il permesso di{{NLINE}}entrare o uscire fino alla{{NLINE}}conclusione dell'indagine…
+Garr{{NLINE}}"Temo resteremo bloccati{{NLINE}}qui ancora per un po'…{{NPAGE}}Andiamo a vedere cosa{{NLINE}}accade al villaggio?
+"Il transito è interdetto{{NLINE}}finché McNeil non avrà{{NLINE}}raggiunto il castello.
+"Vi preghiamo di avere{{NLINE}}pazienza…
+"Abbiamo l'ordine del Re di{{NLINE}}continuare a sorvegliare{{NLINE}}il villagio.
+"Siamo sempre all'erta,{{NLINE}}Principessa!
+"Avete intenzione di{{NLINE}}continuare le indagini,{{NLINE}}Vostra Altezza?{{NPAGE}}La prego, siate prudente!
+"Avete intenzione di{{NLINE}}indagare su Syn Lex?{{NPAGE}}Buona fortuna!
+Teepo{{NLINE}}"Dove stai andando?{{NPAGE}}Non possiamo ancora{{NLINE}}andare a Wyndia…{{NPAGE}}Dobbiamo prima farci un{{NLINE}}nome… dico bene?
+Teepo{{NLINE}}"Dove stai andando?{{NPAGE}}Non possiamo ancora{{NLINE}}andare a Wyndia…{{NPAGE}}Dobbiamo prima farci un{{NLINE}}nome… dico bene?
+Teepo{{NLINE}}"Dove stai andando?{{NPAGE}}Non possiamo ancora{{NLINE}}andare a Wyndia…{{NPAGE}}Dobbiamo prima farci un{{NLINE}}nome… dico bene?
+Teepo{{NLINE}}"Dove stai andando?{{NPAGE}}Non possiamo ancora{{NLINE}}andare a Wyndia…{{NPAGE}}Dobbiamo prima farci un{{NLINE}}nome… dico bene?

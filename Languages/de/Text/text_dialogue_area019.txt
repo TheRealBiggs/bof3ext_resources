@@ -1,0 +1,43 @@
+Norden: McNeil-Dorf.{{NLINE}}Osten: Nach Wyndia.{{NLINE}}Westen: Zur Dauna-Mine.
+"Wie soll ich meine{{NLINE}}Ware verkaufen, wenn{{NLINE}}die Brücke kaputt ist?"
+{{TXTBX,03}}"Halt, halt, HALT!"{{DURTN,32}}
+{{TXTBX,03}}"Halt, halt, HALT!"{{DURTN,32}}
+{{TXTBX,03}}"Wer hat Euch er-{{NLINE}}laubt, die Straße zu{{NLINE}}benutzen?"{{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}Teepo:{{NLINE}}"Heh, Rei...{{NPAGE}}Vielleicht sollten{{NLINE}}wir jetzt aufhören?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Heh, Rei...{{NPAGE}}Vielleicht sollten{{NLINE}}wir jetzt aufhören?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Heh, Rei...{{NPAGE}}Vielleicht sollten{{NLINE}}wir jetzt aufhören?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Heh, Rei...{{NPAGE}}Vielleicht sollten{{NLINE}}wir jetzt aufhören?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Komm', Ryu...{{NLINE}}Wir gehen heim..."
+{{TXTBX,05}}Teepo:{{NLINE}}"Komm', Ryu...{{NLINE}}Wir gehen heim..."
+{{TXTBX,06}}Rei:{{NLINE}}"He, wart' mal!!!{{NLINE}}Sein Name ist Ryu.{{NPAGE}}Wie konntest Du ihn{{NLINE}}denn wissen, Teepo?"
+{{TXTBX,05}}Teepo:{{NLINE}}"K...k keine Ahnung!{{NPAGE}}Ich hatte einfach das{{NLINE}}Gefühl,{{NPAGE}}nur das könnte sein{{NLINE}}Name sein..."
+{{TXTBX,06}}Rei:{{NLINE}}"Sag', ist Dein Name{{NLINE}}wirklich Ryu?"
+{{TXTBX,06}}Rei:{{NLINE}}"Hmmm,{{NPAGE}}Ich habe den Eindruck,{{NLINE}}seltsame Dinge gehen{{NLINE}}hier vor,.."
+"Was hast Du vor?{{NLINE}}Einen Raub-{{NLINE}}überfall?{{NPAGE}}Vergiß es! Noch nie{{NLINE}}ist jemand mit Geld{{NLINE}}diese Straße lang{{NPAGE}}gekommen!"
+"Was hast Du vor?{{NLINE}}Einen Raub-{{NLINE}}überfall?{{NPAGE}}Vergiß es! Noch nie{{NLINE}}ist jemand mit Geld{{NLINE}}diese Straße lang{{NPAGE}}gekommen!"
+Teepo:{{NLINE}}"Hier arbeiten wir,{{NLINE}}auf dem Yrallweg."
+{{TXTBX,01}}Teepo:{{NLINE}}"Diese Straße führt{{NLINE}}direkt nach Wyndia."{{DURTN,48}}
+{{TXTBX,06}}Teepo:{{NLINE}}"Eines Tages jagen{{NLINE}}wir diesen Ort hoch{{NPAGE}}und brechen zu einer{{NLINE}}echten Stadt auf wie{{NLINE}}Wyndia, oder, Rei?"
+Rei:{{NLINE}}"Laßt uns mal{{NPAGE}}nachdenken, wie wir{{NLINE}}heute an was zu essen{{NLINE}}kommen, anstatt uns{{NPAGE}}darüber einen Kopf{{NLINE}}zu machen, ok?"
+Rei:{{NLINE}}"Wir verstecken uns{{NLINE}}und warten, bis{{NPAGE}}jemand vorbei kommt.{{NLINE}}Hinter dem Baum da,{{NPAGE}}die Stelle gefällt{{NLINE}}mir gut."
+Rei:{{NLINE}}"Alles klar, wir{{NLINE}}warten hier..."
+{{TXTBX,03}}Rei:{{NLINE}}"Wenn jemand kommt,{{NLINE}}springen wir hervor..."
+Teepo:{{NLINE}}"Ungefähr so...!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Was ist los, Ryu?{{NPAGE}}Man geht nicht gerade{{NLINE}}sanft mit uns um..."
+Rei:{{NLINE}}"Keine Sorge...{{NPAGE}}Wir sind nur arme{{NLINE}}Kids, die etwas zu{{NLINE}}essen wollen! Jeder{{NPAGE}}wird uns das{{NLINE}}nachsehen. Okay?"
+{{TXTBX,06}}Teepo:{{NLINE}}"He! Da kommt{{NLINE}}jemand!"
+Rei:{{NLINE}}"Er ist allein.{{NPAGE}}Ok, Ryu. Zeig' uns,{{NLINE}}was Du kannst,{{NLINE}}schnapp' ihn Dir!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Ihn einfach{{NLINE}}umrennen, so...!"
+Bunyan:{{NLINE}}"Was willst Du,{{NLINE}}Kleiner? Mich{{NPAGE}}ausrauben, hmmm?"
+{{TXTBX,04}}Bunyan:{{NLINE}}"Wir haben momentan{{NLINE}}schon genug{{NPAGE}}Ⅰrger hier mit diesen{{NLINE}}Verbrechern Teepo und{{NLINE}}Rei..."
+{{TXTBX,04}}Bunyan"{{NLINE}}"Hört mir genau zu...{{NPAGE}}Falls Ihr ihnen begeg-{{NLINE}}net, dann sagt ihnen,{{NLINE}}ich krieg' sie.{{PAUSE}}{{PAUSE}}{{NPAGE}}Sie werden's bereuen!"
+Rei:{{NLINE}}"Hoppala...{{NPAGE}}Das scheint Bunyan{{NLINE}}zu sein."
+{{TXTBX,06}}Teepo:{{NLINE}}"Was glaubt er ei-{{NLINE}}gentlich, wer er ist?"
+Rei:{{NLINE}}"Eh, wartet mal...!{{NPAGE}}Wenn der alte Bunyan{{NLINE}}hier ist, heißt das,{{NPAGE}}keiner ist bei ihm{{NLINE}}zuhause, richtig?"
+{{TXTBX,06}}Teepo:{{NLINE}}"Ihr habt recht!{{NPAGE}}Auf zu seiner Hütte,{{NLINE}}zum Essenplündern! Das{{NPAGE}}geschieht ihm recht!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns{{NPAGE}}'nen Namen{{NLINE}}gemacht haben!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns{{NPAGE}}'nen Namen{{NLINE}}gemacht haben!"

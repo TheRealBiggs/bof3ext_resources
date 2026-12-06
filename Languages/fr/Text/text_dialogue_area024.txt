@@ -1,0 +1,33 @@
+Dragon dans la mine{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Explosifs! Ok".{{DURTN,32}}
+Gary{{NLINE}}"Qu'est-ce que c'est ?{{NLINE}}un oeuf ou quoi?"{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"On voit très souvent{{NLINE}}ce genre de choses."{{DURTN,32}}
+Gary{{NLINE}}"Ah,{{NLINE}}ça ne fait rien..."{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Allez, remettons{{NLINE}}nous au travail!"{{DURTN,32}}
+{{TXTBX,06}}Gary{{NLINE}}"..{{PAUSE}}...{{PAUSE}}Qu'est-ce...?{{NLINE}}Ça vit encore!"{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Qu..."{{PAUSE}}{{PAUSE}}{{EFCTS}}ouaaah!{{EFCTE}}{{EFCTX,00}}{{DURTN,1}}
+Il ne respire plus.
+Il ne respire plus.
+Il ne respire plus.
+Pas de réaction.
+{{TXTBX,06}}"Gloups!"{{DURTN,16}}
+{{TXTBX,06}}"Un dra... dragon!?{{NLINE}}Vi...vivant!?{{NPAGE}}Es-tu un vrai{{NLINE}}dragon?"{{CHOIC,0,0,Oui,Non}}
+"Le...dra..dragon!"{{DURTN,32}}
+{{TXTBX,04}}"Qu'est-ce que c'était?{{NLINE}}Le dragon!?"{{DURTN,16}}
+{{TXTBX,05}}"Prenons plutôt la{{NLINE}}poudre d'escampette!"{{DURTN,16}}
+"Je n'ai pas peur!{{NLINE}}Attrapons-le!"{{DURTN,32}}
+Ça sent le brûlé.
+On dirait qu'il{{NLINE}}est mort.
+{{TXTBX,06}}"Wouah! {{PAUSE}}Qui êtes-vous?{{NLINE}}Un genre d'esprit?"{{CHOIC,1,0,Oui,Non}}
+"C'est un monstre!"{{DURTN,16}}
+"Il ne bouge{{NLINE}}plus!"
+Il est mort.
+"Il est ici!!"{{DURTN,16}}
+"Ne {{PAUSE}}{{PAUSE}}{{PAUSE}} me touche pas!"
+"On est maudits{{NLINE}}et perdus!{{NPAGE}}Je savais bien qu'on{{NLINE}}n'avait pas le droit{{NLINE}}de déterrer les morts!{{NPAGE}}On est maudits{{NLINE}}et perdus!"
+"Ne..ne me mange pas!{{NLINE}}Ne... ne crache{{NLINE}}pas de feu sur moi!"
+"Oh, non! Il m'a{{NLINE}}découvert! C'est la{{NLINE}}fin! Adieu!"
+"Maman!"
+"{{EFCTS}}Je....je crois{{EFCTE}}{{EFCTX,02}}{{NLINE}}que je vais faire dans{{NLINE}}ma culotte!"
+"Tu ne vas quand{{NLINE}}même pas me manger?!{{NPAGE}}J'ai un goût{{NLINE}}désagréable!"
+"Bon sang, quel{{NLINE}}vacarme! Je me demande{{NLINE}}ce qui se passe là?"

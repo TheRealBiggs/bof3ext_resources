@@ -1,0 +1,2 @@
+{{TXTBX,01}}Grazie per avere giocato{{NLINE}}a "Breath of Fire 3".{{NPAGE}}Puoi salvare il gioco qui{{NLINE}}e provare a combattere{{NLINE}}nuovamente la Dea.{{NPAGE}}Vuoi salvare?{{CHOIC,0,0,Sì,No}}
+{{TXTBX,01}}Grazie per avere giocato{{NLINE}}a "Breath of Fire 3".{{NPAGE}}Puoi salvare il gioco qui{{NLINE}}e provare a combattere{{NLINE}}nuovamente la Dea.{{NPAGE}}Vuoi salvare?{{CHOIC,0,0,Sì,No}}

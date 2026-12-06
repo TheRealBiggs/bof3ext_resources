@@ -1,0 +1,130 @@
+{{TXTBX,06}}Momo{{NLINE}}"Qu'est-ce que c'est?"
+{{TXTBX,06}}Momo{{NLINE}}"Qu'est-ce que c'est?"
+{{TXTBX,06}}Nina{{NLINE}}"Je me demande ce{{NLINE}}que c'est?"
+{{TXTBX,06}}Garr{{NLINE}}"Hmm?{{NLINE}}Qu'est-ce que c'est?"
+{{TXTBX,06}}Rei{{NLINE}}"Hmm, il y a quelque{{NLINE}}chose qui tourne...?"
+Momo{{NLINE}}"Si on observe plus{{NPAGE}}en détail, on{{NLINE}}trouvera peut-être."
+Nina{{NLINE}}"Peut-être que{{NLINE}}Momo pourrait trouver?"
+Garr{{NLINE}}"...Si Momo était{{NLINE}}ici,{{NPAGE}}elle saurait quoi{{NLINE}}faire!"
+Rei{{NLINE}}"Ceci est l'affaire{{NPAGE}}de Momo,{{NLINE}}pas vrai?"
+On dirait une sorte{{NLINE}}de machine.{{NPAGE}}Ça a peut-être un{{NLINE}}rapport avec la pièce{{NLINE}}au-dessous de nous?
+Ca ressemble à{{NLINE}}l'appareil qui se{{NLINE}}trouvait dans{{NPAGE}}les caves du{{NLINE}}château de Vaure.
+{{TXTBX,06}}Nina{{NLINE}}"Vous voulez dire{{NLINE}}qu'avec ce truc on{{NPAGE}}pourra aller n'importe{{NLINE}}où dans le monde?"
+{{TXTBX,06}}Momo{{NLINE}}"Apparemment, ça{{NPAGE}}nous permet de voyager{{NLINE}}où nous voulons!"
+{{TXTBX,06}}Garr{{NLINE}}"Même{{NLINE}}jusqu'à Dieu?"
+{{TXTBX,06}}Rei{{NLINE}}"En d'autres termes:{{NPAGE}}notre situation n'est{{NLINE}}pas totalement{{NLINE}}sans issue, pas vrai?"
+Il y a encore des{{NLINE}}inscriptions bizarres.{{NPAGE}}Peut-être que Momo{{NLINE}}pourrait les déchiffrer.
+Momo{{NLINE}}"Hmmmm. Aha{{NPAGE}}Activer le{{NLINE}}mécanisme du portail?{{NPAGE}}Hmmmm, hmmmm{{NLINE}}{{COLRS,2}}Code d'activation{{COLRE}}."
+Momo{{NLINE}}"Je n'en suis pas sûr,{{NLINE}}mais{{NPAGE}}on dirait que nous{{NLINE}}avons besoin d'un code.{{NLINE}}Sans lui rien{{NPAGE}}ne fonctionne.{{NLINE}}Commençons donc{{NLINE}}par le chercher!"
+{{TXTBX,01}} {{NLINE}}Saisir le "Code"?{{CHOIC,0,0,Oui,Non}}
+Momo{{NLINE}}"Eh bien,{{NLINE}}ça fonctionne{{NPAGE}}tout de même!"
+Momo{{NLINE}}"Bon. Activation du{{NPAGE}}portail: régler les{{NPAGE}}réflecteurs de{{NLINE}}déviation{{NPAGE}}du faisceau laser{{NLINE}}sur le fusible."
+Momo{{NLINE}}"Le faisceau laser doit{{NLINE}}venir de là."
+{{TXTBX,06}}Momo{{NLINE}}"Nous avons besoin des{{NLINE}}réflecteurs qui{{NPAGE}}sont des sortes de{{NLINE}}miroirs pour{{NLINE}}dévier le faisceau."
+{{TXTBX,04}}Momo{{NLINE}}"Alors il atteindra{{NLINE}}le fusible.{{NPAGE}}Compris?"
+Momo{{NLINE}}"Je crois que ce{{NPAGE}}machin, ce portail..."
+Momo{{NLINE}}"est le même{{NPAGE}}que celui qui est dans{{NLINE}}les caves du château."
+Momo{{NLINE}}"Mais s'agissant de{{NLINE}}la puissance, cette{{NPAGE}}porte semble{{NLINE}}correspondre à une{{NLINE}}toute autre échelle!"
+Momo{{NLINE}}"Essayons!{{NLINE}}Le commutateur qui{{NPAGE}}commande les{{NLINE}}réflecteurs se trouve{{NLINE}}sur ce pupitre."
+Momo{{NLINE}}"Quand nous les aurons{{NLINE}}tous mis en place,{{NPAGE}}nous tournerons{{NLINE}}l'interrupteur pour{{NPAGE}}déclencher le faisceau{{NLINE}}laser, d'accord?"
+Momo{{NLINE}}"Allons, au travail!"
+Réglez l'angle de{{NLINE}}chaque{{NLINE}}réflecteur à l'aide{{NPAGE}}de la manette{{NLINE}}correspondante{{NPAGE}}et activez ensuite{{NLINE}}le faisceau laser!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Elle est verrouillée!{{NPAGE}}On dirait qu'on peut{{NLINE}}seulement l'ouvrir{{NLINE}}de l'autre côté!
+Mobiliser les forces.{{NPAGE}}Utiliser les miroirs{{NLINE}}pour renforcer{{NLINE}}l'énergie du laser.{{NPAGE}}Diriger le laser{{NLINE}}sur le fusible.{{NPAGE}}Mode d'emploi détaillé{{NLINE}}ci-dessous.{{NPAGE}}Laser:{{NLINE}}manette de droite{{NPAGE}}Miroir:{{NLINE}}manettes sur les{{NLINE}}deux panneaux!

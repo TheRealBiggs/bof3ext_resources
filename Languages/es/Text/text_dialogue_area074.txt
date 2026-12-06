@@ -1,0 +1,163 @@
+"Viajeros, bienvenidos{{NLINE}}a Tapa, la aldea de{{NLINE}}la gente de Urkan
+"Viajeros, bienvenidos{{NLINE}}a Tapa, la aldea de{{NLINE}}la gente de Urkan
+"Bienvenido, gran {{NLINE}}Guardián  
+"Esta es la Capilla {{NPAGE}}Nos reunimos aquí una{{NLINE}}vez al día para orar {{NLINE}}a nuestro Dios  
+"¿Has hablado ya {{NLINE}}con el Patriarca,{{NLINE}}Guardián?  
+"Relajaos y descansad,{{NLINE}}viajeros 
+"¡Vaya, pero si es{{NLINE}}el Guardián!  {{NPAGE}}Nos honras con tu {{NLINE}}presencia  
+"¿Eh? {{PAUSE}}¿La Torre Angel?{{NPAGE}}Sí, está al Este de{{NLINE}}la aldea {{NPAGE}}Es nuestro lugar{{NLINE}}más sagrado 
+"Que Dios sea contigo,{{NLINE}}Guardián... 
+"La torre de al este{{NLINE}}de la aldea... {{NPAGE}}Dicen que son ruinas {{NLINE}}de una guerra que tuvo{{NLINE}}lugar muchos años atrás
+"Tú eres uno de los{{NLINE}}que pelearon con{{NLINE}}el enemigo, ¿no? 
+"guau guau guau
+"El Patriarca del{{NLINE}}pueblo, Sudama, vive{{NLINE}}ahí en lo alto 
+"El Patriarca te{{NLINE}}aguarda arriba,{{NLINE}}Guardián Garr
+"El Patriarca está{{NLINE}}meditando... {{NPAGE}}No se permite la{{NLINE}}entrada 
+"El Patriarca está{{NLINE}}meditando...  {{NPAGE}}Pero estoy segura de{{NLINE}}que querrá verte, {{NLINE}}Guardián  
+"Dicen que la razón{{NLINE}}de que la aldea esté{{NPAGE}}construida así es para{{NLINE}}dificultar los ataques{{NLINE}}enemigos
+"Por favor, protégenos,{{NLINE}}gran Guardián
+"¿Viniste a través{{NLINE}}del volcán? {{NPAGE}}He oído historias{{NLINE}}sobre un viejo loco{{NLINE}}viviendo allí... {{NPAGE}}¿Le has visto?  
+"Has vuelto...{{NLINE}}¿Cómo es el mundo{{NLINE}}exterior? 
+"Hace mucho tiempo, {{NPAGE}}un poder malévolo{{NLINE}}intentó destruir el{{NLINE}}mundo... {{NPAGE}}Y un ángel apareció{{NLINE}}para guiar a la{{NLINE}}gente de Urkan a {{NPAGE}}combatir ese {{NLINE}}poder...  
+"¡Ya sé! ¡Ya sé! {{NLINE}}El ángel era un {{NLINE}}Guardián, ¿no? 
+"Maestra...¿qué {{NLINE}}significa 'malévolo'? 
+"¡Estudiamos historia!  
+"Meditando aquí{{NLINE}}sentado, siento {{NLINE}}que mi corazón se {{NPAGE}}purifica...Es una{{NLINE}}forma de limpiar {{NLINE}}corazón y mente  
+"Guardián, cuando te{{NLINE}}miro puedo sentir{{NPAGE}}el poder y la gloria{{NLINE}}de Dios...
+"Recuerdo haber oído{{NLINE}}esas historias sobre{{NPAGE}}Dios y el mal cuando{{NLINE}}era niño... {{NPAGE}}Me encantaba la parte{{NLINE}}sobre las peleas 
+"¿Por qué no les {{NLINE}}cuentas algo a los{{NLINE}}niños? {{NPAGE}}Seguro que les {{NLINE}}encantaría escuchar{{NLINE}}a un ángel de verdad 
+"La gente de Urkan{{NLINE}}siempre estamos{{NLINE}}preparados para luchar {{NPAGE}}contra el mal, si éste{{NLINE}}regresara al mundo 
+"¿Encontraste al mal,{{NLINE}}Guardián?  
+"¿No es estupendo cómo{{NLINE}}queda el suelo tan{{NLINE}}limpio cuando lo barres?{{NPAGE}}Es obvio, pero aún{{NLINE}}así aún me gusta 
+"¡Guardián! ¿Ocurre {{NLINE}}algo malo? ¿Por qué {{NLINE}}has vuelto a Tapa?   
+"Los días claros{{NLINE}}puedes ver la{{NLINE}}Torre desde aquí... 
+"Oh, Guardián Garr...{{NLINE}}¿Vas a ir a la Torre? {{NPAGE}}¿Te has reunido ya  {{NLINE}}con el Patriarca?   
+"No te preocupes...{{NPAGE}}Si eso pasara, los{{NLINE}}Guardianes acudirían{{NLINE}}en nuestra ayuda 
+"¿Qué haremos si el{{NLINE}}mal vuelve?
+"Dios todopoderoso...{{NLINE}}Danos fuerza y líbranos{{NLINE}}del mal...{{NPAGE}}Supongo que si el{{NLINE}}mundo está ahora en{{NLINE}}paz, no tendremos{{NPAGE}}que rezar demasiado,{{NLINE}}¿verdad? 
+"El Patriarca vive{{NLINE}}justo arriba
+"¿Has hablado ya {{NLINE}}con el Patriarca,{{NLINE}}Guardián?  
+"Nos está prohibido{{NLINE}}decir en voz alta los{{NPAGE}}nombres de Dios y{{NLINE}}su enemigo...
+"No debemos dejar{{NLINE}}la oración,  {{NPAGE}}incluso ahora que{{NLINE}}el mundo está libre{{NLINE}}del mal  
+"Tras derrotar al{{NLINE}}mal, casi todos{{NLINE}}los ángeles cayeron{{NPAGE}}en un profundo{{NLINE}}sueño 
+"Todas nuestras armas{{NLINE}}están benditas 
+"¿Hay algo que {{NLINE}}necesites?   
+"Puedes usar esta{{NLINE}}fuente para {{NLINE}}refrescarte... {{NPAGE}}Como una posada en{{NLINE}}el mundo exterior  
+"Bienvenido...Quizás{{NLINE}}no tengamos el poder{{NLINE}}de Dios, pero podemos{{NPAGE}}darte otros poderes--{{NLINE}}¿una inyección?
+"¡No voy a la guerra{{NLINE}}ni nada de eso! No{{NLINE}}necesito vacunas 
+"Me encargaron vigilar{{NLINE}}la Torre,  {{NPAGE}}así que vine a {{NLINE}}vacunarme--por si{{NLINE}}acaso  
+"Supongo que si{{NLINE}}fuésemos tan fuertes{{NLINE}}como los Guardianes...{{NPAGE}}no necesitaríamos{{NLINE}}las vacunas
+Se parece mucho{{NLINE}}a Garr...  
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...
+"En este lugar, los{{NLINE}}siervos de Dios pueden{{NLINE}}ser purificados 
+Es pesado, pero{{NLINE}}Garr seguramente{{NLINE}}pueda moverlo... 
+{{TXTBX,05}}Sudama{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...  {{NLINE}}¿Eres tú, Garr?
+{{TXTBX,05}}Sudama{{NLINE}}"Bienvenido...  {{NPAGE}}Y bien, ¿ya has {{NLINE}}decidido unirte {{NLINE}}a tus compañeros?  
+Garr{{NLINE}}"Algo por el estilo,{{NLINE}}supongo... 
+{{TXTBX,05}}Sudama{{NLINE}}"Entonces es cierto...{{NPAGE}}Ya no existe el mal en{{NLINE}}este mundo 
+{{TXTBX,05}}Sudama{{NLINE}}"Supongo que tu{{NLINE}}intuición se{{NPAGE}}equivocaba... {{NPAGE}}Eso significa que{{NLINE}}llegó la hora de{{NLINE}}que entres en tu{{NPAGE}}largo sueño,{{NLINE}}Guardián Garr
+{{TXTBX,05}}Sudama{{NLINE}}"Muy bien...{{PAUSE}}Ve a{{NLINE}}la Torre...  {{NPAGE}}Avisaré a los{{NLINE}}guardias de tu{{NLINE}}llegada  
+{{TXTBX,05}}Sudama {{NLINE}}"Adiós...Garr  
+"Bienvenido a Urkan{{NLINE}}Tapa, hogar de la{{NLINE}}gente de Urkan
+"Bienvenido a Urkan{{NLINE}}Tapa, hogar de la{{NLINE}}gente de Urkan
+"Bienvenido a Urkan{{NLINE}}Tapa, hogar de la{{NLINE}}gente de Urkan
+"Bienvenido a Urkan{{NLINE}}Tapa, hogar de la{{NLINE}}gente de Urkan
+"Bienvenido a Urkan{{NLINE}}Tapa, hogar de la{{NLINE}}gente de Urkan
+"Esta es la Sala de la{{NLINE}}Oración...sobre ella{{NLINE}}vive el Patriarca 
+"¿Has oído que el{{NLINE}}Guardián sigue entre{{NLINE}}nosotros...? 
+"¿Aquel que huyó de{{NLINE}}la guerra? {{NPAGE}}¿O el Guardián Garr? 
+"La Torre Angel nos{{NLINE}}protege del mal..
+"El mal que combatimos{{NLINE}}en el pasado está{{NPAGE}}encerrado en la{{NLINE}}Torre Angel...{{NPAGE}}¿Eh? ¿Que qué mal{{NLINE}}es ese?{{NPAGE}}No se nos permite{{NLINE}}hablar de él 
+"A veces, nuestro dios{{NLINE}}se nos aparece en la{{NLINE}}Torre Angel... {{NPAGE}}Pero últimamente no{{NLINE}}hemos visto nada allí
+"Hay también un{{NLINE}}Guardián que{{NLINE}}desapareció durante{{NPAGE}}la Gran Guerra..
+"¡Ya sé, ya sé! {{NPAGE}}Era el Guardián{{NLINE}}Gaist, ¿no, maestra? 
+"Estudiamos historia   
+"Hmmm...ya veo...  {{NLINE}}Es interesante saberlo 
+Estoy meditando
+"Estoy fabricando una {{NLINE}}cuerda...    
+Hago el vago
+"He oído que hay {{NLINE}}una aldea al Oeste, {{NLINE}}en los acantilados 
+"Parece que el {{NLINE}}camino sólo se puede{{NPAGE}}cruzar cuando baja{{NLINE}}la marea 
+"Gracias...{{NLINE}}Dios sea contigo 
+"Si el mal regresa... {{NPAGE}}¡Me convertiré en{{NLINE}}Guardián y te{{NLINE}}protegeré!
+"¡zas zas zas zas! 
+"Es increíble como la{{NLINE}}gente de aquí no se{{NLINE}}cansa de las historias{{NPAGE}}sobre Dios, el mal, y{{NLINE}}todo eso...{{NPAGE}}Ups, no debería{{NLINE}}decirlo en voz alta...
+"guau
+"pío pío pío
+"pío pío
+"Aquí vive Sudama,  {{NLINE}}nuestro Patriarca   
+"zzz....
+"Puede parecer que{{NLINE}}el Patriarca esté{{NLINE}}dormido...{{NPAGE}}Pero yo creo que{{NLINE}}sólo contempla{{NLINE}}su mundo interior 
+"Aquí es donde acuden{{NLINE}}los siervos de Dios{{NLINE}}para purificarse  
+Se parece a Garr{{NLINE}} 
+"Este mundo existe{{NLINE}}porque los Guardianes{{NLINE}}lo salvaron del mal {{NPAGE}}Debemos tenerles{{NLINE}}presentes en nuestras{{NLINE}}oraciones de gracias 
+"¡Nuestras armas han {{NLINE}}sido bendecidas por  {{NLINE}}Dios!   
+"¿Necesita algo?
+"Debemos vigilar{{NLINE}}siempre que el mal{{NLINE}}encerrado en la {{NPAGE}}Torre Angel nunca{{NLINE}}reviva 
+"No me importa el{{NLINE}}mal, mientras yo{{NLINE}}sea faliz...  
+"Ya no hay tanta{{NLINE}}gente rezando como{{NLINE}}solía haber antes{{NPAGE}}Supongo que los{{NLINE}}tiempos están{{NLINE}}cambiando 
+"¿Cansado?{{NLINE}}¡Te animaremos!
+"miau 
+"¿Deseáis tomar un {{NLINE}}descanso? Pasad,  {{NLINE}}por favor    
+"¡Guardián! {{NLINE}}¿Aún sigues aquí?  
+"Hola, Guardián. {{NLINE}}¿Vienes a ver al  {{NLINE}}Patriarca?   
+"Ah, Guardián... {{NLINE}}Estábamos hablando{{NLINE}}sobre ti  
+"Guardián...¿Aún no{{NLINE}}vas a regresar a {{NLINE}}la Torre Angel?  
+"¡Guardián Garr!{{NPAGE}}Estábamos hablando{{NLINE}}sobre el Guardián{{NLINE}}cobarde 
+"Guardián Garr{{NLINE}}Dicen que vive al {{NLINE}}oeste, en el acantilado
+"Eso dicen los  {{NLINE}}rumores...   
+"Dios sea contigo,{{NLINE}}Guardián   
+"¡Si el mal reaparece,{{NLINE}}me convertiré en un  {{NLINE}}Guardián!   
+"No dejan de hablar{{NLINE}}sobre Dios y el mal..{{NPAGE}}¡Todo eso no son{{NLINE}}más que leyendas!{{NPAGE}}¿Por qué simplemente{{NLINE}}no vuelve el Guardián{{NLINE}}a la Torre?
+"Bienvenido,  {{NLINE}}Guardián Garr
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...
+{{TXTBX,05}}Sudama{{NLINE}}"..¿Garr?
+{{TXTBX,05}}Sudama{{NLINE}}"¿Sigues con nosotros?{{NPAGE}}No temas, Guardián...{{NLINE}}el mal desapareció {{NPAGE}}Es la hora de tu{{NLINE}}descanso 
+{{TXTBX,05}}Sudama {{NLINE}}"¿Qué pasa? Tu{{NLINE}}misión ya terminó
+{{TXTBX,06}}Garr{{NLINE}}"Venerable Patriarca{{NPAGE}}Dios no se apareció{{NLINE}}en la Torre...
+{{TXTBX,05}}Sudama {{NLINE}}"¡Eso es porque aún{{NLINE}}tienes dudas en tu {{NPAGE}}corazón! ¡Debes {{NLINE}}liberarte de todas{{NLINE}}esas dudas! {{NPAGE}}A menos que desees {{NLINE}}terminar como Gaist...
+{{TXTBX,06}}Garr{{NLINE}}"Oh, Venerable...{{NPAGE}}¿Sabe usted dónde{{NLINE}}está Gaist? 
+{{TXTBX,06}}Garr{{NLINE}}"Oh, Patriarca...{{NLINE}}Por favor, dígamelo{{NPAGE}}¡Debo reunirme con{{NLINE}}Gaist para librarme{{NLINE}}de mis dudas!
+{{TXTBX,05}}Sudama {{NLINE}}"He oído que al{{NLINE}}Oeste...tras unas {{NPAGE}}cuevas próximas al{{NLINE}}mar... {{NPAGE}}vive un Guardián que{{NLINE}}abandonó la lucha... 
+{{TXTBX,05}}Sudama{{NLINE}}"Pero Garr...{{NPAGE}}No dejes que te{{NLINE}}ocurra lo mismo{{NLINE}}que a Gaist... {{NPAGE}}¡Mantén tu fe!{{NLINE}}¡No dudes de la{{NLINE}}sabiduría de Dios!
+"Ve al Oeste.{{NLINE}}Ahí encontrarás a{{NLINE}}Gaist
+"Debes liberarte de {{NLINE}}tus dudas, Garr 
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+"Nuestro Dios nos{{NLINE}}enseña que debemos{{NPAGE}}combatir el mal allá{{NLINE}}donde lo encontremos...{{NPAGE}}Incluso ahora que el{{NLINE}}mal desapareció del{{NLINE}}mundo,{{NPAGE}}debemos ser fuertes y{{NLINE}}estar preparados{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+{{NPAGE}}Si lo deseas, viajero,{{NLINE}}puedes recibir las{{NLINE}}enseñanzas de Dios{{CHOIC,0,0,Sí ,No}}
+Hondara {{NLINE}}"Veo que eres persona{{NLINE}}sabia y prudente...{{NPAGE}}¡Muy bien, entonces{{NLINE}}marcha y entrena{{NLINE}}duro para recibir{{NPAGE}}la sabiduría de Dios! 
+Hondara{{NLINE}}"Esto está mal...{{NPAGE}}Siento que ansias{{NLINE}}demasiado la muerte de{{NLINE}}tus enemigos...{{NPAGE}}He oído que en algún{{NLINE}}lugar de este mundo,{{NPAGE}}existe un estilo de{{NLINE}}lucha que permite al{{NLINE}}guerrero luchar sin{{NPAGE}}matar a su enemigo...{{NPAGE}}Incluso si combates{{NLINE}}el mal en nombre de{{NLINE}}Dios, recuerda que{{NPAGE}}la vida siempre{{NLINE}}debe ser respetada{{NLINE}}y protegida{{NPAGE}}Hasta la vista...{{NLINE}}y que Dios sea contigo 
+Hasta la vista...{{NLINE}}y que Dios sea contigo 
+"God is always{{NLINE}}with us{{NPAGE}}What can I help{{NLINE}}you with today?
+Is there someone{{NLINE}}who wishes to{{NLINE}}train here?{{CHOIC,1,0,Yes,No}}
+But you are all{{NLINE}}following the teaching{{NLINE}}of God!
+You say you wish to{{NLINE}}abandon the teachings{{NLINE}}of God, then?{{CHOIC,2,0,Yes,No}}
+But there is not{{NLINE}}one of you following{{NLINE}}the teachings of God
+"{{PRMTR,0}}, from here on{{NLINE}}you are, like me, a{{NLINE}}disciple of God!
+Are there any others{{NLINE}}who wish to follow{{NLINE}}God's teachings?{{CHOIC,3,0,Yes,No}}
+It is regrettable,{{NLINE}}but {{PRMTR,0}} has turned{{NLINE}}from the light...
+Are there any others{{NLINE}}who wish to abandon{{NLINE}}God's teachings?{{CHOIC,4,0,Yes,No}}
+In honor of your{{NLINE}}continuing training{{NLINE}}and faith in God,{{NPAGE}}I reward you with{{NLINE}}this gift!{{NPAGE}}{{PRMTR,0}} learned{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Who shall apprentice?
+Who wants to quit?
+Is this OK?                Yes No
+Do you want to quit?       Yes No

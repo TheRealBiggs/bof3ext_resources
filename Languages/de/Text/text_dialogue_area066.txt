@@ -1,0 +1,7 @@
+{{TXTBX,86}}Was hast Du getan!?{{DURTN,48}}
+{{TXTBX,86}}Was hast Du getan!?{{DURTN,48}}
+{{TXTBX,86}}Was denkst Du, das{{NLINE}}Du da tust!?{{NLINE}}Hanswurst! Idiot!{{DURTN,48}}
+{{TXTBX,80}}Aber, unser Gott{{NLINE}}sagte, daß sie boshaft{{NLINE}}und schlecht sind.{{DURTN,48}}
+{{TXTBX,86}}Und Du dachtest nie,{{NLINE}}daß er sich irren{{NLINE}}könnte!? Idiot!{{DURTN,48}}
+{{TXTBX,86}}Ich sagte es Dir...{{NLINE}}Ich zeige Dir Deinen{{NLINE}}dummen Gott!{{DURTN,48}}
+{{TXTBX,85}}Deis...!{{NLINE}}Zeige unserem Gott{{NLINE}}mehr Respekt.{{DURTN,48}}

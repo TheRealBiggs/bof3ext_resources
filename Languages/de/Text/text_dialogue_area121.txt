@@ -1,0 +1,34 @@
+Die Mittlere See.
+Hauptquartier der{{NLINE}}Transportgilde, in{{NLINE}}Besitz eines Hafens.
+Ein kleines Dorf im{{NLINE}}Ozean, das nur per{{NLINE}}Schiff erreichbar ist.
+Schiffswerft.{{NPAGE}}Transport- und{{NLINE}}Maschinengilde tätigen{{NLINE}}hier ihre Geschäfte.
+Da ist eine Hütte.
+{{TXTBX,01}} {{NLINE}} Schwarzes Schiff{{NLINE}}    {{COLRS,2}}rammen{{COLRE}}.{{NPAGE}}Beschleunigen durch{{NLINE}}Halten der {{COLRS,2}}{{SYM80}}{{COLRE}}-Taste{{NLINE}}und von hinten rammen.{{NPAGE}}Aufpassen, daß der{{NLINE}}Motor nicht überhitzt!
+Die See ist zu rauh!{{NLINE}}Du kenterst, kommst{{NLINE}}Du nicht gerade rein!
+Die See ist zu rauh!{{NPAGE}}Wahrscheinlich{{NLINE}}schaffst Du es mit{{NLINE}}diesem Schiff nicht!
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Die Blumenwiese{{NLINE}}reagiert auf das{{NLINE}}Feendiadem.{{NPAGE}}Möchtest Du das{{NLINE}}{{COLRS,2}}Feendiadem{{COLRE}} benutzen?{{CHOIC,0,0,Ja,Nein}}

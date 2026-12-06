@@ -1,0 +1,10 @@
+Nina{{NLINE}}"Mausi! Warte!"{{DURTN,48}}
+Nina{{NLINE}}"Mausi! Warte!"{{DURTN,48}}
+{{TXTBX,06}}Nina{{NLINE}}"Ich bin's, Mausi, ich,{{NLINE}}Nina."
+{{TXTBX,06}}Nina:{{NLINE}}"Mausi, Du wirst{{NLINE}}stürzen!"{{DURTN,32}}
+Nina:{{NLINE}}"{{EFCTS}}Jaaaaaahh!{{EFCTE}}"{{EFCTX,01}}{{DURTN,16}}
+Nina:{{NLINE}}"Was geschieht?{{NLINE}}Wir, wir fliegen!?"{{DURTN,48}}
+Nina{{NLINE}}"Hast, {{PAUSE}}hast Du{{NLINE}}das getan, Mausi?"
+Nina:{{NLINE}}"Mausi! Was ist{{NLINE}}los? Mausi!?"
+Nina:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Sie{{NLINE}}rührt sich nicht."
+Nina:{{NLINE}}"Was soll ich bloß tun?{{NPAGE}}Ich brauche Momo, um{{NLINE}}sie wieder fit zu{{NLINE}}machen."

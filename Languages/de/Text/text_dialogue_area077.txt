@@ -1,0 +1,40 @@
+Arbeiter am{{NLINE}}Leuchtturm,{{NLINE}}lest über:{{CHOIC,0,2,1. Krys,2. Den Heizkessel,3. Das Hauptventil,4. Das Schaltventil,5. Verschiedenes, Lesen abbrechen}}
+Arbeiter am{{NLINE}}Leuchtturm,{{NLINE}}lest über:{{CHOIC,0,2,1. Krys,2. Den Heizkessel,3. Das Hauptventil,4. Das Schaltventil,5. Verschiedenes, Lesen abbrechen}}
+Zusätzliches Krys-Erz{{NLINE}}wird außerhalb des{{NLINE}}Leuchtturms gelagert.
+Der Heizkessel im{{NLINE}}Keller kann befeuert{{NPAGE}}werden, indem man{{NLINE}}Krys-Erz hineingibt.
+Warte, bis sich der{{NLINE}}Druck stabilisiert{{NLINE}}hat. Ⅱffne das Haupt-{{NPAGE}}ventil. Verdampftes{{NLINE}}Krys beginnt nun,{{NPAGE}}durch die Rohre zu{{NLINE}}fließen.
+Mit den Schaltventilen{{NLINE}}kann reguliert werden,{{NPAGE}}durch welche Rohre{{NLINE}}das Krys fließt.
+Falls das Krys aufge-{{NLINE}}braucht ist, kannst Du{{NPAGE}}Dir neues in dem Laden{{NLINE}}in Rhapala kaufen.
+{{COLRS,4}}Hauptventil öffnen{{COLRE}}{{NPAGE}}1. Warte, bis sich die{{NLINE}}Kurve des Druckanzei-{{NLINE}}gers stabilisiert hat.{{NPAGE}}2. Ziehe den Hebel, wenn{{NLINE}}der Druck den höchsten{{NLINE}}Punkt in der Mitte der{{NPAGE}}Anzeige erreicht hat.{{NPAGE}}3. Der Heizkessel geht{{NLINE}}aus, wenn der Druck zu{{NPAGE}}klein oder nicht sta-{{NLINE}}bil ist. Lege dann ein{{NPAGE}}neues Stück Erz ein,{{NLINE}}und beginne von vorn.
+Luke zum Einlegen{{NLINE}}von Krys-Erz in den{{NLINE}}Heizkessel.
+Sieht aus, als ob hier{{NLINE}}das Erz reinkommt.{{NPAGE}}Möchtest Du etwas Erz{{NLINE}}einlegen?{{CHOIC,1,0,Ja,Nein}}
+Der Heizkessel arbeitet.
+{{CHRTR}} legt das Krys-Erz{{NLINE}}in den Heizkessel.
+Das ist der Schalter{{NLINE}}für das Hauptventil.
+Das Hauptventil ist{{NLINE}}offen!
+Huups! Der{{NPAGE}}Heizkessel ist aus.
+Hier ist{{NLINE}}etwas.
+Nina:{{NLINE}}"W-was ist das?{{NPAGE}}Da oben ist etwas{{NLINE}}Seltsames."
+Momo:{{NLINE}}"Was ist das?{{NLINE}}Es ist so süüüß!"
+Garr:{{NLINE}}"Was ist das?"
+"Was ist es?{{NPAGE}}Es sieht wie etwas{{NLINE}}Lebendiges aus, aber{{NLINE}}es rührt sich nicht."
+Momo:{{NLINE}}"Nun, was immer{{NLINE}}es ist...{{NPAGE}}Es sieht nicht ge-{{NLINE}}fährlich aus, oder?"
+Nina:{{NLINE}}"Ich...{{PAUSE}}Ich mag{{NLINE}}es nicht.{{NPAGE}}Lassen wir es in{{NLINE}}Ruhe, und machen{{NLINE}}wir weiter, ok?"
+Garr:{{NLINE}}"Es sieht nicht wie{{NLINE}}ein Monster aus."
+{{TXTBX,05}}Garr:{{NLINE}}"Sagte ich eben, daß{{NLINE}}es nicht wie ein{{NPAGE}}Monster aussieht?"
+{{TXTBX,05}}Nina:{{NLINE}}"Das ist seltsam.{{NLINE}}Etwas stimmt nicht."
+{{TXTBX,05}}Momo:{{NLINE}}"Jetzt, wo ich drüber{{NLINE}}nachdenke, {{PAUSE}}ist es{{NPAGE}}gar nicht süß."
+Sieht aus, wie der{{NLINE}}Schalter für die Lampe{{NLINE}}des Leuchtturms.{{NPAGE}}Es wird aber erst{{NLINE}}arbeiten, wenn das{{NLINE}}Hauptventil offen ist.
+Mit diesem Schalter{{NLINE}}kann die Lampe{{NLINE}}eingeschaltet werden.
+{{TXTBX,03}}"{{EFCTS}}Neiiiiin!{{EFCTE}}"{{EFCTX,0A}}
+{{TXTBX,06}}"Schalte den Leucht-{{NLINE}}turm nicht an!"
+"Ich sagte, schalte{{NLINE}}ihn ab!"
+"Ohhh, {{PAUSE}}was sollen{{NLINE}}wir denn jetzt{{NLINE}}tun!?"
+"Nach dem ganzen Ⅰrger,{{NLINE}}Aye zu überreden, ihn{{NLINE}}zu bewachen, können{{NPAGE}}wir ihn jetzt nich ab-{{NLINE}}schalten. Hasse Dich!"
+"Hohlköpfe! Es ist nur{{NLINE}}Eure Schuld! Ihr macht{{NPAGE}}das besser wieder{{NLINE}}gut!{{NPAGE}}Hier, nehmt dies!"
+{{TXTBX,05}}"Wenn Ihr das bei{{NLINE}}den Blumenkreisen{{NLINE}}draußen auf dem Lande{{NPAGE}}anwendet, könnt Ihr{{NLINE}}in unsere Welt kommen.{{NPAGE}}Ihr werdet großen{{NLINE}}Ⅰrger haben, wenn Ihr{{NLINE}}das nicht tut, klar?"
+Nina:{{NLINE}}"..{{PAUSE}}..{{PAUSE}}..Haben wir{{NLINE}}was falsch gemacht?"
+Momo:{{NLINE}}"Um was ging es da{{NLINE}}eben überhaupt...?"{{PAUSE}}
+Garr:{{NLINE}}".....?"
+Der Schalter klemmt.{{NLINE}}Man kann ihn nicht{{NLINE}}abschalten.
+ {{NLINE}}Feendiadem erhalten.

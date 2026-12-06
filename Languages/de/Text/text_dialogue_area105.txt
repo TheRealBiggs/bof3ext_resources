@@ -1,0 +1,4 @@
+"Heh, Ihr da! Die Flut{{NPAGE}}hat die Höhle{{NLINE}}überspült. Da kommt{{NLINE}}man nicht durch."
+"Heh, Ihr da! Die Flut{{NPAGE}}hat die Höhle{{NLINE}}überspült. Da kommt{{NLINE}}man nicht durch."
+"Wenn Ihr abwartet{{NLINE}}und es gut abpaßt,{{NPAGE}}könnt Ihr vor der Flut{{NLINE}}rein und wieder raus."
+"Es ist Ebbe!{{NLINE}}Das ist Eure Chance!"

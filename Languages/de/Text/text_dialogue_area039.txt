@@ -1,0 +1,166 @@
+{{TXTBX,81}} {{NLINE}}      Burg Wyndia.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}      Burg Wyndia.{{DURTN,48}}
+{{TXTBX,03}}König:{{NLINE}}"Und es ist wirklich{{NLINE}}ein Drache?"{{DURTN,32}}
+{{TXTBX,06}}Balio:{{NLINE}}"Ganz gewiß...,{{NLINE}}Euer Hoheit."{{DURTN,32}}
+{{TXTBX,06}}Sunder:{{NLINE}}"Es ist wahr!{{NLINE}}Ein echter Drache!"{{DURTN,32}}
+{{TXTBX,05}}König:{{NLINE}}"Hmmm, dann ist das{{NLINE}}eine ernste Sache..."{{DURTN,32}}
+Balio:{{NLINE}}"Gewiß, sie wollten{{NLINE}}die Welt zerstören."{{DURTN,32}}
+{{TXTBX,06}}Sunder:{{NLINE}}"Hey, Bruder, es{{NLINE}}scheint zu klappen."{{DURTN,32}}
+Balio:{{NLINE}}"Euer Hoheit, ich bringe{{NLINE}}Euch..{{PAUSE}}{{PAUSE}}den Drachen!"{{DURTN,32}}
+{{TXTBX,06}}Sunder:{{NLINE}}"Uh, Bruder..."{{DURTN,16}}
+{{TXTBX,05}}König:{{NLINE}}"Was ist das...{{PAUSE}}?"{{DURTN,32}}
+Balio:{{NLINE}}"Oh nein! Er ist wieder{{NLINE}}ein Kind geworden!"{{DURTN,16}}
+{{TXTBX,06}}Sunder:{{NLINE}}"Hauen wir ihn{{NLINE}}doch noch einmal!"{{DURTN,16}}
+Balio:{{NLINE}}"Hey! Kind! Los! Ver-{{NLINE}}ändere Dich schon!"{{DURTN,32}}
+{{TXTBX,05}}König:{{NLINE}}"{{EFCTS}}Genug!{{EFCTE}}{{EFCTX,00}}{{NLINE}}Redet, Scharlatane!"{{DURTN,32}}
+{{TXTBX,05}}König:{{NLINE}}"Verhaftet diese{{NLINE}}Schwindler!"{{DURTN,32}}
+{{TXTBX,04}}König:{{NLINE}}"Das klingt wie ein{{NLINE}}echtes Abenteuer."{{DURTN,48}}
+Nina:{{NLINE}}"Ich weiß nicht, was{{NLINE}}ich getan hätte, wenn{{NPAGE}}Ryu und die anderen{{NLINE}}nicht gewesen wären."
+{{TXTBX,06}}König:{{NLINE}}"Ich verstehe...{{PAUSE}}{{NPAGE}}Verzeihung, Meister{{NLINE}}Ryu, daß ich an Euch{{NLINE}}zweifelte und gedacht{{NPAGE}}habe, Ihr wäret einer{{NLINE}}dieser Scharlatane.{{NPAGE}}Auch im Namen der{{NLINE}}Königin danke ich{{NLINE}}Euch nochmals."
+{{TXTBX,06}}Ritter:{{NLINE}}"Aber, Euer Majestät.{{NPAGE}}Ich kann es kaum{{NLINE}}glauben, was könnte{{NLINE}}dieses Kind schon tun?"
+Nina:{{NLINE}}"Ryu ist kein Kind!{{NLINE}}Ryu ist ein Dra..."{{DURTN,16}}
+{{TXTBX,05}}Garr:{{NLINE}}"Ⅰhhm! Hüstel,...{{NLINE}}Hüstel!{{NPAGE}}Ⅲbrigens, Euer{{NLINE}}Hoheit...{{NPAGE}}Wir planen, in die{{NLINE}}östlichen Länder{{NLINE}}zu reisen."
+{{TXTBX,06}}König{{NLINE}}"Ja, ja! {{PAUSE}}Ihr{{NLINE}}braucht einen Paß,{{NPAGE}}ja? Da Ihr es eilig{{NLINE}}habt, werdet Ihr ihn{{NLINE}}schleunigst erhalten!"
+Nina{{NLINE}}"Warte!..{{PAUSE}}Ihr meint,{{NPAGE}}Ihr verlaßt uns{{NLINE}}bereits?"
+Momo:{{NLINE}}"Nina... Prinzessin..{{NPAGE}}Wir sehen uns wieder."
+{{TXTBX,06}}König:{{NLINE}}"In der Tat.{{NPAGE}}Wenn Euch Eure Reisen{{NLINE}}wieder herführen,{{NLINE}}seid Ihr auf Burg{{NPAGE}}Wyndia herzlich{{NLINE}}willkommen."
+Nina:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Warum{{NPAGE}}müssen sie wohl so{{NLINE}}früh abreisen?"
+Nina:{{NLINE}}"Da kann man wohl{{NLINE}}nichts machen.{{NPAGE}}Ginge ich mit ihnen,{{NLINE}}wäre ich bloß{{NLINE}}im Weg. Sie brauchen{{NPAGE}}keine Prinzessin an{{NLINE}}ihrer Seite, die{{NLINE}}Probleme macht."
+Nina:{{NLINE}}"Was ist das?"
+"Ich hörte Stimmen{{NLINE}}aus der Halle.{{NPAGE}}Ich frage mich, was{{NLINE}}geschehen ist?"
+"Prinzessin Nina!{{NPAGE}}Bitte, kommt nicht{{NLINE}}zu nah, es ist{{NLINE}}gefährlich."
+"Ich muß hart{{NLINE}}arbeiten, um{{NLINE}}befördert zu werden!"
+"Sagt, das erinnert{{NLINE}}mich...{{NPAGE}}Kam der Soldat, der{{NLINE}}Prinzessin Nina{{NLINE}}suchte, jemals{{NPAGE}}zurück?"
+"Lernst Du bei{{NLINE}}diesem Meister, erhöht{{NLINE}}sich Deine Kondition.{{NPAGE}}Aber ich bin eher ein{{NLINE}}Denker, also bräuchte{{NLINE}}ich jemanden, der{{NPAGE}}mich Magie lehrt."
+"Habt Ihr von den{{NLINE}}{{COLRS,2}}Meistern{{COLRE}} gehört?{{NPAGE}}Das Training mit ihnen{{NLINE}}verändert Deine Fähig-{{NPAGE}}keiten, je nach Fach-{{NLINE}}gebiet des Meisters."
+"Es gibt viele{{NLINE}}{{COLRS,2}}Meister{{COLRE}} wie mich{{NLINE}}auf der Welt. Wir leh-{{NPAGE}}ren die Leute diverse{{NLINE}}Geschicklichkeiten{{NLINE}}und Fähigkeiten."
+"Zur Küche geht's{{NLINE}}hier herunter."
+"Etwas muß sie beim{{NLINE}}Putzen erschrocken ha-{{NLINE}}ben, da hat sie das{{NPAGE}}Geschirr zerbrochen."
+"Et...{{PAUSE}}etwas traf{{NLINE}}meinen Fuß und{{NLINE}}erschreckte mich.{{NPAGE}}Und da ließ ich den{{NLINE}}Teller fallen."
+Nicht berühren,{{NLINE}}es ist scharf.
+"Das Mädel ist so{{NLINE}}tolpatschig...{{NPAGE}}Es war wohl nur eine{{NLINE}}Ratte oder so etwas{{NLINE}}ähnliches."
+"Oh, Prinzessin Nina!{{NLINE}}Ihr wißt gar nicht,{{NLINE}}wie besorgt ich war!{{NPAGE}}Schön, daß Ihr sicher{{NLINE}}zurück seid!"
+"Der Junge...Ryu...{{NLINE}}Er ist wirklich etwas,{{NLINE}}nicht? Die Prinzessin{{NPAGE}}Nina so ganz{{NLINE}}alleine zu{{NLINE}}beschützen."
+"Prinzessin,... wo{{NLINE}}denkt Ihr, geht{{NLINE}}Ihr hin? Ihr könnt{{NPAGE}}nicht einfach alleine{{NLINE}}fortgehen."
+"Ich schäme mich, daß{{NLINE}}ich die Prinzessin{{NLINE}}nicht beschützen{{NPAGE}}konnte. Nächstes Mal{{NLINE}}versage ich nicht!{{NPAGE}}Natürlich wird es ein{{NLINE}}nächstes Mal wohl{{NLINE}}nicht geben."
+"Zu den königlichen{{NLINE}}Gemächern geht es{{NLINE}}diese Stufen herauf."
+"Zu den Zimmern der{{NLINE}}Bediensteten geht es{{NLINE}}dort entlang."
+Nina...:{{NLINE}}"Ich freue mich, daß{{NLINE}}Ihr unversehrt seid."
+"Königin Sheila wird{{NLINE}}es bald besser gehen,{{NLINE}}nun, da Prinzessin Nina{{NPAGE}}unversehrt zurückge-{{NLINE}}kehrt ist."
+"Die Königin hat sich{{NLINE}}so um Euch gesorgt,{{NLINE}}Prinzessin, daß sie{{NPAGE}}zusammenbrach.{{NPAGE}}Bitte, macht ihr nie{{NLINE}}wieder solch einen{{NLINE}}Kummer!"
+"Ah! Prinzessin Nina!{{NPAGE}}Falls Ihr den König{{NLINE}}sucht, der ist{{NLINE}}hier mit Ritter{{NPAGE}}Vincent."
+"Vielleicht will{{NLINE}}Nina nur spielen,{{NLINE}}wie alle Kinder."
+"Auf alle Fälle{{NLINE}}müssen wir sie{{NLINE}}beobachten. Es geht{{NPAGE}}nicht, daß die Prin-{{NLINE}}zessin so überstürzt{{NLINE}}handelt."
+"Diese Gauner wollten{{NLINE}}für die Prinzessin{{NLINE}}ein Lösegeld fordern,{{NPAGE}}nicht wahr?"
+"Auch wenn sie die{{NLINE}}Prinzessin gerettet{{NLINE}}haben, sind sie doch{{NPAGE}}ein rüder Haufen,{{NLINE}}oder nicht? Besonders{{NPAGE}}dieser Garr Typ."
+"Da wir geheim hielten,{{NLINE}}daß Ihr verschwunden{{NLINE}}gewesen seid, können{{NPAGE}}wir jetzt keine große{{NLINE}}Feier abhalten."
+"Prinzessin Nina...{{NPAGE}}Eines Tages müßt Ihr{{NLINE}}mir erzählen, wie Ihr{{NLINE}}diesen schlimmen Gau-{{NPAGE}}nern entkommen seid!"
+"Was!? Ihr ward{{NLINE}}vermißt, Prinzessin{{NLINE}}Nina!?{{NPAGE}}Das wußte ich nicht!"
+"Mit dieser Maschine{{NLINE}}beobachten wir die{{NLINE}}Windbewegungen.{{NPAGE}}Und versuchen, so zu{{NLINE}}verstehen, wie die{{NLINE}}Welt funktioniert."
+ {{NLINE}} "Der Drachenkrieg: 1"{{NPAGE}}Um die Weltherrschaft{{NLINE}}zu übernehmen, fingen{{NPAGE}}die Drachen einen{{NLINE}}mächtigen Krieg an."
+ {{NLINE}}"Buch des Fluges 1"{{NPAGE}}Vor langer Zeit{{NLINE}}besaßen wir Wyndianer{{NLINE}}die Macht des Fluges."
+ {{NLINE}} "Der Drachenkrieg: 2"{{NPAGE}}Die Drachen wurden{{NLINE}}dann von den geeinten{{NLINE}}Kräften der Welt, die{{NPAGE}}sie beherrschen{{NLINE}}wollten, vernichtet.
+ {{NLINE}}"Buch des Fluges 2"{{NPAGE}}Aber als die Zeit{{NLINE}}verging, schwanden{{NLINE}}unsere Kräfte,{{NPAGE}}und wir verloren{{NLINE}}allmählich unsere{{NLINE}}Flugfähigkeit.
+ {{NLINE}}"Buch des Fluges 3"{{NPAGE}}Aber nicht nur unsere{{NLINE}}Rasse verlor{{NLINE}}etwas.{{NPAGE}}Viele Völker verloren{{NLINE}}mit der Zeit ihre{{NLINE}}speziellen Kräfte.
+"Nein, es war keine{{NLINE}}Ratte.{{NPAGE}}Es war etwas...{{NLINE}}mehr...{{PAUSE}}kreisch!"
+Nina:{{NLINE}}"Das sah aus wie{{NLINE}}Mausi!"
+Wache:{{NLINE}}"P-P-P--{{PAUSE}}Prinzessin!{{NLINE}}Ihr dürft nicht!{{NPAGE}}Der König tötet mich,{{NLINE}}lasse ich Euch...!"
+Nina:{{NLINE}}"Ja, {{PAUSE}}Mutter,{{NPAGE}}ich wollte Euch keine{{NLINE}}Sorgen bereiten."
+Sheila:{{NLINE}}"Du bist mein{{NLINE}}Schatz.{{NPAGE}}Wyndias Schatz.{{NLINE}}Denke immer daran,{{NPAGE}}und tue nichts, was{{NLINE}}uns Kummer{{NLINE}}bereiten würde.
+Nina:{{NLINE}}"Ja, Mutter.{{NLINE}}Es tut mir leid."
+"Nina...{{NLINE}}Bitte, geh' nicht{{NLINE}}wieder fort."
+"Prinzessin, was ist{{NLINE}}das? Lebt es!?"
+"Was? {{PAUSE}}Etwas{{NLINE}}Ungewöhnliches?{{NPAGE}}Nein, ich habe hier{{NLINE}}nichts vorbeikommen{{NLINE}}sehen."
+"Nun, ich glaube,{{NLINE}}etwas Kleines ist{{NLINE}}dorthin gelaufen."
+"Ich könnte wetten,{{NLINE}}es ist eben etwas{{NLINE}}vorbeigehuscht."
+"Etwas sehr Kleines{{NLINE}}ist eben hier{{NLINE}}vorbeigehuscht!{{NPAGE}}Was das wohl war,{{NLINE}}heh, Prinzessin?"
+"Was war das eben?{{NLINE}}Eine Ratte?"
+"Das war keine Ratte.{{NPAGE}}Es sah aus wie eine{{NLINE}}kleine Maschine.{{NLINE}}Was das wohl war?"
+"Da ist eben etwas{{NLINE}}hoch in Euer Zimmer{{NLINE}}gelaufen, Prinzessin!"
+{{TXTBX,03}}König:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Und was{{NLINE}}ist mit dem Werk?"{{DURTN,32}}
+{{TXTBX,03}}König:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Und was{{NLINE}}ist mit dem Werk?"{{DURTN,32}}
+{{TXTBX,04}}Nina:{{NLINE}}"Nun...{{PAUSE}}...{{PAUSE}}..."{{DURTN,32}}
+{{TXTBX,05}}König:{{NLINE}}"Hmmm...{{NPAGE}}Ihr denkt also, das{{NLINE}}angereicherte Korn{{NLINE}}ist gefährlich.{{NPAGE}}Vielleicht müssen{{NLINE}}wir dann das Werk{{NLINE}}schließen."
+{{TXTBX,05}}König:{{NLINE}}"Dank' Dir, Nina.{{NPAGE}}Exzellente Arbeit!"
+Nina:{{NLINE}}"Das war ich{{NLINE}}nicht allein."
+Nina:{{NLINE}}"Meine Mission habe{{NLINE}}ich nur mit Hilfe von{{NPAGE}}Rei durchführen{{NLINE}}können."
+{{TXTBX,05}}König:{{NLINE}}"Erhebt Euch, Meister{{NPAGE}}Rei. Danke für Eure{{NLINE}}Unterstützung."
+{{TXTBX,05}}König:{{NLINE}}"Wenn ich mich recht{{NPAGE}}entsinne, wollt Ihr{{NLINE}}in die östlichen{{NLINE}}Länder reisen, ja?"
+{{TXTBX,05}}König:{{NLINE}}"Wir werden einen{{NLINE}}Paß anfertigen.{{NPAGE}}Bis dahin könnt Ihr{{NLINE}}unsere Gastfreund-{{NLINE}}schaft genießen!"
+Nina:{{NLINE}}"Meister Rei,{{NLINE}}hier entlang, bitte.{{NPAGE}}Ich werde Euch{{NLINE}}die Burg zeigen."
+Ihr habt noch{{NLINE}}keinen Paß!
+"Danke für die{{NLINE}}Hilfe, Nina.{{NPAGE}}Bitte fühlt Euch{{NLINE}}wie zuhause, während{{NLINE}}wir Euren Paß{{NPAGE}}anfertigen."
+"Ich freue mich, daß{{NLINE}}Du mehr Verantwortung{{NLINE}}übernimmst, jetzt wo{{NPAGE}}Du erwachsen wirst..{{NLINE}}Aber Du solltest Dich{{NLINE}}gelegentlich auch um{{NPAGE}}Deine Mutter kümmern,{{NLINE}}ja?"
+"Erzählt uns von{{NLINE}}Euren Abenteuern in{{NLINE}}McNeil Dorf und dem{{NPAGE}}Kampf gegen die{{NLINE}}Untergrundorganisation{{NLINE}}in Sündstadt."
+"Eure Leistungen sind{{NLINE}}für uns alle eine{{NLINE}}Inspiration, Prinzessin."
+"Wenn ich hart genug{{NLINE}}arbeite, könnte ich{{NLINE}}ein Ritter werden."
+"Eure Arbeit hat uns{{NLINE}}alle beeindruckt,{{NLINE}}Prinzessin. Aber seid{{NPAGE}}vorsichtig, daß Ihr es{{NLINE}}nicht übertreibt."
+"Es gibt Gerüchte über{{NLINE}}ein wildes Monster,{{NLINE}}einen Tiger.{{NPAGE}}Habt Ihr beide den{{NLINE}}auch bezwungen?"
+"McNeil ist unten{{NLINE}}in den Kerkern."
+"Wußte nicht, daß das{{NLINE}}angereicherte Korn so{{NLINE}}gefährlich ist.{{NPAGE}}Ich dachte nur, daß{{NLINE}}es mies schmeckt,{{NLINE}}sonst nichts."
+"Sündstadt liegt{{NLINE}}im Westen, nicht{{NLINE}}wahr?{{NPAGE}}Ihr habt doch auch{{NLINE}}diese Gangsterbande{{NLINE}}dort aufgemischt."
+"Ob die hier wohl{{NLINE}}auch angereichertes{{NLINE}}Korn im Essen haben?"
+"Danke für die Hilfe,{{NLINE}}Prinzessin Nina!{{NPAGE}}Vielen Dank!"
+"Oh, Prinzessin Nina!{{NLINE}}Wir freuen uns über{{NLINE}}Eure sichere Heimkehr!{{NPAGE}}Ich bin glücklich,{{NLINE}}Euch wiederzusehen!"
+"Die Prinzessin ist{{NLINE}}wohl lieber außerhalb{{NLINE}}der Burg als in{{NPAGE}}ihrem Inneren?"
+"Wenn Ihr soviel{{NLINE}}Arbeit auf einmal{{NLINE}}erledigt, werden Euch{{NPAGE}}die Ausreden, die{{NLINE}}Burg zu verlassen,{{NLINE}}bald ausgehen!"
+"Ihr seid wirklich er-{{NLINE}}staunlich, Prinzessin!{{NPAGE}}Alle diese Probleme{{NLINE}}alleine zu lösen!"
+"Wir müssen vorsichtig{{NLINE}}sein, oder wir{{NLINE}}verlieren den Job!"
+"Zu den Zimmern der{{NLINE}}Bediensteten geht es{{NLINE}}dort entlang."
+"Zu Eurem Zimmer führt{{NLINE}}die Treppe dort,{{NLINE}}Prinzessin Nina."
+"Willkommen daheim,{{NLINE}}Prinzessin Nina."
+"Hier geht es{{NLINE}}zur Küche."
+"Habt Ihr einen der{{NLINE}}anderen Meister{{NLINE}}gefunden?"
+"Unser Training ist{{NLINE}}nicht leichter{{NLINE}}geworden!"
+"Wir werden versuchen,{{NLINE}}Eurem Beispiel zu{{NLINE}}folgen, Prinzessin!"
+"Wir arbeiten nach{{NLINE}}wie vor an dem{{NLINE}}Paß."
+"Der Paß wird bald{{NLINE}}fertig sein."
+"Vielleicht sollte{{NLINE}}ich auch die Burg{{NLINE}}verlassen und einen{{NPAGE}}noblen Mann finden,{{NLINE}}wie Ihr es tatet,{{NLINE}}Prinzessin."
+"Der Bursche, den Ihr{{NLINE}}mitbrachtet, sieht{{NPAGE}}recht gut aus,{{NLINE}}Prinzessin."
+"Ihr seid zurück,{{NLINE}}eh, Prinzessin?"
+"Ich frage mich, wie{{NLINE}}groß die Welt{{NLINE}}exakt ist?"
+"Ich hörte, Ihr halft{{NLINE}}Prinzessin Nina.{{NPAGE}}Danke für Eure{{NLINE}}Mühe."
+"Ich freue mich über{{NLINE}}Eure sichere Heimkehr."
+"Seit diese Grobiane{{NLINE}}die Prinzessin{{NLINE}}entführten, traue{{NPAGE}}ich keinen Fremden{{NLINE}}mehr!"
+"Laßt Euch nicht von{{NLINE}}ihm einnehmen,{{NPAGE}}Prinzessin Nina!{{NLINE}}Geben wir ihm seinen{{NLINE}}Paß und dann servus!"
+"Die Königin denkt{{NLINE}}immer an Euch,{{NLINE}}Prinzessin Nina."
+"Ihr solltet Polizei-{{NLINE}}arbeit den Soldaten{{NLINE}}überlassen und{{NPAGE}}Euch um Eure Mutter{{NLINE}}kümmern, Prinzessin{{NLINE}}Nina."
+"Nina..., Ihr seid{{NLINE}}zurückgekehrt!"
+Nina:{{NLINE}}"Ja...{{PAUSE}}...{{PAUSE}}...{{NLINE}}Ich bin daheim."
+Sheila:{{NLINE}}"Ich hörte von Deiner{{NLINE}}großartigen Arbeit.{{NPAGE}}Es freut mich sehr.{{NLINE}}Aber..."
+Sheila:{{NLINE}}"Du gehörst nach{{NLINE}}Wyndia.{{NPAGE}}Und Du gehörst zu{{NLINE}}mir."
+Nina:{{NLINE}}"Mutter..."
+Sheila:{{NLINE}}"Ich sage das zu{{NLINE}}Deinem Besten.{{NPAGE}}Ich toleriere keine{{NLINE}}dummen, überstürzten{{NLINE}}Handlungen mehr,{{NPAGE}}verstanden?"
+{{TXTBX,06}}Nina:{{NLINE}}"Was glaubst Du, tust{{NLINE}}Du da? Einfach so die{{NPAGE}}Sachen einer Dame{{NLINE}}zu durchsuchen!{{NPAGE}}Und das auch noch{{NLINE}}vor ihr!"
+Rei:{{NLINE}}"Oh! Entschuldigung!{{NPAGE}}Bedenkt, daß ich fast{{NLINE}}mein ganzes Leben{{NLINE}}als Dieb verbrachte."
+Nina:{{NLINE}}"Ich frage mich, ob{{NLINE}}alles fertig ist?"
+{{TXTBX,05}}"Hier ist Euer Paß."
+ {{NLINE}}Du hast einen{{NLINE}}{{COLRS,2}}Paß{{COLRE}}!
+{{TXTBX,06}}König:{{NLINE}}"Entschuldigt die Ver-{{NLINE}}zögerung, Meister Rei.{{NPAGE}}Nun, wo alles{{NLINE}}geregelt ist,{{NPAGE}}entspannt und erholt{{NLINE}}Euch bitte."
+{{TXTBX,03}}Nina:{{NLINE}}"Vater, habt Ihr{{NLINE}}es vergessen?{{NPAGE}}Meister Rei hat{{NLINE}}Dringendes zu{{NLINE}}erledigen und keine{{NPAGE}}Zeit. Es wäre falsch,{{NLINE}}ihn von seiner{{NLINE}}Aufgabe abzuhalten."
+Nina:{{NLINE}}"Ich werde Rei zum{{NLINE}}Tor begleiten."
+Rei:{{NLINE}}"Danke, eh, Eure{{NLINE}}Hoch, eh, Hoheit.{{NPAGE}}Ich verpi...,eh,{{NLINE}}ich verlasse Euch{{NLINE}}jetzt."
+König:{{NLINE}}"Wohl denn... Habt{{NPAGE}}eine sichere und gute{{NLINE}}Reise, Meister Rei!"
+{{TXTBX,05}}Rei:{{NLINE}}"Warum? Es sieht{{NLINE}}gut aus!"
+{{TXTBX,06}}Nina:{{NLINE}}"Ihr beeilt Euch{{NPAGE}}besser, bevor alle{{NLINE}}von Ryu und den{{NLINE}}anderen erfahren!"
+{{TXTBX,06}}Nina:{{NLINE}}"Ich kann wohl diesmal{{NLINE}}nicht mit Euch kommen.{{NPAGE}}Aber sagt Ryu, daß ich{{NLINE}}weiß, daß er kein ge-{{NLINE}}meiner Drache ist."
+{{TXTBX,04}}Sheila:{{NLINE}}"Halt!"
+Sheila:{{NLINE}}"Rei...oder wer Ihr{{NLINE}}auch seid.{{NPAGE}}Ihr seid ein Freund{{NLINE}}des Schurken Ryu,{{NLINE}}nicht wahr!?"
+{{TXTBX,06}}König:{{NLINE}}"Was!? Ist das{{NLINE}}wahr!?"
+{{TXTBX,05}}Wache:{{NLINE}}"Es besteht kein{{NLINE}}Zweifel!{{NPAGE}}Ich sah, wie er mit{{NLINE}}denselben Leuten{{NLINE}}sprach, die all' die{{NPAGE}}Jahre davor{{NLINE}}hier waren!"
+Nina:{{NLINE}}"Vater, ich kann{{NLINE}}es erklären!{{NPAGE}}Ich bedaure, daß ich{{NLINE}}es Euch nicht von{{NLINE}}Anfang an erzählte.{{NPAGE}}Aber Ryu ist keine{{NLINE}}schlechte Person!"
+Sheila:{{NLINE}}"Du wirst betrogen{{NLINE}}und belogen! Von{{NPAGE}}diesen Schwindlern!{{NLINE}}Diesen Ganoven!"
+{{TXTBX,05}}Nina:{{NLINE}}"Ryu ist kein Ganove{{NLINE}}oder Betrüger! Er ist{{NPAGE}}ein starker, nobler{{NLINE}}Mann mit einem Ziel."
+Sheila:{{NLINE}}"Du weißt gar nichts!{{NPAGE}}Es ist mir egal, was{{NLINE}}sie sind!{{NPAGE}}Sie sind nicht das,{{NLINE}}was man Freunde{{NLINE}}nennen sollte!"
+{{TXTBX,05}}Nina:{{NLINE}}"Ihr seid es, die{{NLINE}}nichts versteht, Mut-{{NPAGE}}ter! Von der Brut! Von{{NLINE}}den Kriminellen in{{NLINE}}Sündstadt! Von den{{NPAGE}}Ⅲberbleibseln der{{NLINE}}Techno Zeit! Habt Ihr{{NPAGE}}eine Vorstellung von{{NLINE}}dem, was außerhalb Eu-{{NLINE}}er Burg liegt, Mutter?"
+{{TXTBX,05}}Rei:{{NLINE}}"Hey, immer locker."{{DURTN,32}}
+{{TXTBX,05}}Rei:{{NLINE}}"Alle Jungvögel{{NLINE}}verlassen eines Tages{{NPAGE}}das Nest, oder nicht?"
+{{TXTBX,06}}Sheila:{{NLINE}}"{{EFCTS}}Unverschämtheit!{{EFCTE}}"{{EFCTX,02}}!
+{{TXTBX,05}}Rei:{{NLINE}}"Ja, bin ich...{{NPAGE}}Genau, wie Ihr{{NLINE}}sagtet, ein Gauner,{{NLINE}}ein Dieb.{{NPAGE}}Aber Ryu ist anders."
+{{TXTBX,05}}Rei:{{NLINE}}"Ein Kerl wie{{NLINE}}Ryu kann...{{NPAGE}}Nein, wird die{{NLINE}}Welt verändern.{{NPAGE}}Es ist kein Wunder,{{NLINE}}daß Ihr Euch Sorgen{{NLINE}}um ihn macht."
+{{TXTBX,06}}König:{{NLINE}}"Was tut Ihr!{{NLINE}}Verhaftet ihn!"
+{{TXTBX,05}}Rei:{{NLINE}}"Zeit zu gehen!"
+Nina{{NLINE}}:"Rei! Folge Mausi!"{{DURTN,48}}
+Nina:{{NLINE}}"Wir folgten Mausi{{NLINE}}schon einmal..."{{DURTN,48}}
+Nina:{{NLINE}}"Und fanden den Weg{{NLINE}}aus der Burg!"{{DURTN,48}}
+Dies ist die Garderobe{{NLINE}}von Nina...

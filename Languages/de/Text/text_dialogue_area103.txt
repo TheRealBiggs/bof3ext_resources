@@ -1,0 +1,11 @@
+Alter Mann:{{NLINE}}"Hi, hi, hi,{{NPAGE}}da seid Ihr mir{{NLINE}}so weit gefolgt, was?"
+Alter Mann:{{NLINE}}"Hi, hi, hi,{{NPAGE}}da seid Ihr mir{{NLINE}}so weit gefolgt, was?"
+Momo:{{NLINE}}"Was willst Du?{{NPAGE}}Wir sind bloß unter-{{NLINE}}wegs zu einem Ort{{NLINE}}namens Engelsturm".
+Nina:{{NLINE}}"Was ist, Herr?{{NPAGE}}Wir müssen zum{{NLINE}}Engelsturm."
+Garr:{{NLINE}}"Hmmm?{{NPAGE}}Wir versuchen bloß,{{NLINE}}zum Engelsturm zu{{NLINE}}gelangen, mehr nicht."
+Alter Mann:{{NLINE}}"Hi, hi! Ich weiß,{{NPAGE}}ich bin es allen{{NLINE}}im Turm schuldig und{{NPAGE}}kann es nicht einfach{{NLINE}}so ausgehen lassen."
+{{TXTBX,06}}Alter Mann:{{NLINE}}"Ach! Ich höre sie,{{NPAGE}}die zornigen Stimmen{{NLINE}}der Toten, die nach{{NLINE}}mir rufen."
+{{TXTBX,06}}Alter Mann:{{NLINE}}"Ha, ha, ha, ha!{{NPAGE}}Ihr kriegt mich nicht!{{NLINE}}Ich räche sie alle!!{{NLINE}}Hi, hi, hi. Ha, ha!"
+{{TXTBX,06}}Alter Mann:{{NLINE}}"Sieh' her, Scyllaaa!{{NLINE}}Sieh' her, Charybdisss!"{{DURTN,48}}
+{{TXTBX,06}}Alter Mann:{{NLINE}}"Hi, hi, hi, hi!!{{NLINE}}Stirb! Stirb! Stiiirb!"
+{{TXTBX,81}} Viele Widrigkeiten er-{{NLINE}}       warten uns{{NLINE}}   auf unserer Reise.

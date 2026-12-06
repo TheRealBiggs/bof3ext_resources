@@ -1,0 +1,2 @@
+{{TXTBX,01}}"Breath of Fire 3"{{NLINE}}ist nun zu Ende. Du{{NPAGE}}kannst Dein Spiel{{NLINE}}jetzt speichern und{{NPAGE}}die Göttin erneut zum{{NLINE}}Kampf auffordern.{{NLINE}}Willst Du speichern?{{CHOIC,0,0,Ja,Nein}}
+{{TXTBX,01}}"Breath of Fire 3"{{NLINE}}ist nun zu Ende. Du{{NPAGE}}kannst Dein Spiel{{NLINE}}jetzt speichern und{{NPAGE}}die Göttin erneut zum{{NLINE}}Kampf auffordern.{{NLINE}}Willst Du speichern?{{CHOIC,0,0,Ja,Nein}}

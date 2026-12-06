@@ -1,0 +1,53 @@
+ {{NLINE}}AentrenarAentrenar{{NLINE}}¡¡VoyAentrenar!!
+{{TXTBX,81}} {{NLINE}}  Esa noche {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Segunda noche   {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Tercera noche  {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Cuarta noche    {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Quinta noche   {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Sexta noche    {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Séptima noche    {{DURTN,48}}
+{{TXTBX,81}} {{NLINE}} Ultima noche   {{DURTN,48}}
+{{TXTBX,05}}Beyd{{NLINE}}"Gracias por esperar {{NPAGE}}Nadie nos molestará{{NLINE}}aquí...  
+{{TXTBX,05}}Beyd{{NLINE}}"Vamos a empezar... {{NPAGE}}Por favor, ¿puedes{{NLINE}}darme el equipo que{{NLINE}}tengas para mí?  
+{{TXTBX,05}}Beyd{{NLINE}}"Vale, todo está{{NLINE}}listo...{{NPAGE}}Cuando estéis{{NLINE}}preparados para{{NLINE}}empezar, decídmelo
+"¿Todos listos?{{CHOIC,0,2, Aún no , ¿Cómo lo haremos? , {{COLRS,2}}¡Vamos!  {{COLRE}}, Re-equipar a Beyd  , Cambiar grupo, Terminar     }}
+"Vale, espero...{{NLINE}}Avísame cuando quieras
+"De acuerdo, explicaré{{NLINE}}cómo funciona esto    {{CHOIC,1,0,Sí,Luego}}
+"¡Venid a por mí!
+"¿Quieres cambiar mi {{NLINE}}equipamiento?      
+"¿Cambias a mis{{NLINE}}compañeros de {{NLINE}}entrenamiento?  
+"¿Qué? ¿¡Dejarlo ya!?{{NPAGE}}¿¡P-{{PAUSE}}por qué!? ¡Aún ni{{NLINE}}hemos empezado!{{NPAGE}}¿De veras quieres{{NLINE}}dejarlo?{{CHOIC,2,0,Sí ,No}}
+"Oh...{{PAUSE}}está bien...{{NPAGE}}Supongo que eso es{{NLINE}}todo por esta noche...{{NPAGE}}Nos vemos de nuevo{{NLINE}}la próxima noche 
+{{TXTBX,06}}Beyd{{NLINE}}"Hum...{{PAUSE}}No puedo{{NLINE}}entrenar sin equipo...{{NPAGE}}Puedo usar lo mismo {{NLINE}}que Ryu...{{NPAGE}}Cuando consigas algo{{NLINE}}de material para mí,{{NLINE}}avísame... 
+"Can I have some{{NLINE}}equipment please?{{NPAGE}}We can change my{{NLINE}}equipment as we{{NLINE}}train, but we can't{{NPAGE}}begin unless I have{{NLINE}}a sword and armor{{CHOIC,3,1, Equipar a Beyd,No tengo nada }}
+Beyd{{NLINE}}"¿Qué...? Creí haberte{{NLINE}}dado 1000 zennys{{NPAGE}}Oh, bueno...{{PAUSE}}está bien,{{NLINE}}aquí tienes otros{{NLINE}}1000 zennys...{{NPAGE}}Por favor, cómprame{{NLINE}}material para mañana,{{NLINE}}¿vale? 
+Recibes 1000 zennys
+Beyd{{NLINE}}"¿¡Q-q-q-q-{{PAUSE}}qué!? {{NPAGE}}¡Ya no tengo más{{NLINE}}dinero! {{NPAGE}}¿No puedes conseguir{{NLINE}}nada con los 2000{{NLINE}}zennys que te di? 
+{{TXTBX,06}}Beyd{{NLINE}}"Lo haremos así   {{NPAGE}}Lo primero, para{{NLINE}}subir mi {{COLRS,2}}Defensa{{COLRE}}...  
+{{TXTBX,06}}Beyd {{NLINE}}"Atácame cuando esté{{NLINE}}defendiendo...así  
+{{TXTBX,06}}Beyd{{NLINE}}"Mi Defensa aumentará{{NLINE}}de acuerdo con el{{NPAGE}}{{COLRS,2}}número{{COLRE}} de veces{{NLINE}}que soy atacado... {{NPAGE}}Puesto que no{{NLINE}}tengo mucho PV {{NLINE}}para empezar, {{NPAGE}}me cubriré bastante,{{NLINE}}así que procura {{NLINE}}ir a por mí, ¿vale? 
+{{TXTBX,06}}Beyd{{NLINE}}"Si ataco y acierto,{{NLINE}}mi {{COLRS,2}}Poder{{COLRE}} aumentará. {{NPAGE}}La cantidad depende{{NLINE}}de cuánto {{COLRS,2}}daño{{COLRE}}{{NLINE}}te cause... {{NPAGE}}Iré siempre a por la{{NLINE}}persona que tenga la{{NLINE}}{{COLRS,2}}Defensa más baja{{COLRE}},{{NPAGE}}¿vale? 
+{{TXTBX,06}}Beyd{{NLINE}}"Dependiendo de cuánto{{NLINE}}daño reciba...{{NPAGE}}mi {{COLRS,2}}PV Máximo{{COLRE}}{{NLINE}}aumentará...
+{{TXTBX,06}}Beyd{{NLINE}}"Puedo ser curado{{NLINE}}durante la pelea,{{NPAGE}}así que intenta{{NLINE}}que esto dure todo{{NLINE}}lo posible-- {{NPAGE}}de ese modo, cundirá{{NLINE}}más el entrenamiento
+{{TXTBX,06}}Beyd{{NLINE}}"La sesión de{{NLINE}}entrenamiento termina{{NPAGE}}cuando el indicador de{{NLINE}}{{COLRS,2}}turnos{{COLRE}} restantes{{NLINE}}llegue a '0', o...
+{{TXTBX,06}}Beyd{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Vosotros o yo{{NLINE}}seamos noqueados 
+{{TXTBX,06}}Beyd{{NLINE}}"Así pues...¿Lo{{NLINE}}entendisteis todo?{{NPAGE}}Cuando estéis listos,{{NLINE}}hacédmelo saber
+Beyd{{NLINE}}"Es todo por hoy... {{NPAGE}}Los resultados de{{NLINE}}esta noche son... 
+Beyd{{NLINE}}"Debo hacerme más{{NLINE}}fuerte...{{NPAGE}}Para poder ir al faro{{NLINE}}y repararlo antes de{{NLINE}}que lo haga Zig...{{NPAGE}}¡Nos vemos mañana{{NLINE}}por la noche! 
+{{TXTBX,05}}Iggy{{NLINE}}"Estamos aquí para{{NLINE}}decidir  {{NPAGE}}quién irá a reparar{{NLINE}}el faro: {{NLINE}}¿Beyd, o mi jefe?  
+{{TXTBX,05}}Iggy{{NLINE}}"¡Escuchad! {{PAUSE}}Esto es{{NLINE}}un duelo, ¿veis? {{NPAGE}}No interfiráis,{{NLINE}}¿vale? ¡Tan solo{{NLINE}}quedaos ahí y mirad! 
+{{COLRS,4}}Bueno, tal vez podamos{{COLRE}}{{NLINE}}{{COLRS,4}}ayudar a Beyd sin que {{COLRE}}{{NLINE}}{{COLRS,4}}{{COLRE}}{{COLRS,2}}se den cuenta,{{COLRE}}{{COLRS,4}} ¿eh? {{COLRE}}
+{{TXTBX,05}}Iggy{{NLINE}}"Vamos...{{NLINE}}3...2...1...{{NPAGE}}¡A luchar!
+{{TXTBX,05}}Iggy{{NLINE}}"¡Hey! ¿Qué os dije? {{NPAGE}}¡No os metáis! {{NLINE}}Ahora hay que volver{{NLINE}}a empezar...¡bah!
+{{COLRS,4}}¡Ooops! Eso fue{{COLRE}}{{NLINE}}{{COLRS,4}}demasiado obvio...{{COLRE}}{{NPAGE}}{{COLRS,4}}Tenemos que esperar{{COLRE}}{{NLINE}}{{COLRS,4}}a que Zig esté {{COLRE}}{{COLRS,2}}mirando{{COLRE}}{{NLINE}}{{COLRS,2}}hacia otro lado...{{COLRE}}
+Iggy{{NLINE}}"¡Y el ganador es...{{NLINE}}Zig!{{NPAGE}}¡Sabía que ganaría,{{NLINE}}jefe!
+{{COLRS,4}}Beyd perdió...{{COLRE}}{{NPAGE}}{{COLRS,4}}Habrá que entrenar{{COLRE}}{{NLINE}}{{COLRS,4}}más e intentarlo{{COLRE}}{{NLINE}}{{COLRS,4}}de nuevo.{{COLRE}}
+{{TXTBX,06}}Beyd{{NLINE}}"G...{{PAUSE}}{{PAUSE}}gané...  
+{{TXTBX,05}}Iggy{{NLINE}}"¡Oh no! ¡Jefe!{{NPAGE}}¡No puedo creerlo!{{NLINE}}¿Cómo puede Beyd{{NLINE}}derrotar al gran Zig? 
+{{TXTBX,06}}Shadis{{NLINE}}"Beyd... {{NPAGE}}¿Te encuentras bién?{{NLINE}}Mírate...estás {{NLINE}}hecho polvo...  
+{{TXTBX,06}}Beyd{{NLINE}}"Si no hubiera sido{{NLINE}}por...{{PAUSE}}todos vosotros, {{NPAGE}}jamás hubiese podido{{NLINE}}vencer a Zig 
+{{TXTBX,06}}Beyd{{NLINE}}"Si no me hubieses{{NLINE}}convencido para{{NPAGE}}luchar, {{CHRTR}}...{{NLINE}}    
+{{TXTBX,06}}Beyd{{NLINE}}"Supongo...{{NPAGE}}que seguiría siendo{{NLINE}}el mismo Beyd...un{{NLINE}}debilucho de 45 kilos...
+{{TXTBX,06}}Beyd{{NLINE}}"Shadis...{{NLINE}}Yo quiero ayudarte{{NPAGE}}Sacaremos adelante el{{NLINE}}Gremio...juntos  
+{{TXTBX,05}}Iggy{{NLINE}}"¡Jefe! ¡Jefe! {{NPAGE}}¿¡Has oído eso!?{{NLINE}}¡Jefe...!{{NLINE}}¡Despierta, jefe! 
+{{TXTBX,06}}Beyd{{NLINE}}"Gracias...muchísimas{{NLINE}}gracias... {{NPAGE}}No sé cómo irá todo{{NLINE}}a partir de ahora... {{NPAGE}}¡Pero Shadis y yo{{NLINE}}resolveremos todos {{NLINE}}los problemas...juntos!

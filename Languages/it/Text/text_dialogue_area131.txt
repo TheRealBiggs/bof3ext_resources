@@ -1,0 +1,214 @@
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Cambia i membri,Tomo Abilità,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Cambia i membri,Tomo Abilità,Esci}}
+"Sei pronto?{{CHOIC,1,0,Sì,No}}
+{{TXTBX,06}}Zig{{NLINE}}"Allora, dove vuoi andare?
+{{TXTBX,06}}Zig{{NLINE}}"Il Mare Esterno!?{{NLINE}}Ne sei sicuro?{{NPAGE}}Parlane prima con gli altri{{NLINE}}e avvisami quando sarete{{NLINE}}convinti della destinazione.
+"Credo che prima dovresti{{NLINE}}parlarne con tutti gli{{NLINE}}altri…{{NPAGE}}Fammi sapere quando sei{{NLINE}}pronto a partire!
+"Allora… sei pronto?{{CHOIC,2,0,Sì,No}}
+"Il vento sembra a nostro{{NLINE}}favore, non trovi, Ryu?{{NPAGE}}Mi domando come{{NLINE}}sia dall'altra parte{{NLINE}}dell'oceano…{{NPAGE}}Saremo i primi a vederlo,{{NLINE}}vero?
+"Attraversare l'oceano{{NLINE}}per incontrare la Dea…{{NPAGE}}Nemmeno gli Urkan{{NLINE}}avrebbero mai sognato di{{NLINE}}fare una cosa del genere.
+"Qualcosa mi dice che{{NLINE}}attraversare l'oceano{{NLINE}}non sarà facile.{{NPAGE}}Ci sarà un motivo se{{NLINE}}nessuno l'ha mai fatto{{NLINE}}prima, no?
+"Non so quanto sia{{NLINE}}lontana l'altra sponda…{{NPAGE}}Ma il motore sembra{{NLINE}}funzionare bene, non mi{{NLINE}}preoccuperei di quello.
+"supuuuuu
+"Ebbene, quale rotta debbo{{NLINE}}impostare?
+Zig{{NLINE}}"Volete attraversare…{{NLINE}}l'oceano!?{{NPAGE}}Sapevo avreste detto{{NLINE}}una cosa del genere…
+Zig{{NLINE}}"Non prendetevela a male,{{NLINE}}ma debbo avvisarvi…{{NPAGE}}Chiunque abbia tentato{{NLINE}}l'impresa non ha mai fatto{{NLINE}}ritorno!
+Zig{{NLINE}}"Siete sicuri di volerci{{NLINE}}andare?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…{{PAUSE}}Ok!
+Zig{{NLINE}}"Beh, allora siete in buone{{NLINE}}mani!{{NPAGE}}Il vecchio Zig è il miglior{{NLINE}}marinaio di Rhapala…{{NPAGE}}Anzi, del mondo!!{{NPAGE}}Se c'è qualcuno che può{{NLINE}}farvi attraversare{{NLINE}}l'oceano, quello sono io!
+Zig{{NLINE}}"Chi altro sarebbe così{{NLINE}}pazzo da provarci!?
+Zig{{NLINE}}"Siamo quasi arrivati…{{NPAGE}}Sarà meglio che torniate{{NLINE}}tutti sotto coperta…
+Zig{{NLINE}}"È troppo pericoloso!{{NPAGE}}Ci schianteremo!{{NLINE}}Dobbiamo tornare indietro!
+{{TXTBX,05}}Zig{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Avevo sentito delle{{NLINE}}storie, ma…{{NPAGE}}Non avrei mai immaginato{{NLINE}}che sarebbe stato così{{NLINE}}pericoloso!
+{{TXTBX,05}}Zig{{NLINE}}"So di avervelo già detto…{{NPAGE}}Ma se c'è qualcuno che{{NLINE}}può portarvi là, quello{{NLINE}}sono io…{{NPAGE}}Ma non so se possiamo{{NLINE}}farcela con questa nave…
+{{TXTBX,06}}Nina{{NLINE}}"Aspetta un momento…{{NPAGE}}Stai forse cercando{{NLINE}}di dirci che dovremmo{{NLINE}}rinunciare!?
+{{TXTBX,06}}Nina{{NLINE}}"Se è oltre la portata del{{NLINE}}primo marinaio di Rhapala…{{NPAGE}}Esisterà un modo per{{NLINE}}farcela, giusto?
+{{TXTBX,05}}Zig{{NLINE}}"Mi spiace…{{NPAGE}}Non credo d'avere la{{NLINE}}stoffa…{{NPAGE}}Non sono al livello del{{NLINE}}'{{COLRS,2}}Marinaio Leggendario{{COLRE}}'!
+{{TXTBX,06}}Nina{{NLINE}}"Marinaio Leggendario…?{{NPAGE}}Lui potrebbe farci{{NLINE}}attraversare l'oceano?
+{{TXTBX,05}}Zig{{NLINE}}"Non è così semplice…{{NPAGE}}Ogni marinaio ha sentito{{NLINE}}la storia leggendaria del{{NLINE}}marinaio che ha sfidato{{NPAGE}}l'oceano ed è giunto nel{{NLINE}}Mare Interno. Si dice viva{{NLINE}}qui da qualche parte…{{NPAGE}}Ma è solo una leggenda!{{NLINE}}Una storia!
+{{TXTBX,06}}Nina{{NLINE}}"Anche se fosse solo una{{NLINE}}leggenda…{{NPAGE}}Deve esserci un fondo di{{NLINE}}verità!{{NPAGE}}Parlaci di lui!
+{{TXTBX,05}}Zig{{NLINE}}"Beh, ecco…{{NPAGE}}A dire il vero, non ne so{{NLINE}}molto al riguardo…{{NPAGE}}Ma c'è un piccolo villaggio{{NLINE}}a nord di Rhapala di nome{{NLINE}}{{COLRS,2}}Parch{{COLRE}}…{{NPAGE}}Lì il sindaco parrebbe{{NLINE}}saperne molto… Almeno{{NLINE}}così dicono…
+{{TXTBX,06}}Nina{{NLINE}}"…e {{COLRS,2}}Parch{{COLRE}} sia, allora!{{NPAGE}}Andiamo!
+{{TXTBX,05}}Zig{{NLINE}}"Sissignora!{{NPAGE}}Ditemi quando siete pronti{{NLINE}}a partire!
+"Parch… non credo che ci{{NLINE}}si possa arrivare senza{{NLINE}}una nave.
+"Urp!…{{PAUSE}}…{{PAUSE}}…{{NPAGE}}Se l'intero viaggio sarà{{NLINE}}così… su e giù… avanti{{NLINE}}ed indietro…{{NPAGE}}Beh, non contate su di{{NLINE}}me!
+"pekyuuuu
+"Tutti i controlli sul{{NLINE}}motore sembrano ok…{{NPAGE}}Ma non credo che abbia{{NLINE}}abbastanza potenza per{{NLINE}}attraversare l'oceano…
+"Sembra che ci attenda{{NLINE}}una lunga e difficile{{NLINE}}traversata…
+{{TXTBX,04}}Rei{{NLINE}}"Dimmi… che ti è passato{{NLINE}}per la testa?{{DURTN,64}}
+Momo{{NLINE}}"Eh? Stai dicendo che è{{NLINE}}colpa mia?{{DURTN,69}}
+{{TXTBX,06}}Nina{{NLINE}}"Accidenti!{{NLINE}}Ci è mancato poco…{{NPAGE}}Credo che attacchi{{NLINE}}qualsiasi cosa le si{{NLINE}}avvicini…
+{{TXTBX,06}}Nina{{NLINE}}"Abbiamo bisogno di un{{NLINE}}nuovo piano…{{NPAGE}}Che facciamo Ryu?
+{{TXTBX,05}}Zig{{NLINE}}"Bella domanda…{{NPAGE}}Cosa possiamo fare,{{NLINE}}Signor Ryu?{{NPAGE}}Siete voi il capitano{{NLINE}}adesso…
+{{TXTBX,05}}Zig{{NLINE}}"Io faccio solo ciò che mi{{NLINE}}ordina il capitano!
+{{TXTBX,05}}Zig{{NLINE}}"Probabilmente dovresti{{NLINE}}parlarne con i tuoi amici{{NPAGE}}prima di prendere una{{NLINE}}decisione, no?
+"Pare che l'unico sistema{{NLINE}}per attraversare l'oceano{{NLINE}}sia salire su quella nave…{{NPAGE}}Ci deve pur essere{{NLINE}}qualcosa che possiamo{{NLINE}}fare, vero Ryu?
+"Se quell'idiota non si fosse{{NLINE}}messa a sparare, magari{{NLINE}}la nave non avrebbe avuto{{NPAGE}}una tale reazione e ci{{NLINE}}saremmo risparmiati un{{NLINE}}contrattacco…
+"Non guardarmi in quel{{NLINE}}modo…{{NPAGE}}Non è stata colpa mia,{{NLINE}}chiaro…?
+"Una volta giunti a bordo,{{NLINE}}dubito avremo problemi…{{NLINE}}Dobbiamo solo capire come.
+"pefuuuuuu{{NPAGE}}{{COLRS,6}}Dopo tutto quel baccano,{{NLINE}}dorme ancora…{{NLINE}}Ma come fa?{{COLRE}}
+"Sei tu il capitano, la{{NLINE}}decisione spetta a te.{{NPAGE}}Ma prima dovresti{{NLINE}}parlarne con i tuoi amici…
+Momo{{NLINE}}"Oh, sei tu, Ryu…{{NPAGE}}Hai un piano in mente?{{NLINE}}Non vorrai mollare!?
+Momo{{NLINE}}"Oh, beh… allora…{{NPAGE}}Non dobbiamo far altro{{NLINE}}che trovare il modo di{{NLINE}}salire su quella nave…{{NPAGE}}E se… la speronassimo?
+"Se vorrai provare lo{{NLINE}}speronamento…{{NPAGE}}Ci converrà colpire{{NLINE}}la poppa.{{NPAGE}}In questo modo, renderemo{{NLINE}}inefficace ogni potenziale{{NLINE}}contrattacco…
+"Hai preso una decisione?
+Zig{{NLINE}}"Eh!?…{{PAUSE}} Speronarla!?
+Zig{{NLINE}}"Va bene!{{NPAGE}}È quello che speravo{{NLINE}}dicessi!{{NPAGE}}Lasciate fare a me!!
+Zig{{NLINE}}"C'è solo un uomo che può{{NLINE}}fare questo lavoro!{{NPAGE}}E quell'uomo sono IO!
+Zig{{NLINE}}"Ok, signor capitano, stia{{NLINE}}a guardare…{{NPAGE}}La farò salire su quella{{NLINE}}nave in men che non si{{NLINE}}dica…{{NPAGE}}O il mio nome non è Zig!!
+"Speronare la nave…{{NPAGE}}Sembra spaventoso, ma{{NLINE}}è anche eccitante allo{{NLINE}}stesso tempo, vero?
+"Speronarla…?{{NPAGE}}Non sembra una cosa che{{NLINE}}direbbe un ingegnere…{{NPAGE}}Diamine, ditemi se non è{{NLINE}}il colmo questo!
+"La volontà di andare{{NLINE}}avanti… a qualunque{{NLINE}}costo…{{NPAGE}}Questa è la nostra più{{NLINE}}grande forza…
+"puwheee…{{NPAGE}}{{COLRS,6}}Non è che cadrà o{{NLINE}}rotolerà via quando{{NLINE}}colpiremo l'altra{{COLRE}}{{NPAGE}}{{COLRS,6}}nave, vero?{{COLRE}}
+"Hai intenzione di{{NLINE}}speronarla, vero?{{NPAGE}}Se fossi in te, la{{NLINE}}caricherei da dietro!
+C'è un diario…{{NLINE}}Ma non è il momento{{NLINE}}adatto ora…
+{{TXTBX,01}} {{NLINE}}{{COLRS,2}}Sperona{{COLRE}} la Nave Nera{{NPAGE}}Usa il Controller per{{NLINE}}manovrare la nave.{{NPAGE}}Acquisisci velocità con il{{NLINE}}tasto {{COLRS,5}}Corsa{{COLRE}} e sperona la{{NLINE}}Nave Nera {{COLRS,2}}da dietro{{COLRE}}.{{NPAGE}}Fai attenzione a non far{{NLINE}}surriscaldare il motore.
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+"Sei pronto?{{CHOIC,3,0,Sì,No}}
+Zig{{NLINE}}"Ci siamo!{{NLINE}}La mia grande occasione!
+Zig{{NLINE}}"Si parte!

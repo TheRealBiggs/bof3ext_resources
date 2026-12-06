@@ -1,0 +1,34 @@
+Ci sono troppi teppisti a{{NLINE}}bloccare la strada.{{NLINE}}Non potete passare!
+1 punto!
+Wyndia Centrale
+Uno di questi giorni,{{NLINE}}attraverseremo quelle{{NLINE}}montagne ed andremo a{{NPAGE}}Wyndia…
+Strada che collega Wyndia
+La strada principale che{{NLINE}}collega Wyndia da est ad{{NLINE}}ovest
+Capitale del Regno di{{NLINE}}Wyndia, famosa per i{{NLINE}}suoi mulini a vento
+Un ponte su un grande{{NLINE}}fiume
+Una città con una grande{{NLINE}}arena, famosa per il{{NLINE}}torneo annuale
+Una montagna con una{{NLINE}}cava. Due funi si{{NLINE}}estendono fino ad est
+L'Yggdrasil si erge{{NLINE}}solenne, ispirando{{NLINE}}l'ammirazione di tutti.
+Quest'area si trova{{NLINE}}direttamente sotto la{{NLINE}}stanza di Nina…
+Che cosa state facendo{{NLINE}}qui…?
+Una capanna solitaria{{NLINE}}appena fuori città…{{NLINE}}Sembra sospetta…
+Probabilmente è una buona{{NLINE}}idea stare alla larga da{{NLINE}}Wyndia per un po'…
+Myria{{NLINE}}"La vita era quasi giunta{{NLINE}}all'estinzione…
+Myria{{NLINE}}"La vita era quasi giunta{{NLINE}}all'estinzione…
+Myria{{NLINE}}"Devo preservare ciò che{{NLINE}}ne rimane…
+Covo della Banda{{NLINE}}del Fiume{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Covo della Banda{{NLINE}}del Fiume{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Covo della Banda{{NLINE}}del Fiume{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Covo della Banda{{NLINE}}del Fiume{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Covo della Banda{{NLINE}}del Fiume{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Qualcosa di strano{{NLINE}}sta nuotando con{{NLINE}}i pesci qui…{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Qui puoi trovare{{NLINE}}gli ingredienti{{NPAGE}}per lo shisu di{{NLINE}}Maekyss!{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Il campo fiorito reagisce{{NLINE}}alla Tiara Fatata…{{NPAGE}}Vuoi utilizzare la{{NLINE}}{{COLRS,2}}Tiara Fatata{{COLRE}}?{{CHOIC,0,0,Sì,No}}

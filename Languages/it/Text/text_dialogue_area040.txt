@@ -1,0 +1,61 @@
+{{TXTBX,81}}Torre di Momo{{NLINE}}1° Piano!{{DURTN,32}}
+Nina{{NLINE}}"Cosa…{{PAUSE}} cosa è stato!?
+Nina{{NLINE}}"Stavo pensando…{{NPAGE}}Perché non diamo{{NLINE}}un'occhiata in quella{{NLINE}}stanza?
+Nina{{NLINE}}"Non sei curioso di sapere{{NLINE}}cosa c'è lì dentro?
+{{TXTBX,05}}"Mmmm…{{NPAGE}}Credo che la chiave sia{{NLINE}}nella stabilizzazione del{{NLINE}}chrysm puro…
+{{TXTBX,05}}"Ci sono! Se durante{{NLINE}}la gassificazione la{{NLINE}}pressione è bassa…{{NPAGE}}{{PAUSE}}Eh?
+{{TXTBX,05}}"{{EFCTS}}Cosa!?{{EFCTE}}{{EFCTX,09}}
+{{TXTBX,05}}"{{EFCTS}}Voi!? Voi siete{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}amici{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}di Honey?{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}Piacere{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}di{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}conoscervi!{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}Sono Momo!{{EFCTE}}{{EFCTX,09}}
+{{TXTBX,06}}Nina{{NLINE}}"Ah, ehm…{{PAUSE}} anche per noi{{NLINE}}è un piacere conoscerti…{{NPAGE}}Ma, ecco…
+{{TXTBX,05}}Momo{{NLINE}}"{{EFCTS}}Cosa?{{EFCTE}}{{EFCTX,0A}}
+{{TXTBX,06}}Nina{{NLINE}}"Ciò che voglio dire…{{NLINE}}è che non siamo proprio{{NPAGE}}dei suoi amici, vogliamo{{NLINE}}solo trovare un modo per{{NLINE}}tornare a Wyndia…
+{{TXTBX,05}}Momo{{NLINE}}"{{EFCTS}}Cosa?{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}Scusate.{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}Ma mi fischiano{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}le orecchie{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}dopo{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}quell'esplosione…{{EFCTE}}{{EFCTX,09}}
+{{TXTBX,06}}Nina{{NLINE}}"{{EFCTS}}Salve!{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}Potrebbe{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}indicarci{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}la strada{{EFCTE}}{{EFCTX,09}}{{NPAGE}}{{EFCTS}}per Wyndia?{{EFCTE}}{{EFCTX,09}}
+{{TXTBX,05}}Momo{{NLINE}}"{{EFCTS}}Cosa?{{EFCTE}}{{EFCTX,09}}{{DURTN,48}}
+{{TXTBX,05}}Momo{{NLINE}}"Scusatemi… ora le mie{{NLINE}}orecchie vanno meglio.{{NPAGE}}Quindi, volete andare a{{NLINE}}Wyndia?
+{{TXTBX,05}}Momo{{NLINE}}"Nessun problema!{{NPAGE}}Vi porterò a Wyndia{{NLINE}}personalmente!
+{{TXTBX,06}}Nina{{NLINE}}"La ringrazio.{{NPAGE}}Farò in modo che veniate{{NLINE}}ricompensata una volta{{NLINE}}al castello…
+{{TXTBX,05}}Momo{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Castello?
+{{TXTBX,05}}Momo{{NLINE}}"Un momento!{{NLINE}}Quando hai detto Nina…{{NPAGE}}Intendevi…{{NLINE}}La Principessa Nina!?
+{{TXTBX,05}}Momo{{NLINE}}"V-v-v-vostra Altezza!{{NPAGE}}La prego, mi perdoni!{{NLINE}}Non avevo idea…
+Nina{{NLINE}}"V…va tutto bene…{{NPAGE}}Dopo tutto, ci stai{{NLINE}}aiutando… Ti prego,{{NLINE}}chiamami Nina.
+{{TXTBX,05}}Momo{{NLINE}}"Oh, davvero?{{NPAGE}}Va bene, Nina, andiamo?
+Momo{{NLINE}}"Ho alcuni preparativi da{{NLINE}}fare.{{NPAGE}}Quindi perché non vi{{NLINE}}riposate mentre me ne{{NLINE}}occupo?
+Momo{{NLINE}}"Forza, Honey…{{NLINE}}Dobbiamo andare.
+Momo{{NLINE}}"Grazie per l'attesa…{{NLINE}}{{PAUSE}}{{PAUSE}}Dite…{{NPAGE}}Non è che per caso siete{{NLINE}}inseguiti da dei tipi{{NLINE}}dall'aspetto poco{{NPAGE}}raccomandabile, vero?
+Momo{{NLINE}}"È strano…{{NPAGE}}Quando sono uscita per{{NLINE}}comprare qualcosa dal{{NLINE}}mercante…{{NPAGE}}Ho visto questi tipi{{NLINE}}dall'aspetto rude lì{{NLINE}}fuori…
+Momo{{NLINE}}"Ehi…{{PAUSE}} non c'è d'aver{{NLINE}}paura…{{NPAGE}}Voglio dire, dentro questa{{NLINE}}torre…
+Momo{{NLINE}}"Ho eseguito svariati{{NLINE}}esperimenti… sul chrysm…
+Momo{{NLINE}}"Quindi ci sono molti mostri{{NLINE}}qui intorno…{{DURTN,48}}
+Momo{{NLINE}}"Per non parlare dei{{NLINE}}soldati meccanici…{{DURTN,48}}
+Momo{{NLINE}}"E delle trappole per{{NLINE}}proteggermi da loro…{{DURTN,48}}
+Momo{{NLINE}}"Ed ogni altra sorta di{{NLINE}}cosa!{{NPAGE}}Non temete, non{{NLINE}}riusciranno ad arrivare{{NLINE}}qui tanto facilmente!
+Nina{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Ma…{{NLINE}}Momo…{{NPAGE}}Noi siamo riusciti ad{{NLINE}}arrivare qui da te…
+Momo{{NLINE}}"Oh!{{PAUSE}}{{PAUSE}}{{NLINE}}Credo tu abbia ragione!{{NPAGE}}Ad ogni modo, come siete{{NLINE}}arrivati fin qui?
+Nina{{NLINE}}"Adesso non credo abbia{{NLINE}}molta importanza!{{NPAGE}}Dobbiamo andarcene da{{NLINE}}qui!
+Momo{{NLINE}}"G…{{PAUSE}}giusto…{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Visto che non{{NLINE}}possiamo andarcene{{NLINE}}scendendo giù…{{NPAGE}}Andremo su!
+Momo{{NLINE}}"Non preoccupatevi!{{NLINE}}C'è una via d'uscita!{{NPAGE}}Forza, andiamo!
+{{TXTBX,01}}Momo si unisce al gruppo.{{NPAGE}}Vuoi salvare?{{CHOIC,0,0,Sì,No}}
+Momo{{NLINE}}"Se andiamo da questa{{NLINE}}parte…{{NPAGE}}Ci imbatteremo in quei{{NLINE}}tipi!
+Puoi usare il letto per{{NLINE}}riposarti…{{NPAGE}}Vuoi riposare?{{CHOIC,6,0,Sì,No}}
+C'è un diario…{{NLINE}}Vuoi salvare?{{CHOIC,7,0,Sì,No}}
+Appunti: Honey (3){{NLINE}}Momo{{NPAGE}}Sembra aver sviluppato{{NLINE}}un'attrazione verso di{{NLINE}}me quando le ho dato{{NPAGE}}il chrysm.{{NLINE}}È così carina!
+Appunti: Honey (3){{NLINE}}Momo{{NPAGE}}Sembra aver sviluppato{{NLINE}}un'attrazione verso di{{NLINE}}me quando le ho dato{{NPAGE}}il chrysm.{{NLINE}}È così carina!
+Appunti: Honey (4){{NLINE}}Momo{{NPAGE}}Non riesco a capire{{NLINE}}come funzioni…{{NLINE}}È troppo sofisticata.
+{{INSTS}} {{NLINE}}Chiave a pressione{{INSTE}}{{NPAGE}}Passa sui pannelli a{{NLINE}}pressione sul pavimento{{NLINE}}per attivarli.{{NPAGE}}Esci dall'area dei pannelli{{NLINE}}per resettare il puzzle.{{NPAGE}}La porta si aprirà{{NLINE}}quando tutti i pannelli{{NLINE}}saranno grigi.{{NPAGE}}Vuoi provare?{{CHOIC,5,0,Sì,No}}
+Appunti: Honey (1){{NLINE}}Momo{{NPAGE}}Una piccola soldatessa{{NLINE}}meccanica è stata{{NLINE}}attirata dal chrysm{{NPAGE}}qui presente…{{NLINE}}Credo che la chiamerò{{NLINE}}Honey.
+Appunti: Honey (2){{NLINE}}Momo{{NPAGE}}Diversamente dagli altri{{NLINE}}soldati meccanici, Honey{{NLINE}}sembra non avere{{NPAGE}}capacità offensive…
+'Influenza del Chrysm sui{{NLINE}}Mostri'{{NPAGE}}Alcune tipologie di mostri{{NLINE}}sembrano reagire{{NLINE}}fortemente al chrysm…{{NPAGE}}Si sincronizzano con gli{{NLINE}}schemi energetici del{{NLINE}}chrysm.
+'Minerale Magico'{{NPAGE}}La fonte energetica del{{NLINE}}chrysm deriva dall'energia{{NLINE}}magica posseduta da{{NPAGE}}certe creature prima di{{NLINE}}morire…{{NPAGE}}Allo stato attuale, il{{NLINE}}processo di fossilizzazione{{NLINE}}che produce il chrysm{{NPAGE}}rimane un mistero…
+'Macchine Chrysm'{{NPAGE}}Quasi tutte le macchine{{NLINE}}chrysm riportate alla luce{{NLINE}}sono super sofisticate.{{NPAGE}}Troppo per poter essere{{NLINE}}ricreate.
+'Macchine e loro utilizzi'{{NPAGE}}Le macchine hanno{{NLINE}}svariate applicazioni{{NLINE}}pratiche.{{NPAGE}}Tuttavia, visto che il{{NLINE}}loro funzionamento{{NLINE}}interno è sconosciuto,{{NPAGE}}è molto difficile ripararle.
+'Ritrovamento delle{{NLINE}}Macchine'{{NPAGE}}Molte macchine non sono{{NLINE}}operative quando vengono{{NLINE}}ritrovate.{{NPAGE}}Una volta riparate si{{NLINE}}riattivano infondendo loro{{NLINE}}una scorta di chrysm.
+'Soldati meccanici'{{NPAGE}}Alcune volte, sono state{{NLINE}}ritrovate delle macchine{{NLINE}}che si sono riattivate.{{NPAGE}}Vista la loro reazione{{NLINE}}aggressiva sui soggetti{{NLINE}}in movimento, sono state{{NPAGE}}definite come soldati{{NLINE}}meccanici.
+Sembra un interruttore…{{NLINE}}Vuoi premerlo?{{CHOIC,1,0,Sì,No}}
+Sembra un interruttore…{{NLINE}}Vuoi premerlo?{{CHOIC,2,0,Sì,No}}
+Sembra un interruttore…{{NLINE}}Vuoi premerlo?{{CHOIC,3,0,Sì,No}}
+Sembra un interruttore…{{NLINE}}Vuoi premerlo?{{CHOIC,4,0,Sì,No}}
+L'interruttore è già stato{{NLINE}}premuto…
+Non puoi salire su questo{{NLINE}}pannello…
+4 cubi rotanti…{{NLINE}}Se riuscirete a trovare i{{NLINE}}due identici…
+Sembra che Garr sia{{NLINE}}troppo grosso per{{NLINE}}risolvere il puzzle…

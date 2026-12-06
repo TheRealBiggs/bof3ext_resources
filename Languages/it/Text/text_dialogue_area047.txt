@@ -1,0 +1,10 @@
+Nina{{NLINE}}"Honey! Ferma!{{DURTN,48}}
+Nina{{NLINE}}"Honey! Ferma!{{DURTN,48}}
+{{TXTBX,06}}Nina{{NLINE}}"Sono io, Honey…{{NLINE}}Sono Nina.
+{{TXTBX,06}}Nina{{NLINE}}"Honey, finirai per cadere!!{{DURTN,32}}
+Nina{{NLINE}}"{{EFCTS}}Aaaaaaaaaaah!{{EFCTE}}{{EFCTX,01}}{{DURTN,16}}
+Nina{{NLINE}}"Che sta succedendo…?{{NLINE}}Stiamo… volando!?{{DURTN,48}}
+Nina{{NLINE}}"È stata…{{PAUSE}}è stata opera{{NLINE}}tua, Honey?
+Nina{{NLINE}}"Honey! Che ti prende?{{NLINE}}Honey!?
+Nina{{NLINE}}".{{PAUSE}}.{{PAUSE}}.{{PAUSE}}Non si muove…
+Nina{{NLINE}}"Cosa posso fare…?{{NPAGE}}Non so come poterla{{NLINE}}riparare, ho bisogno{{NLINE}}dell'aiuto di Momo…

@@ -1,0 +1,227 @@
+Niente
+Calpestio
+Azzardo
+Super Combo
+Elettrocolpo
+Fuococolpo
+Spada Arcana
+Intontimento
+Cecità
+Cloro
+Sconforto
+Multicolpo
+Arrembaggio
+Schiocco
+Calcio Aereo
+Carica
+Raid Aereo
+Warp Astrale
+Ipercrescita
+Aura
+Sventramento
+Spezzaossa
+Bomba Aurea
+Malo Ritiro
+Osservazione
+Niente
+Contrattacco
+Ipnosi
+Divora
+Colpo Aereo
+Melassa
+Fanghiglia
+Assorbimento
+Erba Medica
+Steroidi
+Aura Erculea
+Richiamo
+Magiroulette
+Urlo Tonante
+Attenzione
+Illumina
+Berserk
+Vista Acuta
+Controluce
+Fulmisguardo
+Dardo osseo
+Soffiardente
+Soffiogelido
+Soffionirico
+Colpo Gelido
+Polline
+Soffio acido
+Ovum
+Bomba Lavica
+Ululato
+Falò
+Sacrificio
+Danza Ossea
+Santuario
+Tornado
+Identifica
+Sottomira
+Celerità
+Morte Brusca
+Sangue caldo
+Scippo
+Tsunami
+Brina
+Predizione
+Influenza
+Cura
+Guarigione
+Risanamento
+Rivitalizza
+Vigore
+Depurazione
+Rianima
+Resuscita
+Aspira Anima
+Sanguisuga
+Niente
+Alito Marcio
+Protezione
+Scudo
+Velocità
+Potenza
+Barriera
+Silenzio
+Lentezza
+Smorza
+Fiacchezza
+Vampata
+Esplosione
+Inferno
+Gelata
+Nevicata
+Tormenta
+Scossa
+Fulmine
+Myollnir
+Ciclone
+Tifone
+Terremoto
+Simoon
+Scirocco
+Kyrie
+Morte
+Sonno
+Confusione
+Depressione
+Ragnarok
+Niente
+Niente
+Niente
+Frustardente
+Rimedio
+Mega Attacco
+Riposo
+Fuocherello
+Doppio Colpo
+Soffietto
+Dragonsoffio
+Soffincendio
+Soffiogelido
+Soffio Lampo
+Soffio Sacro
+Soffiombroso
+Niente
+Spaccatesta
+Olocausto
+Veleno
+SoffioKaiser
+Soffio Fato
+Fuocograffio
+Gelograffio
+Tuonograffio
+Sacrograffio
+Corona
+Gran Cannone
+Paralizzante
+Stravaganza
+Triplo Colpo
+Sifone
+Battilampo
+Muro Ardente
+Niente
+Niente
+Niente
+Niente
+Umidità
+Occhio Laser
+Ascensione
+Sonnellino
+Aura Divina
+Scoppolone
+Pirocinesi
+Colpo Sacro
+Cacciademoni
+Fortuna
+Tenebra
+Salto
+Ritmocolpo
+Dislocazione
+Meditazione
+Finta Veloce
+Manrovescio
+Monopolizza
+Ultima Carta
+Sanifica
+Benedizione
+Colpo Audace
+Passombra
+Palla Magica
+Intimorire
+Cura
+Guarigione
+Risanamento
+Rivitalizza
+Vigore
+Depurazione
+Rianima
+Resuscita
+Aspira Anima
+Sanguisuga
+Protezione
+Scudo
+Velocità
+Potenza
+Barriera
+Silenzio
+Lentezza
+Smorza
+Fiacchezza
+Vampata
+Esplosione
+Inferno
+Gelata
+Nevicata
+Tormenta
+Scossa
+Fulmine
+Myollnir
+Ciclone
+Tifone
+Terremoto
+Simoon
+Scirocco
+Kyrie
+Morte
+Sonno
+Confusione
+Depressione
+Ragnarok
+Niente
+Niente
+Rimedio
+Ruba
+Forma Base
+Soffio Aureo
+Soffio Magma
+Soffio Geo
+Soffio Gaea
+Combustione
+Tempesta
+Uragano
+Tentazione
+Meteorcolpo

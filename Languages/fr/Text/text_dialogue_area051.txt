@@ -1,0 +1,40 @@
+{{TXTBX,81}} {{NLINE}}      Mont Myrnot{{DURTN,64}}
+"Hahahahahaha!{{NLINE}}Vous êtes fichus!{{NPAGE}}Vous n'êtes rien sans{{NLINE}}{{COLRS,2}}Flamme{{COLRE}} ou {{COLRS,1}}Gel{{COLRE}}{{NLINE}}pour vous aider!"
+{{TXTBX,06}}Balio{{NLINE}}"Attendez!{{NLINE}}Un instant!"{{DURTN,32}}
+{{TXTBX,06}}Balio{{NLINE}}"Nous ne voulons pas{{NLINE}}nous battre."{{DURTN,48}}
+Balio{{NLINE}}"Comment demander{{NLINE}}pardon,{{NPAGE}}toute-puissante{{NLINE}}Altesse le Dragon!?"
+Balio{{NLINE}}"Si nous avions su{{NLINE}}que c'était vous,{{PAUSE}}..."
+Balio{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Les{{NLINE}}choses étant ce{{NPAGE}}qu'elles sont, nous{{NLINE}}pouvons vous offrir{{NLINE}}notre vie."
+Balio{{NLINE}}"Votre{{NLINE}}Altesse!{{NPAGE}}Notre vie vous{{NLINE}}appartient!"
+{{TXTBX,06}}Sunder{{NLINE}}"Haha, écervelé!"
+{{TXTBX,05}}Balio{{NLINE}}"Tu vois,{{NPAGE}}même la puissante{{NLINE}}race n'a aucune chance{{NLINE}}contre nous!"
+{{TXTBX,06}}Sunder{{NLINE}}"Hé, frère,{{PAUSE}}{{NPAGE}}nous sommes forts,{{NLINE}}hein?"
+{{TXTBX,05}}Balio{{NLINE}}Pour sûr, {{PAUSE}} frère!{{NPAGE}}On est plus forts que{{NLINE}}les autres.
+Balio & Sunder{{NLINE}}"Bwah-ha-ha-ha-ha!"
+{{TXTBX,06}}Sunder{{NLINE}}"Quoi...!?"
+{{TXTBX,05}}Balio{{NLINE}}"Bi{{PAUSE}} bizarre!"
+{{TXTBX,06}}Sunder{{NLINE}}"Hé, frère!{{NLINE}}Q{{PAUSE}} qu'y a-t-il?"
+{{TXTBX,05}}Balio{{NLINE}}"Ce n'est pas un homme.{{NLINE}}Il est invulnérable?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ah! Vite, frère,{{PAUSE}}{{NLINE}}décampons!"
+{{TXTBX,05}}Balio{{NLINE}}Attends! Minute, frère!{{NPAGE}}Nous avons trouvé{{NLINE}}notre oeuf en or."
+"Hihihihi,{{NLINE}}je ne vous ferai pas de{{NLINE}}mal. Je suis Tarman.{{NPAGE}}Si vous voulez,{{NLINE}}je peux parler{{NLINE}}des faiblesses{{NPAGE}}de diverses{{NLINE}}créatures!{{CHOIC,0,0,Oui,Non}}
+"Hihihi,{{NLINE}}prenez les pleurni-{{NLINE}}cheurs, les "eye goo".{{NPAGE}}Leurs points faibles{{NLINE}}sont les yeux. Si{{NLINE}}vous les rencontrez{{NPAGE}}avec {{COLRS,2}}Aveugle{{COLRE}},{{NLINE}}il peut se passer{{NLINE}}quelque chose.{{NPAGE}}Qu'arrive-t-il au peu-{{NLINE}}ple des noix si on le{{NLINE}}touche avec {{COLRS,2}}du feu{{COLRE}}?{{NPAGE}}Je vous ai rendu un{{NLINE}}service. Alors, à{{NLINE}}votre tour, hein?{{NPAGE}}N'utilisez pas de{{NLINE}}{{COLRS,2}}Magie du gel{{COLRE}}{{NLINE}}contre nous!"
+"Hé, minute, OK?{{NLINE}}Je suis prêt dans un{{NLINE}}instant."
+"M-minute, j'ai dit!"
+Sunder{{NLINE}}"Peuh!...{{PAUSE}}...{{PAUSE}}..."{{DURTN,48}}
+Sunder{{NLINE}}"OK, frère, en{{NLINE}}avant, hein?"
+Sunder{{NLINE}}"Tu n'es pas{{NLINE}}mon frère!!{{NPAGE}}Q{{PAUSE}} qui es-tu?"
+Sunder{{NLINE}}"C'est un esprit!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"Pourquoi cries-tu{{NLINE}}comme ça?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"A l'aide! A l'aide,{{NLINE}}frère! Vite!{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Ça alors! Il est mort!{{NLINE}}Vraiment mort!{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Il vit!{{NLINE}}Un {{EFCTS}}zombi!{{EFCTE}}"{{EFCTX,00}}
+{{TXTBX,05}}Balio{{NLINE}}"Etonnant! Il{{NLINE}}est vraiment vivant?"
+{{TXTBX,06}}Sunder{{NLINE}}"J'ai peur!{{NLINE}}C'est un {{EFCTS}}vampire!{{EFCTE}}{{EFCTX,00}}{{DURTN,96}}
+{{TXTBX,05}}Balio{{NLINE}}"Alors, nous ne l'avons{{NLINE}}pas tué?"
+{{TXTBX,05}}Balio{{NLINE}}"Non, il est mort.{{NLINE}}Comme ton cerveau!"{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"Il est mort?"{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Mort,je n'ai pas{{NLINE}}peur d'un zombi!"{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"L'avons-nous eu{{NLINE}}cette fois?"{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Il est mort! Nous{{NLINE}}voilà les plus forts!"{{DURTN,32}}
+{{TXTBX,81}}  On a fait couler{{NLINE}}beaucoup de sang pour{{NLINE}}  arriver jusqu'ici.

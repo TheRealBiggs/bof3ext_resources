@@ -1,0 +1,454 @@
+ 
+Gibt 20SP zurück.
+Gibt 40SP zurück.
+Gibt 100SP zurück.
+Gibt alle SP zurück.
+100SP für alle Partner.
+Gibt 20MP zurück.
+Gibt 100MP zurück.
+Stellt Status wieder her.
+Bekämpft Gift.
+Heilt Blinde.
+Hilft bei Versteinerung.
+Heilt Status-Ⅰnderungen.
+Erweckt Tote zum Leben.
+Gibt SP & Status zurück.
+Wird im Kampf gebraucht.
+Hebt MAX SP des Spielers.
+Hebt MAX MP des Spielers.
+Erhöht Spieler-Kraft.
+Erhöht Spieler-Abwehr.
+Erhöht Spieler-Aktivität.
+Hebt Spieler-Intelligenz.
+Hebt Spieler-Willenskraft.
+Bis auf Spieler 3-Zügestop.
+Mysteriös für die Gegner.
+Erhöht die Kraft.
+Erhöht die Abwehrkraft.
+Erhöht die Aktivität.
+Erhöht die Intelligenz.
+Erhöht die Willenskraft.
+Schutz gegen Schlaf.
+Schutz vor Verwirrung.
+Schutz vor Erblindung.
+Schutz vor Frost-Angriff.
+Schutz bei Feuer-Angriff.
+Schutz bei Elektroangriff.
+Schutz vor Todesattacke.
+Abwehrstärk gg. StatusⅠnd.
+Abwehrstärk b. Psionangrf.
+Hilft b. Ⅲberrumplung.
+Erhöht die Trefferquote.
+Hebt Mögl Feinde treffen.
+Senkt Mögl Feinde treffn.
+Gibt SP b. Marsch zurück.
+Hebt Abwehr geg all Angr.
+Rettet Träger vor Tod.
+Senkt MP-Gebrauch um 25%.
+Senkt MP-Gebrauch um 50%.
+Handlich beim Einkaufen.
+Scheint kostbar zu sein.
+Wird beim Angeln genutzt.
+Kraft4  GEW1.
+Kraft6  GEW1.
+Kraft8  GEW2.
+Kraft15 GEW3.
+Kraft12 GEW1: Heilig.
+Kraft23 GEW2.
+Kraft32 GEW4.
+Kraft43 GEW8.
+Kraft38 GEW4: Flammen.
+Kraft48 GEW1: Wind
+Kraft54 GEW2.
+Kraft59 GEW3.
+Kraft55 GEW4 erz %.
+Kraft67 GEW2: Frost.
+Kraft70 GEW4: Heilig.
+Kraft76 GEW3: Flammen.
+Kraft82 GEW10: Elektrik.
+Kraft91 GEW4.
+Kraft99 GEW7 Teufelsmörd.
+Kraft105 GEW4.
+Kraft110 GEW2 Heldstärke.
+Kraft130 GEW4: Flammen.
+Kraft125 GEW4 Gottstärke.
+Kraft158 GEW8 : Elektrik.
+Kraft180 GEW4.
+Zeigt Ashurais Kraft.
+Kraft51 GEW1.
+Kraft2 GEW5.
+Kraft1 GEW1.
+Kraft6 GEW1.
+Kraft12 GEW3.
+Kraft20 GEW2 hebt Magie.
+Kraft28 GEW4.
+Kraft34 GEW3: Wind.
+Kraft43 GEW3: Flammen.
+Kraft50 GEW3.
+Kraft61 GEW4 hebt Magie.
+Kraft69 GEW10: Elektrik.
+Krft73 GEW3 gg. TodesAng
+Kraft80 GEW5 hebt Magie.
+Kraft16 GEW2.
+Kraft24 GEW3.
+Kraft33 GEW4.
+Kraft41 GEW4.
+Kraft42 GEW4: Flammen.
+Kraft50 GEW2.
+Kraft62 GEW4.
+Kraft78 GEW12.
+Kraft68 GEW4: Wind.
+Kraft80 GEW6: Frost.
+Kraft88 GEW4 Teufelsmörd.
+Krft99 GEW10 steigt %.
+Krft110 GEW6 Drachentötr.
+Krft108 GEW2: Heilig.
+Kraft6 GEW1.
+Kraft10 GEW1.Kraft18 GEW1.
+Kraft18 GEW1.
+Kraft25 GEW1: Flammen.
+Kraft34 GEW1.
+Kraft46 GEW1.
+Kraft55 GEW1: Erde.
+Kraft64 GEW1.
+Krft73 GEW1 Schnelltöter.
+Krft85 GEW1 Drachentöter.
+Krft36 GEW1 bes. Psionen.
+Kraft61 GEW1.
+Krft85 GEW1 steigt %.
+Krft108 GEW1 Soforttod.
+Abw2 GEW3.
+Abw4 GEW4.
+Abw5 GEW3.
+Abw7 GEW4.
+Abw6 GEW4.
+Abw9 GEW3.
+Abw12 GEW6.
+Abw16 GEW4.
+Abw19 GEW5.
+Abw21 GEW6.
+Abw19 GEW2.
+Abw18 GEW6 wehrt Flammen.
+Abw26 GEW6.
+Abw16 GEW1.
+Abw38 GEW8 blockt Flammen.
+Abw32 GEW6.
+Abw41 GEW0 gg. Str,Wnd,Erd
+Abw45 GEW4.
+Abw45 GEW3 gg. Untote.
+Abw51 GEW8 wehrt Frost.
+Abw57 GEW8.
+Abw53 GEW3 erhöht Magie.
+Abw58 GEW6.
+Abw62 GEW3 weiht Rüstung.
+Abw64 GEW0 hebt Aktivität.
+Abw72 GEW8.
+Abw65 GEW6 wehrt Psio ab.
+Abw82 GEW12 hebt Kraft.
+Abw72 GEW4 weiht Rüstung.
+Abw73 GEW6 Flammenschutz.
+Abw80 GEW8 belebt SP.
+Abw75 GEW4 heiligt Rüstg.
+Abw1 GEW0.
+Abw2 GEW0.
+Abw3 GEW1.
+Abw6 GEW2.
+Abw8 GEW2.
+Abw6 GEW1.
+Abw12 GEW1.
+Abw15 GEW0.
+Abw14 GEW0.
+Abw18 GEW1.
+Abw18 GEW1 gg. Blendung.
+Abw17 GEW1 erhöht Kraft.
+Abw22 GEW1 wehrt Flammen.
+Abw21 GEW2.
+Abw23 GEW1 weiht Rüstung.
+Abw GEW2 schützt vor Tod.
+Abw30 GEW2 gg. Flammen.
+Abw1 GEW0.
+Abw3 GEW1.
+Abw5 GEW1.
+Abw8 GEW2.
+Abw12 GEW2.
+Abw17 GEW3.
+Abw21 GEW1.
+Abw25 GEW3 wehrt Flammen.
+Abw28 GEW3.
+Abw28 GEW3 wehrt Frost
+Abw28 GEW1 erhöht Kraft.
+Abw33 GEW3.
+Abw16 GEW1 wehrt StatusⅠn.
+Abw45 GEW5.
+Abw34 GEW3 erhöht Magie.
+Abw42 GEW3 gg. FlamSchutz.
+Abw44 GEW2 erhöht Kraft.
+Kraft58 GEW1.
+Kraft50 GEW1: Flammen.
+Kraft50 GEW1: Frost.
+Kraft78 GEW1.
+Krft80 GEW1 gibt Schlaf.
+Kraft166 GEW1.
+Krft96 GEW1 läßt Erblinden.
+Krft78 GEW1 erz %.
+Kraft158 GEW1.
+Krft118 GEW1 zur Verwirr.
+Kraft198 GEW.
+Krft155 GEW1: Heilig.
+Krf150 GEW15 zehrt Leben.
+Riecht verbrannt.
+Heilt alle SP und...
+Fische
+Maschinenteile
+Wichtig! Nicht verlieren!
+Zum Schreib v. Fäh-Notiz.
+Um Elfendorf zu betreten.
+Wasser für Wüstentrip.
+Heilt klein Wunde b. 1Ziel.
+Heilt klein Wunde b. 1Ziel.
+Heilt klein Wunde b. 1Ziel.
+Heilt norml Wunde b. 1Ziel.
+Heilt stark Wunde b. 1Ziel.
+Heilt norm Wund b. all Ziel.
+Heilt stark Wund b. all Ziel.
+Kuriert Gift.
+Heilt alle StatusⅠnderng.
+Kann toten Partner beleben.
+Belebt toten Partner.
+Klaut MP von einem Ziel.
+Klaut SP von einem Ziel.
+Senkt Mögl Feinde treffen.
+Flucht aus Verlies.
+Erhöht Abwehr 1 Zieles.
+Erhöht Abwehr aller Ziele.
+Hebt Aktivität 1 Zieles.
+Erhöht Kraft 1 Zieles.
+Hebt Magie-Abw 1 Zieles.
+Bei allenZielen MagieStop.
+Mind. Aktivität 1 Zieles.
+Mindert Kraft 1 Zieles.
+Mindert Abwehr 1 Zieles.
+Flammen-Angriff gg. 1 Ziel.
+Flammen-Angr gg. alle Ziele.
+Flammen-Angr gg. alle Ziele.
+Frost-Angriff gg. 1 Ziel.
+Frost-Angriff gg. 1 Ziel.
+Frost-Angr gg. alle Ziele.
+Elektro-Angr gg. alle Ziele.
+Elektro-Angr gg. alle Ziele.
+Elektro-Angriff gg. 1 Ziel.
+Wind-Angriff gg. 1 Ziel.
+Wind-Angriff gg. 1 Ziel.
+Erdbeben
+Flamm&Wind-Angr gg. 1 Ziel.
+Flamm&WindAng g all Ziele
+Untote vernichten.
+Ein Ziel zerstören.
+Gibt Schlaf in all Zielen.
+Gibt Verwirrung in 1 Ziel.
+Mindert MP in allen Zielen.
+Kometen (Ang gg. all Ziele)
+StdGlas, um Zeit anzuhalten.
+Sprung-Angr(ZufallSchad)
+Sprung-Angr(ZufallSchad)
+Sofort-Tod nach Schlag.
+Angr bei 1 Ziel: Taste.
+Elektro-Angriff: lähmt.
+Flammen-Angriff gg. 1 Ziel.
+1 Ziel mit ZaubSchwert ang.
+Angriff: mind Intelligenz.
+Angriff: macht blind.
+Angriff: vergiftet Ziel.
+Verliert Wille zu kämpfen.
+1-3 Angriffe: halbe Schäd.
+Ang gg. alle: halbe SP.
+Ang gg. 1 Ziel: mind Abwehr.
+SchadⅠnd aufgrund Aktivi.
+SchadⅠnd aufgrund Abwehr.
+Angr: 1 Zug aussetzen.
+WarpAngr: mächt Schlag.
+Angr gg. verschied Ziele.
+HeilgAngr gg. 1Ziel: Krftx2.
+FatalAngr mind MAX SP.
+Angr anwendb zu bes Zeit.
+Angr gg. 1Ziel: 0 Abw fehlt.
+Feind zog sich zurück.
+Der Feind beobachtet Dich.
+Gewä Unverwund b NormAngr.
+SelbstverteidAngr wenn vorh.
+Schafft Verwirrung in 1Ziel.
+Klaut 1 SP von 1 Ziel.
+Wind-Angriff gg. 1 Ziel.
+Mind Aktivität in 1 Ziel.
+Mindert Kraft in 1 Ziel.
+Heilt kleinWunde in 1Ziel.
+Heilt kleinWunde in 1Ziel.
+Erhöht Kraft in 1 Ziel.
+Erhöht Kraft in 1 Ziel.
+Bew Zufalls-Zauberspruch.
+Bew Zufalls-Zauberspruch.
+Erhöht Kraft aller Ziele.
+Hebt Kraft: MAX x2.
+Hebt Spieler-Intelligenz.
+Hebt Krft für 3Züge; Tod.
+Hebt Schlag % einige Zeit.
+Hebt Abw & GegenAngr %.
+Lähmt einzelnes Ziel.
+Verwirrung durch KnochAngr.
+Flammen;, SchadⅠnd um SP.
+Frost;, SchadensⅠnd um SP.
+Erzg Schlaf in all Zielen.
+Frost-Angr: erzg Schlaf.
+Erzeug Blindh in allen Zielen.
+Vergiftet alle Ziele.
+Verwandel 1 Ziel in 1 Ei.
+FlammAngr gg. alle Ziele.
+Verwirrung durch Angriff.
+Angriff; unnatürlich.
+Ziel=beschädigt;Spieler=tot.
+Teilt alle Hilfs-Magie.
+Beschädigung 1 belieb Ziels.
+Zeigt feindliche Datei.
+Schlg erhöht%;Schad halb.
+Erh Fäh; nur zu best Zeit.
+Tod für beliebiges Ziel.
+Erh Krft; langsam verrückt.
+Klaut Objekte vom Feind.
+Mindert SP aller Ziele.
+Frost-Angriff; mind Akti.
+Ausgang des Kampfs raten.
+Feind ködern.
+HeilgFeurAngr; 0 MagFeldr.
+Alle Ziele mit Feuer spalten.
+Angr gg. allZiele;VielEigen.
+Gibt etwas SP&MP zurück.
+Flammen-Angr gegen 1 Ziel.
+Doppel-Angr gegen 1 Ziel.
+Hauch;: SchadⅠnd um SP.
+Hauch;: SchadⅠnd um SP.
+Flammen;: SchadⅠnd um SP.
+Frost;: SchadⅠnd um SP.
+Elektro;: SchadⅠnd um SP.
+Heiligk;: SchadⅠnd um SP.
+Tod allen Zielen.
+Flammen;: SchadⅠnd um SP.
+Frost;: SchadⅠnd um SP.
+Elektro;: SchadⅠnd um SP.
+Heiligk;: SchadⅠnd um SP.
+Neutral;: SchadⅠnd um SP.
+Neutral;: SchadⅠnd um SP.
+Flammen-Angriff gg. 1Ziel.
+Frost-Angriff gg. 1 Ziel.
+Elektro-Angriff gg. 1Ziel.
+Heiligk-Angriff gg. 1Ziel
+B 0MP bewirkt ZufallMagie.
+Dreifach-Angr gg. 1 Ziel.
+Klaut SP von einem Ziel.
+Elektro-Angriff gg. 1Ziel.
+Flammen-Angriff gg. 1Ziel.
+Antwort wird zum Schaden.
+Antwort wird zum Schaden.
+Schwäch 1Ziel gg. FlammAn.
+Schwäch 1Ziel gg. FlammAn.
+Schwäch 1Ziel gg. FlammAn.
+Wechsel in Drachengestalt.
+Angr;: ExtrTeufelSchaden.
+Erh Mög, Objekt zu finden.
+Ⅰndert 1 Ziel in Untoten.
+Schad=SP;: Spieler schwWun.
+Hebt Intell: max x2.
+Versuche Ⅲbungsschwung.
+Angr gg. 1Ziel;: nichttödl.
+Klaut alle EP.
+Hebt Krft b AbwMind auf 0.
+Gibt SP & Status zurück.
+Belebt alle toten Partner?
+Mit Zauber-Ball angrfn.
+Streicht 1 Zug 1 Ziels.
+Für 1 Zug unverwundbar.
+Teile MP mit einem Ziel.
+Gibt 5 SP zurück.
+Flamme
+Frost
+Donner
+Schatten
+Strahlen
+Macht
+Verteidiger
+Eldritch
+Wunder
+Schwere
+Dorn
+Umkehrung
+Mutant
+???
+Trance
+Fehler
+Fusion
+Ewigkeit
+Gibt Flammen-Eigenschaft.
+Gibt Frost-Eigenschaft.
+Gibt Elektro-Eigenschaft.
+Gibt Schatten-Eigenschaft.
+Gibt Strahlen-Eigenschaft.
+Gewährt erhöhte Kraft.
+Gewährt besondere Abwehr.
+Gewährt bessere Magie.
+Gibt besondere Größe.
+Verbessert Fähigkeiten.
+Verb bes Charakteristikn
+Kehrt Fähigkt & Eigensch.
+Zufalls-Fähigk & Eigensch.
+Wann wurde verändert...?
+Wann wurde verändert...?
+Unbekannt
+Eint Stärke mit Allierter.
+Löst volle Brutmacht aus.
+Heiligk;: SchadⅠnd um SP.
+Flammen;: SchadⅠnd um SP.
+Erde;: SchadⅠnd um SP.
+Erde;: SchadⅠnd um SP.
+Flamm&WindAng gg. allZiele.
+Wind;: SchadⅠnd um SP.
+Wind;: SchadⅠnd um SP.
+Erzg Verwirrung;: Fäh weg.
+Komet;: SchadⅠnd um SP.
+Gibt 1 SP zurück.
+Gibt 1 SP zurück.
+Gibt 20 SP zurück.
+Kuriert Vergiftungen.
+Gibt 40 SP zurück.
+Gibt 5 MP zurück.
+Beben (Angr gg. alle Ziele)
+Gibt 80 SP zurück.
+Erzg Blindheit b 1 Ziel.
+Gibt Mitgl 80 SP zurück.
+Gibt Mitgl 240SP zurück.
+Gibt 1 SP zurück.
+Gibt 20 SP zurück.
+Heilt Mitglieder b. Gift.
+Gibt 5 MP zurück.
+Gibt 80 SP zurück.
+Gibt 20 MP zurück.
+Erzg Blindh b allZielen.
+Beben (Angr gg. alle Ziele)
+Elektro-Angr gg. 1 Ziel.
+Gibt Mitgl 240SP zurück.
+Gibt allMitgl SP&Status.
+Alles 20-30% günstiger!!
+Eine uralte Geldbörse.
+Manches wird man nicht los.
+Paß (für Checkpoints)
+Gibt Zugang in Zubloberg.
+Für Brck d SchwarzSchiff
+Katze: Symbol d TransGild.
+Disk, um Tor zu öffnen.
+Man braucht ObjRepaListe.
+Segel-Handbuch.
+Schlüssel zum Tor-Ⅱffnen.
+Zutritt zu Geheimlevel A.
+Zutritt zu Geheimlevel B.
+Unbrauchbar
+Erhöht Profite GEW 10.
+Wort eines Modebewußten.
+Unbegr Nutz d Fähigkliste.

@@ -1,0 +1,34 @@
+Oyes una voz  {{NLINE}}poderosa...  
+El camino es muy{{NLINE}}escarpado{{NPAGE}}Por alguna razón,{{NLINE}}no crees oportuno{{NLINE}}escalarlo..
+{{INSTS}}{{NLINE}}   Bosque Cedar{{INSTE}}
+No se puede cruzar..
+  Región Yraall
+Es difícil encontrar{{NLINE}}presas en el bosque {{NLINE}}en esta temporada... 
+El camino a Mt. Glaus{{NLINE}}parece seguro.{{NPAGE}}¡Pero cuidado con los{{NLINE}}monstruos!
+Una gran montaña...{{NPAGE}}La gente evita{{NLINE}}acercarse...Se oyen{{NLINE}}rugidos por la zona
+En esta aldea viven{{NLINE}}los granjeros del{{NLINE}}Alcalde McNeil.
+Las fértiles tierras  {{NLINE}}del Alcalde McNeil. {{NLINE}}   
+La carretera principal{{NLINE}}que conecta Wyndia y {{NLINE}}las minas. {{NPAGE}}Ultimamente es  {{NLINE}}frecuentada por los {{NLINE}}bandidos...  
+Escarpados montes se{{NLINE}}levantan frente a ti.{{NPAGE}}No tienes nada que{{NLINE}}hacer aquí.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+El bosque se ve {{NLINE}}peligroso... {{NPAGE}}Probablemente no sea{{NLINE}}un buen lugar para{{NLINE}}ir en pijama... 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+El campo de flores {{NLINE}}reacciona ante la {{NLINE}}Diadema Hada... {{NPAGE}}¿Quieres utilizar {{NLINE}}la {{COLRS,2}}Diadema Hada {{COLRE}}?{{CHOIC,0,0,Sí ,No}}

@@ -1,0 +1,19 @@
+"La mer renvoie{{NLINE}}un écho lointain de{{NLINE}}mon existence terne.{{NPAGE}}Mes ancêtres, ceux qui{{NLINE}}m'ont engendré, sont{{NLINE}}les poissons."{{NPAGE}}J'aimerais que vous me{{NLINE}}disiez:{{NPAGE}} estimez-vous la vie,{{NLINE}}que vous tenez entre{{NLINE}}vos mains,{{NPAGE}}et sentez-vous qu'elle{{NLINE}}s'enroule autour{{NLINE}}du cruel barbillon?{{NPAGE}}Croyez-vous que la{{NLINE}}pêche soit le loisir{{NLINE}}le plus noble?{{CHOIC,0,1,...Oui,revenez?}}
+J'aimerais que vous me{{NLINE}}disiez:{{NPAGE}} estimez-vous la vie,{{NLINE}}que vous tenez entre{{NLINE}}vos mains,{{NPAGE}}et sentez-vous qu'elle{{NLINE}}s'enroule autour{{NLINE}}du cruel barbillon?{{NPAGE}}Croyez-vous que la{{NLINE}}pêche soit le loisir{{NLINE}}le plus noble?{{CHOIC,0,1,...Oui,revenez?}}
+Ce serait profitable{{NLINE}}pour vous de{{NLINE}}m'observer et de{{NPAGE}}suivre mes traces.{{NLINE}}Votre voyage{{NLINE}}sera bénéfique si{{NPAGE}}vous pensez à{{NLINE}}rester fidèle{{NLINE}}au sport!
+Ecoutez mes paroles{{NLINE}}et celles de mes{{NLINE}}ancêtres.{{NPAGE}}Vous devez laisser{{NLINE}}flotter le cruel{{NLINE}}barbillon.{{NPAGE}}Vous devez {{COLRS,2}}pêcher.{{COLRE}}{{NPAGE}}Tenez-vous bien.{{NPAGE}}Songez qu'il ne{{NLINE}}faut pas oublier{{NLINE}}mes ancêtres.
+Tenez-vous bien.{{NPAGE}}Songez qu'il ne{{NLINE}}faut pas oublier{{NLINE}}mes ancêtres.
+"Je n'en crois pas mes{{NLINE}}yeux! Vous avez telle-{{NLINE}}ment changé, depuis la{{NPAGE}}dernière fois que nos{{NLINE}}chemins se sont croisés.{{NPAGE}}Qu'êtes-vous devenu,{{NLINE}}maintenant?"
+"Parmi vous,{{NLINE}}certains veulent ils{{NLINE}}m'appeler Maître?"{{CHOIC,1,0,Oui,Non}}
+Exultez et soyez{{NLINE}}heureux!{{NPAGE}}N'êtes-vous donc{{NLINE}}pas déjà tous mes{{NLINE}}garçons?
+Je vous le redemande:{{NLINE}}souhaitez-vous{{NLINE}}quitter mon service?{{CHOIC,2,0,Oui,Non}}
+Je n'en crois pas{{NLINE}}mes yeux...{{NPAGE}}Aucun d'entre vous{{NLINE}}ne m'appelle{{NLINE}}Maître!
+"Qu'il en soit ainsi!{{NLINE}}Tu peux être mon{{NLINE}}apprenti!"
+Quelqu'un d'autre{{NLINE}}veut-il m'appeler{{NLINE}}Maître?{{CHOIC,3,0,Oui,Non}}
+"Tu ne souhaites plus{{NLINE}}être à mon service?{{NPAGE}}Oh, tes paroles sont{{NLINE}}aussi blessantes que {{NLINE}}des lames de rasoir!"
+D'autres veulent-ils{{NLINE}}également{{NLINE}}donner leur congé?{{CHOIC,4,0,Oui,Non}}
+{{PRMTR,0}},{{NLINE}}je souhaite te léguer{{NLINE}}ceci!{{NPAGE}}{{PRMTR,0}} a{{NLINE}}appris {{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Qui veut devenir apprenti?
+Qui ne veut plus être apprenti?
+C'est d'accord?           Oui Non
+Tu veux arrêter?          Oui Non

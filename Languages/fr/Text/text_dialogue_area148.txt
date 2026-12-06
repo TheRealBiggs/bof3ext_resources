@@ -1,0 +1,21 @@
+Elle est verrouillée{{NLINE}}à l'aide d'une serrure{{NPAGE}}électronique. Même Rei{{NLINE}}ne peut pas l'ouvrir!
+Elle est verrouillée{{NLINE}}à l'aide d'une serrure{{NPAGE}}électronique. Même Rei{{NLINE}}ne peut pas l'ouvrir!
+{{SOUND,09}}  {{COLRS,4}}La plate-forme{{COLRE}}  {{SOUND,07}}{{NLINE}}{{SOUND,09}}est momentanément en mo-{{SOUND,07}}{{NLINE}}{{SOUND,09}}de de blocage d'urgence.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Veuillez contacter{{SOUND,07}}{{NLINE}}{{SOUND,09}}ala salle de{{SOUND,07}}{{NLINE}}{{SOUND,0A}}contrôle de la station.{{SOUND,07}}
+{{SOUND,09}}Les contrôles au sol{{SOUND,07}}{{NLINE}}{{SOUND,09}}de la station sont{{SOUND,07}}{{NLINE}}{{SOUND,09}}momentanément en{{SOUND,07}}{{NPAGE}}{{SOUND,09}}mode de blocage{{SOUND,07}}{{NLINE}}{{SOUND,09}}d'urgence.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Désactiver le{{SOUND,07}}{{NLINE}}{{SOUND,0A}}mode d'urgence?{{SOUND,07}}{{CHOIC,0,0,Oui,Non}}
+{{SOUND,09}}Pour la station orbitale{{SOUND,07}}{{NLINE}}{{SOUND,09}}   {{COLRS,2}}Myria{{COLRE}}  {{SOUND,07}}{{NPAGE}}{{SOUND,09}}veuillez utiliser{{SOUND,07}}{{NLINE}}{{SOUND,09}}la plate-forme 1.{{SOUND,07}}{{CHOIC,1,0,Oui,Non}}
+{{SOUND,09}}Mode normal enclenché.{{SOUND,07}}{{NLINE}}{{SOUND,09}}Ouverture de la station{{SOUND,07}}{{NLINE}}{{SOUND,0A}}de contrôle au sol.{{SOUND,07}}
+{{SOUND,0A}}Mode d'urgence actif.{{SOUND,07}}
+{{SOUND,0A}}Les passagers pour la{{SOUND,07}}{{NLINE}}{{SOUND,09}}station orbitale {{COLRS,2}}Myria{{COLRE}},{{SOUND,07}}{{NPAGE}}{{SOUND,09}}sont priés d'utiliser{{SOUND,07}}{{NLINE}}{{SOUND,0A}} l'ascenseur automatique. {{SOUND,07}}
+{{SOUND,09}} Plate-forme 1 {{SOUND,07}}{{NLINE}}{{SOUND,0A}}Les portes s'ouvrent.{{SOUND,07}}
+{{SOUND,09}}Système de{{SOUND,07}}{{NLINE}}{{SOUND,09}}protection actif.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Utiliser l'interrupteur{{SOUND,07}}{{NLINE}}{{SOUND,0A}}pour choisir le mode:{{SOUND,07}}{{NPAGE}}{{SOUND,09}}MARCHE Mode normal{{SOUND,07}}{{NLINE}}{{SOUND,0A}}ARRET Mode test.{{SOUND,07}}
+{{TXTBX,03}}"Attention!{{NLINE}}navette pour {{COLRS,2}}Myria{{COLRE}}{{NLINE}}à la plate-forme 1."{{DURTN,80}}
+Momo{{NLINE}}"Myria, Myria,{{NLINE}}j'entends toujours{{NPAGE}}ce nom.{{NLINE}}S'agirait-il de la{{NLINE}}Divinité locale?"
+Garr{{NLINE}}"J'entends qu'on{{NLINE}}appelle toujours le{{NPAGE}}nom de notre divinité."
+"Mais que signifie{{NLINE}}'Station'?"
+Rei{{NLINE}}"Myria, Myria, Myria.{{NPAGE}}Serait-ce une divinité{{NLINE}}ou quoi?"
+Rei{{NLINE}}"Je suppose{{NLINE}}qu'on en apprendra{{NPAGE}}bientôt assez."
+Nina{{NLINE}}"Ça veut dire{{NPAGE}}qu'on se rapproche de{{NLINE}}la divinité, pas vrai?"
+Garr{{NLINE}}"Hmm, on dirait que{{NPAGE}}nous nous approchons,{{NLINE}}pas vrai?"
+Momo{{NLINE}}"Alors, allons-y!"
+{{TXTBX,84}}"Attention! La navette{{NLINE}}pour Myria part{{NLINE}}de la plate-forme 1."
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}}  de Caer Xhan,ancien{{NLINE}}{{NLINE}}   domaine des Dieux{{NLINE}} {{NLINE}}  désert maintenant.{{DURTN,64}}

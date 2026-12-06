@@ -1,0 +1,308 @@
+¿Hay algo aquí..?
+¡Nada!  
+Consigues:{{NLINE}}{{PRMTR,0}}
+Consigues:{{NLINE}}{{PRMTR,0}}{{NPAGE}}¡Pero no puedes llevar{{NLINE}}más cosas! 
+Huele a quemado
+Recoges {{PRMTR,0}} zennys
+Ves montones de libros
+Cerrado
+Estado
+Objts
+Equip
+Habilid
+Táctica
+Config
+Camp
+                           Sí  No
+No disponible en este CD-ROM.
+No necesitas descansar más.  
+Estado {{PRMTR,0}}  
+Usar objeto
+Ordena objetos
+Descartar objeto
+Objetos importantes 
+Elige ventana a ordenar
+Elige que ordenar  
+Usar {{PRMTR,0}} en..
+¿Descartar {{PRMTR,0}}?    
+Carg
+Salv
+¿Quieres salvar?    
+Quitar equipamiento a {{PRMTR,0}}
+Cambia la formacion de combate
+Cambia personajes   
+No puedes cambiar aliados ahora
+Equipar personaje 
+Optimizar equipo  
+Equipo de {{PRMTR,0}}  
+Optimizar el equipo de {{PRMTR,0}}
+Ver genes 
+No. llevado
+No. equipado
+Aligera equipo 
+Quitar equipo   
+Aligerar equipo {{PRMTR,0}}
+Usar habilidades   
+Ordenar habilidades   
+Devolver a Notas Habilidad 
+Habilidades esp. de {{PRMTR,0}} 
+Usar {{PRMTR,0}} en...
+Grabar en Notas Habil?
+Ver ficha de maestro 
+Ficha de   {{PRMTR,0}}
+Maestr:{{PRMTR,0}}
+Falta Tinta Habilidad
+¿Usar Tinta H?
+Equip {{PRMTR,0}}
+Equip {{PRMTR,0}}
+Equip {{PRMTR,0}}
+Equip {{PRMTR,0}}
+Formación del grupo   
+Normal
+Normal
+Normal
+Ataque
+Defensa
+Caden
+Magia
+Protec
+Elige formación 
+Comprar obj
+Comprar obj
+Vender obj  
+¿Cuánto?     
+Seguro?
+¿Equipar?
+¿Quién equipará {{PRMTR,0}}?
+Qué Accesorio equipar?
+Equipado {{PRMTR,0}}
+No puedes llevar nada más 
+Vendido
+¡No se vende! 
+Cuánto vendes?
+¿Seguro?
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+Cambia miembros del grupo   
+{{PRMTR,0}} es inamovible   
+¿A quién quieres vacunar?    
+¿A quién quieres vacunar?    
+Más de una sería peligroso. 
+Aumenta resistencia al fuego  
+Aumenta resistencia al hielo  
+Aumenta resistencia al rayo      
+Aumenta resistencia a tierra  
+Aumenta resistencia al viento
+Sube res. a ataques psíquicos  
+Sube resistencia a estado raro 
+Sube res. a muerte instantánea
+¿Estás seguro?        
+Lo siento, faltan zennys
+¿Listo? ¡Ahí voy! 
+¡au! 
+¿Verdad que no dolió tanto?
+Eso es todo. ¡Cuídate!
+Mirar Notas de Habilidad  
+Cambiar hab.
+Habils: {{PRMTR,0}}
+Sin efecto especial
+Sin efecto especial
+Sube Poder al persj. delantero
+Sube Defensa a todo el grupo  
+Velocidad=La del per. delantero
+Rear member's Magic is raised
+PV recoved each turn
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Memory Card
+Crear archivo  
+Cancel
+No hay Memory Card     
+Memory Card sin formato
+Vacia  
+Memory Card llena  
+Can't create new file
+Error formateando!
+Error; reintentalo     
+Juego salvado
+Crear arch.
+¿Formatear tarjeta?
+¿Seguro? 
+Sí 
+No
+Formateo completado
+Arch. creado
+No hay partidas   
+Salvar; ¿a cuál tarjeta?
+Salvando 
+Formateando..
+Creando archivo 
+Comprobando Memory Card
+Elige un archivo   
+Comprobando...  
+¿Sobreescribir? 
+Rest?
+Son {{PRMTR,0}} zennys por noche.      
+Lo siento, faltan zennys
+Fill out ledger?
+Buenas noches... Descansa
+Vuelva otra vez.  
+ NUEVO  
+ CARGAR  
+Comprobando Memory Card
+Memory Card
+Cargar; ¿qué tarjeta?
+Comprobando...  
+Elige un archivo
+Cargando...    
+Sí 
+No
+Cargando..
+Carga finalizada
+No hay Memory Card     
+Memory Card sin formato
+¡Error al abrir!
+¡Memory Card llena! 
+Error; intenta otra vez
+No file
+Archivo dañado 
+¿Cargar?  
+Elige un nombre     
+Por defecto: Ryu 
+Comenzar    
+Valores iniciales
+Velocidad mensaje
+Color de ventana
+Fondo del menú
+Sonido Estéreo/Mono   
+Andar/Correr
+Controles  
+Hablar/Mirar
+Corre al pulsarlo 
+Ejecuta acción 
+Muestra el menú
+Cambia vista     
+Cambia personaje   
+Anda al pulsarlo   
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+¿Qué quieres hacer?    
+Desc
+Salv
+Fin 
+Buenos días.{{NLINE}}¿Salvar?{{CHOIC,128,0,Sí ,No}}
+Memory Card llena!{{NLINE}}Se necesita al menos{{NLINE}}un bloque para salvar
+Memory Card llena!{{NLINE}}Se necesita al menos{{NLINE}}un bloque para salvar
+No se detectó Memory Card.{{NLINE}}Capcom recomienda el{{NLINE}}uso de Memory Card 
+¡Eres mordido por un{{NLINE}}gusano!    
+No items
+botón{{COLRS,6}}{{SYM82}}{{COLRE}}=Fin 
+botón{{COLRS,6}}{{SYM82}}{{COLRE}}=Fin 
+botón{{COLRS,6}}{{SYM82}}{{COLRE}}=Cancela
+AntiFuego 
+AntiHielo 
+AntiTrueno  
+AntiTierra
+AntiVient
+AntiMente
+AntiCambio 
+AntiMuerte
+RESUMEN
+RESUMEN
+Golpes bloqueados
+Daño recibido  
+Daño hecho  
+Defensa
+PVMáx
+Poder
+Poder
+Punto(s)
+Atq(s)
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Puedo sentir algo...{{NLINE}}Algo increíblemente{{NLINE}}poderoso...¿el Brood?
+Ryu oye la voz del{{NLINE}}Brood encerrada bajo{{NLINE}}el chrysm... 
+¡Encuentras el gen{{NLINE}}{{PRMTR,0}}!
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}
+{{COLRS,3}}PM  +1{{COLRE}}  {{COLRS,2}}Pdr -1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}  {{COLRS,2}}Def -1{{COLRE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PM  +1{{COLRE}}  {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}  {{COLRS,2}}Pdr -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}{{NLINE}}{{COLRS,2}}débil a fuego{{COLRE}}{{NLINE}}
+{{COLRS,3}}Pdr +1{{COLRE}}  {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}{{COLRS,3}}Agl +1{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Puntería{{COLRE}}{{NLINE}}
+{{COLRS,3}}PV  +4{{COLRE}}  {{COLRS,2}}Agl -3{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +1{{COLRE}}  {{COLRS,2}}Int -3{{COLRE}}{{NLINE}}{{COLRS,3}}Def +3{{COLRE}}{{NLINE}}
+{{COLRS,3}}?????{{COLRE}}   {{COLRS,2}}?????{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PV  +4{{COLRE}}  {{COLRS,2}}Pdr -1{{COLRE}}{{NLINE}}{{COLRS,3}}PM  +3{{COLRE}}  {{COLRS,2}}Def -1{{COLRE}}{{NLINE}}        {{COLRS,2}}Agl -1{{COLRE}}{{NLINE}}        {{COLRS,2}}Int -1{{COLRE}}
+{{COLRS,3}}PM  +1{{COLRE}}  {{COLRS,2}}Pdr -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +1{{COLRE}}{{NLINE}}{{COLRS,3}}Prop.santaUP{{COLRE}}{{NLINE}}
+{{COLRS,3}}PM  +4{{COLRE}}  {{COLRS,2}}Pdr -2{{COLRE}}{{NLINE}}{{COLRS,3}}Int +4{{COLRE}}  {{COLRS,2}}Def -2{{COLRE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PM  +3{{COLRE}}  {{COLRS,2}}PV  -3{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +1{{COLRE}}  {{COLRS,2}}Def -3{{COLRE}}{{NLINE}}{{COLRS,3}}Agl +1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +3{{COLRE}}
+{{COLRS,3}}PV  +2{{COLRE}}  {{COLRS,2}}PM  -2{{COLRE}}{{NLINE}}{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}Agl -1{{COLRE}}{{NLINE}}{{COLRS,3}}Def +1{{COLRE}}  {{COLRS,2}}Int -1{{COLRE}}{{NLINE}}
+{{COLRS,3}}Pdr +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}Def +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}Int +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}PV  +1{{COLRE}}{{NLINE}}{{NLINE}}{{NLINE}}
+{{COLRS,3}}Pdr +2{{COLRE}}  {{COLRS,2}}PV  -6{{COLRE}}{{NLINE}}{{COLRS,3}}Def +2{{COLRE}}  {{COLRS,2}}PM  -6{{COLRE}}{{NLINE}}{{COLRS,3}}Agl +1{{COLRE}}{{NLINE}}{{COLRS,3}}Int +2{{COLRE}}
+{{COLRS,3}}Agl +2{{COLRE}}  {{COLRS,2}}PV  -1{{COLRE}}{{NLINE}}        {{COLRS,2}}Pdr -1{{COLRE}}{{NLINE}}        {{COLRS,2}}Def -1{{COLRE}}{{NLINE}}
+Bunyan
+Mygas
+Yggdrasil
+D'lonzo
+Fahl
+Durandal
+Giotto
+Hondara
+Emitai
+Deis
+Hachio
+Bais
+Lang
+Lee
+Wynn
+Ladon
+Meryleep
+Leñador              Bosque Cedar
+Mago viajero        Región Yraall
+Arbol sabio sagrado   Wyndia Este
+Ladrona                 Cafetería
+Barman de Genmel           Genmel
+Vagabundo    Area Castillo Wyndia
+Extraño hombre-pez  Costa Rhapala
+Sacerdote              Urkan Tapa
+Experto hechicero   Colinas Dauna
+Antigua hechicera    Cueva Tiempo
+Chef número uno   Castillo Wyndia
+Hermano mayor de los 4     Wyndia
+Hermano menor de los 4     Wyndia
+Hermana mayor de los 4     Wyndia
+Hermana menos de los 4     Wyndia
+Divino rey dragón        Dragnier
+Hada errante          Wyndia Este
+

@@ -1,0 +1,33 @@
+Drago in Miniera{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Ok, esplosivi piazzati!{{DURTN,32}}
+Gary{{NLINE}}"Cosa sarebbe? Un uovo o{{NLINE}}qualcosa del genere?{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Non si vede spesso una{{NLINE}}cosa del genere…{{DURTN,32}}
+Gary{{NLINE}}"Bene, mi metto al riparo…{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"Andiamo, abbiamo un lavoro{{NLINE}}da svolgere…{{DURTN,32}}
+{{TXTBX,06}}Gary{{NLINE}}".{{PAUSE}}.{{PAUSE}}.{{PAUSE}}Ma che…??{{NLINE}}È… è ancora vivo!!{{DURTN,32}}
+{{TXTBX,06}}Mogu{{NLINE}}"A…{{PAUSE}}{{PAUSE}}{{EFCTS}}A A A H !!{{EFCTE}}{{EFCTX,00}}{{DURTN,1}}
+Non si muove…
+Non si muove…
+Non si muove…
+Non risponde…
+{{TXTBX,06}}"Ma che…!{{DURTN,16}}
+{{TXTBX,06}}"Un d…drago!?{{NPAGE}}V…{{PAUSE}}vivo!?{{NPAGE}}Sei davvero un drago?{{CHOIC,0,0,Sì,No}}
+"D-D-D-D-D-DRAGO!!!{{DURTN,32}}
+{{TXTBX,04}}"Cos'era quello?{{NLINE}}Un drago!?{{DURTN,16}}
+{{TXTBX,05}}"Faremo meglio a filarcela!{{NLINE}}Scappa!{{DURTN,16}}
+"Ah! Non mi fa paura!{{NLINE}}Diamoci dentro!{{DURTN,32}}
+Puzza di bruciato…
+Sembra morto…
+{{TXTBX,06}}"Aaaah! {{PAUSE}}Che cosa sei?{{NLINE}}Una specie di fantasma?{{CHOIC,1,0,Sì,No}}
+"È un mostro!!{{DURTN,16}}
+Non si muove…
+È morto…
+"È qui!!{{DURTN,16}}
+"N…{{PAUSE}}{{PAUSE}}{{PAUSE}}non farmi del male…
+"Siamo maledetti! Siamo{{NLINE}}spacciati! Sapevo che{{NLINE}}non avremmo dovuto{{NPAGE}}disturbare i morti!{{NLINE}}Siamo maledetti! Siamo{{NLINE}}spacciati!
+"N-non mangiarmi!{{NLINE}}N-non incenerirmi con il{{NLINE}}tuo soffio!
+"Oh no! Mi ha trovato!!{{NLINE}}È finita! Sono spacciato!
+"Mamma!
+"{{EFCTS}}C-C-C-C-C-C-Credo,{{EFCTE}}{{EFCTX,02}}{{NLINE}}d'essermela fatta sotto.
+"Non vuoi mangiarmi per{{NLINE}}davvero!{{NLINE}}Non ho un buon sapore!
+"Là fuori stanno facendo{{NLINE}}un baccano tremendo…{{NPAGE}}Che cosa staranno{{NLINE}}combinando?

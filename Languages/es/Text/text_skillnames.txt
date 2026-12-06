@@ -1,0 +1,227 @@
+Nada
+Pisotón
+Gambito
+Super Combo
+AtaqueTrueno
+Ataque Fuego
+EspadaMental
+AzoteMental
+Cegar
+Clorina
+Desmotivado
+Multigolpe
+Furia
+Mordisco
+Pat.Voladora
+Carga
+Ataque Aéreo
+Viaje Astral
+Crec.Gigante
+Aura
+Destripar
+Rompehuesos
+OndaEspíritu
+Espalda Rota
+MirarEnemigo
+Nada
+ContraAtaque
+Hipnotizar
+Devorar
+AtaqueViento
+Resina
+Alquitrán
+Absorber
+Hierba Cura
+Esteroides
+Cint.Mágico
+Recuerdo
+RuletaMágica
+GritoGuerra
+Enfoque
+Iluminación
+Salvaje
+Ojo Mental
+Guarda Luz
+Ojo Maligno
+Dardo Hueso
+AlientoFuego
+AlientoHielo
+AlientoSueño
+Golpe Helado
+Polen
+Hál.Venenoso
+Huevo
+Erupción
+Aullido
+Fuego Negro
+Sacrificio
+DanzaHuesos
+Santuario
+Tornado
+Identificar
+Objetivo
+Celeridad
+MuerteSúbita
+Tigre
+Tomar
+Tsunami
+Helada
+Predicción
+Influencia
+Cura
+Rejuvenecer
+Restaurar
+Vitalizar
+Vigor
+Purificar
+Revivir
+Resucitar
+Robar Poder
+Absorción
+Nada
+Hál. Podrido
+Proteger
+Escudo
+Velocidad
+Fuerza
+Barrera
+Silencio
+Lento
+Desafilar
+Debilitar
+Fuego
+Llamarada
+Infierno
+Hielo
+Iceberg
+Ventisca
+Rayo
+Relámpago
+Myollnir
+Ciclón
+Tifón
+Terremoto
+Explosión
+Siroco
+Kyrie
+Muerte
+Sueño
+Confusión
+Depresión
+Ragnarok
+Nada
+Nada
+Nada
+Látigo Fuego
+Remedio
+AtaqueMáximo
+Reposo
+Quemar
+Doble Golpe
+Hálito Cría
+HálitoDragón
+Hálito Fuego
+Hálito Hielo
+Hálito Rayo
+HálitoDivino
+HálitoSombra
+Nada
+RompeCabezas
+Holocausto
+Veneno
+HálitoKaiser
+Hálito Letal
+Garra Fuego
+Garra Hielo
+Garra Rayo
+Garra de Luz
+Corona
+CañónGeneral
+Paralizador
+Apuesta
+Triple Golpe
+Sorber
+Electrocutar
+ParedFuego
+Nada
+Nada
+Nada
+Nada
+Empapar
+Rayo Ocular
+Accesión
+Siesta
+Resistir
+Mighty Chop
+Piroquinesis
+Golpe Santo
+Matademonios
+Encanto
+Maldad
+Salto
+Golpe Final
+Transferir
+Meditación
+GolpeFingido
+GolpePiadoso
+Monopolizar
+Ult.Recurso
+Cura Total
+Bendición
+G.Arriesgado
+AtaqueSombra
+Bola Mágica
+Intimidar
+Cura
+Rejuvenecer
+Restaurar
+Vitalizar
+Vigor
+Purificar
+Revivir
+Resucitar
+Robar Poder
+Extraer
+Proteger
+Escudo
+Velocidad
+Fuerza
+Barrera
+Silencio
+Lento
+Blunt
+Debilitar
+Fuego
+Llamarada
+Infierno
+Hielo
+Iceberg
+Ventisca
+Rayo
+Relámpago
+Myollnir
+Ciclon
+Tifon
+Terremoto
+Explosión
+Siroco
+Kyrie
+Muerte
+Sueño
+Confusió
+Depresión
+Ragnarok
+Nada
+Nada
+Remedio
+Robar
+Forma Normal
+Hálito Aura
+Hálito Magma
+Geo-Aliento
+Aliento Gaea
+Combustión
+Tempestad
+Huracán
+Tentación
+GolpeMeteoro

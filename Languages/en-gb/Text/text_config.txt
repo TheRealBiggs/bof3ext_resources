@@ -1,0 +1,27 @@
+Message Speed
+Window Colour
+Background
+Sound
+Auto-Run
+Controller
+Fast
+Normal
+Slow
+1
+2
+3
+4
+1
+2
+3
+4
+Stereo
+Mono
+Off
+On
+Confirm / Talk
+Run
+Cancel / Action
+Menu
+Move Camera
+Cycle Character

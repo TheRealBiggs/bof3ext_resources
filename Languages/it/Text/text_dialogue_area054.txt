@@ -1,0 +1,8 @@
+{{TXTBX,05}}Momo{{NLINE}}"Ah…{{PAUSE}} ah…{{PAUSE}}… ahia!
+{{TXTBX,05}}Momo{{NLINE}}"Ah…{{PAUSE}} ah…{{PAUSE}}… ahia!
+{{TXTBX,05}}Momo{{NLINE}}"Sembra che l'atterraggio{{NLINE}}vada perfezionato…{{PAUSE}}{{NPAGE}}Che cos'è…?
+{{TXTBX,05}}Momo{{NLINE}}"È il manuale d'istruzioni…{{NPAGE}}Vediamo…{{NPAGE}}{{PAUSE}}…{{PAUSE}}…
+{{TXTBX,05}}Momo{{NLINE}}"Ooops!{{NPAGE}}Dice che è progettato{{NLINE}}per una sola persona!
+{{TXTBX,05}}Momo{{NLINE}}"Dice anche…{{NPAGE}}…d'accertarsi di aprire{{NLINE}}la botola sul tetto prima{{NLINE}}del decollo…
+{{TXTBX,05}}Momo{{NLINE}}"Beh, a parte questo, ha{{NLINE}}funzionato, vero?{{NPAGE}}Voglio dire, ci ha portati{{NLINE}}{{PAUSE}}fuori, no?
+{{TXTBX,05}}Momo{{NLINE}}"D'accordo…{{PAUSE}} in marcia!{{NPAGE}}Se rimaniamo qui finiremo{{NLINE}}per farci prendere!

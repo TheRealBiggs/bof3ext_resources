@@ -1,0 +1,35 @@
+Está cerrado... {{NLINE}}Quizás Rei sea{{NLINE}}capaz de abrirla... 
+Es el interruptor del{{NLINE}}ascensor...{{NLINE}}¿Lo pulsas?   {{CHOIC,0,0,Sí ,No}}
+Es el interruptor del{{NLINE}}ascensor...{{NLINE}}¿Lo pulsas?   {{CHOIC,1,0,Sí ,No}}
+Es el interruptor del{{NLINE}}ascensor...{{NLINE}}¿Lo pulsas?   {{CHOIC,2,0,Sí ,No}}
+Suban al ascensor.    
+ {{NLINE}}{{SOUND,0A}}{{COLRS,2}}Experimentos con Gas{{COLRE}}{{SOUND,0C}}{{NPAGE}}Detenga la expulsión de{{NLINE}}gas somnífero antes de {{NLINE}}entrar.     
+El suelo emite chispas{{NLINE}}y centelleos, y parece{{NLINE}}peligroso...{{NPAGE}}¿Pasarás?  {{CHOIC,3,0,Sí ,No}}
+El suelo emite chispas{{NLINE}}y centelleos, y parece{{NLINE}}peligroso...{{NPAGE}}¿Pasarás?  {{CHOIC,3,0,Sí ,No}}
+El suelo emite chispas{{NLINE}}y centelleos, y parece{{NLINE}}peligroso...{{NPAGE}}¿Pasarás?  {{CHOIC,3,0,Sí ,No}}
+El suelo emite chispas{{NLINE}}y centelleos, y parece{{NLINE}}peligroso...{{NPAGE}}¿Pasarás?  {{CHOIC,3,0,Sí ,No}}
+El suelo emite chispas{{NLINE}}y centelleos, y parece{{NLINE}}peligroso...{{NPAGE}}¿Pasarás?  {{CHOIC,3,0,Sí ,No}}
+Ajuste del Panel{{NLINE}}Eléctrico{{NPAGE}}Cambie la corriente de{{NLINE}}cada panel alineando{{NLINE}}los signos más y menos
+Ajuste del Panel{{NLINE}}Eléctrico{{NPAGE}}Cambie la corriente de{{NLINE}}cada panel alineando{{NLINE}}los signos más y menos
+Ajuste del Panel{{NLINE}}Eléctrico{{NPAGE}}Cambie la corriente de{{NLINE}}cada panel alineando{{NLINE}}los signos más y menos
+ {{NLINE}}{{COLRS,2}}Experimento Eléctrico{{COLRE}}{{NPAGE}}Cambie la corriente de{{NLINE}}los paneles usando{{NLINE}}los 3 monitores{{NPAGE}}Aviso: ¡No entren si{{NLINE}}los paneles están{{NLINE}}activos!
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 
+Recoges{{NLINE}}{{COLRS,2}}Cartuchos HE{{COLRE}}{{NPAGE}}Momo puede usarlos{{NLINE}}para matar plantas 

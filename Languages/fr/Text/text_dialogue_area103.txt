@@ -1,0 +1,11 @@
+Vieil homme{{NLINE}}"Hi, hi, hi,{{NPAGE}}vous m'avez suivi{{NLINE}}jusqu'ici, non?"
+Vieil homme{{NLINE}}"Hi, hi, hi,{{NPAGE}}vous m'avez suivi{{NLINE}}jusqu'ici, non?"
+Momo{{NLINE}}"Pas du tout!{{NPAGE}}Nous sommes en{{NLINE}}route pour{{NLINE}}La Tour de l'Ange."
+Nina{{NLINE}}"Qu'y a-t-il?{{NPAGE}}Il faut qu'on aille à{{NLINE}}la Tour de l'Ange."
+Garr{{NLINE}}"Hmmm?{{NPAGE}}On essaie juste{{NLINE}}d'arriver à la Tour{{NLINE}}de l'Ange, c'est tout."
+Vieil homme{{NLINE}}"Hi, hi! Je sais,je{{NPAGE}}leur suis redevable à{{NLINE}}tous, dans cette tour,{{NPAGE}}et je ne peux pas{{NLINE}}les laisser comme ça."
+{{TXTBX,06}}Vieil homme{{NLINE}}"Ah! Je les entends,{{NPAGE}}les voix courroucées{{NLINE}}des morts qui{{NLINE}}m'appellent."
+{{TXTBX,06}}Vieil homme{{NLINE}}"Ha, ha, ha, ha!{{NPAGE}}Vous ne m'aurez pas!{{NLINE}}Je les vengerai tous!!{{NLINE}}Hi, hi, hi. Ha, ha"
+{{TXTBX,06}}Vieil homme{{NLINE}}"Regarde ici, Scylla!{{NLINE}}Regarde ici, Charybde!"{{DURTN,48}}
+{{TXTBX,06}}Vieil homme{{NLINE}}"Hi, hi, hi, hi!!{{NLINE}}Meurs! Meurs! Meuuurs!"
+{{TXTBX,81}}Ce voyage nous réserve{{NLINE}}    de nombreuses{{NLINE}}    contrariétés.

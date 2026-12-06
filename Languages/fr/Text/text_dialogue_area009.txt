@@ -1,0 +1,14 @@
+Domaine 009{{NLINE}}Ryu gît là nu{{NLINE}}et inconscient.{{NPAGE}}Il y a un an...
+{{TXTBX,81}}{{INSTS}} {{NLINE}}    Bois de Cèdres{{INSTE}}{{DURTN,80}}
+{{TXTBX,05}}"Mince! Je n'aurai{{NLINE}}pas d'autre{{NLINE}}chance!"{{DURTN,32}}
+{{TXTBX,06}}"{{PAUSE}}C'est tout{{NLINE}}ce dont{{NLINE}}j'avais besoin."
+{{TXTBX,06}}"Ça t'apprendra à me{{NLINE}}déranger pendant mon{{NLINE}}repas"
+{{TXTBX,06}}"Merci beaucoup,{{NLINE}}à cause de toi{{NLINE}}mon repas est fichu!"
+"Qui es-tu?{{NPAGE}}Un orphelin,{{NLINE}}hein?"
+"De toute façon,{{NLINE}}je ne peux{{NLINE}}rien pour toi."
+"Même si je{{NLINE}}t'emmenais..."
+"je n'aurais pas assez{{NLINE}}à manger pour toi!"
+{{TXTBX,05}}"...M...Maman...?"{{DURTN,32}}
+{{TXTBX,06}}"Très bien, OK...{{NLINE}}ça va...{{PAUSE}}OK. OK."
+Oncle Rei{{NLINE}}t'emmène à la maison...{{NPAGE}}Tu lui dois{{NLINE}}redevable...
+{{TXTBX,05}}"Non! J'y suis presque!{{NLINE}}Ah, eh? D'où vient{{NLINE}}ce bruit?"{{DURTN,32}}

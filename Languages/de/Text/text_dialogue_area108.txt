@@ -1,0 +1,34 @@
+Sieht aus, als könn-{{NLINE}}test Du hier ausruhen.{{NLINE}}Was tust Du?{{CHOIC,1,1,Ruhepause einlegen.,Keine Ruhepause.}}
+Sieht aus, als könn-{{NLINE}}test Du hier ausruhen.{{NLINE}}Was tust Du?{{CHOIC,1,1,Ruhepause einlegen.,Keine Ruhepause.}}
+Du wirst hier nicht{{NLINE}}durchkommen, bis Du{{NLINE}}dies beachtest.
+Garr kann es{{NLINE}}vielleicht schieben.{{NPAGE}}Es scheint Sprengstoff{{NLINE}}darauf gestapelt zu{{NLINE}}sein.
+Nach der Ruhepause{{NLINE}}fühlst Du Dich stark{{NLINE}}und erfrischt!
+{{TXTBX,05}}Garr:{{NLINE}}"Wir müßten jetzt{{NLINE}}durchkommen können."
+{{TXTBX,81}}"Was soll das{{NLINE}}denn,{{NLINE}}Wächter!?"
+{{TXTBX,81}}   "...{{PAUSE}}...{{PAUSE}}...Ryu.."
+Garr:{{NLINE}}"Woher kennst Du{{NLINE}}Ryus Namen?"
+   "...Ryu...{{NLINE}}Warum läßt Du ihn{{NLINE}}am Leben?{{NPAGE}}Warum läßt Du unseren{{NLINE}}Feind leben!?"
+Garr:{{NLINE}}"Ein Drache?"
+{{TXTBX,83}}"Kannst Du es hören,{{NLINE}}Wächter?{{NPAGE}}Kannst Du unser ver-{{NLINE}}gossenes Blut nach{{NLINE}}Rache schreien hören?"
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Wächter,{{NPAGE}}es ist wie lange her?{{NLINE}}400 Jahre?{{NPAGE}}Du, der Du versucht{{NLINE}}hast, uns auszurotten,{{NPAGE}}was wirst Du mit{{NLINE}}Ryu tun?"
+Garr:{{NLINE}}"Ich bringe Ryu{{NLINE}}zu unserem Gott."
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Warum?{{NPAGE}}Um ihm den letzten{{NLINE}}Drachen als Opfer{{NLINE}}anzubieten?"
+Garr:{{NLINE}}"Um die Wahrheit da-{{NPAGE}}rüber zu erfahren,{{NLINE}}ob der Krieg vor 400{{NLINE}}Jahren richtig war."
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Pah! Töte ihn,{{NPAGE}}Ryu!{{NLINE}}Räche unser Volk! Sie{{NPAGE}}haben uns vernichtet.{{NLINE}}Die Wächter haben uns{{NLINE}}alle getötet!"
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Warum!?{{NPAGE}}Verachtest und haßt{{NLINE}}Du ihn nicht?"
+{{TXTBX,81}} {{NLINE}}{{INSTS}}Du sollst nicht hassen!{{INSTE}}{{DURTN,48}}
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Schweig! Du hast{{NPAGE}}kein Recht dazu!"
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Warum mußt Du Dich{{NLINE}}immer einmischen?"
+{{TXTBX,05}}Drachenzombie:{{NLINE}}"Warum behinderst Du{{NLINE}}uns immer!?"
+Eine böse Kraft fließt{{NLINE}}durch Ryu!{{NPAGE}}...{{PAUSE}}...Du entdeckst{{NLINE}}die Macht des{{NLINE}}{{COLRS,2}}Schattengenes{{COLRE}}!
+{{TXTBX,80}} {{NLINE}}  Das war kein Drache.
+{{TXTBX,05}}Garr:{{NLINE}}"Bist Du einer von{{NLINE}}der Brut?"
+{{TXTBX,80}} {{NLINE}}Ein echter Drache!
+Ein Gefühl von Wärme{{NLINE}}und Liebe erfüllt{{NLINE}}Ryu!{{NPAGE}}...{{PAUSE}}...Du entdeckst{{NLINE}}die Macht des{{NLINE}}{{COLRS,2}}Fusionsgenes{{COLRE}}!
+{{TXTBX,06}}Garr:{{NLINE}}"Ryu,{{NLINE}}was war das?"
+Garr:{{NLINE}}"Ein echter Drache.{{NPAGE}}Das wird behauptet,{{NLINE}}richtig? Was bedeutet{{NLINE}}das?"
+Garr:{{NLINE}}"Hmmm, {{PAUSE}}Du weißt{{NLINE}}es auch nicht, was?"
+    Dies ist B2    {{NLINE}}Möchtest Du den Lift{{NLINE}}     benutzen?     {{CHOIC,0,1,Gehe zu B1!,Gehe zu B3!,Abbruch.}}
+    Dies ist B2    {{NLINE}}Möchtest Du den Lift{{NLINE}}     benutzen?     {{CHOIC,0,1,Gehe zu B1!,Gehe zu B3!,Abbruch.}}
+    Dies ist B2    {{NLINE}}Möchtest Du den Lift{{NLINE}}     benutzen?     {{CHOIC,0,1,Gehe zu B1!,Gehe zu B3!,Abbruch.}}
+Da ist ein Tagebuch.{{NLINE}}Möchtest Du speichern?{{CHOIC,2,0,Ja,Nein}}

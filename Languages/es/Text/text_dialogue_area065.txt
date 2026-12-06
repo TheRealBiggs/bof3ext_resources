@@ -1,0 +1,34 @@
+Peligro, no pasar
+Sunder vigila el {{NLINE}}camino...No será {{NLINE}}fácil escabullirse... 
+  Wyndia Este  
+Ladera de la montaña  {{NLINE}}  
+Una casa con forma {{NLINE}}de torre  
+¡Tómate un descanso{{NLINE}}de tu viaje y prueba{{NLINE}}nuestro curry!
+Aquí cultivan plantas{{NLINE}}con energía chrysm
+  Area de Resíduos {{NLINE}}¡Prohibida la entrada!
+Frontera este de{{NLINE}}Wyndia--vigilada por{{NLINE}}Soldados del Rey 
+Cráter del cohete de {{NLINE}}Momo  
+Hay un camino estrecho{{NLINE}}rodeando la base de  {{NLINE}}estas montañas  
+Parece un bosque{{NLINE}}misterioso
+Un largo puente{{NLINE}}comunica las zonas{{NLINE}}este y oeste
+↙Oeste--Wyndia Central
+El legendario{{NLINE}}Yggdrasil sigue{{NLINE}}en silencio
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Famoso punto de pesca{{NLINE}}donde puedes pescar{{NLINE}}buenas 'piezas'.{{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Hay muchas clases{{NLINE}}de peces diferentes{{NLINE}}reunidos aquí.{{NPAGE}}{{COLRS,4}}Peces: {{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+El campo de flores {{NLINE}}reacciona ante la {{NLINE}}Diadema Hada... {{NPAGE}}¿Quieres utilizar {{NLINE}}la {{COLRS,2}}Diadema Hada {{COLRE}}?{{CHOIC,0,0,Sí ,No}}

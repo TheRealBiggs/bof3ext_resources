@@ -1,0 +1,33 @@
+{{TXTBX,81}}   Excavation site!{{DURTN,32}}
+{{TXTBX,06}}{{INSTS}}Gary{{INSTE}}{{NLINE}}"Incluso la más{{NLINE}}malvada bestia...{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}{{NLINE}}"..termina muriendo{{NLINE}}como todo el mundo{{DURTN,80}}
+ Nadie sabe cómo ni{{NLINE}}por qué los legendarios{{NLINE}}dragones se extinguieron
+Esta aventura está{{NLINE}}dedicada a los dragones
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¿¡Q..qué es eso!?{{DURTN,16}}
+"¡¡Q...que alguien me{{NLINE}}ayude!!{{DURTN,32}}
+"Así que tenemos un{{NLINE}}dragón, ¿hmm?{{DURTN,32}}
+"Bien, bien, bien...{{NLINE}}¡Atrapémoslo vivo!  {{DURTN,32}}
+{{TXTBX,81}}{{INSTS}} {{NLINE}}   ¡NO! ¡NO LO HAGAS! {{INSTE}}{{DURTN,48}}
+{{TXTBX,05}}"¡Toma esto!{{DURTN,16}}
+"El Chrysm son los{{NLINE}}restos fosilizados{{NLINE}} de seres vivos... 
+"...transformados por{{NLINE}}el sagrado poder de{{NLINE}}la diosa Myria..
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
+Estás en la Planta B1{{NLINE}}¿Usar el ascensor?{{NLINE}}   {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}

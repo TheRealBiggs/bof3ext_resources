@@ -1,0 +1,10 @@
+Normal
+Normal
+Attaque
+Défense
+Normal
+Attaque
+Défense
+Rangée
+Magie
+Abri

@@ -1,0 +1,240 @@
+{{TXTBX,06}}Horis{{NLINE}}"N'importe qui peut{{NLINE}}arriver jusque-là.{{NPAGE}}Le plus dur reste{{NLINE}}à venir :{{NLINE}}le désert de la {{PAUSE}}{{PAUSE}}mort."
+{{TXTBX,06}}Horis{{NLINE}}"N'importe qui peut{{NLINE}}arriver jusque-là.{{NPAGE}}Le plus dur reste{{NLINE}}à venir :{{NLINE}}le désert de la {{PAUSE}}{{PAUSE}}mort."
+{{TXTBX,06}}Horis{{NLINE}}"Un pays recouvert{{NLINE}}de sable,{{NPAGE}}où rien ne vit et{{NLINE}}dont personne{{NLINE}}ne revient."
+Nina{{NLINE}}"Tout le monde nous a{{NLINE}}dit la même chose quand{{NPAGE}}nous avons voulu{{NLINE}}traverserl'océan.
+{{TXTBX,05}}Rei{{NLINE}}"J'ai l'impression{{NLINE}}que Dieu veut{{NPAGE}}rester seul."
+{{TXTBX,06}}Horis{{NLINE}}"Je n'en sais stric-{{NLINE}}tement rien. Je sais{{NPAGE}}seulement que la{{NLINE}}déesse habite au{{NLINE}}delà du désert!"
+{{TXTBX,06}}Horis{{NLINE}}"Vous devez traverser{{NLINE}}le désert.{{NPAGE}}Je vous dirai comment{{NLINE}}survivre assez{{NLINE}}longtemps{{NPAGE}}pour réussir!"
+{{TXTBX,06}}Horis{{NLINE}}"Interrogez-moi!"
+"Que voulez-vous{{NLINE}}savoir?{{CHOIC,0,2,{{COLRS,2}}Traversée du désert{{COLRE}},Eau,Camper dans le désert,Le Rakda,Déesse Myria,Rien}}
+"C'est le{{NLINE}}plus important!{{NLINE}}Ecoutez bien :{{CHOIC,1,1,Sur le temps,{{COLRS,2}}les directions{{COLRE}},Quitter le désert,Assez pour l'instant}}
+"Durant la traversée{{NLINE}}du désert, votre{{NLINE}}corps perdra lentement{{NPAGE}}de l'eau et votre{{NLINE}}gosier séchera toujours{{NLINE}}davantage.{{NPAGE}}Si vous ne buvez{{NLINE}}rien et continuez à{{NPAGE}}marcher plus de {{COLRS,2}}30{{NLINE}}minutes{{COLRE}}, vous risquez{{NPAGE}}des lésions{{NLINE}}corporelles{{NLINE}}irréversibles!{{NPAGE}}Sachez que 30{{NLINE}}minutes représentent{{NLINE}}environ {{COLRS,2}}20 pas{{COLRE}}.{{NPAGE}}Voulez-vous d'autres{{NLINE}}informations?{{CHOIC,0,2,{{COLRS,2}}Traversée du désert{{COLRE}},Eau,Camper dans le désert,Le Rakda,La déesse Myria,Non, aucune}}
+"Campez environ{{NLINE}}{{COLRS,2}}12 heures{{COLRE}}.{{NPAGE}}Si vous campez au{{NLINE}}lever du jour, il fera{{NPAGE}}nuit quand vous{{NLINE}}reprendrez la marche.{{NPAGE}}Si vous campez le{{NLINE}}soir, vous poursuivrez{{NLINE}}votre route au matin!{{NPAGE}}Voulez-vous d'autres{{NLINE}}informations?{{CHOIC,0,2,{{COLRS,2}}Traversée du désert{{COLRE}},Eau,Camper dans le désert,Le Rakda,La déesse Myria,Non, aucune}}
+"Allez-y et emmenez{{NLINE}}ce Rakda avec vous.{{NPAGE}}Si vous vous égarez{{NLINE}}dans le désert, le{{NLINE}}Rakda vous sera{{NPAGE}}utile. Il vous{{NLINE}}ramènera ici.{{NPAGE}}Voulez-vous d'autres{{NLINE}}informations?{{CHOIC,0,2,{{COLRS,2}}Traversée du désert{{COLRE}},Eau,Camper dans le désert,Le Rakda,La déesse Myria,Non, aucune}}
+"Les gens de{{NLINE}}Dragnier croient que{{NPAGE}}vous voulez détruire{{NLINE}}la déesse.{{NLINE}}Supprimez-la!{{NPAGE}}Moi, ça m'est égal,{{NLINE}}je ne ressens plus{{NLINE}}de haine contre les{{NPAGE}}autres. Faites ce qui{{NLINE}}vous semble le mieux.{{NPAGE}}Voulez-vous d'autres{{NLINE}}informations?{{CHOIC,0,2,{{COLRS,2}}Traversée du désert{{COLRE}},Eau,Camper dans le désert,Le Rakda,La déesse Myria,Non, aucune}}
+"Tout est clair alors.{{NLINE}}J'attendrai ici.{{NPAGE}}Si vous avez des{{NLINE}}problèmes, revenez!"
+"Quand vous traver-{{NLINE}}sez le désert, le{{NLINE}}temps s'écoule.{{NPAGE}}Une journée a 24{{NLINE}}heures : 12 heures de{{NLINE}}jour et 12 de  nuit!{{NPAGE}}Vous pouvez mesurer{{NLINE}}le temps en{{NLINE}}comptant vos pas.{{NPAGE}}Vous ferez environ{{NLINE}}{{COLRS,2}}40 pas{{COLRE}} par{{NLINE}}heure.{{NPAGE}}Si vous marchez de{{NLINE}}jour, vous vous{{NLINE}}affaiblissez, alors{{NPAGE}}marchez la nuit quand{{NLINE}}il fait plus frais.{{NPAGE}}Souhaitez-vous plus{{NLINE}}d'informations?{{CHOIC,1,1,Sur le temps,{{COLRS,2}}Les directions{{COLRE}},Quitter le désert,Assez pour l'instant}}
+"Suivez les étoiles{{NLINE}}et vous trouverez votre{{NLINE}}chemin dans le désert!"
+"Et vous ressortirez{{NLINE}}ainsi du désert :{{NPAGE}}suivez d'abord{{NLINE}}l'étoile polaire{{NLINE}}vers le {{COLRS,2}}nord{{COLRE}}.{{NPAGE}}Puis quand vous{{NLINE}}verrez Vénus{{NPAGE}}directement à l'ouest,{{NLINE}}allez vers l'{{COLRS,2}}ouest{{COLRE}}.{{NPAGE}}Continuez vers l'ouest{{NLINE}}jusqu'à ce que vous{{NLINE}}ne voyiez plus Vénus,{{NPAGE}}puis de nouveau{{NLINE}}vers le {{COLRS,2}}nord{{COLRE}}. Après{{NLINE}}3 nuits de marche{{NPAGE}}vous devriez{{NLINE}}rencontrer l'oasis!{{NPAGE}}Je vous le note{{NLINE}}pour que vous{{NLINE}}puissiez le relire.{{NPAGE}}Souhaitez-vous plus{{NLINE}}d'informations?{{CHOIC,1,1,Sur le temps,{{COLRS,2}}Les directions{{COLRE}},Quitter le désert,Assez pour l'instant}}
+Horis{{NLINE}}"Voici l'étoile{{NLINE}}polaire.{{NPAGE}}Elle apparaît toujours{{NLINE}}au nord et ne bouge{{NLINE}}jamais.{{NPAGE}}Si vous la suivez,{{NLINE}}vous irez toujours{{NLINE}}vers le nord."
+Horis{{NLINE}}"C'est la 'fausse{{NLINE}}étoile polaire'.{{NPAGE}}Elle apparaît parfois,{{NLINE}}selon le jour,{{NLINE}}à différentes{{NPAGE}}hauteurs et peut{{NLINE}}vous tromper.{{NPAGE}}Ne la confondez-pas{{NLINE}}avec la vraie!"
+Horis{{NLINE}}"Et voici{{NLINE}}Vénus.{{NPAGE}}Elle apparaît toujours{{NLINE}}à l'ouest, mais{{NLINE}}pas toujours à la{{NPAGE}}même hauteur ni au{{NLINE}}même endroit.{{NPAGE}}Si vous êtes au milieu{{NLINE}}du désert elle devrait{{NLINE}}être à l'ouest."
+Horis{{NLINE}}"Si vous perdez{{NLINE}}le sens de{{NPAGE}}l'orientation,{{NLINE}}vous êtes perdus!{{NPAGE}}Fixez donc toujours{{NLINE}}vos yeux sur les{{NLINE}}étoiles!"
+"Retenez simplement{{NLINE}}une chose :{{NPAGE}}Après chaque combat{{NLINE}}ou départ, assurez-vous{{NPAGE}}que vous vous{{NLINE}}dirigez dans la{{NLINE}}bonne direction!{{NPAGE}}Si vous l'oubliez,{{NLINE}}vous connaîtrez de{{NLINE}}graves problèmes!{{NPAGE}}Souhaitez-vous plus{{NLINE}}d'informations?{{CHOIC,1,1,Sur le temps,{{COLRS,2}}Les direction{{COLRE}},Quitter le désert,Assez pour l'instant}}
+"Remplissez{{NLINE}}votre gourde.{{NPAGE}}Vous aurez besoin.{{CHOIC,2,1,d'eau,Conserver l'eau,Oui.}}
+"Prenez la cruche{{NLINE}}d'eau et remplissez{{NLINE}}votre {{COLRS,2}}gourde{{COLRE}}!{{NPAGE}}Votre gourde peut{{NLINE}}contenir {{COLRS,2}}16{{COLRE}}{{NLINE}}rations d'eau!{{NPAGE}}Une ration d'eau{{NLINE}}suffit pour toute{{NLINE}}l'équipe.{{NPAGE}}Pensez-y toujours:{{NLINE}}buvez avant qu'il{{NLINE}}soit trop tard!{{NPAGE}}Si vous ne faites rien{{NLINE}}les {{COLRS,2}}PV MAX baisseront{{NLINE}}sans cesse!"{{COLRE}}
+Que voudrais-tu{{NLINE}}faire?{{CHOIC,3,2,Te reposer,Sauvegarder,Changer de membres,Voir les compétences,Voir liste principale,Rien de tout ça}}
+"Le Rakda est votre{{NLINE}}meilleur ami dans le{{NLINE}}désert.{{NPAGE}}Si vous vous{{NLINE}}perdez, il vous{{NLINE}}ramènera!"
+Si tu le tues{{NLINE}}maintenant, adieu{{NLINE}}le désert!
+{{TXTBX,01}}Horis{{NLINE}}"Voulez-vous déjà{{NLINE}}arrêter?{{CHOIC,4,1,Aller dans le désert,Retourner,Rien entreprendre}}
+{{TXTBX,01}}"Alors attendez{{NLINE}}qu'il fasse nuit{{NLINE}}pour partir!{{NPAGE}}Bonne chance!"
+"D'autres préparations{{NLINE}}à faire?{{NPAGE}}Bon,{{NLINE}}alors j'attendrai ici{{NLINE}}que vous soyez prêts."
+{{TXTBX,01}}L'instinct domestique{{NLINE}}du Rakda le ramène{{NLINE}}à son camp de base!
+{{TXTBX,01}}L'instinct domestique{{NLINE}}du Rakda le ramène{{NLINE}}à son camp de base!
+{{TXTBX,06}}Horis{{NLINE}}"Alors vous êtes{{NLINE}}de retour?"
+{{TXTBX,06}}Horis{{NLINE}}"Il ne faut rien{{NLINE}}précipiter.{{NPAGE}}Prenez votre temps{{NLINE}}et habituez-vous au{{NLINE}}désert.{{NPAGE}}N'oubliez pas de{{NLINE}}remplir vos gourdes{{NLINE}}avant de partir!"
+{{CHRTR}} remplissez les{{NLINE}}gourdes.{{NPAGE}}Tu as maintenant 16{{NLINE}}rations d'eau!
+{{TXTBX,01}}L'équipe tombée{{NLINE}}est sauvée par Horis{{NLINE}}et son Rakda.
+{{TXTBX,01}}L'équipe tombée{{NLINE}}est sauvée par Horis{{NLINE}}et son Rakda.
+{{TXTBX,06}}Horis{{NLINE}}"C'était {{NLINE}}moins une!"
+{{TXTBX,06}}Horis{{NLINE}}"Ne soyez pas trop{{NLINE}}sous pression.{{NPAGE}}Pensez à observer{{NLINE}}les étoiles et vous{{NLINE}}réussirez."
+{{TXTBX,06}}Horis{{NLINE}}"Venez prendre de{{NLINE}}l'eau et un Rakda,{{NPAGE}}quand vous{{NLINE}}serez prêts!"
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!
+Pas besoin de{{NLINE}}repos. Allons-y!

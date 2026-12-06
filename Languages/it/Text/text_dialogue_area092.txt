@@ -1,0 +1,53 @@
+Addestrarsiaddestrarsi!{{NLINE}}Miaddestro!
+{{TXTBX,81}} {{NLINE}}Quella notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La seconda notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La terza notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La quarta notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La quinta notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La sesta notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}La settima notte{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}L'ultima notte{{DURTN,48}}
+{{TXTBX,05}}Beyd{{NLINE}}"Grazie per avermi{{NLINE}}aspettato.{{NPAGE}}Nessuno ci disturberà{{NLINE}}qui…
+{{TXTBX,05}}Beyd{{NLINE}}"Iniziamo…{{NPAGE}}Adesso, potrei avere{{NLINE}}l'equipaggiamento che{{NLINE}}avete preso per me?
+{{TXTBX,05}}Beyd{{NLINE}}"Ok, sembra esserci{{NLINE}}tutto…{{NPAGE}}Quando siete pronti,{{NLINE}}fatemelo sapere.
+"Siete pronti?{{CHOIC,0,2,Non ancora,Come funziona?,{{COLRS,2}}Procediamo!{{COLRE}},Equipaggia Beyd,Cambia compagno,Finisci addestramento}}
+"Ok, aspetterò…{{NLINE}}Quando siete pronti…
+"D'accordo allora, vi{{NLINE}}spiegherò come funziona.{{CHOIC,1,0,Ok,Dopo}}
+"Venite ad affrontarmi!
+"Avete deciso di cambiare{{NLINE}}il mio equipaggiamento?
+"Volete cambiare i miei{{NLINE}}avversari, giusto?
+"Cosa! Volete finire{{NLINE}}l'addestramento!?{{NPAGE}}P-p-{{PAUSE}}perché!?{{NLINE}}Non abbiamo nemmeno{{NLINE}}iniziato!{{NPAGE}}Sicuri di voler smettere?{{CHOIC,2,0,Sì,No}}
+"Oh…{{PAUSE}} d'accordo allora…{{NPAGE}}Credo che per stasera{{NLINE}}sia tutto…{{NPAGE}}Ci vediamo domani notte.
+{{TXTBX,06}}Beyd{{NLINE}}"Uhm…{{PAUSE}} non posso{{NLINE}}addestrarmi senza{{NPAGE}}l'equipaggiamento…{{NPAGE}}Posso usare qualsiasi{{NLINE}}cosa usi Ryu…{{NPAGE}}Una volta che avrete{{NLINE}}qualcosa, venite da me…
+"Posso avere il mio{{NLINE}}equipaggiamento?{{NPAGE}}Potete cambiarmi{{NLINE}}equipaggiamento finché{{NLINE}}ci addestriamo,{{NPAGE}}ma non possiamo iniziare{{NLINE}}se non ho una spada ed{{NLINE}}un'armatura.{{CHOIC,3,1, Equipaggia Beyd, Non abbiamo nulla!}}
+Beyd{{NLINE}}"Cosa…? Non vi avevo{{NLINE}}dato 1000 zenny?{{NPAGE}}Oh, beh…{{PAUSE}} d'accordo,{{NLINE}}eccovi altri 1000 zenny…{{NPAGE}}Portatemi domani sera{{NLINE}}dell'equipaggiamento, ok?
+Ricevi 1000 zenny!
+Beyd{{NLINE}}"C-c-c-c-{{PAUSE}}cosa!{{NPAGE}}Non ho altri soldi!{{NPAGE}}Non riuscite a procurarmi{{NLINE}}qualcosa con i 2000 zenny{{NLINE}}che vi ho dato?
+{{TXTBX,06}}Beyd{{NLINE}}"Ecco come funziona.{{NPAGE}}Prima di tutto, per{{NLINE}}rafforzare la mia {{COLRS,2}}Difesa{{COLRE}}…
+{{TXTBX,06}}Beyd{{NLINE}}"Attaccatemi quando mi{{NLINE}}sto difendendo…{{NPAGE}}In questo modo…
+{{TXTBX,06}}Beyd{{NLINE}}"La mia Difesa salirà in{{NLINE}}base al {{COLRS,2}}numero{{COLRE}} di volte{{NPAGE}}con cui sono stato{{NLINE}}attaccato…{{NPAGE}}Visto che inizialmente non{{NLINE}}avrò molti PV, mi difenderò{{NLINE}}molto, quindi dateci{{NPAGE}}dentro, intesi?
+{{TXTBX,06}}Beyd{{NLINE}}"Se attacco ed infliggo{{NLINE}}danni, la mia {{COLRS,2}}Forza{{COLRE}} salirà.{{NPAGE}}Di quanto, dipenderà dal{{NLINE}}{{COLRS,2}}danno{{COLRE}} inflitto…{{NPAGE}}Mirerò sempre alla{{NLINE}}persona con la{{NLINE}}{{COLRS,2}}Difesa più bassa{{COLRE}}, ok?
+{{TXTBX,06}}Beyd{{NLINE}}"A seconda del danno che{{NLINE}}ricevo…{{NPAGE}}I miei {{COLRS,2}}PV massimi{{COLRE}}{{NLINE}}saliranno…
+{{TXTBX,06}}Beyd{{NLINE}}"Posso essere curato{{NLINE}}durante lo scontro,{{NPAGE}}quindi cercate di farlo{{NLINE}}durare quanto più{{NLINE}}possibile, è il modo{{NPAGE}}migliore per rafforzarmi.
+{{TXTBX,06}}Beyd{{NLINE}}"La sessione notturna{{NLINE}}d'addestramento finisce{{NPAGE}}quando il riquadro a{{NLINE}}schermo delle {{COLRS,2}}fasi rimaste{{COLRE}}{{NLINE}}scende a '0' oppure…
+{{TXTBX,06}}Beyd{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Tutti voi oppure io{{NLINE}}saremo al tappeto.
+{{TXTBX,06}}Beyd{{NLINE}}"Ebbene… fin qui ci siamo?{{NPAGE}}Avvisatemi quando siete{{NLINE}}pronti ad iniziare.
+Beyd{{NLINE}}"Per stasera, allora è{{NLINE}}tutto…{{NPAGE}}I risultati di stasera{{NLINE}}sono…
+Beyd{{NLINE}}"Devo diventare più forte…{{NPAGE}}Così da poter andare al{{NLINE}}faro e ripararlo prima di{{NLINE}}Zig…{{NPAGE}}Ci vediamo domani notte!
+{{TXTBX,05}}Iggy{{NLINE}}"Qui si deciderà chi andrà{{NLINE}}al faro per ripararlo!{{NPAGE}}Beyd o il capo?
+{{TXTBX,05}}Iggy{{NLINE}}"Ascoltate!{{NLINE}}{{PAUSE}}Questo è un duello, intesi?{{NPAGE}}Nessuna intromissione,{{NLINE}}intesi? State laggiù e{{NLINE}}guardate!
+{{COLRS,4}}Beh, magari una mano a{{COLRE}}{{NLINE}}{{COLRS,4}}Beyd di{{COLRE}} {{COLRS,2}}nascosto{{COLRE}} {{COLRS,4}}possiamo{{COLRE}}{{NLINE}}{{COLRS,4}}anche dargliela, no?{{COLRE}}
+{{TXTBX,05}}Iggy{{NLINE}}"Pronti…{{NLINE}}3… 2… 1…{{NPAGE}}Combattete!
+{{TXTBX,05}}Iggy{{NLINE}}"Ehi! Che vi avevo detto!{{NPAGE}}Niente intromissioni!{{NLINE}}Adesso dobbiamo rifare{{NLINE}}tutto da capo… cavolo!
+{{COLRS,4}}Oops! È stato troppo{{COLRE}}{{NLINE}}{{COLRS,4}}evidente…{{COLRE}}{{NPAGE}}{{COLRS,4}}Dobbiamo attendere{{COLRE}}{{NLINE}}{{COLRS,4}}l'attimo in cui{{COLRE}} {{COLRS,2}}Zig{{COLRE}} {{COLRS,4}}guarda{{COLRE}}{{NLINE}}{{COLRS,2}}dall'altro lato…{{COLRE}}
+Iggy{{NLINE}}"Fermi!{{NLINE}}Il vincitore è… Zig!{{NPAGE}}Sapevo avresti vinto,{{NLINE}}capo!
+{{COLRS,4}}Beyd ha perso…{{COLRE}}{{NPAGE}}{{COLRS,4}}Dovremo addestrarlo{{COLRE}}{{NLINE}}{{COLRS,4}}più intensamente e{{COLRE}}{{NLINE}}{{COLRS,4}}riprovarci…{{COLRE}}
+{{TXTBX,06}}Beyd{{NLINE}}"Ho…{{PAUSE}}{{PAUSE}} ho vinto…
+{{TXTBX,05}}Iggy{{NLINE}}"Oh no! Capo! Non ci credo!{{NPAGE}}Come ha potuto il grande{{NLINE}}Zig perdere contro Beyd?
+{{TXTBX,06}}Shadis{{NLINE}}"Beyd…{{NPAGE}}Stai bene?{{NLINE}}Guardati… sembri{{NLINE}}stremato…
+{{TXTBX,06}}Beyd{{NLINE}}"Se non fosse stato per…{{PAUSE}}{{NLINE}}il vostro aiuto, non sarei{{NPAGE}}mai riuscito a battere{{NLINE}}Zig.
+{{TXTBX,06}}Beyd{{NLINE}}"{{CHRTR}}, se non mi avessi{{NLINE}}convinto ad affrontare{{NPAGE}}Zig, sarei…
+{{TXTBX,06}}Beyd{{NLINE}}"Sarei…{{NPAGE}}Sarei rimasto il vecchio e{{NLINE}}patetico Beyd di sempre…
+{{TXTBX,06}}Beyd{{NLINE}}"Shadis…{{NLINE}}Voglio aiutarti.{{NPAGE}}Occupiamoci della gilda…{{NPAGE}}Insieme!
+{{TXTBX,05}}Iggy{{NLINE}}"Capo! Capo!{{NPAGE}}Lo hai sentito!?{{NLINE}}Capo! …Capo!{{NLINE}}Svegliati, Capo!
+{{TXTBX,06}}Beyd{{NLINE}}"Grazie… grazie mille…{{NPAGE}}Non so cosa ci riservi il{{NLINE}}futuro, ma…{{NPAGE}}Shadis ed io riusciremo{{NLINE}}a cavarcela in qualche{{NLINE}}modo… insieme!

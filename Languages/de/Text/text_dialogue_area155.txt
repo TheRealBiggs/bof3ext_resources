@@ -1,0 +1,18 @@
+"Ihr seid nicht von{{NLINE}}hier, stimmt's?"
+"Ihr seid nicht von{{NLINE}}hier, stimmt's?"
+"Von hier kriegen wir{{NLINE}}unseren Maschinen-{{NPAGE}}Schrott. Wo er her-{{NLINE}}kommt, weiß ich nicht."
+"Wir nennen diese{{NLINE}}Stadt Convinaught.{{NPAGE}}Es soll dort{{NLINE}}nichts außer Schrott{{NLINE}}und Wüste geben."
+"Das automatische{{NLINE}}Schiff scheint zurück{{NPAGE}}zu sein! Kamt Ihr{{NLINE}}mit ihm her?"
+"Ich bin ein Roboter."
+"Es ist ein mecha-{{NLINE}}nischer Soldat,{{NPAGE}}doch er sieht nicht{{NLINE}}furchterregend aus."
+"Bubububububu."
+"Viguadeviubidebuvau{{NLINE}}Debuiaviuvuvvaguguu{{NLINE}}Oubideauivvui?{{CHOIC,0,2,Viguadebibide,Viubidebuudevu,Vuguguuoubidea,Vuvuvuvuuii,Aviubuuvvugu,Buiavivuuuvvugu}}
+"Vuvuvuvu."
+"Vuvuvuvuvuvuvu."
+"Vivi."{{NPAGE}}Der Roboter gab Euch{{NLINE}}{{PRMTR,0}}.
+"Ihr wollt rasten?{{NLINE}}Macht weiter!"
+"Ihr braucht Waffen?"
+Ihr sucht nach etwas?
+"Ihr seid gekommen,{{NLINE}}Gott zu suchen?{{NPAGE}}Keine Ahnung{{NLINE}}davon!"
+"Wir benutzen die{{NLINE}}Maschinen nur, um{{NLINE}}Schrott aufs Schiff{{NPAGE}}zu laden. Mehr{{NLINE}}weiß ich nicht."
+"Sieht aus wie ein{{NLINE}}Maschinen-Soldat."

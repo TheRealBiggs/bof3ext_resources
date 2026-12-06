@@ -1,0 +1,12 @@
+Atacar
+‡
+Examinar
+
+Defender
+AutoAtacar
+ContraAtaque
+Crítico
+Golpe Suerte
+Golpe Letal
+Escapar
+Contra

@@ -1,0 +1,256 @@
+"Ehi, ragazzino!{{NPAGE}}Se te ne vai in giro in{{NLINE}}questo modo finirai per{{NLINE}}farti divorare dai lupi{{NPAGE}}o da qualcosa di simile!
+"Ehi, ragazzino!{{NPAGE}}Se te ne vai in giro in{{NLINE}}questo modo finirai per{{NLINE}}farti divorare dai lupi{{NPAGE}}o da qualcosa di simile!
+"C'è un vecchio di nome{{NLINE}}Bunyan che vive qui nel{{NLINE}}bosco…{{NPAGE}}È un tipo strano…{{NPAGE}}Nessuno sano di mente{{NLINE}}andrebbe mai a vivere{{NLINE}}in un bosco!
+"Neppure nella foresta si{{NLINE}}riesce a trovare qualcosa{{NLINE}}con cui sfamarsi…{{NPAGE}}Mi chiedo, che faremo{{NLINE}}adesso?
+"Bunyan è un ottimo{{NLINE}}cacciatore, ma mi chiedo{{NLINE}}se persino lui riesca a{{NPAGE}}cacciare qualcosa da{{NLINE}}mangiare ora come ora…
+"Quel mostro sul Monte{{NLINE}}Glaus è sceso fino alla{{NLINE}}foresta e ha mangiato{{NPAGE}}tutti gli animali!{{NLINE}}Che cosa faremo adesso?
+"La gente fa finta di non{{NLINE}}vedere i ladri solo quando{{NLINE}}ne ha abbastanza per se{{NPAGE}}stessa. In un anno di{{NLINE}}magra come questo,{{NLINE}}nessuno vi sarà amico!
+È chiusa!{{NLINE}}Rei potrebbe scassinare{{NLINE}}la serratura…
+Rei forza la serratura!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Rei{{NLINE}}"Proprio come pensavo…{{NLINE}}Non c'è nessuno in casa!
+Teepo{{NLINE}}"Tieni gli occhi aperti,{{NLINE}}Ryu…{{NPAGE}}Qualcuno potrebbe{{NLINE}}sentirci se facciamo{{NLINE}}troppo rumore…
+Rei{{NLINE}}"Ok, sarà meglio dividersi,{{NLINE}}setacciamo questo posto{{NPAGE}}da cima a fondo senza{{NLINE}}far troppo rumore!
+{{TXTBX,05}}Rei{{NLINE}}"Deve esserci del cibo da{{NLINE}}qualche parte…
+Rei{{NLINE}}"Ryu! Shhhhhhhhh!!
+{{TXTBX,06}}Teepo{{NLINE}}"Rilassati!{{NLINE}}Calmati, Ryu!
+"Cibo, cibo…{{NLINE}}Dove l'avrà messo?
+"Attento a dove metti i{{NLINE}}piedi Ryu…
+{{TXTBX,03}}Teepo{{NLINE}}"Ehi! Non possiamo mollare,{{NLINE}}Ryu!
+{{TXTBX,05}}Rei{{NLINE}}"Trovato qualcosa?
+{{TXTBX,05}}Teepo{{NLINE}}"Ehi!{{NLINE}}La dispensa, c'è del cibo!
+{{TXTBX,05}}Teepo{{NLINE}}"Perfetto!! Andiamo!{{NLINE}}Meglio tagliare la corda!
+Rei{{NLINE}}"Oh-oh…{{NPAGE}}Il vecchio Bunyan è{{NLINE}}tornato a casa… gulp!
+Rei{{NLINE}}"{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}Le cose si complicano…{{NPAGE}}Meglio controllare…
+{{TXTBX,04}}Rei{{NLINE}}"Se dovesse succedere{{NLINE}}qualcosa, io lo distrarrò,{{NPAGE}}mentre voi due vi darete{{NLINE}}alla fuga… intesi?
+Teepo{{NLINE}}"…Ehi, andrà tutto bene…{{NPAGE}}È impossibile che Rei{{NLINE}}si faccia…
+Teepo{{NLINE}}"{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.Uhm, credo farei meglio{{NLINE}}a vedere che succede.
+{{TXTBX,04}}Teepo{{NLINE}}"Non preoccuparti…{{NPAGE}}riusciremo ad andarcene{{NLINE}}da qui, {{EFCTS}}giusto?{{EFCTE}}{{EFCTX,00}}
+Bunyan{{NLINE}}"Sapevo foste dei buoni a{{NLINE}}nulla…{{NPAGE}}Ma non credevo poteste{{NLINE}}scendere così in basso!
+Bunyan{{NLINE}}"In periodi del genere,{{NLINE}}quando si soffre la fame…{{NPAGE}}Non sapete che chi non{{NLINE}}lavora non mangia?
+{{TXTBX,06}}Teepo{{NLINE}}"Piantala!{{NLINE}}Stavamo lavorando!
+Bunyan{{NLINE}}"Ancora non ci arrivi,{{NLINE}}vero?{{NPAGE}}Rubare alla gente non{{NLINE}}è un lavoro onesto!{{NPAGE}}Ho una mezza idea di{{NLINE}}scaricarvi nel bosco…{{NLINE}}Ma…
+Bunyan{{NLINE}}"Ancora non ci arrivi,{{NLINE}}vero?{{NPAGE}}Rubare alla gente non{{NLINE}}è un lavoro onesto!{{NPAGE}}Ho una mezza idea di{{NLINE}}scaricarvi nel bosco…{{NLINE}}Ma…
+Bunyan{{NLINE}}"Se promettete di fare{{NLINE}}ammenda…{{NPAGE}}Potrei perdonarvi e{{NLINE}}lasciarvi andare…
+{{TXTBX,05}}Rei{{NLINE}}"Che hai in mente?
+Bunyan{{NLINE}}"Rei, tu sei giovane e{{NLINE}}robusto, non è vero?{{NPAGE}}Avrei un lavoretto per{{NLINE}}te…
+Bunyan{{NLINE}}"Hai sentito parlare del{{NLINE}}Monte Glaus, vero?{{NPAGE}}La grande montagna a{{NLINE}}nord del bosco…?
+Bunyan{{NLINE}}"Beh, la riconoscerai{{NLINE}}quando la vedrai…{{NPAGE}}Vorrei che tu andassi{{NLINE}}lassù… intesi?
+{{TXTBX,06}}Rei{{NLINE}}"Da solo…?{{NLINE}}E cosa ne sarà di loro?
+Bunyan{{NLINE}}"Non preoccuparti…{{NPAGE}}Ho qualcos'altro in mente{{NLINE}}per loro due…
+{{TXTBX,06}}Rei{{NLINE}}"Intendi tenerli in ostaggio{{NLINE}}così che faccia ciò che{{NPAGE}}vuoi, giusto?
+{{TXTBX,06}}Rei{{NLINE}}"D'accordo…{{NLINE}}Lo farò.{{NPAGE}}Non so cosa tu abbia{{NLINE}}in mente, ma andrò sul{{NLINE}}Monte Glaus…{{NPAGE}}Teepo, tieni d'occhio{{NLINE}}Ryu…
+{{TXTBX,05}}Teepo{{NLINE}}"Ehi! Vecchio!{{NPAGE}}Che dobbiamo fare{{NLINE}}per te!?
+Bunyan{{NLINE}}"Lavorare, Teepo!{{NPAGE}}Se vuoi mangiare, devi{{NLINE}}imparare a lavorare…{{NLINE}}Lo capisci?
+Bunyan{{NLINE}}"Voglio che tagliate dei{{NLINE}}ciocchi di legno…{{NPAGE}}"Molto semplice…{{NLINE}}Teepo piazza il ciocco e{{NLINE}}Ryu lo taglia…{{NPAGE}}Sai come usare una{{NLINE}}spada, vero?{{NLINE}}Con il Tasto {{COLRS,6}}{{SYM82}}{{COLRE}}!{{NPAGE}}Scagliando il colpo troppo{{NLINE}}in fretta però finirai per{{NLINE}}colpire Teepo…{{NPAGE}}Mentre se sei lento{{NLINE}}mancherai il ciocco di{{NLINE}}legno…{{NPAGE}}Tagliatene più che{{NLINE}}potete finché non vi{{NLINE}}dirò di fermarvi…{{NPAGE}}Avete capito?{{CHOIC,0,0,Sì,No}}
+"Molto semplice…{{NLINE}}Teepo piazza il ciocco e{{NLINE}}Ryu lo taglia…{{NPAGE}}Sai come usare una{{NLINE}}spada, vero?{{NLINE}}Con il Tasto {{COLRS,6}}{{SYM82}}{{COLRE}}!{{NPAGE}}Scagliando il colpo troppo{{NLINE}}in fretta però finirai per{{NLINE}}colpire Teepo…{{NPAGE}}Mentre se sei lento{{NLINE}}mancherai il ciocco di{{NLINE}}legno…{{NPAGE}}Tagliatene più che{{NLINE}}potete finché non vi{{NLINE}}dirò di fermarvi…{{NPAGE}}Avete capito?{{CHOIC,0,0,Sì,No}}
+{{TXTBX,05}}Teepo{{NLINE}}"Ehi, nessun problema!{{NPAGE}}Potremmo farlo anche ad{{NLINE}}occhi chiusi!
+{{TXTBX,05}}Teepo{{NLINE}}"Forza, Ryu! Diamoci da{{NLINE}}fare!
+Bunyan{{NLINE}}"Bene, allora…{{NLINE}}{{PAUSE}}…{{PAUSE}}…Iniziate!
+Bunyan{{NLINE}}"Fermatevi!
+Bunyan{{NLINE}}"Uhmm! Solo {{PRMTR,0}}…?{{NPAGE}}Temo non abbiate ancora{{NLINE}}imparato la lezione…
+Bunyan{{NLINE}}"Riprovate!{{NPAGE}}Pronti.{{PAUSE}}.{{PAUSE}}.{{PAUSE}} via!
+Bunyan{{NLINE}}"Mmmm… {{PRMTR,0}} ciocchi…{{NPAGE}}Non male…
+{{TXTBX,05}}Teepo{{NLINE}}"Fatto! Abbiamo lavorato,{{NLINE}}visto?{{NPAGE}}Ora non ti lamenterai se{{NLINE}}rubiamo di nuovo, giusto?
+Bunyan{{NLINE}}"Se continui su questa{{NLINE}}strada, un giorno di{{NPAGE}}questi ti caccerai nei{{NLINE}}guai… non lo capisci?
+{{TXTBX,05}}Teepo{{NLINE}}"Ah ah ah! E chi se ne{{NLINE}}frega?{{NPAGE}}Tanto prima o poi ce ne{{NLINE}}andremo via da qui…{{NPAGE}}Non ho paura di niente!
+{{TXTBX,05}}Teepo{{NLINE}}"Forza, Ryu…{{NLINE}}Andiamo da Rei!
+"Che sta dicendo il{{NLINE}}vecchio…?{{NPAGE}}'Tanto va la gatta al{{NLINE}}lardo che ci lascia lo{{NLINE}}zampino…'
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Per il Monte Glaus{{NPAGE}}Meglio controllare{{NLINE}}l'equipaggiamento prima{{NLINE}}di incamminarsi!
+Non abbandonate i rifiuti!
+Proteggiamo la foresta!{{NPAGE}}Non calciare, rovinare{{NLINE}}o danneggiare gli alberi!

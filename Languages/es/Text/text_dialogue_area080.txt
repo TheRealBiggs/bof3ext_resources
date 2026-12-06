@@ -1,0 +1,234 @@
+{{TXTBX,06}}Nina{{NLINE}}"Ganamos...{{NLINE}}{{PAUSE}}qué alegría... 
+{{TXTBX,06}}Nina{{NLINE}}"Ganamos...{{NLINE}}{{PAUSE}}qué alegría... 
+{{TXTBX,05}}Chica ring{{NLINE}}"Sí, o sea... {{NPAGE}}Me quedé así como,{{NLINE}}sorprendida, ¿sabes?{{NPAGE}}O sea, quien iba a{{NLINE}}pensar que unos niños{{NPAGE}}como Ryu y Nina{{NLINE}}ganarían, ¿sabes? 
+{{TXTBX,05}}Chica ring{{NLINE}}"Vale, la siguiente{{NLINE}}pelea es en la{{NPAGE}}"Sala de Magia Nula",{{NLINE}}o sea, lucharéis{{NPAGE}}contra el equipo de{{NLINE}}Emitai, ¿sabes?{{NPAGE}}O sea, buena suerte,{{NLINE}}¿OK? 
+{{TXTBX,06}}Nina{{NLINE}}"¡Hagámoslo!{{NPAGE}}Así lograremos salir{{NLINE}}de aquí...
+"Garr usará ahora{{NLINE}}este cuarto {{NPAGE}}Tú debes ir a la{{NLINE}}"Sala de Magia Nula" 
+"No sé...A mí me{{NLINE}}gusta sostener a la{{NLINE}}gente en la lava...{{NPAGE}}¿No te parece{{NLINE}}divertido? 
+"¿Que si me hace{{NLINE}}daño la lava? {{NPAGE}}Qué va, para nada...{{NLINE}}¡Estoy acostumbrado! 
+"Somos los Dodai {{NPAGE}}Nuestro trabajo es{{NLINE}}sostener a la gente{{NLINE}}en el "Salón del Fuego"{{NPAGE}}¿Vas a entrar?{{NLINE}}Entonces, deseános{{NLINE}}suerte, tronco 
+"Empecé a trabajar aquí{{NLINE}}hace un rato, pero...  {{NPAGE}}¡Si quieres mi opinión,{{NLINE}}esto es un trabajo para{{NLINE}}un hombre de verdad!  
+"Asegúrate de escoger{{NLINE}}un buen arma antes{{NLINE}}de combatir  
+"¡Bievenido! ¿Qué {{NLINE}}puedo ofrecerte?  
+"El mejor ataque es{{NLINE}}una buena defensa...{{NLINE}}¿Era así?  
+"Aquí está el{{NLINE}}"Salón del Fuego"
+"Esta es la entrada al{{NLINE}}"Salón de los Reyes"...{{NPAGE}}A mi izquierda se{{NLINE}}encuentra la "Sala{{NLINE}}de la Magia Nula"
+"......... {{NPAGE}}Debe estar muy seguro{{NLINE}}de sí mismo...fíjate {{NLINE}}cómo sonríe  
+"Muchi, combatirás en{{NLINE}}un uno-contra-uno {{NLINE}}contra el equipo de {{NPAGE}}Emitai...¿Me oyes? 
+"En este salón, los {{NLINE}}combates son de {{NLINE}}uno-contra-uno... {{NPAGE}}¡Deséame suerte!  
+"¡¡Emitai!!
+"¡Tú puedes, Emitai!  
+"...Si Ryu y sus{{NLINE}}amigos ganan la{{NLINE}}primera ronda...{{NPAGE}}En la siguiente se{{NLINE}}enfrentarán con Emitai{{NLINE}}o Muchi... 
+"murmullo-murmullo-{{NLINE}}gruñido-murmullo-{{NLINE}}gruñido...      
+"¡Hey, Kenichi!{{NLINE}}Date prisa, ¿quieres?{{NPAGE}}Siempre haces igual...{{NLINE}}¡Te quedas ahí{{NLINE}}meditando o algo! 
+"Me llaman Galypaw{{NPAGE}}Espero encontrarme{{NLINE}}contigo en el{{NLINE}}combate final{{NPAGE}}¡Buena suerte!
+"¡He oído que ese  {{NLINE}}tal Kenichi es brutal! 
+"Vamos a ganar...{{NPAGE}}Tío, esas azafatas{{NLINE}}están muy buenas,{{NLINE}}¿verdad?
+"¡Nuestra "Trampa{{NLINE}}Mental" es invencible!{{NPAGE}}Hey, las chicas del{{NLINE}}ring son muy lindas,{{NLINE}}¿verdad?
+"¡Nadie tiene la más{{NLINE}}mínima posibilidad{{NLINE}}contra nosotros!{{NPAGE}}Oye, estas azafatas{{NLINE}}son la bomba,{{NLINE}}¿no crees?
+"No me gusta nada  {{NLINE}}la forma en que me {{NLINE}}miran...    
+"No te preocupes,  {{NLINE}}Lyla...Papá ganará {{NLINE}}por ti...    
+"Mamá, papá va a ganar,{{NLINE}}¿verdad?{{NLINE}}cof cof cof... 
+"¿Eres Ryu?{{NPAGE}}Tu segundo combate será{{NLINE}}aquí, contra el equipo{{NLINE}}de Emitai...{{NPAGE}}¿Quieres que te{{NLINE}}explique las reglas? {{CHOIC,0,0,Sí ,No}}
+"¿Estás listo? {{CHOIC,1,0,Sí ,No}}
+"De acuerdo, vuelve{{NLINE}}cuando estés preparado,{{NLINE}}¿vale?
+"Aquí, en el "Salón de{{NLINE}}la Magia Nula", se lucha{{NLINE}}en equipos de 3...{{NPAGE}}A la hora de elegir{{NLINE}}qué miembros pelearán,{{NLINE}}has de tener en cuenta{{NPAGE}}que no se puede usar{{NLINE}}magia...ten cuidado
+"Sois el equipo de{{NLINE}}Ryu, ¿no? {{NPAGE}}¿Conoces las reglas{{NLINE}}del Salón del Fuego?{{CHOIC,0,0,No,Sí }}
+"Aquí, los miembros de{{NLINE}}ambos equipos pelearán{{NLINE}}en duelos individuales.{{NPAGE}}El orden en que luchen{{NLINE}}será el mismo que tu{{NLINE}}formación de batalla.{{NPAGE}}Puedes ganar derrotando{{NLINE}}a tus tres rivales, o{{NLINE}}bien volcando la{{NPAGE}}plataforma del equipo{{NLINE}}contrario.{{NPAGE}}El Dodai que sujeta{{NLINE}}la plataforma tiene{{NLINE}}un cierto número de PV{{NPAGE}}Puedes optar por{{NLINE}}concentrar tus ataques{{NLINE}}sobre el Dodai
+"¿Ganaste? {{NPAGE}}¡La Diosa de la Fortuna{{NLINE}}es muy caprichosa! 
+"Tú ser pequeño, tú ser{{NLINE}}fácil de sostener
+"Oh, no...{{NPAGE}}Yo tener que sostener{{NLINE}}a Garr... {{NPAGE}}¡El ser fuerte, pero{{NLINE}}también ser pesado!
+"¡Ese memo de Kenichi!{{NLINE}}¡Mucho hablar, pero{{NLINE}}luego...!  {{NPAGE}}Bueno,{{PAUSE}} ¡si Galypaw {{NLINE}}y yo podemos luchar,{{NLINE}}no habrá problemas!  
+"¡Garr pelea solo,{{NLINE}}pero ha vencido incluso{{NLINE}}a equipos enteros! 
+"Hay algo extraño{{NLINE}}en los ojos de ese{{NLINE}}tal Kenichi...{{NPAGE}}Yo en tu lugar,{{NLINE}}tendría cuidado{{NLINE}}con él
+"Este equipo parece{{NLINE}}poderoso... {{NPAGE}}Tal vez sean capaces {{NLINE}}de derrotar a Garr...
+"¡El equipo de Muchi{{NLINE}}no ha dicho nada en{{NLINE}}todo el rato!{{NPAGE}}Aceptaron su derrota{{NLINE}}sin rechistar.
+"¿Viste el combate de{{NLINE}}Emitai? ¡Fue asombroso!{{NPAGE}}Fue tal que así...¡ZAP!{{NLINE}}Un hechizo enorme y{{NLINE}}¡BOOM!
+"Sí, pero Emitai lo {{NLINE}}va a pasar mal ahora...{{NPAGE}}Es decir, no podrá usar{{NLINE}}su magia en el Salón de{{NLINE}}la Magia Nula, ¿no?  
+"Qué suerte, ¿eh?{{NPAGE}}¡Emitai no podrá{{NLINE}}usar su poderosa{{NLINE}}magia contra ti! 
+"La hija de Emitai{{NLINE}}está muy enferma...{{NPAGE}}Creo que no vivirá{{NLINE}}mucho más sin una{{NLINE}}operación{{NPAGE}}Emitai lucha por{{NLINE}}ella...Debe de{{NLINE}}quererla mucho 
+De acuerdo...  {{NLINE}}¡Muy bien, vamos allá!
+De acuerdo...  {{NLINE}}¡Muy bien, vamos allá!
+"¡A por ellos,{{NLINE}}Ryu!  
+"¡Buena suerte,{{NLINE}}señorita Nina!  
+"¡Su turno,{{NLINE}}Srta. Momo!
+"¡Adelante, Peco! {{NPAGE}}Hmm...¿Es capaz de {{NLINE}}entender lo que digo? 
+Es el turno de Ryu
+Nina{{NLINE}}"Allá voy... {{NPAGE}}Tranquilos...He{{NLINE}}estado practicando...{{NLINE}}¡Todo irá bien!
+Momo{{NLINE}}"...{{PAUSE}}¡Es mi turno!
+Momo {{NLINE}}"Bien, allá voy...  {{NPAGE}}Pero no esperéis  {{NLINE}}demasiado de mí   
+Nina{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}...
+Peco{{NLINE}}"¡{{EFCTS}}Puk{{EFCTE}}{{EFCTX,08}}kyuu!
+{{COLRS,6}}Peco parece listo{{COLRE}}{{NLINE}}{{COLRS,6}}para pelear...{{COLRE}}    
+"¡Damas y caballeros!{{NPAGE}}Ahora... {{NLINE}}¡Claw contra Ryu! 
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Claw contra Nina!
+¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Claw contra Momo!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Claw contra Peco!
+"¡Por favor, sitúense!{{NLINE}}  
+"¡Enhorabuena! {{NPAGE}}Los ganadores del{{NLINE}}primer combate son...{{NLINE}}¡Ryu y su equipo!  
+"¡Enhorabuena! {{NPAGE}}Los ganadores del{{NLINE}}primer combate son...{{NLINE}}¡Ryu y su equipo!  
+"¡Enhorabuena! {{NPAGE}}Los ganadores del{{NLINE}}primer combate son...{{NLINE}}¡Ryu y su equipo!  
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Ryu!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Ryu!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Ryu!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Ryu!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Nina!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Momo!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Cawer contra Peco!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Patrio contra Ryu!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Patrio contra Nina!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Patrio contra Momo!
+"¡Damas y caballeros!{{NPAGE}}Ahora...  {{NLINE}}¡Patrio contra Peco!
+{{TXTBX,06}}Voz de hombre{{NLINE}}"Perdonad...{{NLINE}}¿Puedo pasar?
+{{TXTBX,06}}Voz de hombre{{NLINE}}"Perdonad...{{NLINE}}¿Puedo pasar?
+{{TXTBX,06}}Voz de hombre{{NLINE}}"Perdonad...{{NLINE}}¿Puedo pasar?
+{{TXTBX,06}}Voz de hombre{{NLINE}}"Perdonad...{{NLINE}}¿Puedo pasar?
+{{TXTBX,06}}Voz de hombre{{NLINE}}"Perdonad...{{NLINE}}¿Puedo pasar?
+{{TXTBX,05}}Nina{{NLINE}}"Tú eres...{{NLINE}}Emitai, ¿verdad?  
+{{TXTBX,06}}Emitai{{NLINE}}"Así es{{NPAGE}}Sé que no tenemos{{NLINE}}mucho tiempo, pero{{NLINE}}quiero hablar{{NPAGE}}con vosotros...
+{{TXTBX,05}}Nina {{NLINE}}"¡Están a punto de {{NLINE}}empezar, Señor Emitai!
+{{TXTBX,06}}Emitai{{NLINE}}"Tal vez ya lo sepas,{{NLINE}}pero mi hija está{{NPAGE}}muy enferma...{{NPAGE}}Si no gano el premio{{NLINE}}en metálico de este{{NLINE}}torneo...{{NPAGE}}No podré costear la{{NLINE}}operación que{{NLINE}}necesita...
+{{TXTBX,05}}Nina{{NLINE}}"...Siento muchos oir{{NLINE}}eso, Sr. Emitai...{{NPAGE}}¿Nos está pidiendo{{NLINE}}entonces que perdamos{{NLINE}}a propósito?     
+{{TXTBX,06}}Emitai{{NLINE}}"Sé que es deshonroso{{NLINE}}pediros esto... {{NPAGE}}¡Pero si no lo hacéis,{{NLINE}}mi hija morirá!  
+{{TXTBX,06}}Emitai{{NLINE}}"¡Sé que puedo ganar{{NLINE}}el combate final!{{NPAGE}}¡Mi magia aún no ha{{NLINE}}sido vencida! {{NPAGE}}Pero en el Salón de la{{NLINE}}Magia Nula no puedo{{NLINE}}usarla... {{NPAGE}}Sólo puedo depender de{{NLINE}}estos dos muchachos...
+Golem{{NLINE}}"¡Dejar ganar Emitai!{{NLINE}}¡Por favor!
+{{TXTBX,05}}Nina {{NLINE}}"Lo siento,{{PAUSE}} Sr. Emitai{{NPAGE}}Pero tienen como rehén{{NLINE}}a uno de mis amigos... {{NPAGE}}Nosotros tenemos que{{NLINE}}ganar 
+{{TXTBX,06}}Emitai{{NLINE}}"Oh...{{PAUSE}}No lo sabía{{NPAGE}}Supongo que no puedo{{NLINE}}hacer nada..{{NPAGE}}Oh, Lyla, lo siento{{NLINE}}mucho...Perdona a tu{{NLINE}}pobre padre...
+Nina{{NLINE}}".........
+{{TXTBX,05}}Nina{{NLINE}}"De repente, me {{NLINE}}estoy sintiendo mal 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Hey, mocosos! {{NPAGE}}¡No ha estado nada mal!{{NPAGE}}¡Habéis conseguido{{NLINE}}llegar a la final! 
+{{TXTBX,05}}Nina{{NLINE}}"¡No necesitamos tus{{NLINE}}alabanzas!{{NPAGE}}¡Solo queremos que{{NLINE}}cumplas tu promesa! 
+{{TXTBX,06}}Sunder{{NLINE}}"Je je je...Es cierto,{{NLINE}}nuestra promesa {{NPAGE}}Eso dependerá de{{NLINE}}si Ryu consigue{{NLINE}}derrotar a Garr {{NPAGE}}en la final,{{PAUSE}} ¿sabes?
+{{TXTBX,06}}Sunder{{NLINE}}"¿A qué vienen esas{{NLINE}}caras?{{NPAGE}}¡Animo! Hay que{{NLINE}}complacer a los{{NLINE}}fans, eh 
+{{TXTBX,06}}Sunder{{NLINE}}"Oh,{{PAUSE}} por cierto...{{NPAGE}}Emitai y su familia{{NLINE}}siguen en la otra{{NLINE}}habitación...{{NPAGE}}Yo en tu lugar me{{NLINE}}olvidaría de ellos...
+Guardia{{NLINE}}"Hum...{{PAUSE}}no es asunto{{NLINE}}mío, pero... {{NPAGE}}¿No deberíais olvidaros{{NLINE}}de eso y prepararos{{NPAGE}}para el siguiente{{NPAGE}}combate? 
+"¡Bienvenido a la{{NLINE}}final, {{NPAGE}}un duelo entre los{{NLINE}}capitanes de los{{NLINE}}equipos! {{NPAGE}}Espera aquí hasta que{{NLINE}}seas llamado 
+Balio{{NLINE}}"¿Qué pasa, Garr? 
+{{TXTBX,05}}Garr{{NLINE}}"El chico al que me{{NLINE}}voy a enfrentar... {{NPAGE}}¿De dónde viene?{{NLINE}}¿Cómo se ha hecho{{NLINE}}tan fuerte? 
+{{TXTBX,06}}Sunder{{NLINE}}"Hey, no tienes nada{{NLINE}}de qué preocuparte,{{NPAGE}}¿verdad? Es decir,{{NLINE}}sólo es un crío, ¿no?
+{{TXTBX,06}}Sunder{{NLINE}}"Hey, hermano... {{NPAGE}}¿Crees que Garr{{NLINE}}está...asustado?  
+{{TXTBX,06}}Sunder{{NLINE}}"¡Ah! ¡E-{{PAUSE}}espera!{{NLINE}}¡Sólo era una broma!
+{{TXTBX,06}}Sunder{{NLINE}}"¿Qué harías si{{NPAGE}}descubren nuestras{{NLINE}}intenciones, eh?
+Balio{{NLINE}}"Bueno...ocurre que...{{NPAGE}}Parece un niño{{NLINE}}corriente...{{PAUSE}}pero en{{NLINE}}realidad es un dragón 
+Balio{{NLINE}}"Cálmate, Garr 
+Balio{{NLINE}}"Sólo te decimos que{{NLINE}}tengas cuidado,{{PAUSE}} ¿ves?
+{{TXTBX,05}}Garr{{NLINE}}"¿Un dragón..?{{NLINE}}¿Es eso cierto?
+Balio{{NLINE}}"Sí...{{NPAGE}}Pero como dijimos... 
+Balio{{NLINE}}"Eso no será un{{NLINE}}problema para ti, ¿no? 
+{{TXTBX,05}}Garr{{NLINE}}"Ryu...Deja que te{{NLINE}}diga una cosa...{{NPAGE}}No te contengas.{{NLINE}}Si no peleas con{{NLINE}}todas tus fuerzas...{{NPAGE}}Te mataré.    
+Presentadora{{NLINE}}"¿Han oido eso,{{NLINE}}damas y caballeros?{{NPAGE}}¡El campeón no muestra{{NLINE}}piedad, ni siquiera{{NLINE}}con un niño! {{NPAGE}}¡Esta pelea va a ser{{NLINE}}todo un espectáculo,{{NLINE}}señores! {{NPAGE}}Y sin más dilación,{{NLINE}}permítanme{{NLINE}}presentarles...{{NPAGE}}¡El combate final{{NLINE}}del Desafío{{PAUSE}} de los{{NLINE}}{{PAUSE}}Campeones!{{NPAGE}}Listooooos....{{NPAGE}}¡A LUCHAR! 
+Presentadora{{NLINE}}"¡Y así, la fiera{{NLINE}}batalla librada por {{NPAGE}}estos guerreros llega{{NLINE}}a su fin!  
+Presentadora{{NLINE}}"Y el ganador es...{{NPAGE}}¡nuestro campeón!{{NPAGE}}¡El invencible!{{NPAGE}}¡Campeón de{{NLINE}}campeones!{{NPAGE}}¡Pura dinamita!{{NPAGE}}¡¡¡Garr!!!
+Presentadora{{NLINE}}"¡Enhorabuena,{{NLINE}}campeón!{{NPAGE}}Y ahora, Sr. Garr... {{NPAGE}}¡Le preguntaremos{{NLINE}}qué es lo que desea{{NLINE}}como {{COLRS,2}}premio{{COLRE}}! 
+Presentadora{{NLINE}}"Y para la entrega{{NLINE}}de premios, {{NPAGE}}Aquí está...{{NLINE}}¡El Señor Balioooo!
+{{TXTBX,05}}Garr{{NLINE}}"Puedo pedir cualquier{{NLINE}}cosa, ¿cierto? {{NPAGE}}Entonces, quiero a{{NLINE}}Ryu y sus amigos... 
+Balio{{NLINE}}"¿Q...{{PAUSE}}qué?{{NLINE}}¿Estás loco? {{NPAGE}}¡Eso no era lo que{{NLINE}}acordamos!  
+{{TXTBX,05}}Garr{{NLINE}}"¿Estoy equivocado?{{NPAGE}}Pensé que el ganador{{NLINE}}del Desafío de los{{NLINE}}Campeones{{NPAGE}}sería premiado con{{NLINE}}{{COLRS,2}}lo que quisiera{{COLRE}}...{{NLINE}}¿no? Si es así,{{NPAGE}}quizás pueda tomar...{{NLINE}}tu vida, {{PAUSE}}¿sí? 
+Presentadora{{NLINE}}"El premio para{{NLINE}}Garr... {{NPAGE}}Será...¿¡Ryu y sus{{NLINE}}amigos!? {{NPAGE}}...Supongo... 
+Nina{{NLINE}}"...¡Ryu!{{NLINE}}¿Estás bien?
+{{TXTBX,06}}Garr{{NLINE}}"Me contuve a{{NLINE}}propósito...
+{{TXTBX,06}}Garr{{NLINE}}"Me alegro de que{{NLINE}}esté bien... {{NPAGE}}Ahora, yo me ocuparé{{NLINE}}de vosotros,{{NLINE}}¿entendeis? 
+{{TXTBX,06}}Garr{{NLINE}}"Hmm...{{NPAGE}}Es cierto...uno de{{NLINE}}vosotros sigue{{NLINE}}prisionero, ¿verdad? 
+Nina{{NLINE}}"Deberíamos ir{{NLINE}}también, ¿no crees? 
+Nina{{NLINE}}"Gracias a Dios
+{{TXTBX,05}}Nina{{NLINE}}"Emitai...Lo{{NLINE}}siento...
+{{TXTBX,05}}Nina{{NLINE}}"Emitai...Lo{{NLINE}}siento...
+{{TXTBX,05}}Nina{{NLINE}}"Emitai...Lo{{NLINE}}siento...
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Pareces cansado...  
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Aquí no es donde{{NLINE}}debes combatir... 
+"Chicos, sois muy{{NLINE}}valientes luchando {{NLINE}}contra tipos tan duros 
+"¿Hm? Sólo sois niños.{{NLINE}}Es mejor que abandones{{NLINE}}mientras puedas...
+"Nuestros primeros{{NLINE}}rivales son niños.{{NLINE}}Será fácil...{{NPAGE}}Reservaremos la{{NLINE}}energía para{{NLINE}}luchar con Garr
+"Este año hay que{{NLINE}}tener cuidado con {{NLINE}}Garr...  
+"Los Dodai somos{{NLINE}}fuertes. No tememos{{NLINE}}a casi nada...{{NPAGE}}Pero hay que tener{{NLINE}}cuidado con Garr 
+"¡Tío, ese Garr{{NLINE}}sí que es fuerte!{{NPAGE}}¡Terminó tan rápido{{NLINE}}que ni me di cuenta{{NLINE}}de que estaba ahí! 
+"¡El es increíble! {{NLINE}}¿No te parece?  
+"El campeón se ha {{NLINE}}lucido este año, {{NLINE}}¿no te parece?     
+"¡Tenías que haberlo{{NLINE}}visto!{{NPAGE}}¡Tumbó a los 3 en{{NLINE}}sólo un segundo!
+"Oh, vaya...¡Debí{{NLINE}}estar más concentrado!{{NPAGE}}Bueno, ¡siempre nos{{NLINE}}quedará el próximo año!{{NPAGE}}murmullo-murmullo-{{NLINE}}gruñido-murmullo-{{NLINE}}gruñido..
+"Me sorprende que no{{NLINE}}creyeras mi actuación..
+"¡No estuviste{{NLINE}}convincente! {{NLINE}}¡Te lo advertí!  
+"¿Puedo dejar de{{NLINE}}toser?  
+"¡Emitai me engañó!{{NPAGE}}¡Apuesto a que usó{{NLINE}}el mismo truco con{{NLINE}}el equipo de Muchi! 
+"Emitai no es{{NLINE}}especialista en{{NPAGE}}magia...¡sino en{{NLINE}}trolas!
+"Que tengas suerte{{NPAGE}}¡Hay un montón de{{NLINE}}gente animándote{{NLINE}}ahora! 
+"Hmmm...{{NLINE}}Así que llegaste a{{NLINE}}la final, ¿eh?{{NPAGE}}Sólo con suerte no{{NLINE}}habrías llegado{{NLINE}}tan lejos... 
+"¿¡Llegaste a la{{NLINE}}final!?{{NPAGE}}Lo siento por ti...{{NPAGE}}¿Por qué? ¡Porque{{NLINE}}tendrás que pelear{{NLINE}}con ese gigantón!
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Emitai{{NLINE}}"La vida no es fácil...{{NLINE}}{{PAUSE}}¿verdad? {{NPAGE}}No quería usar esto{{NLINE}}hasta la final, pero{{NLINE}}no tengo elección... {{NPAGE}}¡Vamos, {{COLRS,2}}chicos{{COLRE}}!  
+Presentadora{{NLINE}}"¿Qué le sucederá{{NLINE}}a Emitai?{{NPAGE}}¡Señor Emitai!{{NLINE}}¡Por favor, acuda al{{NLINE}}ring! 
+{{TXTBX,05}}Emitai{{NLINE}}"Como dije antes,{{NLINE}}no puedo hacer nada{{NPAGE}}Tendré que dejar a{{NLINE}}mis {{COLRS,2}}muchachos{{COLRE}} pelear{{NLINE}}en mi lugar 
+Presentadora{{NLINE}}"¿¡M...{{PAUSE}}muchachos!?{{NPAGE}}Bueno...{{PAUSE}}no tenemos{{NLINE}}tiempo...{{NPAGE}}Damas y caballeros...{{NPAGE}}¡El equipo Emitai{{NLINE}}contra el equipo{{NLINE}}Ryu! 
+{{TXTBX,05}}Emitai{{NLINE}}"Ahhhhh...{{PAUSE}}...{{PAUSE}}...
+{{TXTBX,05}}Emitai{{NLINE}}"Ohhh...{{PAUSE}}{{PAUSE}}Lyla...
+{{TXTBX,05}}Emitai{{NLINE}}"La...vida...{{PAUSE}}no es{{NLINE}}fácil...{{PAUSE}}mmmmm... 
+"¡E...{{PAUSE}}{{NLINE}}enhorabuena!{{NPAGE}}El ganador del{{NLINE}}2do combate es...{{NLINE}}¡El equipo de Ryu!
+"Lo único que se me {{NLINE}}da bien es la magia... {{NPAGE}}En el Salón de la {{NLINE}}Magia Nula, estos dos{{NLINE}}lucharán por mí... 
+"Lo único que se me {{NLINE}}da bien es la magia... {{NPAGE}}En el Salón de la {{NLINE}}Magia Nula, estos dos{{NLINE}}lucharán por mí... 
+"¡Pantson!  
+"¡Fuego! 
+"Papá...¿Estás bien? {{NLINE}}¿Podrás ganar sin tu {{NLINE}}magia?   {{NPAGE}}{{EFCTS}}cof cof cof{{EFCTE}}{{EFCTX,19}}
+"No te preocupes,{{NLINE}}cielo. Tu papá es el{{NLINE}}mejor mago del mundo{{NPAGE}}El no va a perder...
+{{TXTBX,03}}Emitai{{NLINE}}"¡Listo!   
+Presentadora{{NLINE}}"¡Damas y caballeros!{{NPAGE}}El momento que todos{{NLINE}}esperaban...{{NPAGE}}¡El {{EFCTS}}GRAN{{EFCTE}}{{EFCTX,03}} evento del{{NLINE}}día...!{{NPAGE}}¡El combate final{{NLINE}}del Desafío de los{{NLINE}}Campeones! 
+Presentadora{{NLINE}}"Primero, nuestro{{NLINE}}aspirante{{NPAGE}}¡Lo crean o no, el{{NLINE}}aspirante de hoy es{{NLINE}}un niño!{{NPAGE}}Damas y caballeros,{{NLINE}}aplaudan a nuestro{{NLINE}}"superchico"...{{NPAGE}}¡¡Ryu!! 
+Presentadora{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}...¡Y en{{NLINE}}el otro extremo...! {{NPAGE}}El único... 
+Presentadora{{NLINE}}"¡Las Alas de la Muerte!{{NPAGE}}¡El Guerrero Maestro!{{NPAGE}}¡Campeón de campeones!{{NPAGE}}Pura dinamita--{{NLINE}}¡¡Garr!!
+"Hemos cerrado.     
+"Bien, ¡hasta el{{NLINE}}próximo año!  
+"Eso fue todo por{{NLINE}}este año... 
+"¡El combate final  {{NLINE}}fue alucinante!  {{NLINE}}¡Jamás lo olvidaré!  
+"¡Fuiste realmente{{NLINE}}valiente al luchar{{NLINE}}contra Garr!
+"Chico, ese Kenichi{{NLINE}}daba escalofríos,{{NLINE}}¿eh?
+"Pensé que los hermanos{{NLINE}}Mac eran muy raros...   

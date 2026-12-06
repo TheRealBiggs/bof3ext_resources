@@ -1,0 +1,132 @@
+Plataforma Eldritch{{NPAGE}}Para activarla,{{NLINE}}canalizar chrysm{{NLINE}}o energía mágica {{NPAGE}}a los cristales 
+Plataforma Eldritch{{NPAGE}}Para activarla,{{NLINE}}canalizar chrysm{{NLINE}}o energía mágica {{NPAGE}}a los cristales 
+Ves una colección de{{NLINE}}libros 'adultos'...
+Ves un montón de {{NLINE}}revistas guarras...
+No deberías estar {{NLINE}}mirando estas cosas 
+"No vender a {{NLINE}}menores"...  
+"XXX: sólo para {{NLINE}}mayores de 21"  
+{{TXTBX,06}}Momo{{NLINE}}"Este era el cuarto de{{NLINE}}trabajo de mi padre...
+Nina{{NLINE}}"¿Hay una salida{{NLINE}}oculta aquí...?{{NPAGE}}Genial...
+{{TXTBX,06}}Momo{{NLINE}}"¡Exacto!{{PAUSE}} ¡Mi padre{{NLINE}}sí que sabía! {{NPAGE}}¡Era el mayor ingeniero{{NLINE}}que jamás hubo en el{{NLINE}}mundo! 
+{{TXTBX,06}}Momo{{NLINE}}"Antes de morir,{{NPAGE}}me dijo que había{{NLINE}}creado un dispositivo{{NLINE}}de escape,{{NPAGE}}¡y lo ocultó en{{NLINE}}la torre!
+Parece que hay un botón{{NLINE}}debajo de la mesa... {{NLINE}}¿Vas a pulsarlo?  {{CHOIC,0,0,Sí ,No}}
+"¿Qué pasa aquí? {{NLINE}}¿¡Qué es ese ruido!?
+Momo{{NLINE}}"¡Guau! {{NPAGE}}¡Sólo mi papá podría{{NLINE}}haber hecho algo{{NLINE}}así...! 
+{{TXTBX,05}}Nina{{NLINE}}"...¿Pero por qué{{NLINE}}fabricaría algo así{{NPAGE}}sólo para escapar? 
+Momo{{NLINE}}"Supongo que porque...{{NPAGE}}Mi papá amaba las{{NLINE}}máquinas {{NPAGE}}¡Vamos, echémosle{{NLINE}}un vistazo! 
+Momo{{NLINE}}"Veamos, se activa{{NLINE}}por aquí...{{NPAGE}}Me pregunto qué{{NLINE}}pasará...¡Jo, qué{{NLINE}}emocionante es esto!
+Momo{{NLINE}}"Bien,{{PAUSE}} ¿todos listos?{{NLINE}}Ahí va... {{NPAGE}}3...{{NPAGE}}2...{{NPAGE}}1...{{NPAGE}}¡Ya!
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+ {{NLINE}}¿Ir a Planta 1?{{CHOIC,0,0,Sí ,No}}
+ {{NLINE}}¿Ir a Planta 2?{{CHOIC,1,0,Plataf.1,Plataf.2,Set,No}}
+ {{NLINE}}¿Ir a Planta 3?{{CHOIC,2,0,Sí ,No}}

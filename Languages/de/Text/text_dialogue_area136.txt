@@ -1,0 +1,132 @@
+Hier steht...{{NPAGE}}{{INSTS}}  {{NLINE}}  Antriebsmesser{{INSTE}}
+Hier steht...{{NPAGE}}{{INSTS}}  {{NLINE}}  Antriebsmesser{{INSTE}}
+Sieht aus wie ein{{NLINE}}Kontrollsystem für{{NLINE}}das Schiff,{{NPAGE}}aber es ist für{{NLINE}}{{CHRTR}} zu kompliziert{{NLINE}}zu verstehen.
+Momo:{{NLINE}}"Hmmm, sieht aus, als{{NPAGE}}würde das für den{{NLINE}}Steuerkurs gebraucht!"
+Momo:{{NLINE}}"Wenn wir es starten,{{NPAGE}}folgen wir genau{{NLINE}}Kukuys Anweisungen.{{NPAGE}}Es wird sicher wieder{{NLINE}}über das Meer{{NLINE}}zurückfahren!"
+Momo:{{NLINE}}"Aber um das zu{{NLINE}}bewerkstelligen, müs-{{NPAGE}}sen wir rausfinden,{{NLINE}}was ein {{COLRS,2}}Antriebs-{{COLRE}}{{NLINE}}{{COLRS,2}}messer{{COLRE}} ist."
+Momo:{{NLINE}}"Ich glaube, ich habe{{NPAGE}}so etwas Ⅰhnliches{{NLINE}}im unteren Deck{{NLINE}}gesehen..."
+{{TXTBX,05}}Momo:{{NLINE}}"Ich möchte, daß Du{{NPAGE}}die Zahl vom An-{{NLINE}}triebsmesser abliest.{{NPAGE}}Komm' dann zurück, und{{NLINE}}sag' sie mir, okay?"
+{{TXTBX,05}}Momo{{NLINE}}"Ich starte hier den{{NLINE}}Antrieb.{{NPAGE}}Du rennst jetzt{{NLINE}}runter in den Kon-{{NPAGE}}trollraum und sagst{{NLINE}}mir, wenn der Zähler{{NLINE}}{{COLRS,2}}100{{COLRE}} erreicht hat!"
+{{TXTBX,05}}Momo{{NLINE}}"Denke, Du weißt es,{{NLINE}}aber...{{NPAGE}}der Zähler läuft,{{NLINE}}während Du aus dem{{NLINE}}Kontrollraum gehst{{NPAGE}}und wieder hierher{{NLINE}}zurückkommst.{{NPAGE}}Warte nicht, bis er{{NLINE}}100 erreicht hat! Du{{NLINE}}mußt rechtzeitig zu-{{NPAGE}}rück sein, um mir zu{{NLINE}}berichten. Achte also{{NLINE}}auf {{COLRS,2}}gutes Timing{{COLRE}}."
+{{TXTBX,05}}Momo:{{NLINE}}"Okay, los geht's!{{NLINE}}Fertig?"{{CHOIC,2,0,Ja!,Warte!}}
+{{TXTBX,05}}Momo:{{NLINE}}"...{{PAUSE}}...Wenn ich{{NLINE}}{{COLRS,2}}Start{{COLRE}} sage, gehst{{NPAGE}}Du zum Kontrollraum{{NLINE}}und merkst Dir die{{NLINE}}Zahl auf dem{{NPAGE}}{{COLRS,2}}Antriebsmesser{{COLRE}}.{{NLINE}}Ich muß wissen, wann{{NLINE}}{{COLRS,2}}100{{COLRE}} erreicht ist.{{NPAGE}}Da aber der Zähler{{NLINE}}weiterläuft, während{{NLINE}}Du zurückeilst, mußt{{NPAGE}}Du berechnen, wie{{NLINE}}schnell der Zähler{{NLINE}}läuft,{{NPAGE}}verstanden?{{NLINE}}Okay, los geht's!"{{CHOIC,3,0,Okay!,Warte!}}
+Momo:{{NLINE}}"Antrieb: Start!"
+{{INSTS}} {{NLINE}}  Antriebsmesser{{INSTE}}
+Momo:{{NLINE}}"System wird nun{{NLINE}}aktiviert!"
+Hat nicht geklappt.{{NLINE}}Der Zähler war aus!
+{{TXTBX,05}}Momo:{{NLINE}}"Hoppala."
+{{TXTBX,05}}Momo:{{NLINE}}"Kein Problem!{{NPAGE}}Wir versuchen's halt{{NLINE}}nochmal, okay?"
+{{TXTBX,05}}Momo:{{NLINE}}"Wir haben's gepackt!"
+Na? Erstmal den An-{{NLINE}}triebsmesser prüfen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+   Antriebsmesser{{NLINE}}      Stop!{{NPAGE}}Aktivierung mißlungen!
+ID-Prüfung nötig, um{{NLINE}}den Lift zu benutzen.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+ID-Prüfung nötig, um{{NLINE}}den Lift zu benutzen.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,1,0,Ja,Nein}}
+"ID..{{PAUSE}}..{{PAUSE}}244..12..56..{{NLINE}}33..85..664...{{PAUSE}}{{PAUSE}}okay!"
+"ID-Prüfung{{PAUSE}}..{{PAUSE}}..{{PAUSE}}..Fehler!"

@@ -1,0 +1,43 @@
+Nord: Village de Dubois{{NLINE}}Est: Vers Vaure{{NPAGE}}Ouest: Vers la Mine{{NLINE}}d'Erg
+Le pont est détruit.{{NLINE}}Tu ne peux pas{{NLINE}}passer!
+Automne
+{{TXTBX,03}}"Attends, attends!"{{DURTN,32}}
+{{TXTBX,03}}"Qui vous a permis{{NLINE}}d'utiliser cette{{NLINE}}route?"{{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"Eh, Rei...{{NPAGE}}On devrait peut-être{{NLINE}}s'arrêter maintenant?"
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"Viens, Ryu,{{NLINE}}on rentre à la maison."
+{{TXTBX,06}}Rei{{NLINE}}"Eh, attends!!!{{NLINE}}Son nom est Ryu?{{NPAGE}}Comment l'as-tu{{NLINE}}su, Teepo?"
+{{TXTBX,05}}"Au...aucune idée!{{NPAGE}}J'ai pensé qu'il ne{{NLINE}}pouvait pas s'appeler{{NLINE}}autrement."
+{{TXTBX,06}}Rei{{NLINE}}"Dis-moi, ton nom{{NLINE}}c'est vraiment Ryu?"
+{{TXTBX,06}}Rei{{NLINE}}"Hmm...{{NPAGE}}Il s'est passé des{{NLINE}}choses étranges{{NLINE}}ici."
+"Que penses-tu{{NLINE}}faire? Voler?{{NLINE}}Oublie! On n'a jamais{{NPAGE}}vu personne{{NLINE}}avec de l'argent{{NLINE}}sur cette route!!!"
+"Que penses-tu{{NLINE}}faire? Voler?{{NLINE}}Oublie! On n'a jamais{{NPAGE}}vu personne{{NLINE}}avec de l'argent{{NLINE}}sur cette route!!!"
+Teepo{{NLINE}}"On va travailler ici!{{NLINE}}Sur la route{{NLINE}}d'Yraall."
+{{TXTBX,01}}Teepo{{NLINE}}"Cette route mène{{NLINE}}tout droit à Vaure."{{DURTN,48}}
+{{TXTBX,06}}Teepo{{NLINE}}"Un de ces jours{{NLINE}}on fera sauter{{NPAGE}}cet endroit et{{NLINE}}on ira dans{{NPAGE}}une vraie ville{{NLINE}}comme Vaure,{{NLINE}}pas vrai, Rei?"
+Rei{{NLINE}}"Bon, {{PAUSE}}au lieu de nous{{NLINE}}plaindre, cherchons{{NPAGE}}ce que nous allons bien{{NLINE}}pouvoir manger{{NLINE}}aujourd'hui, ok?"
+Rei{{NLINE}}"On se cache{{NLINE}}et on attend jusqu'à ce{{NPAGE}}que quelqu'un arrive!{{NLINE}}Là derrière l'arbre.{{NLINE}}l'endroit me{{NPAGE}}convient bien."
+"Désolé, mais vous{{NLINE}}devez attendre ici!"
+"Nous sommes{{NLINE}}envoyés par le fort{{NLINE}}de Vaure...{{NPAGE}}Le roi nous a ordonné{{NLINE}}de cerner{{NLINE}}toute la zone!"
+Il est interdit de{{NLINE}}passer ici.
+"Désolé, messieurs!{{NPAGE}}Attendez ici{{NLINE}}un moment{{NLINE}}s'il vous plaît."
+"On a entendu dire que{{NLINE}}quelqu'un fait du{{NLINE}}trafic avec des{{NPAGE}}aliments du{{NLINE}}village de Dubois{{NPAGE}}et les amène au marché{{NLINE}}noir."
+"Personne n'est autorisé{{NLINE}}à pénétrer ou quitter{{NLINE}}ce lieu, tant que notre{{NPAGE}}enquête ne sera{{NLINE}}pas finie."
+Garr{{NLINE}}"Ecoute, restons ici{{NLINE}}un moment.{{NPAGE}}Laissez-nous partir et{{NLINE}}voir ce qui se passe{{NLINE}}dans ce village."
+"Nous ne devons laisser{{NLINE}}passer personne, tant{{NLINE}}que Dubois est dans{{NPAGE}}le fort!".
+"Soyez patients."
+"Le roi nous a{{NLINE}}ordonné de continuer à{{NLINE}}garder le village!."
+"Nous gardons les yeux{{NLINE}}ouverts, Princesse!!!"
+"Votre Majesté a-t-elle{{NLINE}}l'intention de{{NLINE}}poursuivre{{NPAGE}}les recherches?{{NLINE}}Soyez sur vos{{NLINE}}gardes!"
+"Ils enquêtent{{NLINE}}dans Synville?{{NLINE}}Bonne chance!."
+Teepo{{NLINE}}"Où voulez-vous aller?{{NPAGE}}Nous ne pouvons{{NLINE}}pas encore{{NLINE}}aller à Vaure.{{NPAGE}}Attendez qu'on{{NLINE}}se soit fait un nom!"
+Teepo{{NLINE}}"Où voulez-vous aller?{{NPAGE}}Nous ne pouvons{{NLINE}}pas encore{{NLINE}}aller à Vaure.{{NPAGE}}Attendez qu'on{{NLINE}}se soit fait un nom!"
+Teepo{{NLINE}}"Où voulez-vous aller?{{NPAGE}}Nous ne pouvons{{NLINE}}pas encore{{NLINE}}aller à Vaure.{{NPAGE}}Attendez qu'on{{NLINE}}se soit fait un nom!"
+Teepo{{NLINE}}"Où voulez-vous aller?{{NPAGE}}Nous ne pouvons{{NLINE}}pas encore{{NLINE}}aller à Vaure.{{NPAGE}}Attendez qu'on{{NLINE}}se soit fait un nom!"

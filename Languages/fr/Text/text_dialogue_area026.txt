@@ -1,0 +1,156 @@
+Rei{{NLINE}}"C'est un poulailler.{{NLINE}}On ne va pas pouvoir{{NPAGE}}entrer par là{{NLINE}}non plus."
+{{TXTBX,05}}Teepo{{NLINE}}"Est-ce que ça va,{{NLINE}}Rei?"
+Rei{{NLINE}}"Vous laissez {{PAUSE}}{{NLINE}}{{PAUSE}}les poules en liberté?"
+{{TXTBX,05}}Teepo{{NLINE}}"Eh, bonne idée,{{NLINE}}Ryu!{{NPAGE}}Et si on lâchait les{{NLINE}}poules du boss,{{NLINE}}cette nuit."
+Rei{{NLINE}}"Comme ça, tous les{{NLINE}}gardiens seraient{{NPAGE}}occupés à essayer{{NLINE}}de les rattraper!{{NPAGE}}...{{PAUSE}}...{{PAUSE}}Allons-y!"
+{{TXTBX,06}}Rei{{NLINE}}"OK, Ryu!{{NPAGE}}Tu effraies les{{NLINE}}poules!"
+{{TXTBX,06}}Rei{{NLINE}}"C'était adorable.{{NPAGE}}Mais, voudrais-tu bien{{NLINE}}faire peur...{{PAUSE}}...{{PAUSE}}{{NLINE}}...{{PAUSE}}...aux poules?"
+{{TXTBX,05}}Teepo{{NLINE}}"Tape-les avec{{NLINE}}l'épée!"
+{{TXTBX,05}}Teepo{{NLINE}}"Eh!{{NPAGE}}elles sont{{NLINE}}vraiment{{NLINE}}appétissantes."
+"Faites attention, si{{NLINE}}elles s'approchent{{NLINE}}trop près de vous,{{NPAGE}}tenez bien votre{{NLINE}}épée en main!"
+{{TXTBX,03}}Rei{{NLINE}}"Bon, ça suffit!{{NPAGE}}Venez ici!{{NLINE}}Dépêchez-vous!"
+{{TXTBX,03}}Voix du gardien{{NLINE}}"Wouah!{{NLINE}}{{EFCTS}}Qu'est ce que {{PAUSE}}c'est!?{{EFCTE}}{{EFCTX,02}}"
+{{TXTBX,05}}Voix de Mina{{NLINE}}"{{EFCTS}}iiiiiiii{{EFCTE}}{{EFCTX,17}}"
+s{{NLINE}}poules!"
+Voix du gardien{{NLINE}}"Fermez la porte!{{NPAGE}}Que chacun rattrape{{NLINE}}une poule!"
+Voix du gardien{{NLINE}}"Rocky fait encore{{NLINE}}des siennes."
+{{TXTBX,00}}Teepo{{NLINE}}"Mince, ça marche{{NLINE}}encore mieux qu'on{{NPAGE}}l'avait espéré! Bon,{{NLINE}}maintenant, on devrait{{NPAGE}}pouvoir entrer plus{{NLINE}}facilement dans{{NLINE}}la maison!"
+{{TXTBX,05}}Gardien{{NLINE}}"{{EFCTS}}Eh! Vous, là!!{{EFCTE}}{{EFCTX,02}}{{NPAGE}}Qu'est-ce que vous{{NLINE}}faites ici?"
+{{TXTBX,04}}Gardien{{NLINE}}"Ouh là! Ha ha...{{NPAGE}}Bon, vous m'avez{{NLINE}}vu, hein...?{{NPAGE}}Dites-moi, qui{{NLINE}}êtes-vous?{{NPAGE}}Oh, vous êtes des{{NLINE}}ban...{{PAUSE}} bandits!?"
+{{TXTBX,05}}"Cot cot"
+{{TXTBX,05}}".....{{NLINE}}(Elle a l'air paralysée{{NLINE}}par la peur...)"
+{{TXTBX,05}}"Cot...{{NLINE}}(Elle semble endormie)"
+{{TXTBX,81}} {{NLINE}}  On t'a mis dehors!{{DURTN,48}}
+"Comment se fait-il{{NLINE}}qu'il y ait{{NLINE}}une bourse ici...?{{NPAGE}}Tu as trouvé{{NLINE}}la {{COLRS,2}}Bourse{{COLRE}}!"
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,03}}{{EFCTS}}!!!{{EFCTE}}{{EFCTX,04}}
+{{TXTBX,05}}Teepo{{NLINE}}"Que doit-on faire,{{NLINE}}Rei?"
+{{TXTBX,06}}Rei{{NLINE}}"J'examine la{{NLINE}}situation."
+Rei{{NLINE}}"Ils surveillent tous{{NLINE}}la porte."
+{{TXTBX,05}}Teepo{{NLINE}}"On laisse tomber?"
+Rei{{NLINE}}"Non!{{NPAGE}}On va entrer par{{NLINE}}la force."
+{{TXTBX,05}}Teepo{{NLINE}}"{{COLRS,2}}Force{{COLRE}}...{{NLINE}}Tu veux dire qu'on va{{NPAGE}}se battre contre{{NLINE}}les gardiens?"
+"Non...{{PAUSE}}je vais les{{NLINE}}occuper.{{NPAGE}}Pendant qu'ils me{{NLINE}}courront après,{{NLINE}}vous vous faufilerez{{NPAGE}}tous les deux à{{NLINE}}l'intérieur! Je{{NLINE}}monterai sur le toit{{NPAGE}}et je vous y{{NLINE}}retrouverai, OK?"
+Teepo{{NLINE}}"Pas d'inquiétude.{{NLINE}}Tout se passera bien.{{NPAGE}}Rei court très{{NLINE}}vite."
+Teepo{{NLINE}}"C'est parti, Ryu!"
+{{TXTBX,06}}Rei{{NLINE}}"Personne{{NLINE}}n'entre ici."
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+Veux-tu{{NLINE}}sortir d'ici?{{CHOIC,0,0,Oui,Non}}
+"Après avoir érigé{{NLINE}}le mur, Ryu a quitté{{NPAGE}}la propriété{{NLINE}}avec des amis!"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,03}}Gardien{{NLINE}}"On m'a chargé de{{NLINE}}surveiller l'extérieur{{NPAGE}}de la propriété!{{NLINE}}Donc,je ne m'occupe{{NLINE}}pas particulièrement{{NPAGE}}de ce qui se passe{{NLINE}}à l'intérieur, OK?{{NPAGE}}D'autant plus que j'ai{{NLINE}}un salaire de misère?"
+{{TXTBX,05}}Demoiselle{{NLINE}}"Attends...Non...{{NLINE}}{{PAUSE}}Pas...{{PAUSE}}ici..."
+{{TXTBX,03}}Serviteur{{NLINE}}"Mince!{{NPAGE}}Maudit soit ce Dubois!{{NLINE}}Fais-ci! Fais-ça!"
+{{TXTBX,05}}Serviteur{{NLINE}}"Oh, non!{{NLINE}}Mina a des problèmes!{{NPAGE}}{{PAUSE}}{{PAUSE}}{{PAUSE}}Je vais aller voir{{NLINE}}ce qui s'est passé."
+Serviteur{{NLINE}}"C'est l'heure de{{NLINE}}ma pause! Vous pouvez{{NPAGE}}faire ce que bon{{NLINE}}vous semble.{{NPAGE}}(soupir) Si seulement{{NLINE}}je pouvais laisser{{NLINE}}tomber ce travail!"
+Serviteur{{NLINE}}"Les oeufs sont le plat{{NLINE}}préféré de M. Dubois.{{NPAGE}}C'est pourquoi{{NLINE}}il a un poulailler,{{NLINE}}vous le saviez?"
+Homme mystérieux{{NLINE}}"Mince, il y a trop de{{NLINE}}gardiens. Je ne{{NPAGE}}peux pas entrer!"
+Serviteur{{NLINE}}"Un de mes amis{{NLINE}}vient d'être viré.{{NPAGE}}Il a laissé filer{{NLINE}}une poule par{{NLINE}}mégarde.{{NPAGE}}Je ferais mieux de{{NLINE}}faire attention."
+Homme mystérieux{{NLINE}}"Que se passe-t-il ici?{{NLINE}}Où sont-ils passés?"
+Demoiselle{{NLINE}}"Qu'est-ce que{{NLINE}}j'entends-là?{{NPAGE}}On dirait un animal"
+Gardien{{NLINE}}"Je trouverai peut-être{{NLINE}}un meilleur travail?"
+Serviteur{{NLINE}}"Ce...{{NLINE}}Ce n'était pas moi!"
+Serviteur{{NLINE}}"Oh, Mina et les{{NLINE}}poules! Je ferais{{NPAGE}}mieux d'aller{{NLINE}}voir."
+{{TXTBX,05}}Serviteur{{NLINE}}"Je ne peux pas obser-{{NLINE}}ver ça plus longtemps!{{NPAGE}}Mais, je ne peux pas{{NLINE}}arrêter de regarder!"
+Serviteur{{NLINE}}"On a en viré plus{{NLINE}}d'un pour ça!"
+Demoiselle{{NLINE}}"Arrête! Ne t'acharne{{NPAGE}}pas comme ça{{NLINE}}sur moi{{PAUSE}}!"
+Homme mystérieux{{NLINE}}"Qu'est-ce que c'était{{NLINE}}que cette voix?{{NPAGE}}Si ce lieu est hanté,{{NLINE}}je file aussitôt!"
+Serviteur{{NLINE}}"Cot-cot-cot.{{NLINE}}Par ici, mes petits..."
+Gardien{{NLINE}}"Une grande poule{{NLINE}}monstrueuse{{NPAGE}}est apparue!{{NLINE}}Pourquoi est-ce que ça{{NLINE}}arrive toujours quand{{NPAGE}}c'est moi qui suis{{NLINE}}en poste?"
+Gardien{{NLINE}}"Wouah!{{NPAGE}}Oh, mais ce n'est qu'un{{NLINE}}enfant! Je pensais que{{NLINE}}c'était le tigre!"
+Gardien{{NLINE}}"Est-ce qu'il existe{{NLINE}}une superstition{{NPAGE}}qui dit que ça porte{{NLINE}}la poisse de rencontrer{{NLINE}}un tigre la nuit?"
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+Ce sont des graines{{NLINE}}pour oiseaux?
+De l'eau pour{{NLINE}}les oiseaux?
+Gardien{{NLINE}}"Qui va là?!?"
+Gardien{{NLINE}}"Qui va là?!?"
+Gardien{{NLINE}}"Qui va là?!?"
+Gardien{{NLINE}}"Ah, ce n'est que{{NLINE}}Rei."
+Gardien{{NLINE}}Eh, si tu as tué Nue,{{NLINE}}ça veut dire que{{NPAGE}}je n'ai sans doute{{NLINE}}aucune chance contre{{NLINE}}toi, pas vrai?
+Rei{{NLINE}}"Tu es un garçon{{NLINE}}très intelligent.{{NPAGE}}On entre, OK?"
+Gardien{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...50 Zenny"{{CHOIC,1,0,OK,Non}}
+"Eh, eh...merci!!!{{NPAGE}}Notre salaire n'est pas{{NLINE}}très élevé, tu sais!"
+Gardien{{NLINE}}"Entrez sans crainte,{{NLINE}}je n'ai rien vu!"
+Gardien{{NLINE}}"Bon, alors...je vais{{NLINE}}sonner l'alarme!"
+Gardien{{NLINE}}"Tu veux dire que tu{{NLINE}}n'as pas d'argent?{{NPAGE}}Bon, si tu m'en{{NLINE}}apportes, je te{{NLINE}}laisserai passer!"
+Gardien{{NLINE}}"Bon, tu me les donnes{{NLINE}}ces 50 Zenny?"{{CHOIC,1,0,Oui,Non}}
+"Tu sais, Dubois est{{NLINE}}très avare, et si on{{NLINE}}n'est pas bien payé,{{NPAGE}}on ne travaille pas{{NLINE}}très dur, hein?{{NPAGE}}Il y a pourtant des{{NLINE}}gardiens qui prennent{{NLINE}}leur travail très{{NPAGE}}au sérieux,{{NLINE}}reste sur tes{{NLINE}}gardes!!!"
+Gardien{{NLINE}}"Désolé, mais, j'ai{{NLINE}}besoin de 50 autres{{NPAGE}}Zenny. Si je suis{{NLINE}}découvert, je vais avoir{{NLINE}}de sérieux ennuis..."{{CHOIC,1,0,Oui,Non}}
+"J'essaie de cambrioler{{NLINE}}ici...Alors, s'il te{{NPAGE}}plaît, ne dis rien{{NLINE}}au gardien, OK?{{NPAGE}}{{COLRS,2}}L'homme te donne{{COLRE}}{{NLINE}}{{COLRS,4}}50 Zenny!!!{{COLRE}}"
+"Je ne te donnerai{{NLINE}}rien de plus!"
+Gardien{{NLINE}}"{{EFCTS}}Stop!{{EFCTE}}{{EFCTX,09}}"
+Gardien{{NLINE}}"...est-ce que{{NLINE}}je devrais dire,{{NPAGE}}mais si vous{{NLINE}}fouinez, là où je{{NLINE}}ne vois rien, je{{NPAGE}}n'en ai rien à faire!"
+Entre nous, les autres{{NLINE}}gardiens qui portent le{{NPAGE}}même uniforme que{{NLINE}}moi, eh bien, ils{{NLINE}}sont aussi paresseux{{NPAGE}}que moi!"
+"J'ai perdu ma bourse,{{NLINE}}en faisant une ronde!{{NPAGE}}Je ne signalerai{{NLINE}}rien jusqu'à ce que je{{NLINE}}la retrouve!{{NPAGE}}Tu comprends, ce que{{NLINE}}je veux dire???"
+"Eh, mais c'est ma{{NLINE}}bourse!{{NPAGE}}Je l'ai pourtant{{NLINE}}cherchée partout!"
+"Je ne devrais pas agir{{NLINE}}ainsi, mais comme{{NLINE}}vous avez trouvé{{NPAGE}}ma bourse, je vous{{NLINE}}laisse passer!"
+Si tu tapes sur ce truc{{NLINE}}avec quelque chose,{{NLINE}}ça devrait sonner!"
+{{TXTBX,03}}Gardien{{NLINE}}"Eh! Il est temps{{NLINE}}d'arrêter."
+{{TXTBX,06}}Gardien{{NLINE}}"Je ne sais pas si{{NPAGE}}je vais vous laisser{{NLINE}}passer...Ça voudrait{{NLINE}}dire que je ne fais{{NPAGE}}pas mon travail{{NLINE}}correctement, non?"
+{{TXTBX,06}}Gardien{{NLINE}}"Je déteste avoir à te{{NLINE}}demander ça, mais{{NPAGE}}crois-tu que tu{{NLINE}}pourrais aller jusqu'à{{NLINE}}la porte et{{NPAGE}}nous débarrasser{{NLINE}}du chien qui{{NLINE}}s'y trouve?"
+{{TXTBX,05}}Gardien{{NLINE}}"Vous voyez,{{NLINE}}comme ça...{{NPAGE}}On dira que c'est la{{NLINE}}faute du chien, pas la{{NLINE}}mienne, hein?{{NPAGE}}D'accord?"
+Rei{{NLINE}}"C'est dingue!{{NLINE}}C'est pas croyable?{{NPAGE}}Quelle bande{{NLINE}}de tire-au-flanc!!!"
+Gardien{{NLINE}}"Faites attention au{{NLINE}}chien..."
+"Vous voyez, comme ça,{{NLINE}}le chien sera tenu pour{{NLINE}}responsable de tout et{{NPAGE}}pas moi!{{NLINE}}Je m'en tire{{NLINE}}bien, non?"
+{{TXTBX,05}}Teepo{{NLINE}}"Ha, ha, ha.{{NPAGE}}Ce n'est pas bien de{{NLINE}}s'en prendre à un{{NLINE}}pauvre chien, Rei!"
+Rei{{NLINE}}"Dirais-tu la même{{NLINE}}chose s'il t'avait{{NPAGE}}mordu le postérieur{{NLINE}}pendant que tu{{NPAGE}}escaladais le{{NLINE}}mur, {{PAUSE}}Teepo?"
+{{TXTBX,05}}Rei{{NLINE}}"Je préfère ça à{{NLINE}}une autre Nue.{{NPAGE}}Bon, allons-y!!!"
+"Abandonnez tout de{{NLINE}}suite l'idée d'entrer{{NLINE}}ici. Contrairement{{NPAGE}}à moi, les autres{{NLINE}}gardiens prennent leur{{NLINE}}travail au sérieux!!!"
+"Si seulement j'étais{{NLINE}}avec Mina,{{NPAGE}}au lieu d'être bloqué{{NLINE}}ici!"
+"Attends! Que fait Mina{{NLINE}}de l'autre côté?{{NPAGE}}J'aimerais vérifier{{NLINE}}qu'elle va bien!"
+"Eh! Ne fais pas ça!"
+"M...m{{PAUSE}}...Mina...{{NPAGE}}V...v...veux-tu{{NLINE}}bien v...v v...{{NLINE}}v...venir avec moi?"
+"Je me demande ce que{{NLINE}}peut bien faire Mina...{{NLINE}}{{PAUSE}}quoi?"
+"Tu dis que Mina est{{NLINE}}ici! Avec un autre?{{NPAGE}}C'est horrible!"
+"Mina! Voudras-tu{{NLINE}}bien sortir avec moi{{NLINE}}bientôt?"
+Rei{{NLINE}}"Un poulailler..."
+{{TXTBX,06}}Teepo{{NLINE}}"Si on ne peut pas{{NLINE}}entrer dans la maison{{NLINE}}à cause des gardiens,{{NPAGE}}pourquoi ne pas voler{{NLINE}}quelques oeufs et{{NLINE}}rentrer à la maison?"
+Rei{{NLINE}}"Hmm,{{NPAGE}}je crois que ce{{NLINE}}n'est pas une bonne{{NLINE}}idée!{{NPAGE}}Pourquoi devrait-on{{NLINE}}se fixer de si petits{{NLINE}}objectifs, Teepo?"
+Teepo{{NLINE}}"Wouah!{{PAUSE}} Rei!"
+"Je devrais {{PAUSE}}{{NLINE}}peut-être{{NLINE}}le remettre, Rei?"
+{{TXTBX,06}}Rei{{NLINE}}"Je ne crois pas, que{{NLINE}}ça lui plaira."
+"{{EFCTS}}cot-cot-cot{{EFCTE}}"{{EFCTX,17}}
+"Le chien est mort,{{NLINE}}maintenant, c'est au{{NLINE}}tour des poules.{{NPAGE}}Quelle nuit!"
+"Eh! Les gars étaient{{NLINE}}vraiment sérieux!{{NPAGE}}Ils ont aussitôt{{NLINE}}bloqué la porte!"
+"Mina! Pourquoi ne{{NLINE}}viens-tu pas avec moi{{NLINE}}au lieu de{{NPAGE}}perdre ton temps{{NLINE}}avec des poules?"
+"Oh, Mina, tu es si{{NLINE}}jolie, quand tu joues{{NLINE}}avec les poules!"
+"Je vais devenir folle,{{NLINE}}si tu n'arrêtes pas de{{NLINE}}me draguer!"
+"Soupir...{{NPAGE}}Elle est siii belle..."
+Teepo{{NLINE}}"Passons{{NLINE}}entre les poules.{{NPAGE}}Ryu, tape les avec{{NLINE}}ton épée!"
+Rei{{NLINE}}"Eh! on n'en a pas{{NLINE}}encore fini ici!"
+Rei{{NLINE}}"Chut! Je crois qu'il y{{NLINE}}a quelqu'un ici...?"

@@ -1,0 +1,34 @@
+    Wüste.
+Da ist ein kleines{{NLINE}}Dorf, das um einen{{NLINE}}Brunnen gebaut wurde.
+Dort sind viele{{NLINE}}Container gestapelt.
+Eine verlassene{{NLINE}}Stadt, nur noch von{{NLINE}}'Maschinen' bewohnt.
+Myria:{{NLINE}}"Die Menschen be-{{NLINE}}kämpften sich, und{{NPAGE}}so wurde die Stadt{{NLINE}}von der Wüste{{NLINE}}aufgesogen."
+Myria:{{NLINE}}"Die Menschen be-{{NLINE}}kämpften sich, und{{NPAGE}}so wurde die Stadt{{NLINE}}von der Wüste{{NLINE}}aufgesogen."
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}herrlich duftende{{NLINE}}Blumenwiese.
+Die Blumenwiese{{NLINE}}reagiert auf das{{NLINE}}Feendiadem.{{NPAGE}}Willst Du das{{NLINE}}{{COLRS,2}}Feendiadem{{COLRE}} benutzen?{{CHOIC,0,0,Ja,Nein}}

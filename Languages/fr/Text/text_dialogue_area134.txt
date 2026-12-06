@@ -1,0 +1,12 @@
+Quelque chose a touché{{NLINE}}la {{COLRS,2}}proue{{COLRE}}...
+Quelque chose a touché{{NLINE}}la {{COLRS,2}}proue{{COLRE}}...
+{{TXTBX,06}}Rei{{NLINE}}"Tu crois que c'est{{NLINE}}ici?{{NPAGE}}Crois-tu qu'on doit se{{NLINE}}battre ici? On n'y{{NLINE}}voit rien du tout!"
+{{TXTBX,06}}Momo{{NLINE}}"Bbaah!{{NPAGE}}Je ne crois pas qu'on{{NLINE}}peut combattre{{NLINE}}{{EFCTS}}ainsi{{EFCTE}}{{EFCTX,02}}!"
+{{TXTBX,06}}Nina{{NLINE}}"Et...{{PAUSE}}et si on glisse{{NLINE}}et on tombe?{{NPAGE}}On va se noyer!"
+{{TXTBX,06}}Garr{{NLINE}}"Hmmm,{{NLINE}}nous ne devrions rien{{NPAGE}}entreprendre,{{NLINE}}avant d'avoir les pieds{{NLINE}}sur la terre ferme."
+{{TXTBX,01}}Retournons en arrière{{NLINE}}jusqu'au milieu{{NLINE}}du pont.{{NPAGE}}On devrait pouvoir{{NLINE}}combattre plus{{NLINE}}facilement.
+Touche de direction{{NLINE}}{{COLRS,2}}droite{{COLRE}} pour aller{{NLINE}}en arrière.{{NPAGE}}Attention au Monstre:{{NPAGE}}déplacez-vous{{NLINE}}et attendez l'ouverture{{NLINE}}suivante.
+{{INSTS}} {{NLINE}}Les voilà!{{INSTE}}
+Le bateau a démarré{{NLINE}}son programme{{NLINE}}d'autodéfense!
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}} Après de longs jours{{NLINE}} {{NLINE}}  le bateau atteint{{NLINE}} {{NLINE}}  la mer Extérieure.{{DURTN,80}}
+{{TXTBX,81}}      Objectif:{{NLINE}} {{NLINE}}      inconnu...{{DURTN,64}}

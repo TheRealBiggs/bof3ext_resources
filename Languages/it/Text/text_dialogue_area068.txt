@@ -1,0 +1,147 @@
+"Questo pozzo è pieno di{{NLINE}}aceto!{{NPAGE}}È un buon aromatizzante{{NLINE}}per il curry!
+"Questo pozzo è pieno di{{NLINE}}aceto!{{NPAGE}}È un buon aromatizzante{{NLINE}}per il curry!
+"Sono il custode del{{NLINE}}pozzo…{{NPAGE}}Ma la puleggia si è rotta{{NLINE}}e non possiamo più{{NLINE}}prendere l'acqua.
+"Conoscete qualcuno di{{NLINE}}grande e grosso che{{NLINE}}possa tirare la corda?{{NPAGE}}Ho bisogno di qualcuno{{NLINE}}che mi aiuti a prendere{{NLINE}}l'acqua dal pozzo…
+"Caffè de' Ton"
+Nina{{NLINE}}"Guardate… c'è un Caffè{{NLINE}}da quella parte…{{NPAGE}}Perché non ci fermiamo{{NLINE}}per una bevuta?
+Cameriera{{NLINE}}"Salve!{{NPAGE}}Anche voi bloccati in{{NLINE}}città?
+Cameriera{{NLINE}}"No?{{NPAGE}}Ve l'ho chiesto perché ci{{NLINE}}sono dei tipi strani che{{NLINE}}controllano tutti sulla{{NPAGE}}strada e nessuno può{{NLINE}}passare la frontiera per{{NLINE}}Wyndia.
+Cameriera{{NLINE}}"No?{{NPAGE}}Ve l'ho chiesto perché ci{{NLINE}}sono dei tipi strani che{{NLINE}}controllano tutti sulla{{NPAGE}}strada e nessuno può{{NLINE}}passare la frontiera per{{NLINE}}Wyndia.
+Cameriera{{NLINE}}"Naturalmente ciò significa{{NLINE}}più clienti per noi.
+Momo{{NLINE}}"Si tratterà dei tipi che vi{{NLINE}}stanno inseguendo…
+Momo{{NLINE}}"Si tratterà dei tipi che vi{{NLINE}}stanno inseguendo…
+Momo{{NLINE}}"Si tratterà dei tipi che vi{{NLINE}}stanno inseguendo…
+{{TXTBX,06}}Uomo{{NLINE}}"Scusa, ma… sei Momo?{{NPAGE}}È bello rivederti!{{NLINE}}Sono io… Palet!
+Momo{{NLINE}}"Sì, sono Momo…{{NPAGE}}Ma non so chi lei sia!
+{{TXTBX,06}}Palet{{NLINE}}"Sono…{{PAUSE}} sono io…{{NPAGE}}Sono il direttore del vivaio{{NLINE}}costruito da tuo padre…
+Momo{{NLINE}}"Sarà stato anche mio{{NLINE}}padre ad avere avuto{{NPAGE}}l'idea di infondere il{{NLINE}}chrysm nelle colture per{{NLINE}}avere raccolti migliori…{{NPAGE}}Ma morì prima che il vivaio{{NLINE}}fosse ultimato…
+Momo{{NLINE}}"Sarà stato anche mio{{NLINE}}padre ad avere avuto{{NPAGE}}l'idea di infondere il{{NLINE}}chrysm nelle colture per{{NLINE}}avere raccolti migliori…{{NPAGE}}Ma morì prima che il vivaio{{NLINE}}fosse ultimato…
+{{TXTBX,06}}Palet{{NLINE}}"Sì, esattamente!{{NPAGE}}Dalla morte di vostro{{NLINE}}padre, Repsol, stiamo{{NLINE}}avendo notevoli problemi{{NPAGE}}con le macchine del{{NLINE}}vivaio…
+Momo{{NLINE}}"Ci credo!{{NPAGE}}Solo mio padre sarebbe{{NLINE}}stato in grado di far{{NLINE}}funzionare macchine che{{NPAGE}}usano il chrysm per{{NLINE}}accelerare la crescita{{NLINE}}delle coltivazioni!
+{{TXTBX,06}}Palet{{NLINE}}"Non…{{PAUSE}} non lo posso{{NLINE}}negare…{{NPAGE}}Ecco perché mi chiedevo{{NLINE}}se…{{NPAGE}}Momo, vorreste aiutarci?{{NPAGE}}Avete familiarità con il{{NLINE}}lavoro di vostro padre,{{NLINE}}dico bene?
+Momo{{NLINE}}"Sarei lieta di darvi una{{NLINE}}mano…{{NPAGE}}Quindi… potrò avere{{NLINE}}accesso alle macchine?
+Momo{{NLINE}}"Sarei lieta di darvi una{{NLINE}}mano…{{NPAGE}}Quindi… potrò avere{{NLINE}}accesso alle macchine?
+Momo{{NLINE}}"Sarei lieta di darvi una{{NLINE}}mano…{{NPAGE}}Quindi… potrò avere{{NLINE}}accesso alle macchine?
+{{TXTBX,06}}Palet{{NLINE}}"Sì, naturalmente!{{NPAGE}}Oh, ve ne sono grato,{{NLINE}}Momo!{{NPAGE}}Allora, vi aspetto al{{NLINE}}vivaio.
+{{TXTBX,06}}Palet{{NLINE}}"Sì, naturalmente!{{NPAGE}}Oh, ve ne sono grato,{{NLINE}}Momo!{{NPAGE}}Allora, vi aspetto al{{NLINE}}vivaio.
+Nina{{NLINE}}"Scusami, Momo?{{NPAGE}}Non sono sicura d'aver{{NLINE}}capito cos'è successo…
+Nina{{NLINE}}"Scusami, Momo?{{NPAGE}}Non sono sicura d'aver{{NLINE}}capito cos'è successo…
+Nina{{NLINE}}"Scusami, Momo?{{NPAGE}}Non sono sicura d'aver{{NLINE}}capito cos'è successo…
+Momo{{NLINE}}"Beh, vedi…{{NPAGE}}C'è questo vivaio dove{{NLINE}}usano il chrysm per far{{NLINE}}crescere le piante…{{NPAGE}}Mio padre è stato uno dei{{NLINE}}fondatori…
+Momo{{NLINE}}"E visto che ci sono le{{NLINE}}macchine di mio padre,{{NPAGE}}beh, pensavo di dar loro{{NLINE}}una mano…{{NPAGE}}Voglio dire, tanto anche{{NLINE}}volendo la strada per ora{{NLINE}}è bloccata, dico bene?
+Custode del pozzo{{NLINE}}"Dimmi, amico!{{NLINE}}Sembri piuttosto forte!
+Custode del pozzo{{NLINE}}"Potresti aiutarmi un{{NLINE}}minuto?{{NPAGE}}Devo prendere un po'{{NLINE}}d'acqua da questo pozzo.
+Custode del pozzo{{NLINE}}"Ok, ti spiegherò come{{NLINE}}funziona…{{NPAGE}}Prestami attenzione…
+Custode del pozzo{{NLINE}}"Per prima cosa, abbassa{{NLINE}}la fune premendo {{COLRS,6}}{{SYM82}}{{COLRE}}…
+Custode del pozzo{{NLINE}}"Quando il secchio{{NLINE}}all'estremità della fune{{NPAGE}}toccherà l'acqua, sentirai{{NLINE}}uno {{COLRS,2}}splash{{COLRE}}.{{NPAGE}}Non appena l'avrai udito,{{NLINE}}smetti subito d'abbassare{{NLINE}}la fune!{{NPAGE}}Inoltre, cerca di far{{NLINE}}{{COLRS,2}}mente locale{{COLRE}} su quante{{NLINE}}volte hai premuto {{COLRS,6}}{{SYM82}}{{COLRE}}.
+Custode del pozzo{{NLINE}}"Poi con i Tasti Direzionali,{{NLINE}}muovi {{EFCTS}}avanti ed indietro{{EFCTE}}{{EFCTX,02}} il{{NPAGE}}secchio per far sì che{{NLINE}}si riempia d'acqua…{{NPAGE}}Muovilo finché non sentirai{{NLINE}}il secchio {{COLRS,2}}pieno{{COLRE}}.
+Custode del pozzo{{NLINE}}"Una volta che il secchio è{{NLINE}}pieno, tiralo su con {{COLRS,1}}{{SYM81}}{{COLRE}}.{{NPAGE}}Dovrai premere {{COLRS,1}}{{SYM81}}{{COLRE}} {{COLRS,2}}tante{{COLRE}}{{NLINE}}{{COLRS,2}}volte{{COLRE}} quante ne hai usate{{NLINE}}per abbassarlo col {{COLRS,6}}{{SYM82}}{{COLRE}}.
+Custode del pozzo{{NLINE}}"Ed è così che si prende{{NLINE}}l'acqua, ok?{{NPAGE}}Premendo il tasto troppo{{NLINE}}lentamente o non facendo{{NLINE}}attenzione agli splash…{{NPAGE}}Rischi di fare un gran{{NLINE}}pasticcio, quindi rimani{{NLINE}}concentrato!{{NPAGE}}Tutto chiaro?{{NLINE}}Vuoi che te lo rispieghi di{{NLINE}}nuovo?{{CHOIC,0,0,No,Sì }}
+Custode del pozzo{{NLINE}}"Ok, si comincia…{{NLINE}}Pronti, partenza, {{PAUSE}}via!
+{{TXTBX,01}} {{NLINE}}Hai fallito…
+Custode del pozzo{{NLINE}}"Non hai capito del tutto,{{NLINE}}eh?{{NPAGE}}Beh, fammi sapere se{{NLINE}}vuoi riprovarci.
+"Pensi che quel tuo amico{{NLINE}}grande e grosso voglia{{NLINE}}provarci?
+"Mi aiuterete!? Grazie!
+Custode del pozzo{{NLINE}}"Buona fortuna!{{NPAGE}}Non hai bisogno che te lo{{NLINE}}rispieghi di nuovo, vero?{{CHOIC,0,0,No,Sì }}
+Custode del pozzo{{NLINE}}"Ci sei riuscito!
+Custode del pozzo{{NLINE}}"Grazie infinite!{{NPAGE}}Grazie a voi, sono{{NLINE}}finalmente riuscito a{{NLINE}}prendere l'acqua!{{NPAGE}}So che non è molto ma,{{NLINE}}ecco… prendete un po'{{NLINE}}del mio {{COLRS,2}}aceto{{COLRE}}.
+Custode del pozzo{{NLINE}}"Se aveste bisogno d'altro{{NLINE}}aceto tornate pure!
+"Uhm?{{NLINE}}Volete provare a prendere{{NLINE}}di nuovo dell'acqua?{{CHOIC,1,0,Sì,No}}
+"Se aveste bisogno d'altro{{NLINE}}aceto tornate pure!
+Ricevi {{COLRS,2}}aceto{{COLRE}}!
+Ma non puoi portarne{{NLINE}}altro!
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Perché non acquistate{{NLINE}}un souvenir?
+"Nessuno può andarsene{{NLINE}}perché la strada è stata{{NLINE}}bloccata…{{NPAGE}}Tuttavia abbiamo ancora{{NLINE}}un paio di letti disponibili.
+"La nostra cucina{{NLINE}}rivaleggia con le migliori!
+"Una crocchetta al curry{{NLINE}}con verdure lesse in{{NLINE}}arrivo!
+"Adoro il {{COLRS,4}}curry{{COLRE}}, non posso{{NLINE}}farne a meno!
+"Il vivaio?{{NLINE}}Oh, vi riferite alla{{NLINE}}struttura ad ovest?{{NPAGE}}Non è quel posto dove{{NLINE}}fanno crescere strane{{NLINE}}piante con il chrysm?
+"Volevo arrivare a Wyndia,{{NLINE}}ma la strada è stata{{NLINE}}bloccata…{{NPAGE}}Che credono di fare quei{{NLINE}}tipi, bloccando la strada{{NLINE}}in quel modo?
+"Chissà se queste patate{{NLINE}}sono state coltivate nel{{NLINE}}vivaio?
+"Il vivaio… quel posto ad{{NLINE}}ovest delle montagne…{{NPAGE}}Dove fanno quegli strani{{NLINE}}esperimenti?
+"Sono giunto fin qui{{NLINE}}pensando di poter{{NLINE}}attraversare il ponte…{{NPAGE}}Ma quei balordi non mi{{NLINE}}hanno fatto passare…{{NPAGE}}Dopo tutta la fatica{{NLINE}}fatta per ottenere un{{NLINE}}passaporto…
+"Molti clienti si godono il{{NLINE}}tè del pomeriggio ed il{{NLINE}}panorama del luogo…{{NPAGE}}Non dimenticate che la{{NLINE}}nostra specialità è il{{NLINE}}{{COLRS,4}}curry{{COLRE}}!
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"La gente è rimasta anche{{NLINE}}dopo che quei teppisti se{{NLINE}}ne sono andati…{{NPAGE}}Questo significa che…?
+"Ho sentito storie di un{{NLINE}}drago che combatteva{{NLINE}}nell'arena!{{NPAGE}}Non sapevo che{{NLINE}}esistessero davvero!
+"Ora, non dico che siano{{NLINE}}affari miei o altro…{{NPAGE}}Ma ho sentito che da{{NLINE}}queste parti c'è un tizio{{NLINE}}che può insegnare a{{NPAGE}}qualcuno come muoversi{{NLINE}}più veloce del vento…{{NPAGE}}Non solo, ma dicono anche{{NLINE}}che sia il miglior ladro del{{NLINE}}mondo!{{NPAGE}}Riesce a rubare persino{{NLINE}}ai mostri!
+"Mmmm… sembra utile ma{{NLINE}}anche un po' inquietante…
+"Dicono che ci siano un{{NLINE}}sacco di macchine che{{NLINE}}vengono trasportate a{{NPAGE}}riva dal mare!
+"Mi chiedo se anche qui{{NLINE}}utilizzino quelle colture{{NLINE}}potenziate nel cibo.
+"Tutti vengono qui per il{{NLINE}}curry…{{NPAGE}}Ma abbiamo ancora dei{{NLINE}}letti liberi!
+"Ciao!{{NPAGE}}Ho sempre sognato di{{NLINE}}lavorare come cameriera,{{NLINE}}trovo che i loro abiti{{NPAGE}}siano troppo carini!
+"Non credete che questo{{NLINE}}aceto sia un po' troppo{{NLINE}}acido?
+"Tutti sanno quando mangi{{NLINE}}del curry, si sente{{NLINE}}dall'odore!
+"Non ci avevo mai pensato,{{NLINE}}ma l'aceto si sposa bene{{NLINE}}con il curry!
+"Ormai usiamo da un po' le{{NLINE}}colture potenziate…{{NPAGE}}Tuttavia, ultimamente{{NLINE}}hanno un sapore davvero{{NLINE}}strano.
+"gulp gulp{{NPAGE}}glug…{{NPAGE}} {{NPAGE}} {{NPAGE}} {{NPAGE}}gulp…!
+"Deve essere davvero{{NLINE}}importante per disturbarmi{{NLINE}}mentre mangio…
+"L'unica cosa positiva di{{NLINE}}queste colture potenziate{{NLINE}}è che costano poco.
+"Aahh…{{NLINE}}Io? Sono in pausa!
+"Ciao, cosa state{{NLINE}}cercando?
+"Volete riposare prima di{{NLINE}}proseguire?
+"Cavolo! Era piccante!{{NPAGE}}Dovevo ordinare quello{{NLINE}}dolce!
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+D'lonzo{{NLINE}}"Sembra abbiate del{{NLINE}}potenziale…{{NPAGE}}Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+Che ne dite?{{NLINE}}Volete diventare miei{{NLINE}}apprendisti?{{CHOIC,2,0,Sì,No}}
+Oggi, i miei giorni da lupa{{NLINE}}solitaria sono finiti…{{NPAGE}}Se ascolterete ciò che{{NLINE}}ho da dirvi, il vostro{{NLINE}}corpo diverrà un'arma…
+Spiacente, se avete{{NLINE}}intenzione di diventare{{NLINE}}miei apprendisti,{{NPAGE}}dovete sempre portare{{NLINE}}con voi 15 tipi di armi{{NLINE}}diverse.{{NPAGE}}Non voglio mezze tacche{{NLINE}}tra i piedi…{{NPAGE}}Arrivederci.
+Arrivederci.
+D'lonzo{{NLINE}}"Siete ritornati!
+C'è qualcuno che{{NLINE}}vuole diventare mio{{NLINE}}apprendista?{{CHOIC,3,0,Sì,No}}
+Ehi, siete già tutti miei{{NLINE}}apprendisti!
+Non è che volete{{NLINE}}smettere d'essere miei{{NLINE}}apprendisti, vero?{{CHOIC,4,0,Sì,No}}
+Eh!? Nessuno di voi è un{{NLINE}}mio apprendista!
+"D'accordo allora,{{NLINE}}da oggi in poi, {{PRMTR,0}}{{NLINE}}sarai mio apprendista!
+Qualcun altro di voi{{NLINE}}desidera diventare mio{{NLINE}}apprendista?{{CHOIC,5,0,Sì,No}}
+"D'accordo allora,{{NLINE}}{{PRMTR,0}}, da oggi in poi{{NLINE}}ti disconosco.
+C'è qualcun altro che{{NLINE}}vuole mollarmi?{{CHOIC,6,0,Sì,No}}
+Vedo che non hai perso{{NLINE}}tempo ad affinare ciò{{NLINE}}che ti ho mostrato.{{NPAGE}}Bene, ecco una nuova{{NLINE}}mossa per te!{{NPAGE}}Impari {{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Chi diventerà mio apprendista?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo

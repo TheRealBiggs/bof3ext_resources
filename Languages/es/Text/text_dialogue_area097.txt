@@ -1,0 +1,8 @@
+"Lo siento, no se{{NLINE}}puede usar el camino...{{NPAGE}}La lava de la reciente{{NLINE}}erupción lo ha{{NLINE}}bloqueado
+"Lo siento, no se{{NLINE}}puede usar el camino...{{NPAGE}}La lava de la reciente{{NLINE}}erupción lo ha{{NLINE}}bloqueado
+"Si quieres cruzar al {{NLINE}}Este, deberías {{NLINE}}embarcar desde el  {{NPAGE}}puerto...El volcán ha {{NLINE}}hecho erupción, y la {{NLINE}}lava aún está   {{NPAGE}}bloqueando la {{NLINE}}carretera, sabes   
+"Somos miembros del{{NLINE}}Gremio Porteador de{{NLINE}}Rhapala{{NPAGE}}El gremio controla las{{NLINE}}carreteras y rutas{{NLINE}}comerciales de aquí
+"Esta cueva es un{{NLINE}}altar para algún{{NLINE}}dios o algo así  {{NPAGE}}Todo lo que sé es{{NLINE}}que lo descubrimos{{NLINE}}construyendo la  {{NPAGE}}carretera  
+"¿Eh? ¿Una carta del{{NLINE}}Jefe del Gremio?{{NPAGE}}¿Quieres utilizar la{{NLINE}}ruta secreta del{{NLINE}}Gremio?{{NPAGE}}Por mí vale, pero ten{{NLINE}}cuidado con la lava,{{NLINE}}¿eh?
+"Si vas a usar el {{NLINE}}pasadizo, ten mucho{{NLINE}}cuidado con la lava 
+"Se supone que hay{{NLINE}}algún tipo de{{NLINE}}monstruo en el túnel,{{NPAGE}}que se alimenta de{{NLINE}}fuego, y la leyenda{{NLINE}}dice que quien lo{{NPAGE}}derrote obtendrá un{{NLINE}}gran poder

@@ -1,0 +1,67 @@
+"Ni se te ocurra{{NLINE}}intentar dejarnos{{NLINE}}atrás...{{NPAGE}}¡Ahora vuelve y{{NLINE}}aguanta lo que{{NLINE}}te caiga! 
+Balio{{NLINE}}"...Ryu{{NPAGE}}Tengo que{{NLINE}}reconocerlo...{{NPAGE}}Eres una mala{{NLINE}}bestia de crío 
+{{TXTBX,06}}Sunder{{NLINE}}"Jamás pensé que{{NLINE}}ibas a causarnos {{NPAGE}}tantísimos problemas...
+{{TXTBX,04}}Balio {{NLINE}}"Hemos llamado a {{NLINE}}todos nuestros {{NPAGE}}esbirros...  
+{{TXTBX,06}}Sunder{{NLINE}}"¡Esta vez no{{NLINE}}vas a escapar!{{NPAGE}}{{PAUSE}}¡¡Cogedle!!
+{{TXTBX,06}}Balio{{NLINE}}"Estos Brood son{{NLINE}}algo increíble,{{NPAGE}}¿eh, Sunder? 
+{{TXTBX,06}}Sunder {{NLINE}}"Pero no resistirá{{NLINE}}por siempre... {{NPAGE}}Aún hay muchos hombres{{NLINE}}detrás vuestra... 
+{{TXTBX,05}}Garr{{NLINE}}"...¡humf!
+{{TXTBX,05}}Garr{{NLINE}}"..{{PAUSE}}..{{PAUSE}}..¿Ellos?{{NPAGE}}Estaban en mi{{NLINE}}camino...
+{{TXTBX,06}}Sunder{{NLINE}}"¿¡Q...{{EFCTS}}QUE!?{{EFCTE}}{{EFCTX,02}}
+Balio{{NLINE}}"Hey, Garr... {{NPAGE}}¿Qué crees que estás{{NLINE}}haciendo? {{NPAGE}}¿¡Nos traicionas por{{NLINE}}ayudar a estos críos!?
+{{TXTBX,03}}Garr{{NLINE}}"Es asunto mío...{{PAUSE}}{{NLINE}}Además... {{NPAGE}}Creí haberos dicho{{NLINE}}que les dejárais{{NLINE}}en paz  
+{{TXTBX,03}}Garr{{NLINE}}"Ustedes me traicionaron{{NLINE}}primero, ¿no?
+{{TXTBX,01}} {{NLINE}}Garr se unió al grupo{{NPAGE}}Escoge a 3 miembros{{NLINE}}del grupo
+{{TXTBX,06}}Balio{{NLINE}}"Garr... {{NPAGE}}El jefe no va a dejar{{NLINE}}que te salgas con la{{NLINE}}tuya...  
+{{TXTBX,05}}Garr{{NLINE}}"¿Y?{{NPAGE}}No me importa vuestro{{NLINE}}jefe ni lo que él{{NLINE}}piense
+{{TXTBX,06}}Balio {{NLINE}}"Ya {{PAUSE}}{{PAUSE}}veo... {{NPAGE}}Entonces...{{PAUSE}}ajustaremos{{NLINE}}cuentas aquí y ahora 
+{{TXTBX,06}}Balio{{NLINE}}"Parece que llegó{{NLINE}}el momento... {{NPAGE}}de mostrarles todo{{NLINE}}nuestro poder,{{NLINE}}hermano 
+{{TXTBX,06}}Sunder{{NLINE}}"¿¡Qué!? {{NPAGE}}¿Entonces vamos a...? 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Estáis muertos!
+{{TXTBX,06}}Balio y Sunder  {{NLINE}}"{{EFCTS}}uuuuurrrrraaaaa{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,06}}Stallion{{NLINE}}"¡Meta{{PAUSE}}morf{{PAUSE}}osis{{NLINE}}Stallion!{{NPAGE}}¡Nadie nos ha visto{{NLINE}}en esta forma y ha{{NPAGE}}vivido para contarlo!
+{{TXTBX,06}}Nina {{NLINE}}"Gracias, Garr... 
+{{TXTBX,06}}Nina {{NLINE}}"Gracias, Garr... 
+{{TXTBX,06}}Nina {{NLINE}}"Gracias, Garr... 
+{{TXTBX,05}}Garr{{NLINE}}"No me lo agradezcas...{{NPAGE}}Ya planeaba romper{{NLINE}}mi asociación con{{NLINE}}ellos{{NPAGE}}Pero vayamos al{{NLINE}}grano...
+{{TXTBX,05}}Garr{{NLINE}}"Cuando la princesa{{NLINE}}esté de vuelta en{{NPAGE}}Wyndia, debes venir{{NLINE}}conmigo a la Torre{{NLINE}}Angel, Ryu... 
+{{TXTBX,06}}Nina {{NLINE}}"¡Un momento!{{NPAGE}}Ryu está buscando{{NLINE}}a sus amigos{{NLINE}}desaparecidos,{{NPAGE}}llamados Teepo y{{NLINE}}Rei... 
+{{TXTBX,05}}Garr{{NLINE}}"Algo me dice... {{NPAGE}}Que no les encontrarás{{NLINE}}vivos...  
+{{TXTBX,06}}Nina{{NLINE}}"¡Garr, no digas{{NLINE}}esas cosas!
+{{TXTBX,05}}Garr{{NLINE}}"Sabes con quienes{{NLINE}}estamos tratando...{{NPAGE}}¿verdad? Son del tipo{{NLINE}}de gente que mataría{{NLINE}}a cualquiera... {{NPAGE}}La única razón por{{NLINE}}la que Ryu pudo{{NLINE}}escapar es su poder,{{NPAGE}}¿o me equivoco? 
+{{TXTBX,05}}Garr {{NLINE}}"De todos modos,{{NLINE}}debemos ir a Wyndia... {{NPAGE}}Necesitamos permiso {{NLINE}}para cruzar el puente{{NLINE}}  
+"¡Bienvenido! Soy el{{NLINE}}pintor Ecarl, ¿ves?{{NPAGE}}Por favor, no olvides{{NLINE}}el nombre de mi{{NLINE}}esposa, Kimiko
+"Qué ruido ha hecho{{NLINE}}a esta hora, ¿no?{{NPAGE}}Elegí este lugar para{{NLINE}}mi estudio por ser{{NLINE}}tranquilo, ¿sabes? 
+"El shisu que hace{{NLINE}}mi mujer es genial{{NLINE}}¡Soy feliz!{{NPAGE}}Por eso estoy{{NLINE}}pintando, ¿ves?
+"¿Shisu? El shisu es{{NLINE}}una especialidad de{{NLINE}}Maekyss... {{NPAGE}}Usamos peces del{{NLINE}}río Maekyss para{{NLINE}}hacerlo  
+"miau
+"prrrrrrrrrr
+"Hice mi estudio aquí{{NLINE}}por dos razones,{{NLINE}}¿sabes?{{NPAGE}}Primero, porque es{{NLINE}}un lugar tranquilo...{{NPAGE}}Segundo, ¡porque el{{NLINE}}shisu es delicioso!
+"El shisu es un{{NLINE}}manjar exótico fuera{{NPAGE}}de Maekyss, pero{{NLINE}}aquí se come mucho... {{NPAGE}}Se prepara amasando{{NLINE}}semillas de un{{NLINE}}árbol pizarroso {{NPAGE}}con algo de vinagre,{{NLINE}}haciendo una{{NLINE}}bolita... {{NPAGE}}Entonces añades{{NLINE}}un poco de raíz{{NLINE}}picante,{{NPAGE}}y para finalizar,{{NLINE}}se pone encima una{{NLINE}}tira de suculenta{{NPAGE}}caballa fresca. {{NPAGE}}¿Para qué quieres{{NLINE}}aprender a hacer{{NLINE}}shisu?
+"Este es Ylikov.{{NLINE}}Es muy mono,{{NLINE}}¿verdad?
+"Se llama Miyuki...{{NLINE}}¿A que es linda? 
+"Lo siento...{{NLINE}}Mi carro ha volca'o...{{NPAGE}}Hasta que no 'enga{{NLINE}}alguien a quitarlo{{NLINE}}no se pué pasar...
+"Si quieres ir a{{NLINE}}Wyndia... {{NPAGE}}Bueno, es un rodeo{{NLINE}}mu grande, pero...{{NPAGE}}siempre pues'{{NLINE}}pasar a través del{{NLINE}}Monte Boumore 
+No podrás mover  {{NLINE}}esto tú solo...  {{NLINE}}         
+"¿¡Hacer comer pescado{{NLINE}}a alguien que lo{{NLINE}}detesta!?{{NPAGE}}¡El shisu es la{{NLINE}}mejor elección!{{NLINE}}¡Es delicioso!{{NPAGE}}¡Ni siquiera sabrás{{NLINE}}que estás comiendo{{NLINE}}pescado!
+"Bien, deja que te{{NLINE}}enseñe a prepararlo.{{NLINE}}Primero...{{NPAGE}}Pones la {{COLRS,2}}caballa{{COLRE}} {{NLINE}}sobre {{COLRS,3}}semillas{{NLINE}}pizarrosas{{COLRE}}{{NPAGE}}a las que se han{{NLINE}}añadido {{COLRS,4}}vinagre{{COLRE}} y un{{NLINE}}poco de {{COLRS,6}}raíz picante{{COLRE}}{{NPAGE}}y luego se aplasta{{NLINE}}todo junto...{{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"El mackerel es un{{NLINE}}tipo de pez que sólo{{NLINE}}se puede pescar {{NPAGE}}en el Río Maekyss-- {{NLINE}}si quieres intentar{{NLINE}}pescar alguno, hay un{{NPAGE}}punto de pesca justo{{NLINE}}{{COLRS,2}}al oeste{{COLRE}} de aquí... {{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"Los árboles pizarrosos{{NLINE}}crecen cerca del{{NLINE}}agua...{{NPAGE}}Sus semillas son{{NLINE}}blancas y blandas,{{NLINE}}y van bien con todo{{NPAGE}}tipo de comidas...{{NLINE}}Hay un árbol pizarroso{{NLINE}}por aquí cerca--si lo{{NPAGE}}{{COLRS,2}}zarandeas{{COLRE}} un poco,{{NLINE}}podrás conseguir{{NLINE}}unas semillas... {{NPAGE}}¿Algo más que{{NLINE}}quieras saber? {{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+El vinagre es un{{NLINE}}líquido que tiene{{NPAGE}}un sabor ácido...{{NLINE}}¡Si lo combinas con{{NLINE}}semillas pizarrosas,{{NPAGE}}sabe exquisito con{{NLINE}}el pescado!{{NPAGE}}Uso siempre el{{NLINE}}vinagre que obtengo{{NPAGE}}en la {{COLRS,2}}cafetería{{COLRE}} que{{NLINE}}hay al este...{{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"La raíz picante tiene{{NLINE}}un sabor único que{{NLINE}}ayuda a disimular el{{NPAGE}}mal olor que tiene el{{NLINE}}pescado...es como la{{NLINE}}mostaza...{{NPAGE}}Puedes conseguirla en{{NLINE}}el bosque cercano a{{NLINE}}la {{COLRS,2}}Mina Dauna{{COLRE}},{{NPAGE}}pero eso está muy{{NLINE}}al oeste de aquí...{{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"Bueno, es más bien{{NLINE}}amasar que aplastar...{{NPAGE}}Te propongo algo--{{NLINE}}¿qué tal si vuelves{{NLINE}}cuando hayas reunido{{NPAGE}}todos los ingredientes,{{NLINE}}y te enseño entonces{{NLINE}}cómo se hace?{{NPAGE}}Creo que podría ser{{NLINE}}confuso si te lo{{NPAGE}}cuento todo de una{{NLINE}}vez...{{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber?{{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"No hay de qué...{{NPAGE}}Regresa cuando lo{{NLINE}}tengas todo...{{NPAGE}}¡Te ayudaré a{{NLINE}}mezclarlo todo{{NLINE}}y prepararlo!
+"¿Quieres que te{{NLINE}}repita de nuevo la{{NLINE}}receta del shisu?{{CHOIC,0,2,¿"Caballa"? ,¿"Semillas pizarrosas"?,¿"Vinagre"?,¿"Raíz picante"?,¿{{COLRS,2}}Aplastarlo{{COLRE}}? ,Gracias}}
+"¿Ya reuniste los{{NLINE}}ingredientes? 
+"¡Muy bien, entonces{{NLINE}}ta enseñaré a hacer{{NLINE}}el shisu!{{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raiz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"Las tiras de caballa{{NLINE}}serán más o menos{{NLINE}}grandes dependiendo{{NPAGE}}del tamaño del pez{{NLINE}}que pesques... {{NPAGE}}De un pez más grande,{{NLINE}}sacarás tiras mayores{{NPAGE}}¿Algo más que {{NLINE}}quieras saber? {{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"Mientras más semillas{{NLINE}}uses, mayor será la{{NLINE}}bola {{NPAGE}}Sé que es algo obvio,{{NLINE}}¡pero las cosas no{{NLINE}}son siempre mejores{{NPAGE}}mientras más grandes{{NLINE}}sean! El truco es{{NLINE}}asgurarse de que {{NPAGE}}el tamaño de la bola{{NLINE}}{{COLRS,2}}iguale el tamaño de{{COLRE}}{{NLINE}}{{COLRS,2}}las tiras de caballa{{COLRE}}--{{NPAGE}}recuérdalo, es muy{{NLINE}}importante... {{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"Por regla general,{{NLINE}}la proporción de{{NLINE}}vinagre debería ser{{NPAGE}}{{COLRS,2}}1/4{{COLRE}} de las{{NLINE}}semillas utilizadas {{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"Debes equilibrar la{{NLINE}}cantidad de rábano{{NLINE}}picante con la{{NPAGE}}cantidad de semillas{{NLINE}}y de caballa que hayas{{NLINE}}usado... {{NPAGE}}Si has puesto mucha{{NLINE}}caballa, entonces usa{{NLINE}}mucho, y si has usado{{NPAGE}}más semillas que{{NLINE}}caballa, no pongas{{NLINE}}tanto... {{NPAGE}}¿Algo más que{{NLINE}}quieras saber?{{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"Lo que debes tener{{NLINE}}siempre presente{{NLINE}}es que, a medida {{NPAGE}}que amasas, las{{NLINE}}semillas irán{{NLINE}}{{COLRS,2}}encogiendo{{COLRE}}... {{NPAGE}}Tras amasar una vez,{{NLINE}}perderás en torno a{{NLINE}}{{COLRS,2}}1 semilla{{COLRE}}... {{NPAGE}}Mi madre me enseñó{{NLINE}}que no se debe{{NPAGE}}amasar más de dos{{NLINE}}veces... {{NPAGE}}¿Hay algo más que{{NLINE}}quieras saber? {{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+"¿Estás seguro? {{NLINE}}¿Necesitas una{{NLINE}}aclaración más?   {{CHOIC,2,0,Sí ,No}}
+"Bueno, mientras{{NLINE}}mayor sea el shisu,{{NLINE}}mejor...{{NPAGE}}Pero respeta siempre{{NLINE}}las proporciones{{NPAGE}}Si la cantidad de{{NLINE}}caballa es{{NLINE}}   {{COLRS,2}}10{{COLRE}},{{NPAGE}}la de semillas{{NLINE}}debería ser{{NLINE}}   {{COLRS,2}}8{{COLRE}},{{NPAGE}}la de vinagre{{NLINE}}   {{COLRS,2}}2{{COLRE}}{{NPAGE}}y la de raíz{{NLINE}}picante será{{NLINE}}   {{COLRS,2}}4{{COLRE}}{{NPAGE}}¿Entendido?{{NPAGE}}"Puede que la{{NLINE}}explicación resulte{{NLINE}}algo confusa, {{NPAGE}}¡pero le cogerás el{{NLINE}}truco en cuanto lo{{NLINE}}intentes!    
+"Puede que la{{NLINE}}explicación resulte{{NLINE}}algo confusa, {{NPAGE}}¡pero le cogerás el{{NLINE}}truco en cuanto lo{{NLINE}}intentes!    
+"¿Quieres oir de{{NLINE}}nuevo la receta{{NLINE}}del shisu? {{CHOIC,1,2,Cortar la caballa   ,¿Cuántas semillas?  ,¿Cuánto vinagre?,¿Cuánta raíz picante?,{{COLRS,2}}Amasar{{COLRE}} el shisu,Muchas gracias por todo}}
+{{TXTBX,81}}     La sangre de{{NLINE}}     extraños... 
+Recoges {{COLRS,2}}semilla{{NLINE}}pizarra{{COLRE}}

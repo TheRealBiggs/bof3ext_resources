@@ -1,0 +1,19 @@
+"I mari sono un'eco{{NLINE}}lontano della mia pallida{{NLINE}}esistenza…{{NPAGE}}I miei antenati, coloro a{{NLINE}}cui devo l'esistenza, sono{{NLINE}}i pesci al loro interno.{{NPAGE}}Vorrei porre un quesito a{{NLINE}}tutti voi: in cuor vostro{{NLINE}}godete della vita{{NPAGE}}concessavi e ne sentite la{{NLINE}}morsa dell'inevitabilità?{{NPAGE}}Credete che lo sport della{{NLINE}}pesca sia l'arte suprema?{{CHOIC,0,1,…Sì,Come scusa?}}
+Vorrei porre un quesito a{{NLINE}}tutti voi: in cuor vostro{{NLINE}}godete della vita{{NPAGE}}concessavi e ne sentite la{{NLINE}}morsa dell'inevitabilità?{{NPAGE}}Credete che lo sport della{{NLINE}}pesca sia l'arte suprema?{{CHOIC,0,1,…Sì,Come scusa?}}
+Fareste bene a chiamarmi{{NLINE}}reverendo e ad osservare{{NLINE}}i miei insegnamenti…{{NPAGE}}Il vostro viaggio sarà{{NLINE}}migliore se vi ricorderete{{NLINE}}di mantenervi fedeli allo{{NPAGE}}sport!
+Udite bene le mie parole e{{NLINE}}quelle dei miei antenati.{{NPAGE}}Dovete spiegare le ali ed{{NLINE}}affrontare la sfida…{{NPAGE}}Dovete {{COLRS,2}}pescare{{COLRE}}.{{NPAGE}}Vi auguro ogni bene…{{NPAGE}}Ricordate di non scordar{{NLINE}}i miei insegnamenti.
+Vi auguro ogni bene…{{NPAGE}}Ricordate di non scordar{{NLINE}}i miei insegnamenti.
+"Se i miei occhi non mi{{NLINE}}ingannano siete molto{{NLINE}}cambiati dall'ultima volta{{NPAGE}}che le nostre strade si{{NLINE}}sono incrociate…{{NPAGE}}In che acque state{{NLINE}}navigando?
+"Vorreste essere tra{{NLINE}}coloro che mi chiamano{{NLINE}}Maestro?{{CHOIC,1,0,Sì,No }}
+Rallegratevi e gioite!{{NPAGE}}Poiché siete già tutti miei{{NLINE}}devoti!
+Ve lo ripeto: volete{{NLINE}}abbandonar i miei servigi?{{CHOIC,2,0,Sì,No}}
+A meno che la vista non{{NLINE}}mi inganni…{{NPAGE}}Per nessuno di voi sono{{NLINE}}il Maestro!
+"E così sia!{{NLINE}}Vi accolgo come mio{{NLINE}}apprendista!
+Qualcun altro vorrebbe{{NLINE}}chiamarmi Maestro?{{CHOIC,3,0,Sì,No }}
+"Volete lasciare il mio{{NLINE}}servigio?{{NPAGE}}Oh, le vostre parole{{NLINE}}feriscono come lame!
+Qualcun altro vuole{{NLINE}}lasciare i miei servigi?{{CHOIC,4,0,Sì,No }}
+{{PRMTR,0}}, desidero farvi{{NLINE}}dono di questo!{{NPAGE}}{{PRMTR,0}} impara{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Chi diventerà mio apprendista?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo

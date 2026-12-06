@@ -1,0 +1,20 @@
+{{TXTBX,80}}  Pourquoi cours-tu?{{DURTN,32}}
+{{TXTBX,80}}  Pourquoi cours-tu?{{DURTN,32}}
+{{TXTBX,80}}On n'est pas comme eux.{{NLINE}}On ne veut pas être{{NLINE}}avec eux.{{DURTN,80}}
+{{TXTBX,05}}"Tss!{{DURTN,32}}
+{{TXTBX,05}}Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}Ryu?{{NLINE}}Tu me reconnais?"
+{{TXTBX,05}}Garr{{NLINE}}"Ça fait des années que{{NLINE}}je te cherche. Depuis{{NPAGE}}que tu as disparu{{NLINE}}de la Tour de l'Ange."
+{{TXTBX,05}}Garr{{NLINE}}"Puis, j'ai entendu{{NLINE}}parler d'un dragon qui{{NPAGE}}est apparu{{NLINE}}dans une mine.{{NLINE}}Ryu...{{PAUSE}}...{{PAUSE}}..."
+{{TXTBX,05}}Garr{{NLINE}}"C'est ton..{{PAUSE}}..{{PAUSE}}.
+{{TXTBX,05}}Garr{{NLINE}}"Ryu...{{NLINE}}Peux-tu me pardonner?"{{CHOIC,0,0,...,Oui}}
+{{TXTBX,05}}Garr{{NLINE}}"J'en ai tué beaucoup{{NLINE}}des comme toi.{{NPAGE}}Beaucoup de dragons...{{NLINE}}Je croyais que c'était{{NLINE}}mon devoir {{PAUSE}}..."
+{{TXTBX,03}}Garr{{NLINE}}"Quoi qu'il en soit,{{NPAGE}}On va d'abord te{{NLINE}}sortir d'ici, hein?"
+{{TXTBX,03}}Garr{{NLINE}}"Voilà ton truc.{{NPAGE}}Si tu veux entendre{{NLINE}}ce que j'ai à te dire,{{NLINE}}viens avec moi.{{NPAGE}}Je ne dois pas rester{{NLINE}}ici longtemps."
+{{TXTBX,06}}Garr{{NLINE}}"Si tu veux{{NLINE}}me tuer...{{NPAGE}}Tu en as le pouvoir{{NLINE}}et aussi le{{NLINE}}droit."
+{{TXTBX,06}}Garr{{NLINE}}"Mais tu ne{{NLINE}}m'as pas tué.{{NPAGE}}Même quand j'ai{{NLINE}}essayé de te tuer.{{NPAGE}}Comme les dragons,{{NLINE}}il y a 400 ans."
+{{TXTBX,06}}Garr{{NLINE}}"Si la race{{NLINE}}avait riposté,{{NPAGE}}on aurait été{{NLINE}}transformés en Chrys{{NLINE}}à sa place."
+{{TXTBX,06}}Garr{{NLINE}}"Pourquoi nous avez-{{NLINE}}vous fait vous tuer?{{NPAGE}}Pourquoi Dieu nous{{NLINE}}a-t-il fait tuer{{NLINE}}la race?"
+{{TXTBX,06}}Garr{{NLINE}}"Peut-être n'ai-je{{NLINE}}pas le droit de{{NPAGE}}dire ça, mais je veux{{NLINE}}savoir la vérité."
+{{TXTBX,06}}Garr{{NLINE}}"C'est pourquoi je{{NLINE}}t'ai demandé{{NPAGE}}de me laisser continuer{{NLINE}}à vivre jusque-là."
+Garr{{NLINE}}"Merci...{{NPAGE}}Bon, maintenant,{{NLINE}}sortons de cette mine."
+ {{NLINE}}Veux-tu sauvegarder?{{CHOIC,1,0,Oui,Non}}

@@ -1,0 +1,41 @@
+"¡muu!{{SOUND,00}}
+"¡muu!{{SOUND,00}}
+"¡Además de la mala{{NLINE}}cosecha, nos están{{NLINE}}robando las vacas!{{NPAGE}}¡El Alcalde McNeil{{NLINE}}debe estar de muy{{NLINE}}mal humor!
+"Hay un monstruo que {{NLINE}}vive en Mt. Glaus {{NPAGE}}A veces baja y se {{NLINE}}lleva nuestro ganado.. {{NPAGE}}Entre eso y la mala{{NLINE}}cosecha, quizás no {{NLINE}}logremos sobrevivir {{NPAGE}}a este invierno... 
+"Dios... Si esta {{NLINE}}tierra fuese mía... {{NPAGE}}Pero es toda propiedad{{NLINE}}del Alcalde McNeil...
+"Vivimos de lo que {{NLINE}}cultivamos y lo que{{NLINE}}cazamos en el bosque...{{NPAGE}}Pero parece que {{NLINE}}nos van a faltar{{NLINE}}alimentos... 
+"¡Uuf, estoy agotada!{{NLINE}}¡En serio!
+"¡Qué minucioso!{{NLINE}}¡Incluso le hablas a{{NLINE}}un espantapájaros!{{NPAGE}}Sigue así... Siempre{{NLINE}}puedes aprender algo{{NLINE}}hablando con la{{NPAGE}}gente y cosas que{{NLINE}}encuentres...{{NPAGE}}..al menos, eso {{NLINE}}crees que diría...
+No habla... {{NLINE}}Es un espantapájaros
+"guau{{SOUND,02}}
+"muu{{SOUND,00}}
+"¡Oigan, patanes!{{NLINE}}No estarán pensando {{NLINE}}en robar el ganado  {{NPAGE}}del maestro... {{NLINE}}¿o sí...? {{NPAGE}}{{PAUSE}}...{{PAUSE}}.. No lo creo...{{NLINE}}No son como el  {{NLINE}}monstruo de {{NPAGE}}Mt. Glaus -- no  {{NLINE}}llegarían tan lejos...
+"¿Quieres comida...?{{NLINE}}No me importaría{{NLINE}}darte alguna, {{NPAGE}}pero ahora ni siquiera{{NLINE}}hay suficiente para{{NLINE}}nosotros....
+"¿Qué? ¿Dices que de{{NLINE}}quién es esto?{{NLINE}}Pertenece al maestro, {{NLINE}}el Gobernador McNeil--{{NLINE}}¡Es todo suyo! 
+"Gobernador...{{NLINE}}Aún estando tan fea{{NLINE}}la situación, cobra{{NPAGE}}la misma cantidad de{{NLINE}}impuestos..{{NPAGE}}Eso nos da menos a{{NLINE}}nosotros..
+"Tú lo tienes fácil..{{NLINE}}No trabajas, vives como{{NLINE}}un parásito.
+"Es duro para todos{{NLINE}}cuando la cosecha{{NLINE}}es mala...{{NPAGE}}¡Pero los{{NLINE}}espantapajaros{{NLINE}}no comen!{{NPAGE}}¡Es cierto, los {{NLINE}}espantapajaros no{{NLINE}}comen!{{NPAGE}}...al menos, eso {{NLINE}}crees que te está{{NLINE}}diciendo... 
+"guau {{SOUND,01}}
+"¡muuuuuuuu!{{SOUND,00}}
+"¿Dices que iras a{{NLINE}}deshacerte del monstruo{{NLINE}}de Mt. Glaus?{{NPAGE}}Seria estupendo,{{NLINE}}pero...¿serás capaz{{NLINE}}de hacerlo?
+"Los monstruos han{{NLINE}}acabado con todos los{{NLINE}}animales...{{NPAGE}}Si al menos la {{NLINE}}cosecha fuese buena{{NLINE}}esta vez...
+"Hace tiempo que no{{NLINE}}veo a Bunyan venir a{{NLINE}}vender sus piezas..
+"Si no estás ocupado, {{NLINE}}¿qué tal si me    {{NLINE}}echas una mano?    
+"Si te veo robando{{NLINE}}ahora que no hay{{NLINE}}comida, me enfadaré..{{NPAGE}}En serio.. ¿entendiste?{{NPAGE}}¡Hablo en serio! 
+"En estas ocasiones,{{NLINE}}la gente no es amable{{NLINE}}con los ladrones...{{NPAGE}}...al menos, eso{{NLINE}}crees que es lo que{{NLINE}}dice...  
+"sniff sniff{{SOUND,02}}
+{{TXTBX,05}}Teepo{{NLINE}}"Eso estuvo cerca,{{NLINE}}¿verdad, Rei?{{DURTN,48}}
+{{TXTBX,06}}Rei{{NLINE}}"Seguro...{{NPAGE}}Pero al menos le{{NLINE}}conseguimos algo para{{NLINE}}vestirse
+{{TXTBX,05}}Teepo{{NLINE}}"Vamos, Ryu.  {{NLINE}}¡No seas lentorro!  
+{{TXTBX,06}}Rei{{NLINE}}"No estás habituado{{NLINE}}a usar armadura, ¿eh?{{NPAGE}}Bueno, supongo que es{{NLINE}}mejor que un pijama.
+{{TXTBX,05}}Teepo {{NLINE}}"¿Qué haremos, Rei? {{NLINE}}  
+{{TXTBX,06}}Rei{{NLINE}}"Hmmm{{NPAGE}}Todos en la ciudad{{NLINE}}están de mal humor{{NLINE}}por la mala cosecha..{{NPAGE}}¡Ya sé! ¡Vamos a la{{NLINE}}carretera! ¡Allí{{NLINE}}podremos trabajar!
+{{TXTBX,05}}Teepo{{NLINE}}"Más adelante está la{{NLINE}}Carretera Yraall...{{NPAGE}}A veces vamos allí y..{{NLINE}}bueno.. atracamos a la{{NLINE}}gente 
+{{TXTBX,06}}Rei{{NLINE}}"No le hacemos daño a{{NLINE}}la gente o algo así...{{NPAGE}}Tan solo les robamos...{{NLINE}}No voy atacando a la {{NLINE}}gente, sabes...  
+{{TXTBX,05}}Teepo{{NLINE}}"¡Exacto!{{NPAGE}}¡Hasta un principiante{{NLINE}}como tú puede hacerlo!{{NPAGE}}No te preocupes...{{NLINE}}¡Vamos!
+"Trabajo y trabajo, y{{NLINE}}McNeil se lo lleva{{NLINE}}todo...{{NPAGE}}¿No habrá alguna forma{{NLINE}}de conseguir lo que{{NLINE}}quiero con facilidad? 
+A la Carretera Yraall.{{NLINE}}
+A la Carretera Yraall.{{NLINE}}
+A la Carretera Yraall.{{NLINE}}
+A la Carretera Yraall.{{NLINE}}
+A la Carretera Yraall.{{NLINE}}

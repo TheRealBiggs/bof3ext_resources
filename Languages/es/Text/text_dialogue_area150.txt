@@ -1,0 +1,46 @@
+"¡Papá, ven rápido! {{NLINE}}¡¡Hay gente que {{NLINE}}necesita ayuda!! {{DURTN,80}}
+"¡Papá, ven rápido! {{NLINE}}¡¡Hay gente que {{NLINE}}necesita ayuda!! {{DURTN,80}}
+{{TXTBX,06}}"Es muy raro que {{NLINE}}venga gente cruzando{{NLINE}}el desierto...  {{NPAGE}}Sed bienvenidos,{{NLINE}}amigos.  {{NPAGE}}Soy el líder del pueblo{{NLINE}}del oasis, y mi nombre {{NLINE}}es Fa'ah  
+{{TXTBX,06}}Fa'ah{{NLINE}}"Tranquilos.{{NPAGE}}Mi esposa está{{NLINE}}cuidando de vuestra{{NLINE}}amiga 
+{{TXTBX,06}}Fa'ah{{NLINE}}"Por favor...{{NPAGE}}Hasta que hayáis{{NLINE}}descansado bien...{{NPAGE}}Quedaos aquí y{{NLINE}}disfrutad de nuestra{{NLINE}}hospitalidad 
+{{TXTBX,06}}Momo{{NLINE}}"No deberías{{NLINE}}levantarte todavía
+{{TXTBX,05}}Nina{{NLINE}}"No pasa nada, ya{{NLINE}}estoy bien...{{NPAGE}}Siento mucho haberos{{NLINE}}preocupado tanto
+{{TXTBX,06}}Nina{{NLINE}}"¿Qué están haciendo{{NLINE}}Ryu y los demás?
+{{TXTBX,05}}Momo{{NLINE}}"Están allí, {{NPAGE}}hablando con el jefe,{{NLINE}}Fa'ah... {{NPAGE}}Acerca del lugar al{{NLINE}}que vamos... 
+{{TXTBX,06}}Fa'ah{{NLINE}}"¿Dios? {{DURTN,64}}
+{{TXTBX,06}}Fa'ah{{NLINE}}"Siento deciros  {{NPAGE}}que no sé nada sobre{{NLINE}}lo que buscáis...  
+{{TXTBX,05}}Garr{{NLINE}}"Honorable Fa'ah...{{NPAGE}}¿Sabe si por aquí{{NLINE}}hay algunas ruinas o{{NLINE}}algo similar? 
+{{TXTBX,06}}Fa'ah{{NLINE}}"¿Lo que buscas son {{NPAGE}}ruinas? ¡De eso sí{{NLINE}}que tenemos! 
+{{TXTBX,06}}Fa'ah{{NLINE}}"Al norte, tras la{{NLINE}}colina... {{NPAGE}}Hay un lugar muy{{NLINE}}antiguo al que nosotros{{NLINE}}llamamos {{COLRS,2}}Caer Xhan{{COLRE}}{{NPAGE}}Son las ruinas de una{{NLINE}}ciudad muy muy antigua
+{{TXTBX,05}}Garr{{NLINE}}"Deberíamos ir{{NLINE}}allí, ¿no crees?
+{{TXTBX,05}}Rei {{NLINE}}"Has hecho tanto por{{NLINE}}nosotros... {{NPAGE}}Gracias por todo... {{NLINE}}  
+{{TXTBX,06}}"No hay de qué...{{NPAGE}}Como el desierto nos {{NLINE}}da tan poco, {{NPAGE}}compartimos entre todos{{NLINE}}lo que tenemos 
+{{TXTBX,05}}Momo{{NLINE}}"Nina ha despertado--{{NLINE}}dice que está bien  
+{{TXTBX,06}}Fa'ah{{NLINE}}"¡Ah! Eso significa {{NPAGE}}que ya os marcháis,{{NLINE}}¿cierto? 
+Momo {{NLINE}}"Muchas gracias por {{NLINE}}toda su ayuda, {{NPAGE}}señor Fa'ah   
+{{TXTBX,06}}Fa'ah {{NLINE}}"No es molestia {{NLINE}}alguna... {{NPAGE}}¡Espero que encontréis{{NLINE}}pronto lo que estáis{{NLINE}}buscando! 
+{{TXTBX,01}}Elige a 3 miembros{{NLINE}}del grupo 
+"¿Necesitas agua {{NLINE}}antes de entrar en {{NLINE}}el desierto?  {{CHOIC,0,1,Sí ,No}}
+"¿Necesitas agua {{NLINE}}antes de entrar en {{NLINE}}el desierto?  {{CHOIC,0,1,Sí ,No}}
+"¿Necesitas agua {{NLINE}}antes de entrar en {{NLINE}}el desierto?  {{CHOIC,0,1,Sí ,No}}
+"¿Necesitas agua {{NLINE}}antes de entrar en {{NLINE}}el desierto?  {{CHOIC,0,1,Sí ,No}}
+"¿Necesitas agua {{NLINE}}antes de entrar en {{NLINE}}el desierto?  {{CHOIC,0,1,Sí ,No}}
+"Puedes llevarte uno de{{NLINE}}mis rakdas cuando vayas{{NLINE}}al desierto...   
+"Estamos hablando del{{NLINE}}desierto...¿Seguro que{{NLINE}}vas bien equipado? 
+"Si escalas esa {{NLINE}}colina, podrás ver a {{NLINE}}{{COLRS,2}}Caer Xhan{{COLRE}}  
+"¿Las ruinas? Allí{{NLINE}}no hay nada que ver{{NPAGE}}¿Por qué no te{{NLINE}}quedas a jugar con{{NLINE}}nosotros?
+"¡Buaaaa!
+"¡Brack!
+"¡Maaaaaa!
+"¿Estás cansado?{{NLINE}}¡Tenemos un cuarto{{NLINE}}libre!
+"Si necesitas algo,{{NLINE}}házmelo saber, ¿eh?
+"Ojalá encuentres{{NLINE}}aquello que estés{{NLINE}}buscando
+"¿Quién dijo que no{{NLINE}}se podía vivir en el{{NLINE}}desierto?{{NPAGE}}Mira--estamos vivos,{{NLINE}}¿no? 
+"¡No creo que haya nada{{NLINE}}que pueda acabar con{{NLINE}}mi esposa! 
+¡Ya has llenado toda{{NLINE}}la jarra con el agua de{{NLINE}}la vasija!
+Ya veo...{{NPAGE}}Aquí lo compartimos{{NLINE}}todo. Por favor, toma{{NLINE}}lo que necesites
+"Hace mucho tiempo,{{NLINE}}me aventuré a viajar{{NLINE}}por el desierto...{{NPAGE}}Deja que te cuente lo{{NLINE}}que me ocurrió... {{CHOIC,1,1,Te perdiste,Camino equivocado ,No me interesa, gracias}}
+"Salí del oasis {{NLINE}}hacia un lugar llamado{{NLINE}}La Fábrica... {{NPAGE}}Anduve hacia el sur {{NLINE}}{{COLRS,2}}durante una noche{{COLRE}} y{{NLINE}}me perdí... {{NPAGE}}Acabé yendo hacia el{{NLINE}}{{COLRS,2}}oeste{{COLRE}}...  {{NPAGE}}Tras unas {{COLRS,2}}4 noches{{COLRE}},{{NLINE}}me di cuenta de mi{{NLINE}}error... {{NPAGE}}Por allí se me perdió{{NLINE}}algo {{COLRS,2}}muy{{COLRE}} {{COLRS,2}}importante{{COLRE}}...
+"Cuando regresaba de {{NLINE}}la Fábrica... {{NPAGE}}Me equivoqué y fui{{NLINE}}hacia el oeste, en{{NLINE}}lugar de al este... {{NPAGE}}Di media vuelta tras{{NLINE}}unas {{COLRS,2}}3 noches{{COLRE}}...{{NPAGE}}Supongo que aquel{{NLINE}}{{COLRS,2}}bonito traje{{COLRE}} que perdí{{NLINE}}estará ahora enterrado{{NPAGE}}bajo la arena... 
+"Cuando era muy{{NLINE}}joven, recuerdo que{{NPAGE}}quería ver qué{{NLINE}}apariencia tenía el{{NLINE}}borde del desierto...{{NPAGE}}Así que fui allí,{{NLINE}}al este y luego al{{NLINE}}oeste...{{NPAGE}}Recuerdo que fue{{NLINE}}cuando vi 3 estrellas{{NLINE}}justo sobre mi cabeza{{NPAGE}}cuando me di cuenta de{{NLINE}}que jamás encontraría{{NLINE}}el fin del desierto 
+¿Quieres esperar a la{{NLINE}}noche antes de entrar{{NLINE}}al desierto?   {{CHOIC,2,0,Sí ,No}}

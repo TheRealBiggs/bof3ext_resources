@@ -1,0 +1,128 @@
+{{TXTBX,05}}Zig{{NLINE}}"Ce l'abbiamo fatta!
+{{TXTBX,05}}Zig{{NLINE}}"Ce l'abbiamo fatta!
+{{TXTBX,06}}Nina{{NLINE}}"È stata una bella botta…{{NPAGE}}Staranno tutti bene…?
+{{TXTBX,05}}Zig{{NLINE}}"Beh, l'abbiamo presa a{{NLINE}}tutta velocità…{{NPAGE}}Ti conviene controllare{{NLINE}}che tutti stiano bene…
+"Eh eh eh…{{NLINE}}Te l'avevo detto che ero{{NLINE}}il migliore!
+"È stato assurdo!{{NLINE}}Hai sentito che botta?{{NLINE}}BOOM!
+"È stata una bella botta,{{NLINE}}eh Ryu?{{NPAGE}}Peco è rotolato giù da{{NLINE}}dove era seduto!
+"Sembra che il nostro piano{{NLINE}}abbia funzionato, eh?
+"{{EFCTS}}kyuuuuu-kyuuuu-kyu!{{EFCTE}}{{EFCTX,16}}{{NPAGE}}{{COLRS,6}}Peco sembra un po'{{NLINE}}rintontito, ma non{{NLINE}}sembra ferito…{{COLRE}}
+"Mmmm{{PAUSE}}… mmm{{PAUSE}}…
+Non è il momento di{{NLINE}}riposare…
+Da qui puoi salire a bordo{{NLINE}}della Nave Nera…{{NPAGE}}Ma prima dovresti{{NLINE}}controllare che tutti{{NLINE}}stiano bene…
+"Che botta…
+Momo{{NLINE}}"Accidenti!{{NLINE}}Mi sono svegliata di colpo!{{NPAGE}}Peco è caduto proprio{{NLINE}}sopra di me!
+Anche Momo sembra stare{{NLINE}}bene…
+{{TXTBX,05}}Momo{{NLINE}}"Stavo pensando…{{NPAGE}}Se arrivassimo al ponte,{{NLINE}}dovremmo riuscire a{{NLINE}}capire come funzionano{{NPAGE}}i sistemi automatici.
+{{TXTBX,06}}Nina{{NLINE}}"Dobbiamo raggiungere il{{NLINE}}ponte di comando…{{NPAGE}}Potrebbe volerci tempo…{{NLINE}}Ma possiamo tornare qui{{NLINE}}a riposarci, no?
+{{TXTBX,01}}Scegli i tre membri del{{NLINE}}gruppo.
+"zzzzz kyuuuu zzzz
+"Non avrei mai pensato di{{NLINE}}finire dall'altra parte{{NLINE}}dell'oceano…!
+"Speriamo che questo{{NLINE}}significhi che ci stiamo{{NLINE}}avvicinando sempre di{{NPAGE}}più alla Dea…{{NPAGE}}Un passo alla volta…
+"Quindi, se questa è come{{NLINE}}la Nave Nera, significa{{NLINE}}che… mmmm…
+"Bentornati a 'casa'!{{NLINE}}Com'è andata?
+{{TXTBX,05}}Zig{{NLINE}}"Ehi!{{NPAGE}}Sembra che la Nave Nera{{NLINE}}abbia iniziato a muoversi!
+Nina{{NLINE}}"È ora di andare…{{NPAGE}}Grazie di tutto, Zig…
+{{TXTBX,05}}Zig{{NLINE}}"Nessun problema!{{NLINE}}Fate solo attenzione, ok?{{NPAGE}}Nel frattempo riporterò{{NLINE}}la piccola a riparare alla{{NLINE}}Gilda delle Macchine.
+Garr{{NLINE}}"È ora di andare…
+{{TXTBX,05}}Momo{{NLINE}}"Ehi, da questa parte!{{NLINE}}Venite sul ponte!{{DURTN,64}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Cosa vuoi fare?{{CHOIC,0,2,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!
+Contatore Boost{{NLINE}}Stop!{{NPAGE}}Attivazione fallita!

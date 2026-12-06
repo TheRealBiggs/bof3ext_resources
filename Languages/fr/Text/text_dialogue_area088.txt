@@ -1,0 +1,34 @@
+   L'Urkanois
+Route construite par la{{NLINE}}guilde des transports,{{NPAGE}}impraticable en raison{{NLINE}}d'une éruption.
+Route construite par la{{NLINE}}guilde des transports.{{NPAGE}}peu utilisée depuis que{{NLINE}}les bateaux circulent{{NLINE}}de nouveau.
+Patrie du peuple{{NLINE}}urkanois à la{{NLINE}}culture inégalable.
+Un territoire sacré{{NLINE}}pour les Urkanois.
+Cimetière de la race{{NLINE}}tuée par les Urkanois{{NLINE}}dans la terrible{{NPAGE}}guerre. Même dans{{NLINE}}la mort ils conservent{{NLINE}}leurs pouvoirs.
+Village de la guilde{{NLINE}}des machines, entouré{{NLINE}}de monceaux{{NPAGE}}de ferraille.
+Chantier naval. Les{{NPAGE}}guildes des trans-{{NLINE}}ports et des machines{{NLINE}}y font leurs affaires.
+La plage sur laquelle{{NLINE}}les pièces de machines{{NLINE}}sont déposées.
+Voilà une baraque.
+Nina{{NLINE}}"La {{COLRS,2}}Plage Dacier{{COLRE}}!{{NLINE}}Tu connais l'Urkanois?"
+Le monde d'où tu{{NLINE}}es venu, l'autre{{NLINE}}monde...{{DURTN,48}}
+"Les deux mondes{{NLINE}}sont séparés par le{{NLINE}}large océan capricieux{{NPAGE}}que l'on appelle la{{NLINE}}Mer Extérieure."
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Endroit connu pour{{NLINE}}ses gros poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Ce fleuve doit{{NLINE}}abriter les meilleurs{{NLINE}}poissons du monde.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Bassin de marées{{NLINE}}formé par la Mer Exté-{{NLINE}}rieure celle du milieu{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}{{NPAGE}}{{PRMTR,5}}{{NLINE}}{{PRMTR,6}}{{NLINE}}{{PRMTR,7}}{{NPAGE}}{{PRMTR,8}}{{NLINE}}{{PRMTR,9}}{{NLINE}}{{PRMTR,10}}
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Le champ de fleurs{{NLINE}}réagit au{{NLINE}}diadème de fée...{{NPAGE}}Veux-tu utiliser{{NLINE}}le {{COLRS,2}}diadème des fées{{COLRE}}?{{CHOIC,0,0,Oui,Non}}

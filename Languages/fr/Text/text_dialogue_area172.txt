@@ -1,0 +1,46 @@
+Choisis un{{NLINE}}objectif!{{CHOIC,0,0,Eden,Aucun}}
+Choisis un{{NLINE}}objectif!{{CHOIC,0,0,Eden,Aucun}}
+Nina{{NLINE}}"Boah!?"
+Garr{{NLINE}}"Mmmmmm!?"
+Momo{{NLINE}}"Wow!"
+Rei{{NLINE}}"Qu'est-ce que ça{{NLINE}}peut bien être?"
+{{TXTBX,06}}Rei{{NLINE}}"On dirait qu'on est{{NLINE}}dehors.{{NPAGE}}Mais ce n'est qu'une{{NLINE}}autre pièce..."
+{{TXTBX,06}}Momo{{NLINE}}"Un désert nous{{NLINE}}entoure.{{NPAGE}}Mais ici tout est{{NLINE}}vert.{{NPAGE}}Wow!."
+{{TXTBX,06}}Garr{{NLINE}}"Et tout ça...à l'inté-{{NLINE}}rieur d'un bâtiment!"
+{{TXTBX,06}}Nina{{NLINE}}"On dirait qu'on est{{NLINE}}dehors."
+"Ils ne peuvent pas{{NLINE}}dire où ils sont.{{NPAGE}}Et s'ils essayent{{NLINE}}de fuir,{{NLINE}}ils finissent ainsi."
+{{TXTBX,06}}"Comprends-tu ça,{{NLINE}}Ryu?"
+{{TXTBX,06}}"J'aurais dû savoir{{NLINE}}que vous arriveriez{{NLINE}}ici un jour.{{NPAGE}}Vous êtes tout de{{NLINE}}même de la race!"
+Rei{{NLINE}}"Qui? {{PAUSE}}{{PAUSE}}Teepo!?{{NPAGE}}C'est vraiment toi,{{NLINE}}Teepo!?"
+{{TXTBX,06}}Teepo{{NLINE}}"C'est moi, Rei."
+Rei{{NLINE}}"Teepo! Tu es en vie?{{NLINE}}Je, je croyais..."
+{{TXTBX,06}}Teepo{{NLINE}}"Calme-toi!{{NPAGE}}Je dois parler à{{NLINE}}Ryu."
+{{TXTBX,06}}Teepo{{NLINE}}"Bienvenue, Ryu.{{NPAGE}}malheureusement votre{{NLINE}}voyage s'achève ici."
+{{TXTBX,06}}Teepo{{NLINE}}"Je peux répondre à{{NLINE}}toutes vos questions."
+{{TXTBX,06}}Teepo{{NLINE}}"Pourquoi fallait-il{{NLINE}}nous supprimer,{{NPAGE}}anéantir notre race?"
+{{TXTBX,06}}Teepo{{NLINE}}"La race était devenue{{NPAGE}}un trop grand{{NLINE}}danger pour le Monde."
+{{TXTBX,06}}Teepo{{NLINE}}"Notre puissance,{{NPAGE}}notre simple existence{{NLINE}}sont une menace.{{NPAGE}}Nous semons la guerre{{NLINE}}et le chaos partout{{NLINE}}où nous allons."
+Rei{{NLINE}}"{{COLRS,2}}Mr.{{COLRE}} Teepo, alors la{{NPAGE}}Déesse t'as convaincu{{NLINE}}de rester ici et{{NLINE}}d'attendre?{{NPAGE}}Attendre ici pour tuer{{NLINE}}Ryu pas vrai?"
+{{TXTBX,06}}Teepo{{NLINE}}"NON! Elle ne ferait{{NPAGE}}rien et ne laisserait{{NLINE}}rien faire{{NLINE}}qui fasse du mal!"
+{{TXTBX,06}}Teepo{{NLINE}}"elle craint simplement{{NLINE}}pour le Monde si la{{NPAGE}}puissance de la race{{NLINE}}restait sans{{NLINE}}contrôle."
+{{TXTBX,06}}Teepo{{NLINE}}"...Ryu...{{NPAGE}}Nous sommes différents{{NLINE}}de vous.{{NPAGE}}Nous ne pouvons pas{{NLINE}}vous accompagner."
+{{TXTBX,06}}Teepo{{NLINE}}"C'est pourquoi vous{{NLINE}}devez rester ici avec{{NPAGE}}moi et{{NLINE}}la Déesse Myria."
+{{TXTBX,06}}Teepo{{NLINE}}"Vous n'avez toujours{{NLINE}}pas compris, non?"
+{{TXTBX,06}}Teepo{{NLINE}}"C'est bon,{{NLINE}}prenez votre temps et{{NPAGE}}plongez au fond de{{NLINE}}vous-mêmes!"
+{{TXTBX,03}}Teepo{{NLINE}}"Tu es donc tout de{{NLINE}}même revenu, Ryu."
+{{TXTBX,05}}Teepo{{NLINE}}"Pourquoi{{NLINE}}as-tu combattu?{{NPAGE}}Cela ne t'aurait{{NLINE}}conduit qu'à perdre la{{NLINE}}puissance de la race.{{NPAGE}}Tu n'étais pas forcé de{{NLINE}}mourir. Tu aurais pu{{NLINE}}rester en vie!"
+{{TXTBX,05}}Teepo{{NLINE}}"Si tu ne veux pas{{NLINE}}céder ta puissance et{{NPAGE}}si tu ne veux pas te{{NLINE}}soumettre à la sagesse{{NLINE}}de Myria,..."
+{{TXTBX,05}}Teepo{{NLINE}}"alors je n'ai pas{{NLINE}}d'autre choix,..."
+{{TXTBX,05}}Teepo{{NLINE}}"...pas d'autre choix{{NLINE}}que de te tuer."
+{{TXTBX,01}}Choisis contre qui{{NLINE}}Teepo doit se battre!"
+{{TXTBX,05}}Teepo{{NLINE}}"{{PAUSE}}...{{PAUSE}}...Ryu...{{NPAGE}}Myria a raison."
+{{TXTBX,05}}Teepo{{NLINE}}"Regardez-vous, la race.{{NPAGE}}Tout ce que nous savons{{NLINE}}faire c'est de nous{{NLINE}}battre et de nous{{NPAGE}}entretuer,{{NLINE}}comme maintenant!{{NLINE}}Mais...{{PAUSE}}...{{PAUSE}}..."
+{{TXTBX,05}}Teepo{{NLINE}}"Je ne voulais pas{{NLINE}}appartenir à la {{PAUSE}}race.{{NPAGE}}Je ne voulais pas être{{NLINE}}comme eux."
+{{TXTBX,05}}Teepo{{NLINE}}"Je voulais seulement{{NLINE}}être avec toi, Rei,{{NPAGE}}et toi, Ryu,{{NLINE}}avec ma famille{{NLINE}}{{PAUSE}}...réunie!"
+{{TXTBX,05}}Rei{{NLINE}}"Ha, ha, {{PAUSE}}ha!{{NPAGE}}Est-ce que ce n'est pas{{NLINE}}incroyable?"
+Rei{{NLINE}}"Hé, Ryu!{{NPAGE}}Vous êtes vraiment tous{{NLINE}}maudits dans votre{{NLINE}}race...
+Rei{{NLINE}}"Je n'espère pas...{{NPAGE}}Vraiment, Ryu!
+Voilà:{{NLINE}}{{COLRS,2}}La carte-clef-A{{COLRE}}.{{NLINE}}Cela semble important.
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}}Ryu a volontairement{{NLINE}} cédé la puissance de{{NLINE}}    la race et a{{NLINE}}décidé de rester avec{{NLINE}}   la Déesse Myria.
+{{TXTBX,81}}  Et c'est ainsi que{{NLINE}}    le temps passe
+{{TXTBX,81}} {{NLINE}}    sans changer.{{DURTN,80}}

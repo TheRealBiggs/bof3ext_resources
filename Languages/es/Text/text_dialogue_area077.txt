@@ -1,0 +1,40 @@
+Empleados del faro,{{NLINE}}por favor, lean{{NLINE}}lo siguiente{{CHOIC,0,2,1. Chrysm,2. Caldera,3. Válvula principal,4. Válvula de paso,5. Miscelánea, No leer más }}
+Empleados del faro,{{NLINE}}por favor, lean{{NLINE}}lo siguiente{{CHOIC,0,2,1. Chrysm,2. Caldera,3. Válvula principal,4. Válvula de paso,5. Miscelánea, No leer más }}
+Hay una reserva de{{NLINE}}chrysm guardada{{NLINE}}fuera del edificio 
+La caldera del{{NLINE}}sótano se enciende{{NPAGE}}depositando en ella{{NLINE}}mineral chrysm  
+Espera a que la presión{{NLINE}}se estabilice, y abre{{NLINE}}la válvula principal {{NPAGE}}El vapor de chrysm{{NLINE}}fluirá por los {{NLINE}}conductos  
+Accionando las válvulas{{NLINE}}de paso, se altera la{{NPAGE}}ruta seguida por el{{NLINE}}vapor.    
+Si el chrysm se agota,{{NLINE}}puedes comprar un poco{{NPAGE}}en la tienda de armas {{NLINE}}de Rhapala   
+{{COLRS,4}}Apertura de la válvula{{COLRE}}{{NPAGE}}1. Esperar a que la{{NLINE}}curva del gráfico de{{NLINE}}presión se estabilice {{NPAGE}}2. Cuando la altura{{NLINE}}del indicador sea {{NLINE}}máxima en el centro, {{NPAGE}}accionar la palanca  {{NPAGE}}3. Si no hay bastante{{NLINE}}presión o no está  {{NPAGE}}estabilizada, la{{NLINE}}caldera se apagará. {{NPAGE}}Ponga más mineral y{{NLINE}}repita el proceso  
+Un orificio para{{NLINE}}depositar chrysm en{{NLINE}}la caldera
+Parece que es aquí{{NLINE}}donde se introduce{{NLINE}}el mineral{{NPAGE}}¿Depositamos un{{NLINE}}poco?   {{CHOIC,1,0,Sí ,No}}
+La caldera funciona... 
+{{CHRTR}} introduce chrysm{{NLINE}}en la caldera    
+Esto acciona la{{NLINE}}válvula principal 
+La válvula está{{NLINE}}abierta
+...¡Ooops!{{NPAGE}}La caldera se apagó
+Hay algo por {{NLINE}}aquí......    
+Nina {{NLINE}}"¿Q{{PAUSE}}...qué es eso?  {{NPAGE}}Hay algo muy {{NLINE}}extraño ahí...  
+Momo{{NLINE}}"¿Qué es eso?{{PAUSE}}{{NLINE}}¡¡Es taaaan mono!!
+Garr{{NLINE}}"¿Qué es eso?
+¿Qué es? {{NPAGE}}Parece estar vivo, {{NLINE}}pero no se mueve... 
+Momo{{NLINE}}"Bueno, sea lo que{{NLINE}}sea... {{NPAGE}}No parece {{PAUSE}}peligroso,{{NLINE}}¿verdad?  
+Nina{{NLINE}}"N...{{PAUSE}}no me gusta...{{NPAGE}}Dejémoslo ahí y{{NLINE}}sigamos adelante,{{NLINE}}¿vale?   
+Garr {{NLINE}}"No parece ser un {{NLINE}}monstruo...   
+{{TXTBX,05}}Garr{{NLINE}}"¿He dicho... {{NPAGE}}que no se parecía {{NLINE}}a un monstruo...? 
+{{TXTBX,05}}Nina{{NLINE}}"Esto es raro...{{NLINE}}Algo anda mal aquí...
+{{TXTBX,05}}Momo{{NLINE}}"Pensándolo mejor...{{NLINE}}{{PAUSE}}esto no es{{NPAGE}}mono en absoluto... 
+Parece el interruptor{{NLINE}}de la bombilla del{{NLINE}}faro...{{NPAGE}}Pero no funcionará{{NLINE}}sin abrir la{{NLINE}}válvula principal. 
+Con este interruptor{{NLINE}}se puede encender la{{NLINE}}luz del faro...
+{{TXTBX,03}}"{{EFCTS}}¡Nooooo!{{EFCTE}}{{EFCTX,0A}}
+{{TXTBX,06}}"¡¡Apaga ese faroooo!!{{NLINE}}   
+"¡Apágalo, he dicho! 
+"¡Oh, noooo! {{PAUSE}}¿¡Qué{{NLINE}}vamos a hacer ahora!?{{NLINE}}   
+"Con el trabajo que{{NLINE}}costó poner a Gazer{{NLINE}}para vigilarlo... {{NPAGE}}¡¡Ahora no podemos {{NLINE}}apagarlo!! ¡Os odio! 
+"¡Tontos! ¡Todo es{{NLINE}}culpa vuestra!{{NPAGE}}¡Será mejor que nos{{NLINE}}compenséis!{{NPAGE}}¡Ten esto!
+{{TXTBX,05}}"Si usas esto en el{{NLINE}}exterior, en un{{NLINE}}campo de flores,{{NPAGE}}podrás venir a{{NLINE}}nuestro mundo... {{NPAGE}}Vas a tener problemas{{NLINE}}si no lo haces,{{NLINE}}¿entendido? 
+Nina{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...¿Hemos {{NLINE}}hecho algo malo?  
+Momo{{NLINE}}"¿De qué estaba{{NLINE}}hablando...{{PAUSE}}?
+Garr{{NLINE}}"¿.....?
+El interruptor está{{NLINE}}atascado. No se{{NLINE}}puede apagar... 
+ {{NLINE}}Coges la Diadema Hada 

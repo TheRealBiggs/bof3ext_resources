@@ -1,0 +1,13 @@
+Momo{{NLINE}}"Ormai lo sappiamo tutti{{NLINE}}che ogni volta che scappa{{NPAGE}}in quel modo significa guai{{NLINE}}in vista…!
+Momo{{NLINE}}"Ormai lo sappiamo tutti{{NLINE}}che ogni volta che scappa{{NPAGE}}in quel modo significa guai{{NLINE}}in vista…!
+Nina{{NLINE}}"Ecco di nuovo Honey…!?
+Rei{{NLINE}}"Tanto piccolina quanto{{NLINE}}birichina, eh?
+Garr{{NLINE}}"Mmmm, credo che voglia{{NLINE}}che la seguiamo…{{NPAGE}}Come l'altra volta…
+{{TXTBX,04}}Momo{{NLINE}}"Sei una macchina{{NLINE}}incredibile, lo sai Honey?
+{{TXTBX,04}}Nina{{NLINE}}"Mi chiedo cos'altro possa{{NLINE}}combinare…
+{{TXTBX,04}}Rei{{NLINE}}"Come può essere così{{NLINE}}piccola e aprire una{{NPAGE}}porta così grande?
+{{TXTBX,04}}Garr{{NLINE}}"Mmmm… chissà come{{NLINE}}funziona…?
+{{TXTBX,06}}"{{SOUND,0A}}……Attenzione{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}Codice di Navigazione per{{NLINE}}{{SOUND,0B}}funzioni di alto livello{{NLINE}}{{SOUND,0A}}accettato…{{SOUND,0C}}{{NPAGE}}{{SOUND,0B}}Accesso alla libreria…{{NLINE}}{{SOUND,0A}}consentito.{{SOUND,0C}}
+"{{SOUND,0A}}Benvenuti…{{NLINE}}{{SOUND,0B}}Noi serviamo l'onnipotente{{NLINE}}{{SOUND,0A}}Dea…{{SOUND,0C}}{{NPAGE}}{{SOUND,0B}}Prima di incontrare la{{NLINE}}{{SOUND,0A}}Sacra Myria, ascoltate{{NLINE}}{{SOUND,0B}}le nostre parole.{{SOUND,0C}}
+"{{SOUND,0A}}La Sacra Myria vi attende{{NLINE}}{{SOUND,0B}}più avanti…{{SOUND,0C}}
+{{TXTBX,81}}Deis{{NLINE}}"Non temere…{{NPAGE}}{{PAUSE}}Se la caveranno meglio di{{NLINE}}quel che pensi…

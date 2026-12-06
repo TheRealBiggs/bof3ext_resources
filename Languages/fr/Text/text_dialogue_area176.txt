@@ -1,0 +1,677 @@
+Momo{{NLINE}}"Ah, voici donc l'autre{{NLINE}}côté du phare, non?
+Momo{{NLINE}}"Ah, voici donc l'autre{{NLINE}}côté du phare, non?
+{{TXTBX,06}}Cadis{{NLINE}}"bien sûr idiot!{{NPAGE}}c'est pourquoi j'ai{{NLINE}}dit de ne pas{{NLINE}}l'allumer!
+{{TXTBX,03}}Mayfly{{NLINE}}"Que faire maintenant{{NPAGE}}que la lumière est{{NLINE}}allumée, hein?
+{{TXTBX,04}}Elkhair{{NLINE}}"Que faire?{{NLINE}}Sais-tu{{NPAGE}}ce qui arriveras?{{NLINE}}Ce {{COLRS,2}}monstre{{COLRE}} va nous{{NLINE}}poursuivre à nouveau!
+{{TXTBX,03}}Mayfly{{NLINE}}"Je le sais!{{NPAGE}}C'est pourquoi je{{NLINE}}demande ce que nous{{NLINE}}allons faire, idiot!
+{{TXTBX,04}}Elkhair{{NLINE}}"Je ne suis{{NLINE}}pas un idiot!{{NPAGE}}Seuls les idiots{{NLINE}}traitent{{NLINE}}les autres d'idiots!
+{{TXTBX,03}}Mayfly{{NLINE}}"Me traites-tu{{NLINE}}d'idiot, hein?
+{{TXTBX,06}}Cadis{{NLINE}}"Arrêtez avec ça!
+{{TXTBX,06}}Cadis{{NLINE}}"C'est notre{{NLINE}}problème.{{NPAGE}}Qu'allez-vous {{NLINE}}faire?
+Momo{{NLINE}}"Je crois que nous{{NPAGE}}pourrions éliminer le{{NLINE}}monstre pour vous.
+Cadis{{NLINE}}"Bonne idée!{{NPAGE}}{{COLRS,2}}Es{{COLRE}} il sort la{{NLINE}}nuit de la mer.{{NPAGE}}Attendez en bas{{NLINE}}sur la plage.
+Momo{{NLINE}}"Je ne suis pas sûr{{NLINE}}de ce qui se passe ici{{NPAGE}}mais pourquoi ne{{NLINE}}pas les aider?{{NPAGE}}Le bateau ne viendra{{NLINE}}pas de si tôt.
+"La plage est en{{NLINE}}bas de la maison.{{NPAGE}}Tuez le méchant monstre{{NLINE}}pour nous!{{NLINE}}Je vous en prie!"
+"Avant nous vivions{{NLINE}}dans la  forêt. Mais{{NPAGE}}après l'ouverture de la{{NLINE}}mine la forêt a été {{NLINE}}détruite.
+"Tout allait bien {{NLINE}}un certain temps{{NLINE}}après notre arrivée.{{NPAGE}}Puis {{COLRS,2}}il{{COLRE}} est sorti{{NLINE}}de la mer et s'est mis{{NLINE}}à nous tourmenter!
+Ça ressemble à une{{NLINE}}espèce de cocon.
+Ça ressemble à la{{NLINE}}plage. Attendez-vous{{NLINE}}le crépuscule?{{CHOIC,0,0,Oui,Non}}
+Momo{{NLINE}}"Espérons que nous{{NLINE}}verrons quelque chose!
+Momo{{NLINE}}"Eh, c'est quoi ça!?
+Momo{{NLINE}}"Ça vient vers nous.{{NPAGE}}Attrapons-le quand il{{NLINE}}sortira la tête {{NLINE}}de l'eau!
+{{TXTBX,06}}Nina{{NLINE}}"C'est...{{PAUSE}}ça le{{NLINE}}monstre?
+Momo{{NLINE}}"C'est un dauphin!
+{{TXTBX,05}}Dauphin{{NLINE}}"Ah!{{NLINE}}Ça veut dire quoi?
+Momo{{NLINE}}"Désolé!{{NPAGE}}C'est que, on nous a{{NLINE}}raconté qu'il y avait{{NLINE}}un monstre ici. Et{{NPAGE}}nous pensions que tu{{NLINE}}étais, ah,...
+{{TXTBX,05}}Dauphin{{NLINE}}"Tout le monde peut{{NLINE}}se tromper.{{NPAGE}}Pas de problème!{{NLINE}}Pourquoi ne me parlez-{{NLINE}}vous pas de ce monstre?
+{{TXTBX,06}}Nina{{NLINE}}"C'est un gentil{{NLINE}}dauphin n'est-ce pas?{{NPAGE}}Est-ce celui dont{{NLINE}}les elfes ont{{NLINE}}peur?
+Momo{{NLINE}}"Nous allons le leur{{NLINE}}demander!
+{{TXTBX,05}}Boudiou! Z'étions{{NLINE}}t-y point torés?{{NPAGE}}C'est quoué qu'vous{{NLINE}}m'frappions comme çé?
+{{TXTBX,05}}Dauphin{{NLINE}}"J't'ions eulemin{{NLINE}}gentil cause que{{NPAGE}}les ptiots tions lo!{{NLINE}}E n'les aurions point{{NPAGE}}ménagés si zétiez{{NLINE}}tiou seuls.
+{{TXTBX,05}}Dauphin{{NLINE}}"Et bin c'te phare{{NLINE}}Quand l'étions brillant{{NPAGE}}j'avions el' jaune din{{NLINE}}ma trinche et{{NLINE}}j'pouvions point{{NPAGE}}dormir!{{NLINE}}Tin moué ça, hein!{{NLINE}}Ot'min j'vons {{NPAGE}}changer e d'ton,{{NLINE}}tin compris?!
+{{TXTBX,01}}Pour les joueurs qui{{NLINE}}ne comprennent pas le{{NPAGE}}le patois nous avons{{NLINE}}une version en français{{NLINE}}de cette scène. Veux-tu{{NPAGE}}la recommencer en{{NLINE}}français?{{CHOIC,1,0,Oui,Non}}
+{{TXTBX,05}}Dauphin{{NLINE}}Eh!{{NPAGE}}Pour qui vous prenez-{{NLINE}}vous de me frapper{{NLINE}}comme ça!?
+{{TXTBX,05}}Dauphin{{NLINE}}"J'étais si gentil{{NPAGE}}uniquement parce que{{NLINE}}les petits étaient là.{{NPAGE}}Je ne vous aurais pas{{NLINE}}ménagés si vous aviez{{NLINE}}été seuls!
+{{TXTBX,05}}Dauphin{{NLINE}}"Et alors ce phare{{NLINE}}Quand il est allumé{{NPAGE}}j'ai la lumière dans{{NLINE}}les yeux et je ne{{NLINE}}peux pas dormir{{NPAGE}}alors éteignez{{NLINE}}d'accord?{{NPAGE}}Sinon je vais{{NLINE}}changer de ton,{{NLINE}}compris?
+{{TXTBX,06}}Cadis{{NLINE}}"Le voilà!
+{{TXTBX,05}}Momo{{NLINE}}"C'est le monstre?
+{{TXTBX,06}}Mayfly{{NLINE}}"Il a dit que si nous{{NLINE}}n'éteignons pas le{{NPAGE}}phare, il nous{{NLINE}}dévorerait.{{NLINE}}Imaginez-vous cela!?
+{{TXTBX,05}}Dauphin{{NLINE}}"Oh, la lumière est{{NLINE}}trop forte! Compris?{{NPAGE}}Peux pas dormir!{{NPAGE}}Seriez-vous assez{{NLINE}}aimables de l'éteindre{{NLINE}}pour moi, hein?
+Elkhair{{NLINE}}"Si tu veux qu'elle{{NLINE}}soit éteinte, fais-le{{NPAGE}}donc toi-même{{NLINE}}espèce d'idiot!
+{{TXTBX,06}}Mayfly{{NLINE}}"Bien vrai{{NLINE}}Espèce d'idiot!{{NPAGE}}Mais pourquoi{{NLINE}}est-ce que tu nous{{NLINE}}harcèles comme ça?
+Cadis{{NLINE}}"Laisse nous en paix{{NPAGE}}Gros bêta de{{NLINE}}dauphin!
+{{TXTBX,05}}Dauphin{{NLINE}}"{{EFCTS}}La ferme!{{EFCTE}}{{EFCTX,04}}{{NLINE}}gredins!{{NPAGE}}Je devrais vous frire{{NLINE}}et vous manger{{NLINE}}au déjeuner!
+{{TXTBX,05}}Dauphin{{NLINE}}"Je vous tiens!{{NPAGE}}Vous êtes morts! Vous{{NLINE}}êtes comme morts!
+"Merci de m'avoir{{NLINE}}sauvé!{{NPAGE}}Reposez-vous donc{{NLINE}}ici. Il est déjà{{NLINE}}si tard!
+Mayfly{{NLINE}}Oh, merci beaucoup!{{NPAGE}}Bisous.
+{{TXTBX,06}}Cadis{{NLINE}}"Merci d'avoir{{NPAGE}}éliminé le méchant{{NLINE}}dauphin.
+Momo{{NLINE}}"Le phare peut rester{{NLINE}}allumé maintenant, non?
+{{TXTBX,06}}Cadis{{NLINE}}"Exact! Ce monstre{{NPAGE}}nous empêchait de{{NLINE}}nous faire de{{NLINE}}nouveaux amis.
+{{TXTBX,05}}Mayfly{{NLINE}}"Maintenant qu'il est{{NLINE}}parti, nous pouvons{{NPAGE}}espérer beaucoup de{{NLINE}}nouveaux amis ici.
+Cadis{{NLINE}}"Nous ferons de ce{{NLINE}}lieu quelque chose{{NPAGE}}de particulier!{{NLINE}}Revenez donc nous{{NLINE}}rendre visite."
+"Revenez bientôt!"
+"Nous nous glissons{{NLINE}}hors des cocons.{{NPAGE}}Quoi?{{PAUSE}} Avant?{{NPAGE}}Nous sommes simplement{{NLINE}}des petits vers. Bien{{NLINE}}dégoutants, hein?
+"Il n'y a pas autant{{NLINE}}d'animaux ici que dans{{NLINE}}la forêt autrefois.{{NPAGE}}Mais il y a beaucoup{{NLINE}}de poissons à manger.
+"Hihihi!
+Evolution du peuple
+Taux de mortalité
+Pour cause de famine
+Erreur d'expédition
+Taux de natalité
+Recherche de nourriture
+D'accord?                 Oui Non
+Chasse.
+Miser sur le blé!
+Cultiver des céréales.
+Construire une maison!
+Maison en construction.
+Vendre des marchandises!
+Où aller?
+Sur quoi miser?
+Quelle voie voudrais-tu suivre?
+Vente de marchandises.
+Aide à l'emploi et la culture!
+Que voudrais-tu aider?
+Aide aux (emplois).
+Aide à la (culture).
+Recherche d'objets.
+Expédition vers où?
+Recherche
+"Cette fois j'ai{{NLINE}}{{COLRS,2}}{{PRMTR,0}}{{COLRE}} trouvé!{{NPAGE}}Voilà, c'est pour vous!
+"Holà! Vous possédez{{NLINE}}déjà trop de choses.{{NPAGE}}Vous devez revenir{{NLINE}}le prendre plus tard.
+"Où dois-je aller{{NLINE}}maintenant?
+"Désolé, je n'ai rien{{NLINE}}pu trouver!
+Quoi d'autre, à part{{NLINE}}tenir un café?
+Tenir un café.
+"Alors où en êtes-vous?{{NPAGE}}Nous avons déjà trouvé{{NLINE}}beaucoup de choses{{NLINE}}intéressantes.{{NPAGE}}Saviez-vous que{{NPAGE}}vous avez passé {{PRMTR,0}}{{NLINE}}heures et {{PRMTR,1}} minutes{{NLINE}}sur cette terre?{{NPAGE}}Et que vous avez {{NLINE}}rencontré le monstre{{NLINE}}{{PRMTR,2}} fois?{{NPAGE}}Et que vous possédez{{NLINE}}maintenant {{PRMTR,3}} Zenny?{{NPAGE}}Qu'en pensez-vous?{{NLINE}}Nous savons comment{{NLINE}}il faut fouiner?
+"Salut!{{NPAGE}}Je te surveille depuis{{NLINE}}un moment déjà.{{NPAGE}}Tu as déjà regardé{{NLINE}}dans les tiroirs de{{NLINE}}{{PRMTR,0}} personnes{{NPAGE}}et trouvé {{PRMTR,1}}{{NLINE}}des trésors{{NLINE}}(méchant) que tu es!{{NPAGE}}Et tu as été {{PRMTR,2}} fois{{NLINE}}à la pêche!{{NPAGE}}Et...et...C'est tout{{NLINE}}ce que je dirai{{NLINE}}aujourd'hui.
+Jouer de la musique.
+Jouer de la musique.
+"Merci d'être venu!{{NLINE}}Veux-tu entendre{{NLINE}}ma chanson?{{CHOIC,2,0,Oui,Non}}
+"Merci. Reviens{{NLINE}}bientôt, d'accord?
+"On y va?{{NPAGE}}Ça s'appelle {{COLRS,2}}{{PRMTR,0}}{{COLRE}}.
+Copie d'un objet.
+L'objet est copié!
+"Salut à tous!{{NPAGE}}Si vous me donnez{{NLINE}}l'un de vos objets,{{NLINE}}j'en fais une copie{{NPAGE}}Bon, parfois je fais{{NLINE}}une erreur. Ça{{NLINE}}arrive à tout le monde.{{NPAGE}}Voulez-vous me donner{{NLINE}}un objet?{{CHOIC,3,0,Oui,Non}}
+"Bon, d'accord.{{NLINE}}A plus tard!
+"Bien, alors choisis{{NLINE}}un objet!
+Veux-tu choisir{{NLINE}}{{PRMTR,0}}?{{CHOIC,4,0,Oui,Non}}
+"Je vais travailler.{{NLINE}}Je reviens plus tard!{{NPAGE}}Si vous fermez le{{NLINE}}copieur ou changez {{NLINE}}le personnel,{{NPAGE}}l'objet est perdu{{NLINE}}Alors ne faites pas{{NLINE}}de bêtises!
+"Voulez-vous{{NLINE}}choisir quelque{{NLINE}}chose d'autre?{{CHOIC,5,0,Oui,Non}}
+"Désolé, ce n'est{{NLINE}}pas encore fini!
+"Ouahh!{{NLINE}}J'ai réussi!{{NLINE}}Voilà,{{NPAGE}}vous avez votre{{NLINE}}objet {{PRMTR,0}}x2!
+"Regardez là!{{NLINE}}J'ai réussi.{{NLINE}}S'il vous plait!{{NPAGE}}Oh, vous avez déjà{{NLINE}}trop de choses.{{NLINE}}Revenez plus tard!
+"Oh, je, là, je{{NLINE}}l'ai manqué, {{PAUSE}}{{PAUSE}}désolé!{{NPAGE}}Je voous rends votre{{NLINE}}objet {{PRMTR,0}}!
+"Oh, je, là, je{{NLINE}}l'ai {{PAUSE}}{{PAUSE}}raté.{{NPAGE}}Regardez ce qu'il{{NLINE}}est devenu!{{NPAGE}}Vous avez {{PRMTR,0}}
+Attendre.
+En position d'attente.
+Jouer quelques jeux.
+Jeu en cours.
+"Merci de ta visite!{{NPAGE}}Je connais quelques{{NLINE}}jeux amusants auxquels {{NLINE}}nous pourrions jouer.{{NPAGE}}Veux-tu jouer avec{{NLINE}}moi?{{CHOIC,6,0,Oui,Non}}
+"Quel dommage!{{NLINE}}A bientôt!
+"Vous connaissez{{NLINE}}déjà les règles{{NLINE}}n'est-ce pas?{{CHOIC,7,0,Oui,Non}}
+"Alors je vous{{NLINE}}explique les règles.{{NPAGE}}Il y a 9 cartes.{{NLINE}}Chacune porte un numé-{{NLINE}}ro de 1 à 9, d'accord?{{NPAGE}}Je tire une carte{{NLINE}}et vous devez dire{{NLINE}}si la suivante est{{NPAGE}}plus forte ou plus{{NLINE}}faible que celle que{{NLINE}}j'ai tirée!{{NPAGE}}Si vous voulez vous{{NLINE}}pouvez parier sur 8{{NLINE}}cartes à l'avance,{{NPAGE}}mais ça devient plus{{NLINE}}difficile.{{NPAGE}}Si vous vous trompez,{{NLINE}}vous perdez!{{NPAGE}}Si vous devinez juste,{{NLINE}}votre jackpot augmente{{NLINE}}du nombre que {{NPAGE}}vous avez deviné{{NLINE}}et le jeu continue!{{NPAGE}}De temps en {{NLINE}}temps vous aurez de{{NLINE}}la chance et quelque{{NPAGE}}chose se produira!{{NLINE}}Alors? Vous avez{{NLINE}}compris les règles?{{CHOIC,8,0,Oui,Non}}
+"Combien{{NLINE}}misez-vous?{{NLINE}}(choix de 1 à 100)
+"Ah, vous ne voulez{{NLINE}}pas jouer? Bien,{{NLINE}}à plus tard!
+"On y va!{{NLINE}}Dites si elle est plus{{NLINE}}forte ou plus faible!
+"Quel dommage.{{NLINE}}Vous avez perdu!{{NPAGE}}"Voulez-vous {{NLINE}}rejouer?{{CHOIC,20,0,Oui,Non}}
+"Voulez-vous {{NLINE}}rejouer?{{CHOIC,20,0,Oui,Non}}
+"Ouah, vous avez{{NLINE}}gagné! Voulez-vous{{NLINE}}continuer?{{CHOIC,9,0,Oui,Non}}
+"Vous voulez arrêter?{{NLINE}}Bien, d'accord!
+"C'est bien!{{NLINE}}On y va!
+"Ah, je ne peux pas {{NLINE}}payer autant. Désolé!
+"A quel jeu voulez-{{NLINE}}vous jouer? Si{{NPAGE}}vous voulez jouer à la{{NLINE}}{{COLRS,2}}devinette de chiffres{{COLRE}}{{NLINE}}il faut avoir au moins{{NPAGE}}500 Zenny!{{CHOIC,10,0,Non,Oui}}
+"Vraiment? C'est{{NLINE}}dommage. A plus tard!
+"Oh! Vous n'avez{{NLINE}}pas assez d'argent!{{NLINE}}Revenez plus tard!
+"Dois-je vous{{NLINE}}expliquer les règles?{{CHOIC,11,0,Non,Oui}}
+"D'accord je vous{{NLINE}}montre.{{NPAGE}}Dans ce jeu vous{{NLINE}}devez deviner les 3{{NLINE}}chiffres dans une{{NPAGE}}série. Il existe 9{{NLINE}}chiffres, de 1-9.{{NLINE}}Un chiffre n'est{{NPAGE}}utilisé qu'une fois,{{NLINE}}d'accord?{{NPAGE}}Si le chiffre deviné{{NLINE}}correspond au chiffre{{NPAGE}}et à l'ordre, vous{{NLINE}}recevez un {{COLRS,2}}hit{{COLRE}}.{{NPAGE}}Si seul le chiffre{{NLINE}}est juste, vous{{NLINE}}recevez un {{COLRS,2}}coup{{COLRE}}.{{NPAGE}}Plus vite vous{{NLINE}}trouvez les chiffres,{{NPAGE}}plus le prix sera{{NLINE}}élevé et intéressant.{{NPAGE}}Celui qui n'y arrive{{NLINE}}pas en 8 tentatives{{NPAGE}}ne reçoit rien et{{NLINE}}perd tout.{{NPAGE}}Compris?{{CHOIC,12,0,Oui,Non}}
+"On y va!
+"Dites un chiffre!
+"{{PRMTR,0}} est un hit et{{NLINE}}{{PRMTR,1}} un coup.
+"Félicitations!{{NLINE}}Vous avez réussi!{{NPAGE}}Vous y êtes arrivés{{NLINE}}en {{PRMTR,0}} essais.{{NLINE}}Et vous avez gagné:{{NPAGE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+"Vous avez trop de{{NLINE}}choses. Vous devez{{NLINE}}vous débarrasser!
+"Voulez-vous arrêter?{{CHOIC,13,0,Oui,Non}}
+"Dong! Voilà!{{NLINE}}C'est la réponse!
+"Continuer le jeu?{{CHOIC,14,0,Oui,Non}}
+"Je vous attendais{{NLINE}}déjà!{{NPAGE}}Venez jouer à{{NLINE}}un jeu!{{CHOIC,15,0,Oui,Non}}
+"Ah, dommage!{{NLINE}}Revenez bientôt!
+"Connaissez-vous{{NLINE}}encore les règles?{{CHOIC,16,0,Oui,Non}}
+"Bien, je vous montre{{NLINE}}comment on y joue.{{NPAGE}}C'est un jeu de{{NLINE}}devinette de chiffres.{{NPAGE}}Nous tirons 5{{NLINE}}chiffres au hasard de{{NLINE}}1 à 9. Et vous devez{{NPAGE}}deviner de quels{{NLINE}}chiffres il s'agit{{NPAGE}}Vous n'avez pas!{{NLINE}}besoin de deviner{{NLINE}}toujours les 5.{{NPAGE}}Vous pouvez aussi en{{NLINE}}choisir un seul. Mais{{NLINE}}plus vous devinez de{{NPAGE}}chiffres et plus vous{{NLINE}}gagnez! Il vaut mieux{{NLINE}}choisir le maximum{{NPAGE}}pour augmenter vos{{NLINE}}chances de gagner!{{NPAGE}}Compris?{{CHOIC,17,0,Oui,Non}}
+"Combien{{NLINE}}misez-vous?{{NLINE}}(1-100 Zenny)
+"Vous ne voulez pas{{NLINE}}jouer? Ah, quel{{NLINE}}dommage. Salut!
+"On y va!
+"Choisissez un chiffre!
+"Ouah! Félicitations!{{NLINE}}{{PRMTR,0}} est juste! Vous{{NLINE}}gagnez x{{PRMTR,1}}!
+"Dommage. Vous{{NLINE}}avez mal deviné!
+"Encore un essai?{{CHOIC,18,0,Oui,Non}}
+Achetez des{{NLINE}}trucs bizarres.
+Magasin d'occasion
+Distribuez des objets
+Magasin de cadeaux
+"Salut! Voici votre{{NLINE}}cadeau!{{NPAGE}}Vous recevez {{PRMTR,0}}!
+"Oh! Vous avez trop{{NLINE}}de choses! Revenez{{NPAGE}}plus tard quand vous{{NLINE}}aurez plus de place!
+"Je n'ai rien pour{{NLINE}}le moment. Revenez{{NLINE}}plus tard!
+Prédit l'avenir.
+Devin
+"Les esprits disent:{{NPAGE}}un souffle noir{{NLINE}}est fonction du PV{{NLINE}}restant.
+"Je sens une grande{{NLINE}}force au-dessus de{{NLINE}}nous. J'entends une...
+"voix dans le ciel...:{{NPAGE}}Utilise la magie pour{{NLINE}}nuire aux vivants.
+"J'ai trouvé!{{PAUSE}}{{PAUSE}}{{NLINE}}Dans ta vie antérieure{{NLINE}}tu t'appelais{{NPAGE}}Bob!{{CHOIC,19,0,Oui,Non}}
+"Je le savais! Je le{{NLINE}}savais! Exactement{{NLINE}}comme je le pensais!
+"Non, je le savais,{{NLINE}}ce n'était pas lui!{{NLINE}}Comme je le pensais!
+"J'ai trouvé!{{PAUSE}}{{PAUSE}}{{NLINE}}Dans ta vie antérieure{{NLINE}}tu t'appelais {{NPAGE}}Gepetto!{{CHOIC,19,0,Oui.,Non}}
+Il y a un traître{{NLINE}}parmi vous. Soyez{{NLINE}}prudents!
+"Mieux encore, ne{{NLINE}}quittez pas cette{{NLINE}}pièce. Là-bas...{{NPAGE}}Exactement!
+"Je vois que vous{{NLINE}}devrez bientôt{{NLINE}}combattre le feu.
+"Je vois votre avenir{{NLINE}}Il est, non, c'est{{NLINE}}de la folie! Les mots{{NPAGE}}me manquent, il est{{NLINE}}trop terrible.
+"Je le vois. Ce que{{NPAGE}}vous cherchez se{{NLINE}}trouve à l'ouest.
+"L'utilisation du{{NLINE}}sablier retient le{{NLINE}}temps, savez-vous?
+"Et si vous rencontrez{{NLINE}}un dormeur?
+"Allez-y doucement{{NLINE}}Ne frappez pas tout{{NLINE}}de suite.
+"Vous...{{PAUSE}}vous...{{PAUSE}}...!
+"L'utilisation d'un{{NLINE}}certain objet augmente{{NPAGE}}la somme d'argent{{NLINE}}et les EXP que vous{{NLINE}}prenez à vos ennemis.
+"Connaissez-vous{{NLINE}}la {{COLRS,2}}Clé{{COLRE}}?
+"Saviez-vous que les{{NLINE}}{{COLRS,2}}baleines{{COLRE}} ne sont{{NLINE}}pas des poissons?
+"Avez-vous vu{{NLINE}}le feu?
+"J'ai entendu des{{NLINE}}légendes sur une arme{{NLINE}}puissante, que l'on{{NPAGE}}nomme {{COLRS,2}}Epée-dragon{{COLRE}}.
+"Garr semble être{{NLINE}}immunisée par nature{{NLINE}}contre les flammes.
+"Momo semble un peu{{NLINE}}confuse{{NLINE}}n'est-ce pas?
+"Vos progrès dans la{{NLINE}}magie des flammes{{NPAGE}}vous feront rencontrer{{NLINE}}des monstres à EXP{{NLINE}}toujours plus grand.
+"Il existe en tout{{NLINE}}17 maîtres.
+"Si vous ne voulez pas{{NLINE}}rencontrer de monstres{{NPAGE}}vous devez agir avec{{NLINE}}plus de circonspection.
+Choisis une fée:
+"Je cultive les{{NLINE}}champs. Un travail{{NLINE}}sacrément dur!
+"Bigre, cette saleté{{NLINE}}est vraiment dure!
+"Je suis au travail!{{NLINE}}Et comment!
+"Attention! Prudence!{{NLINE}}Pas par là!
+"Il y a toujours et{{NLINE}}toujours {{NLINE}}à faire.
+"Ouf, je suis épuisé!{{NLINE}}Je vais faire{{NLINE}}une pause!
+"J'ignore comment on {{NLINE}}construit une maison.{{NLINE}}Je suis tout excité!
+"Je n'y connais{{NLINE}}certes rien, mais je{{NLINE}}construis quand même.
+"Je travaillerai très{{NLINE}}dur. Promis!
+"Je, je ne me{{NLINE}}planque pas! Je{{NLINE}}travaille!
+"Ouf, je suis{{NLINE}}totalement épuisé!
+"Que dois-je faire?
+"Je n'ai rien à faire.{{NLINE}}C'est pourquoi je{{NLINE}}traîne par là.
+"Holà, {{PAUSE}} vous!{{NPAGE}}Je n'ai rien à faire.{{NLINE}}Quel ennui!
+"Je m'ennuie tellement!{{NLINE}}N'y a-t-il donc{{NLINE}}rien à faire?
+"Rien à faire. Bon,{{NLINE}}je ne m'en fais pas!
+"Si je ne fais pas{{NLINE}}bientôt quelque chose{{NLINE}}je vais engraisser!
+"Bienvenue!{{NLINE}}Je propose ce qu'il{{NLINE}}y a de mieux.
+"Je pense à de{{NLINE}}nouveaux emplois.
+"J'essaye de trouver{{NLINE}}comment faire{{NLINE}}pousser les plantes{{NPAGE}}plus vite.
+"Salut! Pourquoi ne{{NLINE}}pas venir et{{NLINE}}rester avec moi?
+"Holà! Je vous achète{{NLINE}}des trucs anciens,{{NLINE}}inhabituels.{{NPAGE}}Et à meilleur prix{{NLINE}}que dans les autres{{NLINE}}autres magasins!
+"Je ne peux plus penser{{NLINE}}à de nouveaux boulots!
+"Hum, nous n'avons plus{{NLINE}}de place pour construire{{NLINE}}de nouvelles maisons.
+"Qu'allons-nous faire?{{NLINE}}Plus de place pour de{{NLINE}}nouvelles maisons!
+"A l'aide! Au secours!{{NPAGE}}Dites-nous que faire{{NLINE}}pour finir de cons-{{NLINE}}truire notre village!{{NPAGE}}Mais vous savez que{{NLINE}}faire, non?{{CHOIC,26,0,Oui,Non}}
+"Je crois qu'il existe{{NLINE}}12 différentes sortes{{NLINE}}d'antiquités{{NPAGE}}quelque part dehors{{NLINE}}dans le monde.
+"Voir une seule fois{{NLINE}}dans ma vie : une{{NLINE}}{{COLRS,2}}larme de dragon{{COLRE}}!
+"Hein, que{{NLINE}}dois-je faire?
+"Plus il y a de gens{{NLINE}}qui travaillent, plus{{NLINE}}vite va la production.
+"Quel type de chanson{{NLINE}}dois-je écrire?
+"J'écrirais plus vite{{NLINE}}de nouvelles chansons{{NLINE}}si on m'aidait.
+"Ah, voyez, je,{{NLINE}}ah, l'ai raté!{{NPAGE}}Holà, vous avez trop{{NLINE}}de choses. Revenez{{NLINE}}plus tard.
+"Ah, voyez, je{{NLINE}}l'ai manqué!{{NPAGE}}Regardez ça!{{NPAGE}}Holà, vous avez trop{{NLINE}}de choses. Revenez{{NLINE}}plus tard.
+"Rien de nouveau au{{NLINE}}tableau d'affichage.
+{{PRMTR,0}} a de nvx articles.
+{{PRMTR,0}} a écrit nvle chanson
+{{PRMTR,0}} a fini ses recherches
+{{PRMTR,0}} a arrêté de copier.
+Taille village agrandie
+A créé de la place.
+A trouvé un nouveau job.
+Hausse du niveau culturel
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+"Oh, ce n'est pas{{NLINE}}bon. Je ne peux rien{{NLINE}}faire contre ça!
+Rapports
+"J'aime inventer des{{NLINE}}surnoms pour{{NLINE}}les gens! Voulez-vous{{NPAGE}}m'aider à en trouver{{NLINE}}de nouveaux?{{CHOIC,21,0,Oui,Non}}
+"Voulez-vous nous{{NLINE}}ou vous donner de {{NLINE}}nouveaux surnoms?{{CHOIC,22,0,A vous,A nous}}
+"Qui va avoir{{NLINE}}un nouveau nom?
+qui change de nom?
+Ça va comme ça?           Oui Non
+"D'accord, si je choisis{{NLINE}}un nouveau surnom pour{{NLINE}}cette personne?{{CHOIC,23,0,Oui,Non}}
+"D'accord, cette{{NLINE}}personne est{{NLINE}}{{COLRS,2}}{{PRMTR,0}}{{COLRE}}!{{CHOIC,24,0,Oui,Non}}
+"Vous le voulez{{NLINE}}vraiment?{{CHOIC,24,0,Oui,Non}}
+"D'accord, notez-le{{NLINE}}et appelez désormais{{NLINE}}{{COLRS,2}}{{PRMTR,0}}{{COLRE}}{{NPAGE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}, compris?
+"Inventer d'autres{{NLINE}}surnoms?{{CHOIC,25,0,Oui,Non}}
+"Bonne chance!{{NLINE}}à plus tard!
+Que voudrais-tu{{NLINE}}savoir?{{CHOIC,27,2,Qu'allons-nous faire?,Quelle aide trouver?,Définir les compétences,Consignes,Rien}}
+"Maintenant tout{{NLINE}}dépend de vous!
+"Dites-nous quel {{NLINE}}genre de travail nous{{NLINE}}devons faire. Il y a{{NPAGE}}beaucoup de travaux{{NLINE}}différents. Par exemple,{{NLINE}}Si personne ne chasse{{NPAGE}}nous n'avons{{NLINE}}rien à manger{{NLINE}}et mourrons de faim.{{NPAGE}}Sans savants nous ne{{NLINE}}trouverons pas de{{NLINE}}de nouveaux boulots.{{NPAGE}}Nous aimerions savoir{{NLINE}}combien d'elfes{{NPAGE}}doivent travailler{{NLINE}}dans chaque secteur.
+"Vous pouvez nous{{NLINE}}affecter à un boulots en{{NLINE}}nous plaçant sur la{{NPAGE}}page d'affectation{{NLINE}}correspondante.{{NPAGE}}Si l'un d'entre nous{{NLINE}}doit changer de boulots,{{NLINE}}pointer le curseur{{NPAGE}}sur l'elfe et{{NLINE}}appuyer sur la touche!
+"Comme les humains,{{NLINE}}nous les elfes sommes{{NLINE}}bien adaptés à{{NPAGE}}certaines choses et{{NLINE}}moins à d'autres. Si{{NPAGE}}vous déplacez le{{NLINE}}curseur sur un elfe,{{NLINE}}vous verrez quatre{{NPAGE}}barres de couleurs{{NLINE}}différentes qui{{NPAGE}}indiquent les compé-{{NLINE}}tences des elfes.{{NPAGE}}{{COLRS,2}}Rouge{{COLRE}} est la{{NLINE}}couleur de la chasse.{{NPAGE}}Plus la barre est{{NLINE}}longue, meilleur{{NLINE}}chasseur est cet elfe!{{NPAGE}}{{COLRS,6}}Vert{{COLRE}} indique la{{NLINE}}force de l'elfe.{{NPAGE}}Une grande barre{{NLINE}}indique sa compétence{{NLINE}}d'ouvrier du bâtiment.{{NPAGE}}{{COLRS,1}}Bleu{{COLRE}} désigne le{{NPAGE}}commerce. Plus la barre{{NLINE}}est grande, plus l'elfe{{NLINE}}est bon commerçant.{{NPAGE}}La barre {{COLRS,3}}bleu ciel{{COLRE}}{{NLINE}}mesure l'intelligence{{NLINE}}de l'elfe.{{NPAGE}}Une grande barre{{NLINE}}indique une carrière{{NLINE}}de savant.
+"Une maison peut{{NLINE}}abriter jusqu'à 3{{NLINE}}elfes.{{NPAGE}}Mais plus il y a{{NLINE}}d'elfes, mieux cela{{NPAGE}}vaut. Les elfes excé-{{NLINE}}dentaires peuvent{{NLINE}}assurer la chasse, le{{NPAGE}}déboisage et la cons-{{NLINE}}truction car ils n'ont{{NLINE}}pas besoin de maison{{NPAGE}}pour ces travaux. Pour{{NLINE}}ne pas avoir faim, un{{NLINE}}tiers de la population{{NPAGE}}environ doit être en{{NLINE}}permanence à la chasse.
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+    NOUVEAU TITRE    
+     Vie rurale
+  Ces petits trucs   
+    Prends et va
+      Guérison
+  La vie à la plage
+   Soleil heureux    
+    Marcher droit
+         30
+Chanter dans la nuit
+   Plein d'argent
+   Mon tour favori
+   Tigre de guerre
+     Technologie
+    Oignons frits
+    Moteur pêche
+      Le matin       
+     Combattant
+       Guilde       
+       Il y a
+    Jeu sans fin
+       Voleur
+Marche sur la route
+        Eden
+Cette Vieille maison
+    Ville ventée
+         Ile
+    Le champion
+      Tournant       
+    Ne dis pas ça
+  Locomotion vapeur
+     Echo lourd      
+       Cadavre
+        Perdu
+Sentiments  de danger
+Des dieux et dragons
+         Vol
+   Pauvre marcheur
+Pierre du dragon mort
+   Pour les dragons{{NLINE}}.. Thème principal...
+Château dans le ciel
+     PURE AGAIN
+     PURE AGAIN
+     PURE AGAIN{{NLINE}}    INSTRUMENTAL
+Cadis{{NLINE}}"Je vous prie{{NLINE}}instamment!{{NPAGE}}Vous devez nous dire{{NLINE}}quoi faire.{{NPAGE}}Vous n'avez pas besoin{{NLINE}}que je vous impose{{NLINE}}quelque chose, non?{{CHOIC,26,1,Compris!,Expliquez!}}
+Cadis{{NLINE}}"Je vous prie{{NLINE}}instamment!{{NPAGE}}Vous devez nous dire{{NLINE}}quoi faire.{{NPAGE}}Vous n'avez pas besoin{{NLINE}}que je vous impose{{NLINE}}quelque chose, non?{{CHOIC,26,1,Compris!,Expliquez!}}
+Cadis{{NLINE}}"Je vous prie{{NLINE}}instamment!{{NPAGE}}Vous devez nous dire{{NLINE}}quoi faire.{{NPAGE}}Vous n'avez pas besoin{{NLINE}}que je vous impose{{NLINE}}quelque chose, non?{{CHOIC,26,1,Compris!,Expliquez!}}
+Cadis{{NLINE}}"Je vous prie{{NLINE}}instamment!{{NPAGE}}Vous devez nous dire{{NLINE}}quoi faire.{{NPAGE}}Vous n'avez pas besoin{{NLINE}}que je vous impose{{NLINE}}quelque chose, non?{{CHOIC,26,1,Compris!,Expliquez!}}
+"Voulez-vous m'en-{{NLINE}}tendre chanter?{{CHOIC,28,1,Sing Pure Again!,Pure Again (Karaoke)!,Non, merci.}}
+"A bientôt!
+Cadis{{NLINE}}"Te voilà,{{NPAGE}}espèce d'idiot!{{NLINE}}Qu'as-tu donc{{NLINE}}fait?
+Cadis{{NLINE}}"Tu es vraiment un{{NLINE}}gredin!{{NPAGE}}Tu sais bien que{{NLINE}}nous mourrons si{{NLINE}}tu nous laisses seuls.{{NPAGE}}Ne refais jamais ça,{{NLINE}}espèce d'idiot!
+Cadis{{NLINE}}"Hé!{{NPAGE}}Tu penses que je{{NLINE}}suis un idiot, hein?{{NPAGE}}Ce n'est pas comme{{NLINE}}dans la forêt ici.{{NPAGE}}Nous ne pouvons pas{{NLINE}}nous défendre seuls.

@@ -1,0 +1,206 @@
+"Me alegra saber{{NLINE}}que podemos contar{{NLINE}}con tu ayuda, Momo...{{NPAGE}}Si necesitas algo,{{NLINE}}házmelo saber.{{NLINE}}Je je je je  
+"Los frutos crecen{{NLINE}}demasiado si se les{{NPAGE}}aplica demasiado{{NLINE}}chrysm...
+"Mondue 8 no funciona{{NLINE}}bien últimamente...{{NPAGE}}Oh, Mondue 8 es el{{NLINE}}nombre de este reactor
+"Ultimamente no hago{{NLINE}}más que trabajar en{{NLINE}}el reactor Mondue 8{{NPAGE}}Pero ahora no me{{NLINE}}apetece trabajar,{{NLINE}}me tomo un descanso{{NPAGE}}Quizás me esté{{NLINE}}haciendo viejo...
+"En este horno{{NLINE}}quemamos las basuras{{NPAGE}}y así mantenemos{{NLINE}}calientes los{{NLINE}}invernaderos
+"Trabajo en el{{NLINE}}area residual, al{{NLINE}}oeste de aquí... {{NPAGE}}He visto cosas{{NLINE}}realmente extrañas{{NLINE}}por allí... {{NPAGE}}¡Hasta frutos gigantes{{NLINE}}que parecen monstruos{{NLINE}}mutantes!  
+"¿Que si son peligrosos{{NLINE}}los frutos mejorados?{{NLINE}}¡No!{{NPAGE}}Bueno, a veces{{NLINE}}crecen demasiado.{{NPAGE}}Entonces asustan un{{NLINE}}poco...
+"Yo pensaba que no{{NLINE}}estaba bien usar{{NLINE}}chrysm en los{{NPAGE}}cultivos...Pero se{{NLINE}}venden muy bien,{{NLINE}}así que... 
+"Estos frutos crecen{{NLINE}}más y maduran antes{{NLINE}}que los normales {{NPAGE}}Pero su sabor deja {{NLINE}}bastante que desear... 
+"We better get that{{NLINE}}reactor fixed soon,{{NLINE}}or we're in trouble{{NPAGE}}Where's the director{{NLINE}}when you need him?
+"I wonder if these{{NLINE}}enhanced crops are{{NLINE}}really safe?{{NPAGE}}I haven't felt like{{NLINE}}eating the food here{{NLINE}}since I saw {{COLRS,2}}that{{COLRE}}...
+"¿Has visto eso?{{NPAGE}}¿De dónde habrá salido{{NLINE}}una cosa así? {{NPAGE}}¡Sencillamente no es{{NLINE}}normal! 
+"¿Que quieres saber{{NLINE}}dónde está el director?{{NPAGE}}¿Y yo que sé? 
+"Gracias por todo...{{NPAGE}}No sé cómo podré{{NLINE}}agradecéroslo, pero...{{NPAGE}}¡Haré todo lo posible{{NLINE}}por llevaros hasta{{NLINE}}Wyndia!
+"¡Deja de bromear,{{NLINE}}Mac! 
+"¿Dónde estará {{NLINE}}Momo...?  
+Palet{{NLINE}}"¡Momo! ¡Qué alegría{{NLINE}}de verte!{{NPAGE}}¿Solucionaste ya{{NLINE}}nuestro pequeño{{NLINE}}problema?
+"Gracias por vuestra{{NLINE}}ayuda... {{NPAGE}}¿Por qué no descansáis{{NLINE}}un rato? 
+"Las basuras grandes{{NLINE}}que no podemos{{NLINE}}icinerar las llevamos{{NPAGE}}al area residual, al{{NLINE}}oeste de la planta 
+{{TXTBX,05}}Palet {{NLINE}}"Este carro se dirige{{NLINE}}hacia Wyndia... {{NPAGE}}Si os escondéis en él,{{NLINE}}podréis llegar sin ser{{NLINE}}vistos 
+{{TXTBX,06}}Nina {{NLINE}}"¿Qué piensas tú,{{NLINE}}Momo? 
+Momo{{NLINE}}"¿Y no registrarán {{NLINE}}la carga del carro? 
+{{TXTBX,05}}Palet{{NLINE}}"Je je je je{{NLINE}}N...{{PAUSE}}no te preocupes...{{NPAGE}}Simplemente procura{{NLINE}}esconderte bien
+Momo{{NLINE}}"Bien...{{NLINE}}Lo intentaremos{{NPAGE}}Es nuestra mejor{{NLINE}}apuesta
+Peco{{NLINE}}"¿puky?
+Peco{{NLINE}}"¿puky?
+Peco{{NLINE}}"¿puky?
+Peco{{NLINE}}"¿puky?
+Momo{{NLINE}}"¿Qué?
+Momo{{NLINE}}"Bueno, vamos allá{{NPAGE}}Todo debería salir{{NLINE}}bien si vamos{{NLINE}}escondidos aquí
+Nina{{NLINE}}"Muchas gracias{{NLINE}}por todo 
+Nina{{NLINE}}"Muchas gracias{{NLINE}}por todo 
+Nina{{NLINE}}"Muchas gracias{{NLINE}}por todo 
+Nina{{NLINE}}"Muchas gracias{{NLINE}}por todo 
+Nina{{NLINE}}"Muchas gracias{{NLINE}}por todo 
+Nina {{NLINE}}"Vamos, Ryu  
+Palet {{NLINE}}"Je je...uf... {{NPAGE}}Tuve suerte de que la{{NLINE}}gente que Balio y{{NLINE}}Sunder están buscando{{NPAGE}}resultaron ser{{NLINE}}Momo y sus amigos 
+Palet{{NLINE}}"Esos dos se encargán{{NLINE}}de ellos por mí... {{NPAGE}}¡Nadie averiguará{{NLINE}}lo que ocurrió con{{NLINE}}la planta mutante!{{NPAGE}}je je je je 
+Palet  {{NLINE}}"¿A dónde vas? La  {{NLINE}}posada no está por ahí
+Palet{{NLINE}}"Como sabes,{{NPAGE}}yo era el ayudante{{NLINE}}de tu padre cuando{{NLINE}}él construyó los{{NPAGE}}reactores 
+Momo {{NLINE}}"Sí, pero...¿qué{{NLINE}}máquinas hay que{{NPAGE}}reparar? 
+Palet{{NLINE}}"Je je je... {{NPAGE}}Bueno, eso intentaba{{NLINE}}decirte... {{NPAGE}}Ya hemos conseguido{{NLINE}}arreglar las máquinas{{NPAGE}}Para lo que{{NLINE}}necesitamos tu{{NLINE}}ayuda es... 
+Palet{{NLINE}}"Bueno, echa un ojo{{NLINE}}a eso... {{DURTN,48}}
+{{TXTBX,06}}Momo{{NLINE}}"¡Qué mono! ¿Qué es?   
+Palet{{NLINE}}"¿¡M-mono!?{{NPAGE}}¿Cómo puedes decir eso?
+Palet{{NLINE}}"No podemos vender{{NLINE}}estas cosas,{{NPAGE}}así que las llevamos{{NLINE}}al area residual...
+Palet{{NLINE}}"Pero hace unos días...{{NPAGE}}Mientras recogíamos{{NLINE}}la cosecha que iba{{NLINE}}a ser procesada en el{{NPAGE}}vertedero...bien,{{NLINE}}hmm, como podría{{NLINE}}explicarlo... 
+{{TXTBX,06}}Momo{{NLINE}}"¿Encontraste un{{NLINE}}mutante como ese?
+Palet{{NLINE}}"¡Te estábamos{{NLINE}}esperando! {{NPAGE}}¡Ha sido todo un golpe{{NLINE}}de suerte encontrarte{{NLINE}}aquí, Momo! 
+"Debes estar cansado{{NLINE}}si has venido de tan{{NLINE}}lejos  
+"¿Quieres frutos{{NLINE}}mejorados? Los{{NLINE}}cultivamos aquí mismo
+"Vine para comprar{{NLINE}}algunas de esas{{NLINE}}patatas y cebollas {{NPAGE}}que cultivan aquí.{{NLINE}}Se venden mucho en{{NLINE}}la ciudad 
+"Mediante la aplicación{{NLINE}}de energía chrysm,{{NPAGE}}conseguimos frutos{{NLINE}}más grandes en la{{NLINE}}mitad de tiempo... {{NPAGE}}Es lo que llamamos{{NLINE}}'cosecha mejorada' 
+"Usan cintas{{NLINE}}transportadoras para{{NPAGE}}alejar a los{{NLINE}}monstruos del chrysm.{{NPAGE}}¡Tendría que ser{{NLINE}}un monstruo listo{{NLINE}}para saber usarlas! 
+"¡Bienvenido a{{NLINE}}la Planta de{{NLINE}}Investigación! {{NPAGE}}Por favor, ten{{NLINE}}cuidado con los{{NLINE}}reactores de chrysm 
+"Esto es un reactor{{NLINE}}de chrysm de Repsol {{NPAGE}}Alimenta la tierra{{NLINE}}con energía chrysm 
+"¿Eh? ¿¡Momo!? {{NPAGE}}Eres Momo, la hija de{{NLINE}}Repsol, ¿no? 
+Parece una cebolla{{NLINE}}gigante 
+Palet{{NLINE}}"¡Exacto! {{NLINE}}Un mutante enorme...{{NPAGE}}Todos le temen y ya{{NLINE}}nadie quiere entrar{{NLINE}}al vertedero 
+{{TXTBX,06}}Momo{{NLINE}}"¿Se mezcló con el{{NLINE}}mineral de chrysm?
+Palet{{NLINE}}"Sí...{{PAUSE}}por eso... {{NPAGE}}No tenemos idea{{NLINE}}de qué hacer con{{NLINE}}él... 
+{{TXTBX,06}}Momo{{NLINE}}"De acuerdo...{{NLINE}}Nos encargaremos de eso{{NPAGE}}Al fin y al cabo,{{NLINE}}este problema lo han{{NLINE}}causado los reactores{{NPAGE}}de mi padre, ¿verdad? 
+Palet{{NLINE}}"¡Muchas gracias,{{NLINE}}Momo! {{NPAGE}}El area residual está{{NLINE}}dentro de la montaña{{NLINE}}al oeste de aquí... {{NPAGE}}Haré los preparativos{{NLINE}}para tu visita  
+"Ah, ¿esa cebolla{{NLINE}}mutante de ahí? {{NPAGE}}¿Quién sabe? Tal vez{{NLINE}}haya alguien que la{{NLINE}}compre  
+"Ah, ¿esa cebolla{{NLINE}}mutante de ahí? {{NPAGE}}¿Quién sabe? Tal vez{{NLINE}}haya alguien que la{{NLINE}}compre  
+"También exportamos {{NLINE}}los frutos a Wyndia 
+"Odio cuando se {{NLINE}}avería la cinta{{NLINE}}transportadora... {{NPAGE}}¡Qué pesado es{{NLINE}}repararla!  
+"¿El reactor de{{NLINE}}chrysm peligroso?{{NLINE}}¡No, para nada!{{NPAGE}}No tiene efecto{{NLINE}}sobre las personas 
+"Tú solías trabajar{{NLINE}}con el Dr. Repsol,{{NLINE}}¿verdad, Momo?{{NPAGE}}Ah, ¿que eres su{{NLINE}}hija? 
+"Cómo has crecido, {{NLINE}}Momo...ahora eres {{NLINE}}toda una mujer {{NPAGE}}La última vez que te {{NLINE}}vi, aún eras una {{NLINE}}niña pequeña... 
+Se parece a Peco  
+Momo{{NLINE}}"Sí...{{NPAGE}}¡Pero yo no lo{{NLINE}}llamaría pequeño!
+Palet{{NLINE}}"¿Cómo puedo{{NLINE}}agradecértelo, Momo?
+Momo{{NLINE}}"No te preocupes por{{NLINE}}eso{{NPAGE}}Hasta otra, Palet
+Palet{{NLINE}}"¡E-e-{{PAUSE}}espera, Momo!{{NPAGE}}¿A dónde vas ahora?
+Palet {{NLINE}}"¡El camino sigue{{NLINE}}bloqueado! {{NPAGE}}¿Por qué no pasas {{NLINE}}aquí el resto del día?
+Momo{{NLINE}}"Pero...¡Debemos{{NLINE}}llegar a Wyndia!
+Palet {{NLINE}}"¿¡Wyndia!? {{NPAGE}}¡Yo me encargaré!{{NLINE}}¡Os llevaré hasta{{NLINE}}allí!  
+Palet {{NLINE}}"No te preocupes...{{PAUSE}}{{NLINE}}Tengo un plan  
+Palet {{NLINE}}"¡De acuerdo! {{NPAGE}}Lo tendremos todo{{NLINE}}listo para mañana,{{NLINE}}así que,  {{NPAGE}}¿por qué no descansas{{NLINE}}en la posada?  
+"¿El director? Ahora{{NLINE}}que lo dices, hace{{NLINE}}rato que no le veo{{NPAGE}}A veces se esfuma{{NLINE}}sin avisar 
+"Es imposible que{{NLINE}}mondue produzca un{{NLINE}}mutante como ese--{{NPAGE}}sencillamente no{{NLINE}}tiene bastante{{NLINE}}poder 
+"¡Ya he tenido{{NLINE}}bastante!{{NPAGE}}¡No pienso volver a{{NLINE}}tocar el chrysm en{{NLINE}}la vida!
+"¿El mutante?{{NLINE}}Fue icinerado. 
+"Una vez vi un {{NLINE}}mutante enorme... {{NPAGE}}Pero jamás había {{NLINE}}visto uno que {{NLINE}}pudiera hablar  
+"¿¡Un mutante vivo,{{NLINE}}que habla y se{{NLINE}}mueve!? {{NPAGE}}¡Inconcebible!
+"No aparecen muchos{{NLINE}}mutantes que haya {{NLINE}}que llevar al área {{NPAGE}}residual... 
+"Muchos de nuestros{{NLINE}}visitantes son {{NLINE}}compradores 
+"Bienvenidos a{{NLINE}}la Planta de{{NLINE}}Investigación... {{NPAGE}}¿Qué?{{NLINE}}¿Experimentos con{{NLINE}}plantas mutantes? {{NPAGE}}¡Aquí no hacemos{{NLINE}}eso!  
+"Debes tener cuidado{{NLINE}}al manipular el{{NLINE}}chrysm, ¿sabes?{{NPAGE}}Puedes quemarte con él
+"Fue a Repsol, el{{NLINE}}padre de Momo, a {{NLINE}}quien se le ocurrió {{NPAGE}}la idea de inyectar {{NLINE}}chrysm a las cosechas 
+"Mañana os llevaremos{{NLINE}}a Wyndia,{{NPAGE}}así que, ¿por qué{{NLINE}}no descansáis en la{{NLINE}}posada?
+"Hemos tenido{{NLINE}}tantos problemas{{NLINE}}últimamente... {{NPAGE}}Y encima, la {{NLINE}}cosecha no está{{NLINE}}siendo buena... 
+"Hemos tenido{{NLINE}}tantos problemas{{NLINE}}últimamente... {{NPAGE}}Y encima, la {{NLINE}}cosecha no está{{NLINE}}siendo buena... 
+"Hemos tenido{{NLINE}}tantos problemas{{NLINE}}últimamente... {{NPAGE}}Y encima, la {{NLINE}}cosecha no está{{NLINE}}siendo buena... 
+"Hemos tenido{{NLINE}}tantos problemas{{NLINE}}últimamente... {{NPAGE}}Y encima, la {{NLINE}}cosecha no está{{NLINE}}siendo buena... 
+"Hemos tenido{{NLINE}}tantos problemas{{NLINE}}últimamente... {{NPAGE}}Y encima, la {{NLINE}}cosecha no está{{NLINE}}siendo buena... 
+"Intenté usar chrysm{{NLINE}}para crear estos {{NLINE}}frutos mejorados... {{NPAGE}}¡Pero saben horrible! 
+"No se deben engordar{{NLINE}}los frutos tanto,{{NLINE}}ni usando chrysm... {{NPAGE}}Debí tenerlo presente{{NLINE}}desde el principio 
+"¡Sube la presión {{NLINE}}del chrysm!   
+"¡No podemos!{{NLINE}}¡Las máquinas no{{NLINE}}podrán resistirlo! 
+"El mecánico que{{NLINE}}trabajaba aquí... {{NPAGE}}Dijo que no podía{{NLINE}}soportar al director,{{NLINE}}y se marchó 
+"Y aún no sabemos{{NLINE}}dónde está el{{NLINE}}director...{{NPAGE}}No me extraña que{{NLINE}}tengamos tantos{{NLINE}}problemas 
+"Unos tienen que{{NLINE}}estar al cuidado de{{NLINE}}las cosechas... {{NPAGE}}y otros tienen que{{NLINE}}vigilar las máquinas. {{NPAGE}}Tal vez producir estos{{NLINE}}frutos mejorados sea {{NLINE}}demasiado costoso  
+"Ya te digo...{{NPAGE}}La única razón por la{{NLINE}}que estos estúpidos{{NLINE}}reactores no explotan{{NPAGE}}es gracias a que{{NLINE}}Momo está siempre{{NLINE}}cuidando de ellos
+"Este reactor solía{{NLINE}}producir unos frutos{{NLINE}}grandes y buenos...{{NPAGE}}Pero ahora{{NLINE}}está totalmente{{NLINE}}estropeado... 
+"La gente ha estado{{NLINE}}protestando por los{{NLINE}}frutos mejorados... {{NPAGE}}y sus precios han {{NLINE}}caído... {{NPAGE}}Puedo entender por{{NLINE}}qué el director {{NLINE}}quiere desaparecer 
+"Sólo entre nosotros...{{NPAGE}}He oído que el anterior{{NLINE}}mecánico murió por{{NLINE}}contaminación de {{NPAGE}}chrysm...Espero que{{NLINE}}Momo esté bien... 
+"Quien está ahora{{NLINE}}a cargo de los{{NLINE}}reactores es la{{NPAGE}}hija del hombre{{NLINE}}que construyó la{{NLINE}}Planta 
+"La mujer encargada{{NLINE}}de la maquinaria...{{NPAGE}}Ella es muy bonita,{{NLINE}}pero sólo piensa en{{NLINE}}las máquinas...{{NPAGE}}Seguro que a ella{{NLINE}}no le interesaría{{NLINE}}un tipo como yo...{{NPAGE}}Oh, Momo...  
+"Solía comprar los {{NLINE}}frutos mejorados porque{{NLINE}}estaban baratos... {{NPAGE}}Pero ahora tengo {{NLINE}}más cuidado con lo{{NLINE}}que compro... {{NPAGE}}No quiero comer {{NLINE}}nada que pueda {{NLINE}}ser peligroso  
+"Me pregunto dónde{{NLINE}}se ha metido el{{NLINE}}director...{{NPAGE}}¡No es justo que se{{NLINE}}largue cuando estamos{{NLINE}}tan atareados!
+"El director nunca{{NLINE}}está cuando hay {{NLINE}}problemas... {{NPAGE}}Tampoco estaba por aquí{{NLINE}}cuando tuvimos aquel{{NLINE}}problema del mutante 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"Este reactor no tiene{{NLINE}}suficiente presión {{NPAGE}}Si no hacemos girar {{NLINE}}pronto la válvula... 
+Momo{{NLINE}}"¿Verdad, Honey?{{NLINE}}¿Tú qué opinas? 
+Momo{{NLINE}}"¿Eh? {{NPAGE}}Ah, las piezas que {{NLINE}}encargué...Déjenlas{{NLINE}}ahí en el suelo... 
+Momo {{NLINE}}"Ooops, no eran las{{NLINE}}piezas... 
+Momo{{NLINE}}"¿¡Qué pasa, Honey!? {{NPAGE}}Ahora no puedo jugar{{NLINE}}contigo... 
+Momo{{NLINE}}"¿Quienes son esta{{NLINE}}gente? ¿Amigos tuyos?{{NPAGE}}...{{PAUSE}}...{{PAUSE}}..¿Eh? {{PAUSE}}¿¡Ryu!?
+Momo{{NLINE}}"Ryu...¿De veras{{NLINE}}eres Ryu?{{NPAGE}}¡Cuánto tiempo! 
+Momo{{NLINE}}"Aguarda un momento...{{NPAGE}}Tengo que terminar{{NLINE}}esto primero 
+Momo{{NLINE}}"Vaya, cuánto has{{NLINE}}crecido, ¿eh?{{NPAGE}}Chico, sí que han{{NLINE}}pasado años desde que{{NPAGE}}moriste en la Torre{{NLINE}}Angel... {{NPAGE}}...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}...¿Eh? 
+Momo{{NLINE}}"Hmmmm....{{NPAGE}}Garr intentó matar{{NLINE}}a Ryu porque pensó{{NPAGE}}que él era un dragón{{NLINE}}malvado...{{NPAGE}}Pero en realidad no{{NLINE}}sabe si el Brood{{NLINE}}era maligno o no,{{NPAGE}}¿y quiere ir a{{NLINE}}preguntárselo a{{NLINE}}Dios...?
+Nina{{NLINE}}"Um, ¿Momo...?{{NPAGE}}¿Qué ocurre con la{{NLINE}}Planta? ¿Qué anda mal? 
+Momo{{NLINE}}"¡Ah, sí! {{PAUSE}}¡Escucha!{{NPAGE}}El director, Palet,{{NLINE}}ha desaparecido...{{NPAGE}}y la Planta se{{NLINE}}viene abajo...{{NPAGE}}¡La mala cosecha es{{NLINE}}sólo el comienzo! 
+Momo{{NLINE}}"Si no hacemos algo{{NLINE}}pronto... {{NPAGE}}algo espantoso podría{{NLINE}}suceder...  
+Nina{{NLINE}}"¿Algo horrible...?{{NPAGE}}¿Como el mutante?
+Momo{{NLINE}}"Aparición de{{NLINE}}mutantes...{{NPAGE}}Sobrecarga de un{{NLINE}}reactor...{{NPAGE}}Podría pasar cualquier{{NLINE}}cosa...{{NPAGE}}El único que sabe{{NLINE}}lo que está pasando{{NLINE}}en verdad es Palet
+Nina{{NLINE}}"Bien, pues... {{NPAGE}}¡Debemos buscarle y{{NLINE}}preguntarle qué hacer!
+Momo{{NLINE}}"Supongo... {{NPAGE}}A veces se esfuma{{NLINE}}por un tiempo...{{NPAGE}}Pero he oído que{{NLINE}}no suele ir muy{{NLINE}}lejos... 
+Nina{{NLINE}}"¿Dices...{{PAUSE}}que sabes{{NLINE}}dónde puede estar?{{NPAGE}}Entonces vayamos a{{NLINE}}buscarle, Momo
+ {{NLINE}}¡Momo se une al grupo!
+Momo{{NLINE}}"La verdad, no sé nada{{NLINE}}sobre el Brood...{{NPAGE}}Todo lo que sé son {{NLINE}}cosas sobre máquinas...{{NLINE}}Lo siento 
+Momo{{NLINE}}"Vale, Honey 
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+{{TXTBX,05}}Nina{{NLINE}}"¿Y qué estás haciendo {{NLINE}}aquí, Momo?
+Momo{{NLINE}}"Bueno, después de{{NLINE}}separarnos en la torre,{{NPAGE}}pensé que podría{{NLINE}}dedicarme a estudiar{{NLINE}}a Peco,{{NPAGE}}y regresé a Wyndia{{NLINE}}con él 
+Momo{{NLINE}}"Pero no fui capaz de{{NLINE}}hacerlo por mí misma,{{NPAGE}}así que vine aquí {{NLINE}}pensando pedirle ayuda{{NLINE}}al Director Palet... 
+{{TXTBX,05}}Nina{{NLINE}}"¡Peco!{{NPAGE}}¿Está aquí?
+Momo {{NLINE}}"Sip...{{PAUSE}}Al Este de {{NLINE}}aquí hay un lugar {{NPAGE}}donde hay un árbol {{NLINE}}llamado {{COLRS,2}}Yggdrasil{{COLRE}}  
+Momo{{NLINE}}"Ultimamente, Peco{{NLINE}}pasa ahí todo su{{NPAGE}}tiempo... {{NPAGE}}Siempre está por allí,{{NLINE}}jugando cerca de ese{{NLINE}}árbol 
+Momo{{NLINE}}"Bueno, sabes, él no{{NLINE}}puede hablar...{{NPAGE}}Pero si quieres ir{{NLINE}}a buscarle, el árbol{{NPAGE}}está al Este de la{{NLINE}}Planta... 
+{{TXTBX,05}}Nina {{NLINE}}"Peco nació aquí... {{NPAGE}}¿¡Y si él supiese {{NLINE}}algo!?   
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+Algo va mal aquí... 
+"Los reactores se han{{NLINE}}detenido...y hay {{NPAGE}}escapes de gas de {{NLINE}}chrysm desde el suelo. {{NPAGE}}Todos se asustaron y{{NLINE}}huyeron... 
+"Este está a salvo,{{NLINE}}supongo...{{NPAGE}}Pero el resto de{{NLINE}}invernaderos están{{NPAGE}}llenos de gas de{{NLINE}}chrysm...
+"Los invernaderos se{{NLINE}}llenan de gas...{{NPAGE}}Los reactores están{{NLINE}}averiados...{{NPAGE}}¿Qué pasa aquí?
+"Supongo que es el {{NLINE}}fin... 
+"El director no está,{{NLINE}}y los reactores no{{NLINE}}funcionan...  {{NPAGE}}Hay gas por todas {{NLINE}}partes...¡Es el fin{{NLINE}}de este lugar!  
+"Tenemos que sacar{{NLINE}}el gas de los{{NLINE}}invernaderos... {{NPAGE}}Pero si alguien abre{{NLINE}}la puertas, el gas{{NLINE}}le dará de lleno {{NPAGE}}No quiero morir por{{NLINE}}contaminación de{{NLINE}}chrysm... 
+"Supongo que fue una{{NLINE}}mala idea... {{NPAGE}}usar chrysm para{{NLINE}}mejorar la cosecha 
+"Pensé que romper{{NLINE}}los techos sería{{NLINE}}una buena forma{{NPAGE}}de hacer salir el{{NLINE}}gas, así que reuní{{NLINE}}estas piedras... {{NPAGE}}Pero ya no me quedan{{NLINE}}fuerzas para poder{{NLINE}}lanzarlas {{NPAGE}}¿Qué debería hacer?{{CHOIC,0,1,Te ayudaremos ,Necesitas ejercicio   }}
+"¿Me ayudaréis!{{NLINE}}¡Gracias! ¿Sabéis lo{{NLINE}}que hay que hacer?{{CHOIC,1,1,Dínoslo,Sí   }}
+"Sé que debería hacer{{NLINE}}más ejercicio,{{NPAGE}}¡pero hay que hacer{{NLINE}}algo ahora! 
+"Todo lo que debes{{NLINE}}hacer es lanzar una{{NLINE}}roca al techo de{{NPAGE}}cada invernadero,{{NLINE}}apuntando hacia los{{NLINE}}paneles de cristal...{{NPAGE}}Si coges carrerilla{{NLINE}}y la empujas fuerte,{{NLINE}}la piedra llegará{{NPAGE}}lejos...{{NPAGE}}He marcado los{{NLINE}}lugares desde donde{{NPAGE}}deberías lanzar{{NLINE}}las rocas...
+"¡Suerte!  
+"¡¡Pensé que ya no{{NLINE}}tendríamos más {{NLINE}}clientes!! 
+Peco{{NLINE}}"¿pukyu?
+{{TXTBX,04}}"¿Y ahora? 
+{{TXTBX,05}}"Ese color... 
+{{TXTBX,03}}"¡Gas chrysm!
+{{TXTBX,06}}"¡Algo anda mal en{{NLINE}}el horno!{{NLINE}}       
+{{TXTBX,04}}Peco{{NLINE}}"pukuuuuu... {{NPAGE}}{{COLRS,2}}¿Pensará que ha sido{{NLINE}}{{COLRS,2}}culpa suya...? {{COLRE}}
+Está suelta y{{NLINE}}oxidada... {{NPAGE}}Momo debería poder{{NLINE}}hacerla volar 
+"¿¡Qué pasa aquí!?{{NLINE}}¡Que alguien haga algo!
+"¿¡Qué pasa aquí!?{{NLINE}}¡Que alguien haga algo!
+"¡Con todo este gas{{NLINE}}saliendo de todas{{NLINE}}partes,  {{NPAGE}}dudo que a nadie{{NLINE}}le preocupe ya la{{NLINE}}cosecha!  
+¡Au! ¡Esto quema!
+Momo{{NLINE}}"Entremos a echar{{NLINE}}un ojo... 
+"Seguramente esto sea{{NLINE}}el fin de la cosecha{{NLINE}}mejorada...{{NPAGE}}Tal vez sea hora de{{NLINE}}largarse 
+"Me pregunto por qué{{NLINE}}los invernaderos se{{NLINE}}llenarían así de gas...{{NPAGE}}¿Tal vez era el mismo{{NLINE}}gas que salía del{{NLINE}}horno? 
+"¿Y si el director{{NLINE}}sabía lo que estaba{{NLINE}}pasando,{{NPAGE}}y es por eso por lo{{NLINE}}que huyó? 
+"¡Pues yo también me{{NLINE}}largo!  
+"¿Vosotros sacásteis{{NLINE}}el gas...? Gracias 
+"Bueno, sacar el{{NLINE}}gas de ahí era lo{{NLINE}}primero...{{NPAGE}}Pero los reactores{{NLINE}}aún no funcionan {{NPAGE}}Supongo que el director{{NLINE}}nos abandonó... 
+"Supongo que no{{NLINE}}deberíamos vender la {{NLINE}}última remesa de frutos
+"¿Una instalación{{NLINE}}subterránea?{{NPAGE}}Tal vez era esa{{NLINE}}la causa de todos{{NLINE}}los problemas...{{NPAGE}}De todos modos, el{{NLINE}}lugar está acabado.{{NLINE}}Ya no importa.
+"Se acabó lo de las{{NLINE}}cosechas mejoradas...{{NPAGE}}Fue bonito mientras{{NLINE}}duró... 
+"Hora de buscar{{NLINE}}un nuevo trabajo

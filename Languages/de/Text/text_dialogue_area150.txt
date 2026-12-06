@@ -1,0 +1,46 @@
+"Vati, komm' schnell!{{NLINE}}Hier sind Leute, die{{NLINE}}Hilfe brauchen!"{{DURTN,80}}
+"Vati, komm' schnell!{{NLINE}}Hier sind Leute, die{{NLINE}}Hilfe brauchen!"{{DURTN,80}}
+{{TXTBX,06}}"Es kommt selten vor,{{NLINE}}daß Leute durch die{{NLINE}}Wüste hierher kommen!{{NPAGE}}Seid willkommen{{NLINE}}hier, Freunde!{{NPAGE}}Ich bin der Chef{{NLINE}}dieser Oase. Man{{NLINE}}nennt mich Fa'ah."
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Keine Beunruhigung,{{NPAGE}}meine Frau wird sich{{NLINE}}um die Lady in Eurer{{NLINE}}Gruppe kümmern!"
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Bleibt bitte bei{{NPAGE}}uns und genießt{{NLINE}}unsere Gastfreund-{{NPAGE}}schaft, bis Ihr{{NLINE}}wieder vollständig{{NLINE}}hergestellt seid."
+{{TXTBX,06}}Momo:{{NLINE}}"Sicher, daß Du auf-{{NLINE}}stehen kannst, Nina?"
+{{TXTBX,05}}Nina:{{NLINE}}"Alles klar. Ich bin{{NLINE}}wieder okay.{{NPAGE}}Sorry, daß ich Euch{{NLINE}}Ⅰrger bereitet habe!"
+{{TXTBX,06}}Nina:{{NLINE}}"Was machen Ryu und{{NLINE}}die anderen, Momo?"
+{{TXTBX,05}}Momo:{{NLINE}}"Die sind dort drüben{{NPAGE}}und sprechen mit{{NLINE}}Fa'ah, dem Chef,{{NPAGE}}darüber, wohin wir{{NLINE}}gehen."
+{{TXTBX,06}}Fa'ah:{{NLINE}}"...Gott?"{{DURTN,64}}
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Ich bedaure, aber{{NPAGE}}ich weiß nicht, nach{{NLINE}}was Ihr sucht."
+{{TXTBX,05}}Garr:{{NLINE}}"Ehrenwerter Fa'ah,{{NPAGE}}wissen Sie etwas über{{NLINE}}Ruinen oder so etwas{{NLINE}}hier in der Nähe?"
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Ihr sucht nach{{NPAGE}}Ruinen? Nun, hier{{NLINE}}gibt es welche!"
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Im Norden hinter{{NLINE}}dem Hügel.{{NPAGE}}Dort ist ein Ort, den{{NLINE}}wir {{COLRS,2}}Caer Xhan{{COLRE}}{{NLINE}}nennen. Es sind die{{NPAGE}}Ruinen einer sehr,{{NLINE}}sehr alten Stadt."
+{{TXTBX,05}}Garr:{{NLINE}}"Das sollten wir uns{{NLINE}}mal anschauen, hm?"
+{{TXTBX,05}}Rei:{{NLINE}}"Ihr habt so viel für{{NLINE}}uns getan!{{NPAGE}}Vielen Dank{{NLINE}}für alles."
+{{TXTBX,06}}"Ist schon okay.{{NPAGE}}Da uns die Wüste nur{{NLINE}}wenig gibt, teilen{{NPAGE}}wir, das, was wir{{NLINE}}haben, mit anderen!"
+{{TXTBX,05}}Momo:{{NLINE}}"Nina ist aufgewacht.{{NLINE}}Sie sagt, sie ist okay."
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Ach, bedeutet das,{{NPAGE}}Ihr brecht jetzt{{NLINE}}auf?"
+Momo:{{NLINE}}"Tausend Dank für al-{{NPAGE}}les, was Ihr für uns{{NLINE}}getan habt, Fa'ah."
+{{TXTBX,06}}Fa'ah:{{NLINE}}"Nicht der Rede{{NLINE}}wert.{{NPAGE}}Ich hoffe, Ihr findet{{NLINE}}bald das, wonach{{NLINE}}Ihr sucht!"
+{{TXTBX,01}}Wähle bitte 3{{NLINE}}Team-Mitglieder aus!
+"Braucht Ihr denn{{NLINE}}noch Wasser, bevor{{NLINE}}Ihr in die Wüste geht?"{{CHOIC,0,1,Ja, bitte.,Nein, danke.}}
+"Braucht Ihr denn{{NLINE}}noch Wasser, bevor{{NLINE}}Ihr in die Wüste geht?"{{CHOIC,0,1,Ja, bitte.,Nein, danke.}}
+"Braucht Ihr denn{{NLINE}}noch Wasser, bevor{{NLINE}}Ihr in die Wüste geht?"{{CHOIC,0,1,Ja, bitte.,Nein, danke.}}
+"Braucht Ihr denn{{NLINE}}noch Wasser, bevor{{NLINE}}Ihr in die Wüste geht?"{{CHOIC,0,1,Ja, bitte.,Nein, danke.}}
+"Braucht Ihr denn{{NLINE}}noch Wasser, bevor{{NLINE}}Ihr in die Wüste geht?"{{CHOIC,0,1,Ja, bitte.,Nein, danke.}}
+"Nehmt ruhig eine{{NLINE}}meiner Rakdas mit,{{NLINE}}wenn Ihr aufbrecht!"
+"Dort ist die Wüste!{{NLINE}}Habt Ihr auch alles,{{NLINE}}was Ihr braucht?"
+"Wenn Ihr den Hügel{{NLINE}}erklimmt, seht Ihr{{NLINE}}{{COLRS,2}}Caer Xhan{{COLRE}}."
+"Die Ruinen? Da gibt{{NLINE}}es nichts Besonderes!{{NPAGE}}Warum bleibt Ihr denn{{NLINE}}nicht hier und spielt{{NLINE}}mit uns?"
+"Waaaahhhh!"
+"Dreeeckkkk!"
+"Määäähhhh!"
+"Falls Ihr müde seid,{{NLINE}}wir haben hier ein{{NLINE}}freies Zimmer."
+"Falls Ihr was{{NLINE}}braucht, sagt's mir!"
+"Mögt Ihr das{{NLINE}}finden, wonach Ihr{{NLINE}}sucht!"
+"Wer sagt, daß in der{{NLINE}}Wüste nichts über-{{NPAGE}}lebt!? Schaut uns an,{{NLINE}}wir leben doch noch!"
+"Ich glaube, meine{{NLINE}}Frau bringt einfach{{NLINE}}nichts um!"
+Du hast soviel Was-{{NLINE}}ser aus dem Krug,{{NLINE}}wie Du tragen kannst!"
+"Verstehe. Wir teilen{{NPAGE}}alles hier. Also{{NLINE}}nehmt bitte alles,{{NLINE}}was Ihr braucht!"
+"Vor langer Zeit un-{{NLINE}}ternahm ich eine Rei-{{NLINE}}se durch die Wüste.{{NPAGE}}Laßt mich schildern,{{NLINE}}was geschah:"{{CHOIC,1,1,als ich verloren ging.,als ich mich verirrte.,Danke, kein Interesse!}}
+"Ich machte mich von{{NLINE}}der Oase aus auf zur{{NLINE}}Fabrik.{{NPAGE}}{{COLRS,2}}Etwa eine Nacht{{COLRE}}{{NLINE}}lief ich nach Süden{{NLINE}}und verirrte mich.{{NPAGE}}Schließlich ging ich{{NLINE}}nach {{COLRS,2}}Westen{{COLRE}}.{{NPAGE}}Nach weiteren {{COLRS,2}}4{{NLINE}}Nächten{{COLRE}} bemerkte ich{{NPAGE}}meinen Fehler. Ich{{NLINE}}hatte etwas {{COLRS,2}}sehr{{NLINE}}Wichtiges{{COLRE}} verloren,..."
+"...als ich von der{{NLINE}}Fabrik hierher{{NLINE}}zurückkam.{{NPAGE}}Ich machte kehrt und{{NLINE}}ging nach Westen{{NLINE}}anstatt nach Osten.{{NPAGE}}Nach etwa {{COLRS,2}}3 Näch-{{NLINE}}ten{{COLRE}} kam ich zurück!{{NPAGE}}Der {{COLRS,2}}Klimaanzug{{COLRE}}{{NLINE}}ist bestimmt schon{{NLINE}}im Sand begraben!"
+"Ich wollte, als ich{{NLINE}}jünger war, schon{{NPAGE}}immer mal wissen,{{NLINE}}wie das Ende der{{NLINE}}Wüste aussieht. Und{{NPAGE}}so brach ich einmal{{NLINE}}nach Westen und ein-{{NLINE}}mal nach Osten auf.{{NPAGE}}Ich erinnere mich, da{{NLINE}}waren 3 Sterne in{{NLINE}}einer Reihe genau über{{NPAGE}}mir. Und da wurde mir{{NLINE}}klar, ich finde das{{NLINE}}Ende der Wüste nie!"
+Gehst Du erst in die{{NLINE}}Wüste, wenn die Nacht{{NLINE}}hereinbricht?{{CHOIC,2,0,Ja,Nein}}

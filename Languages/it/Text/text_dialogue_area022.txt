@@ -1,0 +1,25 @@
+{{TXTBX,81}} {{NLINE}}Monte Glaus…{{DURTN,64}}
+Una traccia di sangue…{{NLINE}}Dev'essere il sangue del{{NLINE}}mostro…
+La traccia di sangue si{{NLINE}}ferma qui…
+Teepo{{NLINE}}"Ehi!{{NPAGE}}Credo d'aver capito!
+Teepo{{NLINE}}"Dev'essere saltato in{{NLINE}}acqua per scappare…{{NPAGE}}Sì…{{PAUSE}} proprio così.
+Rei{{NLINE}}"Probabilmente hai{{NLINE}}ragione…{{NPAGE}}Ebbene,{{PAUSE}} come facciamo{{NLINE}}ad inseguirlo?
+Teepo{{NLINE}}".{{PAUSE}}.{{PAUSE}}.{{PAUSE}}Non lo so!{{NLINE}}
+Teepo{{NLINE}}"Ok, ok, questa volta ci{{NLINE}}sono per davvero!
+Teepo{{NLINE}}"Ci tufferemo da qui!{{NPAGE}}E poi nuoteremo fino al{{NLINE}}punto che abbiamo visto{{NLINE}}prima…{{NPAGE}}Sì…{{PAUSE}} è un piano perfetto!
+Rei{{NLINE}}"Mmmm…{{NLINE}}Cosa ne pensi, Ryu?{{NPAGE}}Teepo ha ragione?{{CHOIC,0,1,Sì,No}}
+Rei{{NLINE}}"Ok, Ryu! Vai prima tu.
+Teepo{{NLINE}}"Geronimo!!
+Il flusso della corrente è{{NLINE}}molto forte…{{NPAGE}}Vuoi tuffarti lo stesso?{{CHOIC,1,0,Sì,No}}
+{{TXTBX,04}}Teepo{{NLINE}}"Eh eh eh…{{PAUSE}}{{NLINE}}Vedi, te l'avevo detto!
+{{TXTBX,05}}Rei{{NLINE}}"Uhmmm…{{PAUSE}}{{NPAGE}}Ma che sarebbe successo{{NLINE}}se non avessimo trovato{{NLINE}}l'accesso?
+{{TXTBX,05}}Rei{{NLINE}}"Sorvoliamo visto che ha{{NLINE}}funzionato, andiamo!
+Rei{{NLINE}}"È il mostro!!
+{{TXTBX,03}}Teepo{{NLINE}}"Sembra piuttosto{{NLINE}}stremato…{{NPAGE}}Sarà una passeggiata{{NLINE}}sconfiggerlo, vero Rei?
+{{TXTBX,03}}Rei{{NLINE}}"Lo spero…
+{{TXTBX,03}}Rei{{NLINE}}".{{PAUSE}}.{{PAUSE}}.{{PAUSE}}È morto.
+È morto in piedi… come{{NLINE}}se stesse proteggendo la{{NLINE}}caverna dietro di sé…
+Sono… sono dei cuccioli.{{NPAGE}}Ma sembra che siano{{NLINE}}morti oramai da tanto…{{NPAGE}}Quella Nue non deve{{NLINE}}essersene resa conto ed{{NLINE}}ha continuato a portar{{NPAGE}}loro cibo nella speranza{{NLINE}}che si riprendessero…
+Teepo{{NLINE}}"Cielo,{{PAUSE}} non era troppo{{NLINE}}sveglia, dico bene?{{NPAGE}}Voglio dire,{{PAUSE}}{{PAUSE}} se i cuccioli{{NLINE}}erano già morti…
+Rei{{NLINE}}"Cavolo, ditemi se non è{{NLINE}}assurdo…
+Sembra che saltando{{NLINE}}da qui, la corrente ci{{NLINE}}trasporterà fuori…{{NPAGE}}Vuoi saltare?{{CHOIC,2,0,Sì,No}}

@@ -1,0 +1,65 @@
+{{TXTBX,05}}Rei{{NLINE}}"Qu'est ce qu'il y a?{{NLINE}}Que s'est-il passé?"
+{{TXTBX,06}}Teepo{{NLINE}}"Rei!!"
+{{TXTBX,04}}Rei{{NLINE}}"Mince..."
+{{TXTBX,05}}Teepo{{NLINE}}"C'est Dubois! Je{{NLINE}}sais que c'est lui! Il{{NPAGE}}a fait ça pour se{{NLINE}}venger!"
+{{TXTBX,04}}Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}..."
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Je vais le tuer!{{EFCTE}}{{EFCTX,03}}{{NPAGE}}Attendez...{{PAUSE}}que je{{NLINE}}l'attrape...{{PAUSE}}{{PAUSE}}Je{{NLINE}}jure que je le tuerai!"
+{{TXTBX,04}}Rei{{NLINE}}"Teepo!"
+{{TXTBX,04}}Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Ryu{{NPAGE}}Excusez-moi...{{PAUSE}}Je{{NLINE}}n'aurais jamais cru...{{NLINE}}{{PAUSE}}{{PAUSE}}Je ne savais pas..."
+{{TXTBX,06}}Teepo{{NLINE}}"Rei!{{NPAGE}}Il y a des{{NLINE}}gens qui{{NLINE}}bloquent la route!"
+{{TXTBX,06}}Teepo{{NLINE}}"Nous sommes piégés!{{NPAGE}}{{PAUSE}}Rei! J'ai...{{NLINE}}{{PAUSE}}peur...{{NLINE}}Que fait-on?"
+{{TXTBX,04}}Rei{{NLINE}}"Ah, ah...{{PAUSE}}...{{PAUSE}}...{{NLINE}}C'était donc ça..."
+{{TXTBX,06}}Teepo{{NLINE}}"Que va-t-il nous{{NLINE}}arriver?"
+{{TXTBX,04}}Rei{{NLINE}}"...Pas d'inquiétude!{{NPAGE}}Quoi qu'il arrive,{{NLINE}}je vous{{NLINE}}protégerai, c'est{{NPAGE}}Promis!"
+Balio{{NLINE}}"Ils arrivent..."{{DURTN,32}}
+Sunder{{NLINE}}"Attends, l'ami!"{{DURTN,32}}
+Rei{{NLINE}}"Q...{{PAUSE}}que dis-tu?"{{DURTN,48}}
+{{TXTBX,06}}"Hmm...j'ai toujours{{NLINE}}voulu savoir à quoi{{NLINE}}ressemble des voleurs!{{NPAGE}}Ce ne sont que des{{NLINE}}enfants, pas vrai,{{NLINE}}l'ami?"
+Balio{{NLINE}}"Pas de souci, hein{{NLINE}}Sunder? Il est temps{{NPAGE}}d'aller à l'école!{{NLINE}}Une leçon de l'école{{NLINE}}de la vie, hein?"
+{{TXTBX,04}}Teepo{{NLINE}}"Tu veux dire...{{EFCTS}}Toi.{{EFCTE}}{{EFCTX,00}}"
+Balio{{NLINE}}"C'est exact...{{NPAGE}}Tu l'ouvres un peu{{NLINE}}trop mon garçon!{{NLINE}}Tu aurais besoin/besoin d'une bonne{{NLINE}}raclée, allez,{{NLINE}}viens un peu ici!"
+{{TXTBX,06}}Sunder{{NLINE}}"Eh, regarde un peu,{{NLINE}}l'ami...{{PAUSE}}{{NPAGE}}Ils se préparent à{{NLINE}}se battre!"
+{{TXTBX,05}}Balio{{NLINE}}"Les enfants...{{NPAGE}}Ils ne font{{NLINE}}jamais ce que{{NLINE}}l'on veut..."
+{{TXTBX,06}}
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,06}}Sunder{{NLINE}}"Ce Dubois est{{NLINE}}vraiment un lâche.{{NPAGE}}Il a besoin de{{NLINE}}nous ici pour régler ça{{NLINE}}à sa place..., hein?"
+{{TXTBX,05}}Balio{{NLINE}}"Hmm!...{{PAUSE}}...{{NLINE}}Quand même.{{NPAGE}}On aurait pu utiliser{{NLINE}}des gamins comme eux."
+{{TXTBX,06}}Sunder{{NLINE}}"Oui, tu as raison!{{NPAGE}}Ecoute, ce serait{{NLINE}}pourtant{{NLINE}}du gaspillage..."
+{{TXTBX,05}}Balio{{NLINE}}"On n'avait pas{{NLINE}}le choix! Sans le{{NPAGE}}vouloir,{{NLINE}}ils ont quand même{{NLINE}}essayé de{{NPAGE}}nous voler{{NLINE}}notre argent...!!!"
+{{TXTBX,06}}Sunder{{NLINE}}"...W...{{PAUSE}}...Oui,{{NLINE}}Tu as raison...{{NPAGE}}Que va-t-on faire{{NLINE}}d'eux alors?"
+{{TXTBX,05}}Balio{{NLINE}}"...les liquider!"
+{{TXTBX,81}} {{NLINE}}  Teepo...{{PAUSE}}{{PAUSE}} Ryu...?{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   mmm...{{PAUSE}}...ouuhhh...{{DURTN,32}}
+{{TXTBX,81}} {{NLINE}}     aaaaaaaahhh...{{DURTN,32}}
+{{TXTBX,81}} Et alors j'ai appris{{NLINE}} que j'étais aussi de{{NLINE}}     cette race  
+Teepo{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...m{{PAUSE}}mmm!{{NPAGE}}Rei...?{{NLINE}}Ryu...?"
+Teepo{{NLINE}}"Ils...{{PAUSE}}...ils..."
+Teepo{{NLINE}}"Rei... Ryu..."
+Teepo{{NLINE}}"Eh? Que m'est-il{{NLINE}}arrivé...!?"
+Teepo{{NLINE}}"Qu'est-ce que c'est!?"
+{{TXTBX,81}}     Je ne suis pas{{NLINE}}différent de toi, Ryu!{{NLINE}}       Pas là...    
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!
+Que faites-vous là?{{NPAGE}}Regardez ma{{NLINE}}maison! Elle a{{NLINE}}entièrement brûlé!!!

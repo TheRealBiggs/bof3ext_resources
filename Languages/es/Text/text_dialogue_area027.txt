@@ -1,0 +1,139 @@
+{{TXTBX,05}}Teepo{{NLINE}}"...Ryu...
+{{TXTBX,05}}Teepo{{NLINE}}"¿No sientes como si {{NLINE}}nos vigilaran?  
+{{TXTBX,05}}Teepo {{NLINE}}"No parece que haya {{NLINE}}ningún guardia... 
+{{TXTBX,05}}Teepo{{NLINE}}"Tengo un extraño{{NLINE}}presentimiento...
+{{TXTBX,05}}Teepo{{NLINE}}"S-{{PAUSE}}supongo que será{{NLINE}}mi imaginación... 
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,81}}  ¡Nadie profanará{{NLINE}} la antigua morada {{NPAGE}}   de la familia  {{NLINE}}      McNeil!      
+{{TXTBX,06}}Teepo{{NLINE}}"¿Qué fue eso?{{NLINE}}¿Quién anda ahí?{{PAUSE}}{{NPAGE}}¡Responde!
+{{TXTBX,04}}"Soy...Torast...{{NLINE}}El espíritu del {{NLINE}}quinto McNeil... 
+{{TXTBX,06}}Teepo {{NLINE}}"¿Se supone que debes{{NLINE}}darnos miedo?{{NPAGE}}¡Ja! ¡Nosotros{{NLINE}}vencimos al Nue!{{NLINE}}¡No nos asustas!
+{{TXTBX,04}}Torast{{NLINE}}"¡Necios! {{NPAGE}}¿Nos comparáis a{{NLINE}}nosotros, los McNeil,{{NLINE}}con un animal como ése?{{NPAGE}}¡Podréis meditar sobre{{NLINE}}vuestro error en la{{NLINE}}tumba!
+{{TXTBX,04}}Torast{{NLINE}}"¿¡Q-{{PAUSE}}quiénes sóis!?{{NPAGE}}Hermanos míos,{{NLINE}}perdonadme.. Os{{NLINE}}he fallado..{{NPAGE}}¡Agh!
+{{TXTBX,06}}Teepo{{NLINE}}"¿..Eso era...un{{NLINE}}fantasma?{{NPAGE}}Espero que no...{{NLINE}}Los fantasmas me{{NLINE}}dan escalofríos...
+ {{NLINE}}"Los McNeil...1" {{NPAGE}}La vida del primer  {{NLINE}}McNeil está escrita {{NLINE}}en este libro  
+ {{NLINE}}"Los McNeil...2"{{NPAGE}}El libro habla de las{{NLINE}}explotaciones del {{NLINE}}segundo McNeil 
+ {{NLINE}}"Los McNeil...3" {{NPAGE}}Este libro contiene {{NLINE}}historias del tercer {{NLINE}}McNeil  
+ {{NLINE}}"Los McNeil...4"  {{NPAGE}}Historias interesantes {{NLINE}}sobre el cuarto McNeil 
+ {{NLINE}}"Los McNeil...5"{{NPAGE}}El libro habla sobre{{NLINE}}las aventuras del{{NLINE}}quinto McNeil 
+ {{NLINE}}"Los McNeil...6"{{NPAGE}}No hay mucho sobre {{NLINE}}el sexto McNeil... {{NLINE}}Es todo muy aburrido
+ {{NLINE}}"La Familia McNeil" {{NPAGE}}Es un libro bonito, {{NLINE}}pero no es muy bueno{{NLINE}}en cuanto al contenido
+Es el flujo de dinero{{NLINE}}que entra y sale de{{NLINE}}la mansión{{NPAGE}}Para los impuestos{{NLINE}}tan altos que{{NLINE}}recolecta, parece que{{NPAGE}}McNeil no tiene{{NLINE}}demasiado dinero...
+Teepo{{NLINE}}"Creo que hay alguien{{NLINE}}ahi... 
+{{TXTBX,06}}McNeil{{NLINE}}"Bienvenidos, amigos...{{NPAGE}}Yo soy McNeil--el{{NLINE}}propietario de la{{NLINE}}mansion 
+{{TXTBX,05}}Teepo{{NLINE}}"¿De veras?{{NPAGE}}Bueno, ¡eso nos{{NLINE}}facilitará las cosas!{{NPAGE}}¡Tú eres el villano{{NLINE}}al que buscábamos! 
+{{TXTBX,06}}McNeil{{NLINE}}"¡Jo jo!{{NLINE}}¿Un villano? ¿Yo?{{NPAGE}}¿Soy un villano por{{NLINE}}recolectar impuestos{{NLINE}}a mis ciudadanos?{{NPAGE}}¿Qué hay de malo en{{NLINE}}eso?
+{{TXTBX,05}}Teepo{{NLINE}}"¿Qué ocurre,{{NLINE}}Ryu? 
+{{TXTBX,05}}Teepo{{NLINE}}"¿Eh? {{NPAGE}}¿¡Es un impostor!?
+{{TXTBX,06}}McNeil{{NLINE}}"¡Jo jo jo!{{NLINE}}¿Yo, un impostor?{{NPAGE}}No.. Yo soy McNeil..{{NPAGE}}¡Kassen McNeil,{{NLINE}}espíritu del{{NLINE}}tercer McNeil!
+{{TXTBX,06}}Kassen{{NLINE}}"¿En serio pensábais{{NLINE}}que podríais{{NPAGE}}arrebatarnos la fortuna{{NLINE}}que hemos amasado{{NLINE}}durante generaciones?
+{{TXTBX,06}}Kassen{{NLINE}}"¡Ohhhh, imposible!{{NLINE}}¡¡Me habéis vencido!!{{NPAGE}}Pero no soy el único--{{NLINE}}¡Aún no habéis acabado{{NLINE}}con los McNeils!
+{{TXTBX,05}}Teepo{{NLINE}}"¡No sabía que la{{NLINE}}la mansion estaba{{NPAGE}}encantada! {{NPAGE}}Ryu, ¿como puedes ser{{NLINE}}tan llorón y no tener{{NLINE}}miedo de un fantasma?
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,81}}   ¡No pasaréis de{{NLINE}}        aquí! 
+{{TXTBX,05}}"Os felicito por {{NLINE}}haber llegado tan {{NLINE}}lejos...  
+{{TXTBX,06}}Teepo  {{NLINE}}"Estos fantasmas {{NLINE}}hablan demasiado, ¿eh?
+{{TXTBX,05}}No seguiréis adelante.{{NPAGE}}¡Yo, Galtel, el{{NLINE}}duodécimo McNeil, me {{NPAGE}}encargaré de vosotros,{{NLINE}}ladronzuelos!
+{{TXTBX,06}}Teepo{{NLINE}}"Sabes...{{NPAGE}}Antes pensaba que{{NLINE}}los fantasmas eran{{NLINE}}seres terroríficos.
+{{TXTBX,06}}Teepo {{NLINE}}"Pero si son todos {{NLINE}}como éstos de aquí...{{NPAGE}}no dan ningún miedo{{NLINE}}en absoluto, ¿verdad?
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,85}}¡Deteneos! ¡No penséis{{NLINE}}que saldréis con vida!{{NPAGE}}Yo, el octavo... 
+{{TXTBX,05}}Teepo{{NLINE}}"¡Ya, ya lo sé!{{NPAGE}}Eres un McNeil,{{NLINE}}¿verdad?{{NPAGE}}¡Venga, terminemos ya{{NLINE}}con esto! 
+{{TXTBX,05}}Teepo{{NLINE}}"¿Crees que..{{NPAGE}}debí haberle dejado{{NLINE}}al menos decir su{{NLINE}}nombre?
+{{TXTBX,05}}Teepo {{NLINE}}"Bueno, olvidémonos de{{NLINE}}eso...  {{NPAGE}}Vamos, Ryu  
+"Pulsa el botón para{{NLINE}}usar el ascensor
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}¡Bien!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Es un ascensor!
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,06}}Teepo{{NLINE}}"Suerte que no{{NLINE}}vinieron fantasmas{{NPAGE}}mientras dormíamos, je.
+{{TXTBX,05}}Rei  {{NLINE}}"Acabemos con esto {{NLINE}}y volvamos a casa {{NPAGE}}a descansar, ¿vale? 
+¿Qué hace aquí{{NLINE}}una cama?
+¿Quieres descansar? {{CHOIC,2,1,Sí ,No}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"¿También fuiste  {{NLINE}}vencido, tatarabuelo?{{DURTN,32}}
+{{TXTBX,80}}Doksen{{NLINE}}"{{COLRS,1}}Humph{{COLRE}} No me dejaron{{NLINE}}ni decir mi nombre {{DURTN,32}}
+{{TXTBX,80}}Torast{{NLINE}}"Tenemos que hacer{{NLINE}}algo, pronto{{DURTN,32}}
+{{TXTBX,86}}Kassen{{NLINE}}"Ahora todo depende{{NLINE}}del actual McNeil...    {{DURTN,32}}
+{{TXTBX,81}}Kanzei{{NLINE}}"Mmm...pero no creo que{{NLINE}}él lo consiga {{DURTN,32}}
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+Es mejor no correr{{NLINE}}riesgos, ¿verdad? 
+La puerta está{{NLINE}}bloqueada..
+Una cara seria.
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+¿Quieres subir en el{{NLINE}}ascensor?   {{CHOIC,0,0,Si ,No}}
+¿Quieres subir en el{{NLINE}}ascensor?   {{CHOIC,1,0,Sí ,No}}
+"No sé... hay algo en {{NLINE}}esta casa que me da {{NLINE}}mala espina...   {{NPAGE}}Nunca consigo pegar {{NLINE}}ojo. {{NPAGE}}Si queréis usar esta {{NLINE}}cama, adelante{{CHOIC,3,1,Sí,No}}
+"El alcalde no sólo{{NLINE}}es avaro...también{{NLINE}}es un miedoso{{NPAGE}}¡Teme tanto a los{{NLINE}}ladrones que ha{{NPAGE}}claveteado todas las{{NLINE}}puertas!
+"Aunque trabaje aquí, {{NLINE}}odio esta casa...  {{NPAGE}}Es demasiado grande...{{NLINE}}el diseño es raro... {{NLINE}}es espeluznante.  
+"A veces, por la {{NLINE}}noche... aunque no {{NLINE}}hay nadie aquí... {{NPAGE}}Oigo voces saliendo{{NLINE}}de esa habitación...
+"¡Mira todo esto!{{NLINE}}¡Incluso la puerta{{NLINE}}de la cocina está{{NPAGE}}bloqueada! No sé si{{NLINE}}realmente tiene tanto{{NLINE}}miedo de los ladrones,{{NPAGE}}¡pero esto no es {{NLINE}}normal, te lo digo{{NLINE}}yo!
+"Antes teníamos muchos{{NLINE}}sirvientes{{NPAGE}}Pero como el alcalde{{NLINE}}es tan avaro, se{{NLINE}}marcharon todos.{{EFCTE}}
+Te sientes como nuevo{{NLINE}}tras el descanso{{NPAGE}}¿Salvar juego?  {{CHOIC,4,0,Sí ,No}}
+¿Salvar el juego?   {{CHOIC,4,0,Sí ,No}}

@@ -1,0 +1,32 @@
+{{TXTBX,05}}Momo{{NLINE}}"Regarde-moi ce{{NLINE}}matériel!!"
+{{TXTBX,05}}Momo{{NLINE}}"Hé, Ryu,{{NPAGE}}ça sert à quoi,{{NLINE}}tout ça, d'après toi?"
+{{TXTBX,05}}Momo{{NLINE}}"Ça appartient{{NLINE}}à l'usine?{{NPAGE}}En fait, ça a l'air{{NLINE}}un peu différent."
+{{TXTBX,05}}Momo{{NLINE}}"C'est impressionnant!{{NPAGE}}Le directeur aurait-il{{NLINE}}construit tout ça{{NLINE}}lui-même?{{NPAGE}}Ou un autre ingénieur{{NLINE}}l'a-t-il aidé?"
+{{TXTBX,05}}Momo{{NLINE}}"Un ingénieur!?"
+{{TXTBX,05}}Momo{{NLINE}}"Attends un moment!{{NPAGE}}Hmmm...{{PAUSE}}...{{PAUSE}}...Hm?{{NLINE}}Ah, tant pis!{{NPAGE}}Allons, regardons un{{NLINE}}peu autour de{{NLINE}}nous!"
+{{TXTBX,05}}Momo{{NLINE}}"Je crois qu'on peut{{NLINE}}descendre par ici!"
+Ça a l'air{{NLINE}}très compliqué.{{NPAGE}}Trop difficile pour{{NLINE}}que {{CHRTR}}{{NLINE}}puisse comprendre.
+Ça a l'air{{NLINE}}très compliqué.{{NPAGE}}Trop difficile pour{{NLINE}}que {{CHRTR}}{{NLINE}}puisse comprendre.
+Ça a l'air{{NLINE}}très compliqué.{{NPAGE}}Trop difficile pour{{NLINE}}que {{CHRTR}}{{NLINE}}puisse comprendre.
+Ça a l'air{{NLINE}}très compliqué.{{NPAGE}}Trop difficile pour{{NLINE}}que {{CHRTR}}{{NLINE}}puisse comprendre.
+"Le bouton est{{NLINE}}éteint.{{NLINE}}Ça ne donne rien!"
+"Alors on devrait{{NLINE}}pouvoir ouvrir toutes{{NLINE}}les portes avec{{NPAGE}}le chiffre 1."
+"On ne connaît{{NLINE}}pas encore{{NLINE}}le mot de passe,{{NPAGE}}mais on devrait{{NLINE}}trouver un indice{{NLINE}}quelque part."
+La porte est{{NLINE}}verrouillée{{NLINE}}électroniquement.
+"Là il y a{{NLINE}}'Saisie code sur{{NLINE}}moniteur '."
+"Je sais ce que{{NLINE}}c'est! C'est un vestige{{NLINE}}de l'ère techno!{{NPAGE}}Et ce chiffre..."
+Momo{{NLINE}}"est le même que{{NLINE}}tout à l'heure pour la{{NPAGE}}porte, non!?"
+Momo{{NLINE}}"En d'autres termes:{{NPAGE}}C'est une clé de{{NLINE}}l'ère techno!"
+Momo{{NLINE}}"Quand nous donnerons{{NLINE}}le {{COLRS,2}}mot de passe{{COLRE}} ici,{{NPAGE}}toutes les portes{{NLINE}}s'ouvriront avec{{NLINE}}le même chiffre!"
+Momo{{NLINE}}"Quelqu'un veut{{NPAGE}}essayer de deviner{{NLINE}}le mot de passe?"
+Momo{{NLINE}}"Sans le mot{{NLINE}}de passe{{NPAGE}}on ne pourra{{NLINE}}jamais ouvrir{{NLINE}}les portes!"
+Momo{{NLINE}}"D'habitude, les gens{{NLINE}}choisissent comme {{NPAGE}}mot de passe le nom{{NLINE}}d'un ami ou{{NPAGE}}quelque chose{{NLINE}}comme ça."
+Momo{{NLINE}}"Comme{{NPAGE}}{{COLRS,2}}P A L E T{{COLRE}},{{NLINE}}par exemple."
+Momo{{NLINE}}"C'est peut-être{{NLINE}}trop évident."
+Momo{{NLINE}}"Je ne le crois pas!{{NLINE}}{{PAUSE}}Elle est ouverte!"
+Momo{{NLINE}}"Allez, avançons,{{NLINE}}maintenant!{{NPAGE}}Vite, en avant!"
+La pièce est remplie{{NLINE}}de radiations de Chrys!{{NPAGE}}L'irradiation prolongée{{NLINE}}est dangereuse.{{NPAGE}}Tu ne peux pas rester{{NLINE}}ici plus longtemps.
+Poursuivre{{NLINE}}l'irradiation{{NLINE}}serait dangereux.{{NPAGE}}{{CHRTR}} et tous les autres{{NLINE}}doivent quitter{{NLINE}}la pièce.
+Ça dit:{{NLINE}}Essai expérimental{{NLINE}}"{{COLRS,2}}Repsol{{COLRE}}-Semences"{{NPAGE}}Serait-ce{{NLINE}}un mot de passe?
+Il y a une notice,{{NLINE}}par terre.{{NLINE}}Il est écrit:{{NPAGE}}'...a donné vie à{{NLINE}}l'essai.{{NLINE}}Si elle est utilisée{{NPAGE}}pour le projet {{COLRS,2}}AA{{COLRE}}...{{NPAGE}}Serait-ce{{NLINE}}un mot de passe?
+Verrouillée par{{NLINE}}serrure électronique!{{NPAGE}}Tu dois redonner{{NLINE}}un mot de passe.

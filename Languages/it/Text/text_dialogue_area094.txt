@@ -1,0 +1,215 @@
+"Questo è il molo{{NLINE}}d'attracco…{{NPAGE}}Solo che al momento non{{NLINE}}ci sono navi.
+"Questo è il molo{{NLINE}}d'attracco…{{NPAGE}}Solo che al momento non{{NLINE}}ci sono navi.
+"Ci sono mostri nel faro…{{NPAGE}}La nave è scomparsa…{{NPAGE}}Che diamine sta{{NLINE}}succedendo!?
+"Shadis non ha vita facile,{{NLINE}}tra la nave che non torna{{NLINE}}e Zig che ci prova in{{NPAGE}}ogni momento…
+"Eh? {{PAUSE}}Pescare sardine per{{NLINE}}darle ai gatti?{{NPAGE}}State scherzando?{{NLINE}}Sono la mia cena!
+"bau
+"Al comando da queste{{NLINE}}parti è la figlia del{{NLINE}}Capo Gilda, Shadis…{{NPAGE}}Oh, sì, se volete i{{NLINE}}dettagli chiedete a Beyd,{{NLINE}}il contabile.
+"Sapete che la Gilda dei{{NLINE}}Trasportatori invia le{{NLINE}}macchine da Rhapala{{NPAGE}}in tutto il mondo?
+"Le macchine a contatto{{NLINE}}con l'oceano tendono ad{{NLINE}}arrugginire velocemente…{{NPAGE}}Quindi dobbiamo averne{{NLINE}}cura!
+"Gira voce che un'orda di{{NLINE}}mostri infesti il faro e ne{{NLINE}}abbia causato il guasto.{{NPAGE}}Ecco perché la nave non{{NLINE}}torna.
+"Riportare il faro alla{{NLINE}}piena operatività?{{NPAGE}}Mi piacerebbe, ma come la{{NLINE}}mettiamo con i mostri?
+"Le correnti marine sono{{NLINE}}alquanto imprevedibili da{{NLINE}}queste parti…{{NPAGE}}Ecco perché usiamo il{{NLINE}}faro e le boe per guidare{{NLINE}}le navi.
+"Mi chiedo che fine abbia{{NLINE}}fatto la nave…{{NPAGE}}Quando tornerà?
+"Uff!
+"Ecco come gira il mondo,{{NLINE}}capito?{{NPAGE}}Shadis ha bisogno di{{NLINE}}qualcuno come me, che{{NLINE}}porti risultati!
+"Ti entra in testa, Beyd?{{NPAGE}}Quando la gente parla di{{NLINE}}'uomo vero', si riferisce{{NLINE}}a tipi come il Zig qui{{NPAGE}}presente, capisci!?
+"Ma Zig…{{NLINE}}Nessuno ha ancora deciso{{NLINE}}nulla…
+{{EFCTS}}scrat scrat{{EFCTE}}{{EFCTX,02}}
+"Sono un pidocchio di mare.
+"Il faro è da questa{{NLINE}}parte, può accedervi solo{{NLINE}}il personale della Gilda.{{NPAGE}}Inoltre, non vorreste{{NLINE}}andarci comunque, con{{NLINE}}tutti quei mostri.
+{{TXTBX,06}}Iggy{{NLINE}}"Inoltre, Sinkar ha già dato{{NLINE}}a Zig la sua benedizione!
+Beyd{{NLINE}}"Sarà anche vero…{{NPAGE}}Ma come incaricato delle{{NLINE}}finanze della Gilda…
+{{TXTBX,05}}Zig{{NLINE}}"Non preoccuparti, Beyd!{{NPAGE}}Con me e Shadis, la Gilda{{NLINE}}sarà in ottime mani!
+{{TXTBX,05}}Zig{{NLINE}}"Dico bene, Shadis?
+{{TXTBX,05}}Zig{{NLINE}}"Ah ah ah ah!{{NLINE}}Non fare la timida!{{NPAGE}}Saremo una grande{{NLINE}}squadra, te ed io!
+{{TXTBX,05}}Zig{{NLINE}}"Le cose stanno così.{{NPAGE}}Ci vediamo, Beyd!
+Beyd{{NLINE}}"Mi dispiace per ciò a cui{{NLINE}}avete assistito…{{NPAGE}}Sono Beyd, il contabile{{NLINE}}della Gilda…{{NLINE}}Come posso aiutarvi?
+{{TXTBX,06}}Beyd{{NLINE}}"Se volete informazioni{{NLINE}}riguardo la nave, dovrete{{NPAGE}}parlarne con la Signorina{{NLINE}}Shadis, qui presente.
+{{TXTBX,05}}Shadis{{NLINE}}"La gente continua a{{NLINE}}chiedermi della nave…{{NPAGE}}Ma la nave non farà{{NLINE}}ritorno! Capite?{{NPAGE}}Oh, mi sta vendendo un{{NLINE}}gran mal di testa!
+{{TXTBX,06}}Beyd{{NLINE}}"Shadis…
+{{TXTBX,06}}Beyd{{NLINE}}"Solo perché non ti senti{{NLINE}}bene, non significa che{{NPAGE}}puoi fare così davanti ai{{NLINE}}clienti!
+{{TXTBX,05}}Shadis{{NLINE}}"Non mi sento bene?{{NPAGE}}E di chi credi sia la colpa?{{NLINE}}Tua, tua… tonto!
+{{TXTBX,05}}Shadis{{NLINE}}"Probabilmente non ti{{NLINE}}importa se finisco per{{NPAGE}}sposare uno come Zig,{{NLINE}}non è così?
+Beyd{{NLINE}}"Sono desolato…{{NPAGE}}Sembra sia un po'{{NLINE}}irritata al momento…{{NPAGE}}Ad ogni modo, come ha{{NLINE}}detto, la nave non ha{{NLINE}}fatto ritorno, quindi non{{NPAGE}}potrete imbarcarvi…
+"Mi dispiace per{{NLINE}}l'inconveniente…{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+"Capisco…{{NPAGE}}Bene allora, dovrete{{NLINE}}riparlare con Shadis una{{NLINE}}volta che la nave avrà{{NPAGE}}fatto ritorno.
+"È l'unica figlia del Capo{{NLINE}}della Gilda…{{NPAGE}}Ed è stata incaricata{{NLINE}}da lui della gestione delle{{NLINE}}navi…{{NPAGE}}Volete sapere altro?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+"Zig è il miglior marinaio da{{NLINE}}queste parti…{{NPAGE}}Il Capo Gilda lo stima{{NLINE}}ed ha in mente di dargli{{NLINE}}in sposa Shadis…{{NPAGE}}Volete sapere altro?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+"Il Capo della Gilda vuole{{NLINE}}che Shadis segua le sue{{NLINE}}orme, ma è dura per lei{{NPAGE}}gestire gli uomini, farsi{{NLINE}}rispettare, essere una{{NLINE}}donna e tutto il resto…{{NPAGE}}Pare che lui voglia che si{{NLINE}}sposi al più presto…{{NPAGE}}Volete sapere altro?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+"Sono un, uhm, amico di{{NLINE}}Shadis fin dall'infanzia.{{NPAGE}}Adesso lavoro come{{NLINE}}contabile per la Gilda.{{NPAGE}}Volete sapere altro?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+"La Gilda controlla tutte le{{NLINE}}spedizioni dell'area, così{{NLINE}}come le linee marittime e{{NPAGE}}le strade.{{NPAGE}}Per la maggior parte{{NLINE}}trasportiamo macchine.{{NPAGE}}Volete sapere altro?{{CHOIC,0,2,No,Chi è Shadis?,Chi è Zig?,Che mi dici di Sinkar?,Chi sei?,Cos'è la Gilda?}}
+Shadis{{NLINE}}"Scusatemi per come vi ho{{NLINE}}trattati prima…
+Shadis{{NLINE}}"Ero solo un po'{{NLINE}}frustrata…{{NPAGE}}Stanno accadendo così{{NLINE}}tante cose tutte insieme…{{NPAGE}}Mi spiace, al momento non{{NLINE}}ho notizie utili sulla nave…{{NPAGE}}Se proprio avete fretta,{{NLINE}}chiedete a mio padre l'uso{{NLINE}}della via di terra.
+"Non c'è molto che si{{NLINE}}possa fare senza nave…{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"D'accordo allora…{{NLINE}}Troverete mio padre nel{{NLINE}}pub della locanda.
+"Beyd? Siamo amici fin{{NLINE}}dall'infanzia…{{NPAGE}}Ma non voglio parlare di{{NLINE}}quella testa di legno al{{NLINE}}momento, ok?{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"Quel bestione?{{NPAGE}}Beh, a mio padre sembra{{NLINE}}piacere…{{NPAGE}}È un ottimo marinaio, ma{{NLINE}}tutto qui…{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"Mio padre… vuole che{{NLINE}}sposi un marinaio.{{NPAGE}}Dice che gestire la Gilda{{NLINE}}è troppo lavoro per una{{NLINE}}donna…{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"Di me? Mi piace lavorare{{NLINE}}per la Gilda…{{NPAGE}}Vorrei solo ci fosse{{NLINE}}qualcuno su cui poter{{NLINE}}contare, che mi desse{{NPAGE}}una mano, capite?{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"Chi può dirlo?{{NLINE}}Non ne ho idea.{{NPAGE}}È la prima volta che la{{NLINE}}nave ci mette così tanto{{NLINE}}per tornare…{{NPAGE}}Se solo potessimo{{NLINE}}riparare il faro forse{{NLINE}}scopriremmo il perché…{{NPAGE}}C'è qualcos'altro che{{NLINE}}posso fare per voi?{{NPAGE}}Parlaci di…{{CHOIC,1,2,Lascia stare,Beyd,Zig,Tuo padre,Te,Quando arriverà la nave}}
+"Aspetta e vedrai, Iggy!{{NPAGE}}Tra non molto, sarà tutto{{NLINE}}mio! La Gilda, Shadis…{{NPAGE}}Come potrebbero mai{{NLINE}}resistere ad un tipo{{NLINE}}di prim'ordine come me?{{NPAGE}}Ah ah ah!
+"Ben detto, Zig!{{NLINE}}Sei la prima scelta!{{NPAGE}}Se fossi una donna, non{{NLINE}}so come potrei resisterti!
+Nina{{NLINE}}"Dimmi, Beyd…{{NPAGE}}Sei innamorato di Shadis,{{NLINE}}non è vero?
+Beyd{{NLINE}}"Ch{{PAUSE}}-ch-ch-che, che…{{NPAGE}}Che ti viene in {{EFCTS}}mente{{EFCTE}}{{EFCTX,19}}!?
+Nina{{NLINE}}"Non essere così{{NLINE}}imbarazzato!{{NPAGE}}Sono certa che anche{{NLINE}}Shadis provi lo stesso{{NLINE}}per te!
+Beyd{{NLINE}}"Aspetta…{{PAUSE}} aspetta un{{NLINE}}momento…{{NPAGE}}Perché non ne parliamo{{NLINE}}da qualche altra parte…
+Beyd{{NLINE}}"Di che stai parlando?{{NPAGE}}Certo che mi piace{{NLINE}}Shadis… lei è la mia{{NLINE}}migliore amica, ma…
+{{TXTBX,06}}Beyd{{NLINE}}"Cosa!?{{NLINE}}D-d-d-d{{PAUSE}}-dichiararmi!?
+{{TXTBX,06}}Beyd{{NLINE}}"N-n{{PAUSE}}-non posso farlo!{{NPAGE}}Voglio dire, sono{{NLINE}}insignificante!{{NPAGE}}Lei ha bisogno di un uomo{{NLINE}}forte, e…{{NPAGE}}Affidabile!{{NLINE}}Che l'aiuti a gestire la{{NLINE}}Gilda!
+{{TXTBX,05}}Nina{{NLINE}}"Non devi far altro che{{NLINE}}diventare più forte!
+{{TXTBX,06}}Beyd{{NLINE}}"Non so che dire…{{NPAGE}}È più facile a dirlo che{{NLINE}}a farlo, guardatemi…
+{{TXTBX,05}}Nina{{NLINE}}"Nessun problema!{{NPAGE}}Ti addestreremo!
+{{TXTBX,06}}Beyd{{NLINE}}"A-addestrarmi!?
+{{TXTBX,05}}Nina{{NLINE}}"Proprio così.{{NPAGE}}A quanto pare non{{NLINE}}andremo da nessuna parte{{NLINE}}finché la nave non torna,{{NPAGE}}quindi ti aiuteremo a{{NLINE}}diventare più forte!
+{{TXTBX,06}}Beyd{{NLINE}}"No…{{PAUSE}} dubito che possa{{NLINE}}funzionare…
+{{TXTBX,05}}Nina{{NLINE}}"Non puoi saperlo finché{{NLINE}}non ci provi!
+{{TXTBX,06}}Beyd{{NLINE}}"Torno al…{{PAUSE}}{{PAUSE}} lavoro.
+{{TXTBX,06}}Nina{{NLINE}}"Ho detto qualcosa di{{NLINE}}sbagliato?
+{{TXTBX,05}}Momo{{NLINE}}"No…{{NPAGE}}Potrebbe volerci tempo{{NLINE}}affinché affronti la{{NLINE}}realtà…
+{{TXTBX,04}}Zig{{NLINE}}"Ah ah ah ah!
+{{TXTBX,06}}Nina{{NLINE}}"Cos'è tutto questo{{NLINE}}baccano?
+"D'accordo, d'accordo!{{NLINE}}Adesso lasciami stare!
+"Ah ah ah!{{NLINE}}Ehi Shadis!{{NPAGE}}Inizia a prendere le misure{{NLINE}}per il tuo abito da sposa!{{NPAGE}}Andrò in quel faro e lo{{NLINE}}sistemerò prima che tu{{NLINE}}possa dire "Lo voglio"!
+"Zig ha detto che riparerà{{NLINE}}il faro…{{NPAGE}}Se lo farà, Sinkar lo{{NLINE}}nominerà di sicuro suo{{NLINE}}successore…{{NPAGE}}Prima che abbia la{{NLINE}}possibilità di provare{{NLINE}}l'idea di Nina…
+"Se riparerai il faro, Zig,{{NLINE}}diverrai un eroe!{{NPAGE}}Diverrai capo della Gilda{{NLINE}}in men che non si dica!
+Nina{{NLINE}}"Beyd… che succede?
+Beyd{{NLINE}}"Zig andrà a riparare il{{NLINE}}faro.
+Beyd{{NLINE}}"Se Zig riuscirà ad{{NLINE}}eliminare i mostri ed a{{NPAGE}}riparare il faro, non ci{{NLINE}}saranno dubbi su chi sia{{NLINE}}il più forte e la scelta{{NPAGE}}migliore come capo della{{NLINE}}Gilda.
+Nina{{NLINE}}"E ciò vorrà dire che…{{NPAGE}}Zig potrà sposare Shadis,{{NLINE}}giusto?
+{{TXTBX,05}}Beyd{{NLINE}}"Vi prego…{{NPAGE}}Voglio che mi addestriate!
+Beyd{{NLINE}}"Non posso arrendermi…{{NPAGE}}Non senza provarci!
+Beyd{{NLINE}}"Addestratemi, vi prego…{{NPAGE}}Rendetemi forte così che{{NLINE}}possa riparare il faro{{NLINE}}prima di Zig!
+Beyd{{NLINE}}"Non ho mai impugnato una{{NLINE}}spada prima d'ora…{{NPAGE}}Dovrete procurarmi{{NLINE}}dell'equipaggiamento.{{NPAGE}}Vi darò 1000 zenny per{{NLINE}}comprarmi un'armatura ed{{NLINE}}una spada…{{NPAGE}}E vi prego, che non siano{{NLINE}}troppo pesanti.
+Ricevi 1000 zenny!
+"Vi prego, procuratemi{{NLINE}}dell'equipaggiamento.{{NPAGE}}Posso usare qualsiasi{{NLINE}}cosa usi Ryu…{{CHOIC,2,2,Non siamo pronti,Prendi!}}
+"D'accordo allora…{{NPAGE}}Ricordate, non sono forte,{{NLINE}}quindi prendete la roba più{{NLINE}}leggera che trovate.
+"D'accordo allora…{{NPAGE}}Pronti ad iniziare il mio{{NLINE}}addestramento?{{CHOIC,3,1,Non ancora,Pronti!}}
+"Lavoro di giorno, quindi{{NLINE}}preferirei addestrarmi di{{NLINE}}notte.{{NPAGE}}Quando siete pronti,{{NLINE}}avvisatemi.
+"Ok!{{NPAGE}}Verrò non appena finito{{NLINE}}di lavorare, aspettatemi{{NLINE}}nella piazza cittadina!
+"Zig andrà a riparare il{{NLINE}}faro!{{NPAGE}}Se riesce nell'impresa,{{NLINE}}Shadis non potrà più dire{{NLINE}}di no!
+"Una volta sposatosi con{{NLINE}}Shadis, Zig diverrà Capo{{NLINE}}Gilda, eh?{{NPAGE}}Sapete, è indubbiamente{{NLINE}}forte, ma non troppo{{NLINE}}sveglio…{{NPAGE}}Oh, beh, finché ci sarà{{NLINE}}Beyd non avremo problemi…
+"Zig andrà a riparare il{{NLINE}}faro?{{NPAGE}}Mmmmm…{{PAUSE}} adesso forse{{NLINE}}la nave farà ritorno.
+"Ho sentito che sono{{NLINE}}presenti molti mostri nel{{NLINE}}faro…{{NPAGE}}Chissà se uno forte come{{NLINE}}Zig riuscirà a cavarsela…
+"D'accordo, ragazzi…{{NLINE}}Iniziamo!{{CHOIC,4,1,Aspetta,Inizia addestramento,Al faro!}}
+Beyd{{NLINE}}"Al faro!?{{NPAGE}}Non credo d'essere{{NLINE}}ancora pronto…
+{{TXTBX,05}}Zig{{NLINE}}"Cosa!?{{NPAGE}}Che intendi con andare al{{NLINE}}faro, Beyd?
+Iggy{{NLINE}}"È il qui presente Zig che{{NLINE}}ci andrà, capito?{{NPAGE}}Quindi stanne fuori, Beyd!
+{{TXTBX,05}}Zig{{NLINE}}"Proprio così!{{NPAGE}}Sono il più forte, quindi{{NLINE}}sarò io ad andare al{{NLINE}}faro!{{NPAGE}}Se non ti sta bene, dovrai{{NLINE}}batterti con me!
+Iggy{{NLINE}}"Se vuoi andarci, dovrai{{NLINE}}battere Zig, capito?
+Iggy{{NLINE}}"Davvero vuoi andarci, eh?{{NPAGE}}Bene!{{NLINE}}Ma non batterai mai Zig…
+"Sarebbe bello se la nave{{NLINE}}facesse ritorno una volta{{NLINE}}scacciati i mostri e{{NPAGE}}riparato il faro.
+"Beyd è sempre piaciuto a{{NLINE}}Shadis, quindi tutto è bene{{NLINE}}quel che finisce bene, eh?
+"Il faro?{{NLINE}}Chi se ne frega?{{NPAGE}}Le mie sardine sono più{{NLINE}}importanti!
+"Quindi Beyd sarà il nuovo{{NLINE}}Capo Gilda…{{NPAGE}}Non avrei mai creduto{{NLINE}}fosse tanto forte…{{NPAGE}}Ma se può battere Zig,{{NLINE}}per me è uno di cui ci si{{NLINE}}può fidare!
+"Quindi adesso sarà Beyd{{NLINE}}ad andare al faro?{{NPAGE}}Non mi importa chi ci va,{{NLINE}}basta che venga riparato!
+"Zig, Beyd…{{NPAGE}}Chiunque vada, spero che{{NLINE}}stia attento!
+"Sono felice per Shadis…{{NPAGE}}Adesso ci manca solo che{{NLINE}}la nave torni…
+"Grazie…{{NPAGE}}Ho la sensazione che{{NLINE}}Beyd ed io staremo{{NLINE}}bene insieme.
+"Come ho potuto perdere{{NLINE}}con un fisico del genere!?{{NPAGE}}Oh pazienza…{{NLINE}}Sono un uomo, posso{{NLINE}}superarla!
+"Zig!{{NLINE}}Sei forte! Diglielo!
+"Oh, ciao!{{NLINE}}Grazie di tutto…
+Beyd{{NLINE}}"Queste ferite?{{NPAGE}}Beh, non sono abituato a{{NLINE}}combattere, quindi… ahia!
+Beyd{{NLINE}}"Quindi per un po' non{{NLINE}}potrò andare al faro.
+Beyd{{NLINE}}"Ma se avete fretta…{{NPAGE}}In teoria, non dovrei{{NLINE}}chiedervelo, non fate{{NLINE}}parte della gilda, ma…
+Beyd{{NLINE}}"Mi chiedevo…{{NPAGE}}Ci aiutereste a riparare{{NLINE}}il faro?{{NPAGE}}Prendete…
+Ricevi {{COLRS,2}}Emblema{{COLRE}}!
+Beyd{{NLINE}}"Con quello, potrete{{NLINE}}accedere al faro.
+Beyd{{NLINE}}"Non sono certo che la{{NLINE}}nave ritorni una volta{{NPAGE}}riparato il faro, ma…{{NPAGE}}Di certo non farà male{{NLINE}}provarci, giusto?
+"Oh, l'equipaggiamento che{{NLINE}}ho usato è laggiù…{{NPAGE}}Non è molto, ma vi ho{{NLINE}}messo dentro un piccolo{{NLINE}}extra.
+"Prego, potete passare.
+Sorvegliante{{NLINE}}"Fermi un momento!{{NPAGE}}Solo ai membri della gilda{{NLINE}}è consentito l'accesso…{{PAUSE}}?
+Sorvegliante{{NLINE}}"Avete un emblema?{{NPAGE}}Oh, siete appartenenti{{NLINE}}alla Gilda!?{{NPAGE}}D'accordo, ma il faro è{{NLINE}}infestato dai mostri.
+Sorvegliante{{NLINE}}"Fate attenzione…
+"Credo sia stato ingenuo{{NLINE}}aspettarsi che la nave{{NLINE}}sarebbe attraccata{{NPAGE}}subito dopo la riparazione{{NLINE}}del faro, vero?
+"Grazie per aver riparato{{NLINE}}il faro.
+"Sono tutti contenti ora{{NLINE}}che il faro è stato{{NLINE}}riparato, ma io non{{NPAGE}}festeggerò finché la nave{{NLINE}}non sarà attraccata.
+"Quindi siete stati voi ad{{NLINE}}andare al faro alla fine?{{NPAGE}}Beh, l'importante è che{{NLINE}}sia stato riparato…
+"Il lato positivo è che{{NLINE}}i mostri non vi hanno{{NLINE}}divorato…{{NPAGE}}Ora non ci resta altro{{NLINE}}che aspettare che la{{NLINE}}nave faccia ritorno.
+"Ora la nave dovrebbe{{NLINE}}poter fare ritorno.
+"Grazie a tutti!{{NPAGE}}Dovremo aspettare solo{{NLINE}}un altro po' la nave.
+"Avete acceso il faro, eh?{{NPAGE}}Siamo stati fortunati ad{{NLINE}}avere gente come voi in{{NLINE}}città…
+"Ho sentito che lì dentro{{NLINE}}c'era un occhio mostruoso!{{NPAGE}}Sei fortunato a non{{NLINE}}esserci andato, eh, Zig?
+"Wow!{{NLINE}}Avete davvero ucciso{{NLINE}}tutti quei mostri?
+"Grazie!{{NPAGE}}Una volta tornata la{{NLINE}}nave, vi porteremo{{NLINE}}ovunque vogliate!
+"La nave non ha fatto{{NLINE}}ancora ritorno…{{NPAGE}}Ed i pesci non abboccano…
+"Sì, la nave non è ancora{{NLINE}}tornata…{{NPAGE}}Scommetto che Beyd sarà{{NLINE}}indaffarato…
+"Come dovremmo{{NLINE}}trasportare le cose via{{NLINE}}mare senza una nave?
+"Scommetto che la nave{{NLINE}}ha avuto un'altra avaria{{NLINE}}da qualche parte…
+"Quindi se non ritorna,{{NLINE}}significa che la causa{{NLINE}}non era il faro…{{NPAGE}}Chissà cosa gli sarà{{NLINE}}successo?
+"La rotta dovrebbe essere{{NLINE}}semplice ora con il faro{{NLINE}}riparato…{{NPAGE}}Che gli sia successo{{NLINE}}qualcosa?
+"Se hanno avuto qualche{{NLINE}}problema…{{NPAGE}}Potrebbero non far{{NLINE}}ritorno tanto presto.
+Beyd{{NLINE}}"Mi dispiace…{{NPAGE}}Ma sembra che la nave{{NLINE}}non farà ritorno tanto{{NLINE}}presto.
+Beyd{{NLINE}}"Dopo tutta la fatica per{{NLINE}}riparare il faro…{{NPAGE}}Non so cosa dire…
+Beyd{{NLINE}}"Ma abbiamo pensato ad{{NLINE}}un altro modo per farvi{{NPAGE}}raggiungere l'oriente…{{NLINE}}Andate a parlare con il{{NLINE}}Capo Gilda Sinkar.{{NPAGE}}Sono certo che vi lascerà{{NLINE}}usare il passaggio.
+"Non sappiamo quando la{{NLINE}}nave farà ritorno, quindi{{NLINE}}andate al pub e parlate{{NPAGE}}con Sinkar, magari vi{{NLINE}}consentirà l'utilizzo del{{NLINE}}passaggio segreto.
+"Un marinaio come me è{{NLINE}}inutile senza una nave!
+"Non preoccuparti, Zig.{{NPAGE}}Anche se non hai una{{NLINE}}nave, rimani comunque il{{NLINE}}miglior marinaio del mondo!
+"Mi dispiace non potervi{{NLINE}}aiutare…
+Ricevi {{PRMTR,0}}!
+Ricevi {{PRMTR,1}}!
+Beyd{{NLINE}}"Siamo arrivati a Rhapala…
+{{TXTBX,05}}Beyd{{NLINE}}"Ci abbiamo messo un{{NLINE}}po', ma ora possiamo{{NPAGE}}finalmente permettervi di{{NLINE}}usare la nave…
+{{TXTBX,05}}Beyd{{NLINE}}"Questi due marinai vi{{NLINE}}porteranno ovunque{{NPAGE}}vogliate.
+{{TXTBX,06}}Nina{{NLINE}}"Grazie, Beyd!{{NPAGE}}Stiamo programmando di{{NLINE}}andare a…
+{{TXTBX,43}}"Aspettateeee!
+{{TXTBX,05}}Zig{{NLINE}}"Affida a me l'incarico!{{NPAGE}}Lascia che sia il loro{{NLINE}}nostromo, Beyd!{{NLINE}}Voglio dire, Capo Gilda!
+Beyd{{NLINE}}"Uhm… certo, va bene,{{NLINE}}Zig…
+{{TXTBX,05}}Zig{{NLINE}}"Beyd mi avrà anche{{NLINE}}battuto per il faro…{{NPAGE}}E Shadis…
+{{TXTBX,05}}Zig{{NLINE}}"Ma vi dimostrerò che{{NLINE}}nessuno può pilotare una{{NPAGE}}nave meglio di me!
+{{TXTBX,06}}Zig{{NLINE}}"D'accordo, mi dirigo sul{{NLINE}}ponte.{{NPAGE}}Fatemi sapere quando{{NLINE}}siete pronti a salpare!
+{{TXTBX,05}}Beyd{{NLINE}}"Zig è così…{{NPAGE}}Ma su una cosa ha{{NLINE}}ragione: è il nostro miglior{{NLINE}}marinaio!{{NPAGE}}Siete in ottime mani!
+{{TXTBX,05}}Beyd{{NLINE}}"Bene allora, prudenza e{{NLINE}}in bocca al lupo!{{NPAGE}}Potete riportare la nave{{NLINE}}quando volete!
+"Questo è il cantiere{{NLINE}}navale di Rhapala…{{NPAGE}}Solo che a volte la nostra{{NLINE}}nave non fa ritorno…
+"State cercando Messer{{NLINE}}Beyd?{{NPAGE}}È andato a far visita{{NLINE}}alla Gilda delle Macchine{{NLINE}}ad est…
+"Immaginavo che la nave{{NLINE}}sarebbe andata in panne…
+"Ho sentito che la nave{{NLINE}}ha avuto un guasto ed{{NLINE}}ora sta venendo riparata{{NPAGE}}dalla Gilda delle Macchine…
+"Abbiamo avuto lo stesso{{NLINE}}problema anni fa…{{NPAGE}}La nave non faceva{{NLINE}}ritorno…{{NPAGE}}Quindi abbiamo pensato{{NLINE}}fosse di nuovo per via{{NLINE}}del faro…{{NPAGE}}Ma ho sentito dire che{{NLINE}}questa volta ha avuto un{{NLINE}}guasto.
+"Le macchine sembreranno{{NLINE}}resistenti, ma in realtà si{{NLINE}}guastano facilmente…{{NPAGE}}E non sappiamo neanche{{NLINE}}come costruirne di nuove…
+"Noi non creiamo macchine{{NLINE}}nuove…{{NPAGE}}Ci limitiamo ad assemblare{{NLINE}}i pezzi di ricambio che{{NLINE}}troviamo!
+"Quando arriverà la mia{{NLINE}}merce!?
+"Il Capo Gilda se ne sta{{NLINE}}occupando in questo{{NLINE}}momento…
+"Questo è il faro!{{NPAGE}}Le navi lo usano per{{NLINE}}orientarsi tra i canali.{{NPAGE}}Ma non serve a molto{{NLINE}}se la nave è in panne…
+"Dovremo aspettare{{NLINE}}ancora un po', credo…
+"Ehi!{{NLINE}}Sta camminando!
+"Sarebbe bello se i figli di{{NLINE}}Shadis diventassero grandi{{NLINE}}e forti come me…{{NPAGE}}Ma probabilmente hanno{{NLINE}}preso tutto da Beyd!
+"Di qua, di qua!
+"Ah ah ah ah!
+{{EFCTS}}sgrat sgrat{{EFCTE}}{{EFCTX,02}}
+{{EFCTS}}tin tin tin{{EFCTE}}{{EFCTX,02}}
+Shadis{{NLINE}}"Sei {{CHRTR}}, non è vero!?
+Shadis{{NLINE}}"Come stai?{{NPAGE}}È da tanto che non ci{{NLINE}}vediamo!
+Shadis{{NLINE}}"Beyd?{{NPAGE}}È andato a Rottamia{{NLINE}}a riprendere la nostra{{NLINE}}nave…
+Shadis{{NLINE}}"Sono sicura che tornerà{{NLINE}}presto, non vi resta che{{NPAGE}}aspettarlo…
+Shadis{{NLINE}}"Mi dispiace…{{NPAGE}}Ma non ho più molto a che{{NLINE}}fare con gli affari della{{NLINE}}Gilda…{{NPAGE}}Non vi resta che{{NLINE}}aspettare il suo ritorno.
+"Se hai bisogno di qualcosa{{NLINE}}devi parlarne con Beyd…{{NPAGE}}Questa bambina?{{NLINE}}Lei è mia figlia, Shayd!
+Shadis{{NLINE}}"Mi dispiace…{{NPAGE}}Non ho più lavorato per la{{NLINE}}Gilda da quando ho avuto{{NLINE}}la bambina…
+Shadis{{NLINE}}"Per questioni inerenti la{{NLINE}}Gilda parlatene con Beyd.
+"Questa bambina?{{NLINE}}Lei è mia figlia, Shayd!
+"Beyd?{{NPAGE}}È andato a Rottamia{{NLINE}}a riprendere la nostra{{NLINE}}nave…
+"È dura per il Capo{{NLINE}}Gilda, eh?{{NPAGE}}La nave è di nuovo{{NLINE}}scomparsa!
+"Oramai la nave ha i suoi{{NLINE}}anni…{{NPAGE}}Avrebbe bisogno di una{{NLINE}}bella revisione!
+"La nave è scomparsa di{{NLINE}}nuovo…{{NPAGE}}Che questa volta sia{{NLINE}}affondata davvero?
+"Sarà meglio che non sia{{NLINE}}affondata con tutta la{{NLINE}}mia merce a bordo!
+"Mi dispiace…{{NPAGE}}Stiamo indagando sulla{{NLINE}}cosa proprio adesso…
+"Da questa parte si va{{NLINE}}al faro…{{NPAGE}}Ma voi lo sapevate già,{{NLINE}}vero?
+"Quando vorrete salpare,{{NLINE}}salite a bordo e parlate{{NLINE}}con Zig sul ponte!
+"Aiutarvi è probabilmente{{NLINE}}il modo con cui Zig vuole{{NLINE}}ringraziarvi per tutto{{NPAGE}}quello che avete fatto{{NLINE}}per noi.
+"Zig a volte si comporta in{{NLINE}}modo buffo, ma è il miglior{{NLINE}}marinaio di Rhapala…{{NPAGE}}Potete fidarvi!
+"Siate prudenti!{{NPAGE}}Usate la nave senza farvi{{NLINE}}scrupoli, tanto presto la{{NLINE}}Gilda avrà nuove navi!
+"Questo è il cantiere{{NLINE}}navale di Rhapala.{{NPAGE}}Prima che ve ne{{NLINE}}accorgiate avremo molte{{NLINE}}nuove navi qui!
+"Il Capo Gilda deve avere{{NLINE}}una vita piena di impegni!
+"Immagino che dovremmo{{NLINE}}acquistare altre navi.
+"La nave è finalmente{{NLINE}}tornata… Spero{{NLINE}}l'abbiano riparata!
+"Ho sentito che il Capo{{NLINE}}Gilda è andato a Rottamia{{NLINE}}per ordinare delle nuove{{NPAGE}}navi per la Gilda!
+"Cosa? Hanno dato via{{NLINE}}la nave che era stata{{NLINE}}appena riparata?
+"Già… ma l'hanno data a{{NLINE}}quei ragazzi che hanno{{NLINE}}aiutato la Gilda!
+"Il Capo Gilda ha finalmente{{NLINE}}riavuto indietro la nave…{{NPAGE}}Così ora non dovrò più{{NLINE}}farmi sgridare dai clienti!
+"La nave è tornata…{{NLINE}}Ciò significa altro{{NLINE}}lavoro…
+"Ho sentito che sarà{{NLINE}}Zig a pilotare la nave{{NLINE}}per voi…{{NPAGE}}Invece io rimarrò qui ad{{NLINE}}aiutare Shayd ad imparare{{NLINE}}a camminare!
+"Le navi sono importanti{{NLINE}}per gli affari della nostra{{NLINE}}Gilda…{{NPAGE}}Ma voi ci avete aiutato{{NLINE}}tanto in passato e Beyd{{NLINE}}non poteva negarvela…
+"Ah ah ah!
+"Pronti?{{CHOIC,5,0,Pronti,Non ancora}}
+Zig{{NLINE}}"Ora tocca a me aiutarvi!
+Zig{{NLINE}}"Si parte!
+{{TXTBX,05}}Nina{{NLINE}}"Andrò a parlare con Beyd{{NLINE}}e gli dirò cosa deve fare!

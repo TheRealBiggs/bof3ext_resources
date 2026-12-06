@@ -1,0 +1,27 @@
+Vel.Texto
+Color Vent
+Fondo
+Sonido
+Correr
+Controles
+Rápd
+Norm
+Lent
+1
+2
+3
+4
+1
+2
+3
+4
+Dual
+Mono
+No
+Sí
+Hablar
+Mover
+Acción
+Menú
+Vista
+Cambio

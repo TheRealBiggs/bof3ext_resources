@@ -1,0 +1,3 @@
+"Ces types ne parlent{{NLINE}}que d'argent toute la{{NLINE}}journée.{{NPAGE}}D'la racaille,{{NLINE}}j'vous dis...{{NPAGE}}Un tas de bons{{NLINE}}à rien!"
+"Absolument rien{{NLINE}}de valeur{{NLINE}}ici."
+L'argent, l'argent,{{NLINE}}l'argent!{{NPAGE}}C'est tout{{NLINE}}ce qui t'intéresse?{{NLINE}}Moi aussi!Hé hé...

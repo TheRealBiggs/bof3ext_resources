@@ -1,0 +1,8 @@
+Mission:{{NPAGE}}Régler l'antenne{{NLINE}}du portail.{{NPAGE}}Veux-tu continuer{{NLINE}}à lire?{{CHOIC,0,0,Oui,Non}}
+Mission:{{NPAGE}}Régler l'antenne{{NLINE}}du portail.{{NPAGE}}Veux-tu continuer{{NLINE}}à lire?{{CHOIC,0,0,Oui,Non}}
+Changer l'orientation{{NLINE}}de l'antenne à l'aide{{NLINE}}du levier.{{NPAGE}}Chercher l'angle{{NLINE}}avec le niveau sonore{{NLINE}}le plus faible. Une{{NPAGE}}fois l'angle trouvé,{{NLINE}}le confirmer{{NLINE}}avec la touche {{COLRS,1}}{{SYM81}}{{COLRE}}.{{NPAGE}}Veux-tu régler{{NLINE}}l'antenne?{{CHOIC,1,0,Oui,Non}}
+Veux-tu régler{{NLINE}}l'antenne?{{CHOIC,1,0,Oui,Non}}
+...{{PAUSE}}...{{PAUSE}}...Il{{NLINE}}ne se passe rien.{{NPAGE}}On dirait que{{NLINE}}ce n'est pas le{{NLINE}}bon angle.
+Réglage antenne{{NLINE}}terminé.{{NPAGE}}Mode interactif{{NLINE}}commande{{NLINE}}portail activé.
+L'antenne fonctionne{{NLINE}}parfaitement.{{NPAGE}}Le portail devrait être{{NLINE}}prêt à l'emploi.
+Le bouton pour la{{NLINE}}porte est{{NLINE}}sur la console{{NPAGE}}au centre de la pièce.{{NLINE}}Les 3 plates-formes{{NLINE}}mobiles y mènent.

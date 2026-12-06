@@ -1,0 +1,21 @@
+Sie ist mit einem{{NLINE}}elektronischen Schloß{{NPAGE}}gesichert. Selbst Rei{{NLINE}}kriegt es nicht auf!
+Sie ist mit einem{{NLINE}}elektronischen Schloß{{NPAGE}}gesichert. Selbst Rei{{NLINE}}kriegt es nicht auf!
+{{SOUND,09}}  {{COLRS,4}}Plattform{{COLRE}}  {{SOUND,07}}{{NLINE}}{{SOUND,09}}läuft momentan im{{SOUND,07}}{{NLINE}}{{SOUND,09}}Notfall-Sperr-Modus.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Bitte gehe in den{{SOUND,07}}{{NLINE}}{{SOUND,0A}}Stations-Kontrollraum!{{SOUND,07}}
+{{SOUND,09}}Stationsbodenkontrolle{{SOUND,07}}{{NLINE}}{{SOUND,09}}läuft momentan im{{SOUND,07}}{{NLINE}}{{SOUND,0A}}Notfall-Sperr-Modus.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Notfall-Modus{{SOUND,07}}{{NLINE}}{{SOUND,09}} deaktivieren? {{SOUND,07}}{{CHOIC,0,0,Ja,Nein}}
+{{SOUND,09}}Zur Orbital-Station{{SOUND,07}}{{NLINE}}{{SOUND,09}}   {{COLRS,2}}Myria{{COLRE}}  {{SOUND,07}}{{NPAGE}}{{SOUND,09}}bitte Plattform{{NLINE}}1 betreten.{{SOUND,07}}{{CHOIC,1,0,Okay,Warten}}
+{{SOUND,09}}Normaler Modus{{NLINE}}eingeschaltet.{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Ⅱffnen der Boden-{{SOUND,07}}{{NLINE}}{{SOUND,0A}}Kontroll-Station.{{SOUND,07}}
+{{SOUND,0A}}Notfallmodus aktiv.{{SOUND,07}}
+{{SOUND,0A}}Passagiere zur{{SOUND,07}}{{NLINE}}{{SOUND,09}}Orbital-Station {{COLRS,2}}Myria{{COLRE}},{{SOUND,07}}{{NPAGE}}{{SOUND,09}}bitte den automatischen-{{SOUND,07}}{{NLINE}}{{SOUND,09}}   Lift benutzen.   {{SOUND,07}}
+{{SOUND,09}} Plattform 1 {{SOUND,07}}{{NLINE}}{{SOUND,0A}}Die Türen öffnen sich.{{SOUND,07}}
+{{SOUND,09}}Schutzsystem aktiv.{{SOUND,07}}{{NLINE}}{{SOUND,09}}Den Schalter benutzen,{{SOUND,07}}{{NLINE}}{{SOUND,0A}}um den Modus zu wählen:{{SOUND,07}}{{NPAGE}}{{SOUND,09}}AN Normaler Modus{{SOUND,07}}{{NLINE}}{{SOUND,0A}}AUS Test-Modus.{{SOUND,07}}
+{{TXTBX,03}}"Achtung!{{NLINE}}Lift zur {{COLRS,2}}Myria{{COLRE}}-Station{{NLINE}}jetzt bei Plattform 1."{{DURTN,80}}
+Momo:{{NLINE}}"Myria, Myria,{{NPAGE}}ich höre ständig{{NLINE}}diesen Namen.{{NPAGE}}Soll das die Gottheit{{NLINE}}hier sein?"
+Garr:{{NLINE}}"Ich höre, daß stän-{{NLINE}}dig der Name unserer{{NPAGE}}Gottheit gerufen wird.{{NLINE}}Aber, was bedeutet{{NLINE}}'Station'?"
+Nina:{{NLINE}}"Der Name, den wir{{NLINE}}ständig hören, Myria...{{NPAGE}}Das ist der Name der{{NLINE}}Göttin, stimmt's?"
+Rei:{{NLINE}}"Myria, Myria, Myria.{{NPAGE}}Soll das eine Gott-{{NLINE}}heit sein, oder was?"
+Rei:{{NLINE}}"Schätze, wir finden{{NLINE}}bald genug raus."
+Nina:{{NLINE}}"Das heißt wohl,{{NPAGE}}wir nähern uns{{NLINE}}der Gottheit, oder?"
+Garr:{{NLINE}}"Hmm, sieht aus, als{{NPAGE}}kämen wir der Sache{{NLINE}}näher, nicht wahr?"
+Momo:{{NLINE}}"Alles klar dann.{{NLINE}}Los geht's!"
+{{TXTBX,84}}"Achtung!{{NLINE}}Der Lift zu Myria{{NLINE}}verläßt nun die{{NLINE}}Plattform 1."
+{{TXTBX,82}} {{NLINE}} {{NLINE}}  Vom alten Caer Xhan,{{NLINE}}{{NLINE}} dem lange verlassenen{{NLINE}} {{NLINE}}    Sitz der Götter.{{DURTN,64}}

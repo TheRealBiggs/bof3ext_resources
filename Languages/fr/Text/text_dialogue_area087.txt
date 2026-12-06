@@ -1,0 +1,34 @@
+     Rhapale
+Le pont vers{{NLINE}}Vaure.{{NPAGE}}Pour traverser,{{NLINE}}il faut{{NLINE}}un passeport.
+Ville de la guilde des{{NLINE}}transports. Escale pour{{NLINE}}les bateaux faisant{{NPAGE}}route vers l'est.
+Quartier général de la{{NLINE}}guilde des transports,{{NLINE}}Il y a un port ici.
+Ce phare{{NLINE}}guide les{{NLINE}}cargos.
+Ici habitent les{{NLINE}}fées, chassées de{{NLINE}}la forêt par le{{NPAGE}}développement{{NLINE}}de la mine.
+Aidez les fées à{{NLINE}}reconstruire un{{NLINE}}village!
+Route construite par la{{NLINE}}guilde des transports,{{NPAGE}}impraticable en raison{{NLINE}}d'une éruption.
+Route construite par la{{NLINE}}guilde des transports,{{NPAGE}}Rarement utilisée{{NLINE}}depuis que les bateaux{{NLINE}}circulent de nouveau.
+Actuellement{{NLINE}}impraticable{{NLINE}}à cause des marées.
+Prudence: le niveau{{NLINE}}de la mer change sans{{NLINE}}crier gare.
+Des petites baraques{{NLINE}}se dressent sur{{NLINE}}l'écueil.
+Voilà une baraque.
+La plage.
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+L'endroit idéal{{NLINE}}pour pêcher le{{NLINE}}poisson d'eau douce!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Lieu réputé pour{{NLINE}}ses poissons.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Lieu réputé pour la{{NLINE}}pêche de la pieuvre.{{NPAGE}}{{COLRS,4}}Pieuvre visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}"
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Tu vois un{{NLINE}}champ de{{NLINE}}fleurs odorant.
+Le champ de fleurs{{NLINE}}réagit au{{NLINE}}diadème de fée.{{NPAGE}}Veux-tu utiliser le{{NLINE}}{{COLRS,2}}diadème des fées{{COLRE}}?{{CHOIC,0,0,Oui,Non}}

@@ -1,0 +1,72 @@
+{{TXTBX,05}}Rei{{NLINE}}"J'aimerais bien savoir{{NLINE}}ce que tu faisais{{NPAGE}}tout seul dehors,{{NLINE}}hein?"
+{{TXTBX,05}}Rei{{NLINE}}"J'aimerais bien savoir{{NLINE}}ce que tu faisais{{NPAGE}}tout seul dehors,{{NLINE}}hein?"
+Rei{{NLINE}}"Et... {{PAUSE}}sans{{NLINE}}aucun vêtement..."
+"...{{PAUSE}}...{{PAUSE}}...Où est{{NLINE}}Rei?"{{DURTN,48}}
+"J'ai faim..."{{DURTN,48}}
+"Il est revenu!"{{DURTN,32}}
+{{TXTBX,02}}"Salut, Rei! Bien-{{NLINE}}venue à la maison!{{NLINE}}Le souper?"{{DURTN,48}}
+Rei{{NLINE}}"Mon garçon,{{NLINE}}tu pourrais{{NPAGE}}tout manger, pas{{NLINE}}vrai, Teepo?"
+{{TXTBX,02}}Teepo{{NLINE}}"Qui est-ce?"
+Rei{{NLINE}}"Ne me demande pas...{{NPAGE}}Mettons-le dans ton{{NLINE}}lit, OK?"
+{{TXTBX,06}}Teepo{{NLINE}}"Alors, qui c'est?"
+{{TXTBX,05}}Rei{{NLINE}}"Je te l'ai dit:{{NPAGE}}je ne le connais pas.{{NLINE}}Je l'ai trouvé dans les{{NLINE}}bois."
+{{TXTBX,06}}Teepo{{NLINE}}"Vraiment...?{{NPAGE}}Ça ressemble à mon{{NLINE}}histoire..."
+{{TXTBX,05}}Rei{{NLINE}}"Un orphelin...{{NPAGE}}Pas étonnant, l'année{{NLINE}}n'a pas été bonne..."
+Rei{{NLINE}}"Pourquoi ne le{{NLINE}}laisse-t-on pas dormir,{{NPAGE}}pendant qu'on va au{{NLINE}}village...{{NPAGE}}Si on ne trouve{{NLINE}}pas à manger bientôt.."
+{{TXTBX,06}}Teepo{{NLINE}}"Quelqu'un l'a{{NLINE}}abandonné!{{NPAGE}}...tout comme moi..."
+{{TXTBX,06}}"Tu vois, Ryu?"{{DURTN,48}}
+{{TXTBX,06}}"Tu as le même{{NLINE}}destin que moi...{{NPAGE}}Je comprends..."{{DURTN,48}}
+{{TXTBX,06}}"Ils sont faibles!{{NLINE}}Pauvres et pitoyables."{{DURTN,48}}
+{{TXTBX,06}}"Ryu...{{PAUSE}}...{{PAUSE}}..."{{DURTN,48}}
+"Mo..."{{PAUSE}}{{PAUSE}}Ryu{{DURTN,48}}
+{{TXTBX,81}}{{INSTS}} {{NLINE}}        Ryu{{INSTE}}{{DURTN,64}}
+"Hmm...{{PAUSE}}{{PAUSE}}{{PAUSE}}Hmmmm..."{{DURTN,32}}
+Dans la cabane
+"Ça ressemble à une{{NLINE}}{{COLRS,2}}réserve{{COLRE}}"
+"Eh, gamin! Tu ferais{{NLINE}}mieux d'être prudent{{NLINE}}dans ces environs...{{NPAGE}}Il y a des voleurs, Rei{{NLINE}}et Teepo, qui traînent{{NLINE}}par ici!"
+"Eh, racaille...{{NLINE}}Qui est là? Une{{NLINE}}nouvelle recrue?"
+Une pause s'impose?{{CHOIC,0,0,Oui,Non}}
+{{TXTBX,05}}Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Hmmm{{NPAGE}}Tu ne sais plus{{NLINE}}comment tu es arrivé là{{NLINE}}où je t'ai trouvé?"
+{{TXTBX,05}}Rei{{NLINE}}"Mais c'est pas{{NLINE}}possible!!...{{NPAGE}}Tout ce dont j'avais{{NLINE}}besoin:{{NLINE}}des soucis en plus!"
+{{TXTBX,06}}Teepo{{NLINE}}"Quoi? Tu parles{{NLINE}}de moi?"
+{{TXTBX,03}}Rei{{NLINE}}"Hmm, non,{{NLINE}}pas du tout..."
+{{TXTBX,05}}Teepo{{NLINE}}"Hmm...{{PAUSE}}...{{PAUSE}}...{{NLINE}}Ah, bon OK..."
+{{TXTBX,05}}Teepo{{NLINE}}"Qu'importe, Rei,{{NPAGE}}tu savais qu'il{{NLINE}}n'y avait plus{{NLINE}}rien à manger?"
+{{TXTBX,03}}Rei{{NLINE}}"Tu plaisantes!...{{PAUSE}}{{NPAGE}}Voler sur les routes{{NLINE}}n'a pas été très{{NLINE}}payant ces temps-ci{{NPAGE}}Que peut-on faire?"
+{{TXTBX,05}}Teepo{{NLINE}}"Rester traîner ici{{NLINE}}ne va pas nous{{NPAGE}}nourrir plus...{{NLINE}}Allons chercher{{NLINE}}de quoi manger, Rei"
+{{TXTBX,03}}Rei{{NLINE}}"Tu as raison...{{NPAGE}}"Eh, pourquoi n'irait-{{NLINE}}on pas voir chez{{NLINE}}le vieux Bunyan?"
+{{TXTBX,03}}Rei{{NLINE}}"OK, Teepo.{{NPAGE}}Aide Ryu à{{NLINE}}s'équiper."
+{{TXTBX,04}}Teepo{{NLINE}}"Tu n'iras pas{{NLINE}}loin en{{NPAGE}}pyjama! Tiens, prends{{NLINE}}un de mes vieux{{NLINE}}vêtements!"
+Rei{{NLINE}}"Eh! Comme un gant!"
+{{TXTBX,05}}Rei{{NLINE}}"Allez, direction la{{NLINE}}maison de Bunyan!"
+{{TXTBX,06}}Teepo{{NLINE}}"Bunyan vit en plein{{NLINE}}milieu du bois. C'est{{NPAGE}}un très bon{{NLINE}}chasseur. Donc, il{{NLINE}}y aura sûrement de{{NPAGE}}quoi manger..."
+{{TXTBX,05}}Rei{{NLINE}}"En fait...{{PAUSE}}je{{NLINE}}sais que ce n'est{{NPAGE}}pas bien de voler mais{{NLINE}}il faut bien manger."
+{{TXTBX,06}}Teepo{{NLINE}}"C'est tout à fait ça!{{NLINE}}OK, Ryu, allez,{{NPAGE}}c'est parti!"
+{{TXTBX,03}}Teepo{{NLINE}}"J'abandonne, je ne{{NLINE}}me sens pas très bien."
+{{TXTBX,03}}Teepo{{NLINE}}"J'abandonne, je ne{{NLINE}}me sens pas très bien."
+Teepo{{NLINE}}"Je me demande si Rei{{NLINE}}s'en sort tout seul."{{DURTN,32}}
+Teepo{{NLINE}}"Hmmmm..."{{DURTN,32}}
+Teepo{{NLINE}}"Je veux dire, Rei est{{NLINE}}fort, mais..."{{DURTN,32}}
+"Je me fais du souci,{{NLINE}}Ryu."
+{{TXTBX,04}}Teepo{{NLINE}}"OK, Ryu!"
+{{TXTBX,04}}Teepo{{NLINE}}"Je ne peux pas{{NLINE}}le laisser partir{{NPAGE}}tout seul! Allez!{{NLINE}}Suivons-le!
+{{TXTBX,06}}Teepo{{NLINE}}"Ah, ah!{{NPAGE}}Je savais bien ce{{NLINE}}que tu pensais!"
+{{TXTBX,06}}Teepo{{NLINE}}Je ne peux pas le{{NLINE}}laisser agir seul...{{NPAGE}}Ryu! Allez, suivez-le!"
+"Hm? Le Mont Glos?{{NPAGE}}Ce serait bien de{{NLINE}}se débarrasser{{NLINE}}du monstre.{{NPAGE}}Mais ce doit{{NLINE}}être très dangereux..."
+"Hm? Le Mont Glos?{{NPAGE}}Ce serait bien de{{NLINE}}se débarrasser{{NLINE}}du monstre.{{NPAGE}}Mais ce doit{{NLINE}}être très dangereux..."
+"Tu n'as pas besoin{{NLINE}}de pause maintenant.."
+"Oh, {{PAUSE}}n'ayez pas peur!{{NLINE}}Je ne vous ferai rien!{{NPAGE}}Je suis un 'Eye Goo'{{NLINE}}Je vais tout vous{{NPAGE}}apprendre{{NLINE}}sur le combat.{{NPAGE}}Revenez une fois que{{NLINE}}vous aurez mis{{NLINE}}une armure!"
+"{{PAUSE}}N'ayez pas peur!{{NLINE}}Je ne vous ferai rien!{{NLINE}}Je suis un 'Eye Goo'.{{NPAGE}}c'est assez inattendu,{{NLINE}}mais je veux{{NPAGE}}vous montrer{{NLINE}}quelque chose.{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,2,1,Examiner,Aptitudes,Mobilité,Merci beaucoup!}}
+Au combat, les monstres{{NLINE}}utilisent toutes leurs{{NLINE}}aptitudes contre vous{{NPAGE}}Vous pouvez apprendre{{NLINE}}vous-mêmes les astuces{{NLINE}}avec la commande{{NPAGE}}'Examiner'.{{NLINE}}Si ça ne marche pas{{NLINE}}du premier coup:{{NPAGE}}Essayez à nouveau!{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,2,1,Examiner,Aptitudes,Mobilité,Merci beaucoup!}}
+Toujours bien faire{{NLINE}}attention:{{NPAGE}}Les monstres ont des{{NLINE}}aptitudes qu'ils{{NLINE}}n'utilisent{{NPAGE}}que certaines fois:{{NLINE}}S'ils sont blessés{{NLINE}}par exemple...{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,2,1,Examiner,Aptitudes,Mobilité,Merci beaucoup!}}
+Si l'on combat contre{{NLINE}}un monstre très rapide{{NLINE}}on obtient une{{NPAGE}}attaque supplémentaire{{NLINE}}en ayant un équipement{{NPAGE}}léger.{{NPAGE}}Ainsi on augmente{{NLINE}}la mobilité!{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,2,1,Examiner,Aptitudes,Mobilité,Merci beaucoup!}}
+"Tout est{{NLINE}}clair alors...{{NLINE}}Soyez sur vos gardes!"
+On se sent mieux{{NLINE}}après une pause!
+On se sent mieux{{NLINE}}après une pause!
+C'est ton{{NLINE}}journal de bord.{{NPAGE}}Veux-tu y inscrire{{NLINE}}quelque chose sur ton{{NLINE}}dernier voyage?{{CHOIC,1,0,Oui,Non}}
+"Même si je n'en{{NLINE}}ai pas l'air, je sais{{NPAGE}}certains trucs sur les{{NLINE}}campements.{{NPAGE}}Revenez plus tard{{NLINE}}avec vos amis, et je{{NPAGE}}vous dirai tout ce{{NLINE}}que je sais. OK?"
+"N'ayez pas peur!{{NPAGE}}Je veux juste vous{{NLINE}}raconter quelque chose{{NLINE}}sur les camps."{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,3,1,Guérison,Spécificités des aptitudes,La liste des maîtres,Non, merci}}
+Si tu t'évanouis et{{NLINE}}que tu quittes la{{NLINE}}bataille, tes {{NPAGE}}{{COLRS,2}}PV maximum{{NLINE}}chuteront{{COLRE}},{{NLINE}}OK? Bon, tu ne sais{{NPAGE}}peut-être pas qu'il est{{NLINE}}impossible de récupérer{{NLINE}}tes PV au camp!{{NPAGE}}Pour cela,tu dois{{NLINE}}trouver une auberge.{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,3,1,Guérison,Spécificités des aptitudes,La liste des maîtres ,Non, merci}}
+Voici les aptitudes{{NLINE}}apprise à l'aide de{{NLINE}}'Examiner'!{{NPAGE}}Tu peux enseigner cette{{NLINE}}aptitude à quelqu'un{{NPAGE}}d'autre!{{NLINE}}Mais pour cela,{{NPAGE}}tu as besoin de{{NLINE}}l'Encre magique!{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,3,1,Guérison,Spécificités des aptitudes,La liste des maîtres,Non, merci}}
+Ici et là dans le monde{{NLINE}}entier, il y a{{NLINE}}des gens que{{NPAGE}}l'on appelle {{COLRS,2}}maître{{COLRE}}!{{NPAGE}}Il est possible d'avoir{{NLINE}}des informations{{NLINE}}sur les maîtres{{NPAGE}}que l'on a rencontrés{{NLINE}}dans le camp...{{NPAGE}}En fonction du maître{{NLINE}}que l'on a, si l'on{{NLINE}}monte d'un niveau, les{{NPAGE}}valeurs et les{{NLINE}}aptitudes propres{{NLINE}}changent Alors,{{NPAGE}}regardez bien si{{NLINE}}c'est bien celui dont{{NLINE}}vous avez besoin...!{{NPAGE}}Autre chose...?{{NPAGE}}Raconte quelque chose{{NLINE}}sur:{{CHOIC,3,1,Guérison,Spécificités des aptitudes,Liste des maîtres,Non, merci}}
+"Tout est clair{{NLINE}}alors...{{NLINE}}Soyez sur vos gardes!"

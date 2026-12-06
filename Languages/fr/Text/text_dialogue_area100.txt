@@ -1,0 +1,25 @@
+On dirait une sorte{{NLINE}}de machine.
+Système désactivé,{{NLINE}}utiliser disque système.
+Installer programme,{{NLINE}}Fixer données lieu.{{PAUSE}}.{{PAUSE}}.{{NLINE}}Installation terminée!
+{{SOUND,0A}}Commande portail active{{NLINE}}{{SOUND,0B}}Position actuelle:{{NPAGE}}{{SOUND,0B}} Point relais B{{SOUND,0C}}{{NPAGE}}{{SOUND,0B}}Saisir destination:{{SOUND,0C}}{{CHOIC,0,1,Erg,Yraall,Vaure,Point relais A,Arrêt}}
+{{SOUND,0B}}Destination: Erg{{NLINE}}{{SOUND,0A}}Destination confirmée.{{SOUND,0C}}
+{{SOUND,0B}}Destination: Yraall{{NLINE}}{{SOUND,0A}}Destination confirmée.{{SOUND,0C}}
+{{SOUND,0B}}Destination: Vaure{{NLINE}}{{SOUND,0A}}Destination confirmée.{{SOUND,0C}}
+{{SOUND,0B}}Destination: Point relais A{{NLINE}}{{SOUND,0A}}Destination confirmée.{{SOUND,0C}}
+{{SOUND,0B}}Vérif. Code{{SOUND,0C}}{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}, OK{{NLINE}}{{SOUND,0A}}Saisie point relais.{{SOUND,0C}}
+{{SOUND,0A}}Vérif. Code:{{SOUND,0C}}{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}, {{COLRS,2}}NG{{COLRE}}
+Confirmé.
+"C'est là depuis{{NLINE}}une éternité.{{NPAGE}}Mais personne ne{{NLINE}}sait à quoi ça sert."
+"Dedans, il y a{{NLINE}}une sorte {{NLINE}}d'{{COLRS,2}}autel{{COLRE}}.{{NPAGE}}A quoi ça peut{{NLINE}}servir?"
+{{TXTBX,06}}Soldat{{NLINE}}"Q{{PAUSE}}quoi!{{NPAGE}}C'est quoi, cette{{NLINE}}histoire!?"
+Nina{{NLINE}}"Ce...{{PAUSE}}ce n'est pas{{NLINE}}dangereux. Alors{{NPAGE}}sois tranquille."
+Nina{{NLINE}}"Rei, viens donc{{NLINE}}ici et ouvre ça!"
+Mausi{{NLINE}}"{{SOUND,0A}}1001{{SOUND,0B}}0101{{SOUND,0A}}01110{{NLINE}}{{SOUND,0B}}10{{SOUND,0A}}00001{{SOUND,0B}}011..{{SOUND,0C}}
+{{TXTBX,06}}{{SOUND,0A}}  Code navigation  {{NLINE}}{{SOUND,0B}}    accepté.    {{NPAGE}}{{SOUND,0A}}    J'active la    {{NLINE}}{{SOUND,0B}}  commande portail!    {{SOUND,0C}}
+Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Elle{{NLINE}}a disparu!{{NPAGE}}Tu crois vraiment{{NLINE}}qu'on devrait filer{{NLINE}}avec avec ce truc?"
+{{TXTBX,06}}Rei{{NLINE}}"Nina! Je crois{{NLINE}}qu'on peut y{{NPAGE}}arriver!"
+Nina{{NLINE}}"Mère, je suis désolée,{{NLINE}}mais je dois..."
+{{TXTBX,06}}Sheila{{NLINE}}"Ne prends pas ce{{NLINE}}ton avec moi, jeune{{NPAGE}}fille! Tu es princesse{{NLINE}}et héritière du{{NPAGE}}trône. Tu crois que{{NLINE}}tu peux ignorer{{NPAGE}}tes responsabilités{{NLINE}}si facilement?"
+Nina{{NLINE}}"Je t'aime,{{NPAGE}}maman. Je connais{{NLINE}}l'importance de mon{{NLINE}}rôle de princesse."
+Nina{{NLINE}}"Mais je ne suis pas{{NLINE}}seulement princesse!{{NPAGE}}Je suis aussi Nina!{{NPAGE}}Et je dois faire{{NLINE}}ce que j'estime{{NLINE}}juste!"
+{{TXTBX,04}}Soldat{{NLINE}}"Hein?"

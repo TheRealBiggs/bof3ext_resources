@@ -1,0 +1,3 @@
+{{TXTBX,82}} {{NLINE}} {{NLINE}}Ryu und seine Freunde{{NLINE}} {{NLINE}} betreten die Maschine,{{NLINE}} {{NLINE}}   die sie zuvor noch{{NLINE}} {{NLINE}} nie gesehen haben,...{{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}}Ryu und seine Freunde{{NLINE}} {{NLINE}} betreten die Maschine,{{NLINE}} {{NLINE}}   die sie zuvor noch{{NLINE}} {{NLINE}} nie gesehen haben,...{{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}}...die sie hoch in den{{NLINE}}  Himmel trägt, zu ei-{{NLINE}}    nem Ort, der den{{NLINE}}  Namen einer Gottheit {{NLINE}}        trägt.   {{DURTN,64}}

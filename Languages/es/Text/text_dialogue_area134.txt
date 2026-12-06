@@ -1,0 +1,12 @@
+Parece que algo ha{{NLINE}}golpeado la {{COLRS,2}}proa{{COLRE}}..
+Parece que algo ha{{NLINE}}golpeado la {{COLRS,2}}proa{{COLRE}}..
+{{TXTBX,06}}Rei {{NLINE}}"Esto sí que es{{NLINE}}el colmo...  {{NPAGE}}¿Tenemos que luchar{{NLINE}}aquí en lo alto? {{NPAGE}}¡No puedo ni tenerme{{NLINE}}en pie!  
+{{TXTBX,06}}Momo {{NLINE}}"¡G...guau! {{NPAGE}}¡¡No creo que seamos{{NLINE}}capaces de pelear {{NLINE}}en este {{EFCTS}}lugar{{EFCTE}}{{EFCTX,02}}!!
+{{TXTBX,06}}Nina{{NLINE}}"¿Q...{{PAUSE}}qué pasará si{{NLINE}}resbalamos y caemos?{{NPAGE}}¡Podríamos ahogarnos!
+{{TXTBX,06}}Garr{{NLINE}}"Hmm...{{NPAGE}}Deberíamos retroceder{{NLINE}}hasta recuperar el{{NLINE}}equilibrio...
+{{TXTBX,01}}Vamos a retroceder {{NLINE}}hasta la mitad de {{NLINE}}la cubierta...  {{NPAGE}}Debería ser más {{NLINE}}fácil pelear allí... 
+Usa el {{COLRS,2}}Botón de{{NLINE}}Dirección{{COLRE}} {{COLRS,2}}derecho{{COLRE}}{{NLINE}}para retroceder{{NPAGE}}Vigila a los{{NLINE}}monstruos:{{NPAGE}}si se mueven, detente{{NLINE}}y busca un hueco{{NLINE}}para pasar...
+{{INSTS}} {{NLINE}}¡Aquí vienen!  {{INSTE}}
+¡El barco activó{{NLINE}}su programa de{{NLINE}}auto-defensa! 
+{{TXTBX,82}} {{NLINE}} {{NLINE}}Finalmente, tras varios{{NLINE}} {{NLINE}}días de viaje, el barco{{NLINE}} {{NLINE}}   terminó de cruzar{{NLINE}} {{NLINE}}      el Océano...  {{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}}...y les llevó a todos{{NLINE}} {{NLINE}}a un lugar desconocido{{NLINE}} {{NLINE}}    para ellos... {{DURTN,64}}

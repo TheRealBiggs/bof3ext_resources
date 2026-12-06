@@ -1,0 +1,132 @@
+{{TXTBX,05}}Nina{{NLINE}}"Cos'è stato!?
+{{TXTBX,05}}Nina{{NLINE}}"Cos'è stato!?
+Garr{{NLINE}}"La via per la Dea…{{NPAGE}}La Dea che io…{{NLINE}}Che Ryu vuol incontrare.
+Garr{{NLINE}}"A quanto pare la nave{{NLINE}}intende portarci là…
+{{TXTBX,06}}Momo{{NLINE}}"Beh…{{NPAGE}}Io non conosco nessuna{{NLINE}}'via per la Dea', ma…{{NPAGE}}Ormai questa nave è in{{NLINE}}viaggio e non abbiamo più{{NLINE}}modo di fermarla…
+{{TXTBX,06}}Momo{{NLINE}}"E visto che non sappiamo{{NLINE}}quanto impiegheremo…{{NPAGE}}Ci conviene metterci{{NLINE}}comodi e rilassarci…
+Rei{{NLINE}}"{{PAUSE}}…{{PAUSE}}…Mi chiedi ora se sono{{NLINE}}convinto di venire!?{{NPAGE}}Gran bel momento visto{{NLINE}}che non è più possibile{{NLINE}}tornare indietro!
+Rei{{NLINE}}"È come ha detto Mikba…{{NPAGE}}Anche se il mio potere e{{NLINE}}quello della Stirpe non{{NLINE}}sono allo stesso livello,{{NPAGE}}sono come una cosa sola,{{NLINE}}no?
+Rei{{NLINE}}"Perciò, se andiamo ad{{NLINE}}incontrare la Dea…{{NPAGE}}Potrò scoprire il perché{{NLINE}}esiste!
+{{TXTBX,06}}Garr{{NLINE}}"Sembra sia successo{{NLINE}}qualcosa…{{NPAGE}}Andiamo a controllare…
+{{TXTBX,05}}Nina{{NLINE}}"…Ryu!{{NLINE}}È successo qualcosa!{{NPAGE}}Ci conviene andare sul{{NLINE}}ponte e parlare con Momo!
+Forse dovresti prima{{NLINE}}andare al ponte…
+"pukipukkipukikiii!
+Nina{{NLINE}}"Momo, cos'è successo?
+{{TXTBX,05}}Momo{{NLINE}}"Sembra ci sia qualcosa{{NLINE}}che non va con la nave.
+{{TXTBX,06}}Rei{{NLINE}}"Già, avrai messo le mani{{NLINE}}dove non dovevi…
+{{TXTBX,05}}Momo{{NLINE}}"Nooo!{{NLINE}}Guardate qua…
+{{TXTBX,05}}Momo{{NLINE}}"C'è un problema al ponte{{NLINE}}superiore…{{NPAGE}}Vicino alla prua della{{NLINE}}nave…{{NPAGE}}Che si sia urtato{{NLINE}}qualcosa?
+{{TXTBX,05}}Nina{{NLINE}}"Dovremmo andare a{{NLINE}}controllare…{{NPAGE}}Come facciamo ad{{NLINE}}arrivarci, Momo?
+Momo{{NLINE}}"Vediamo…
+Momo{{NLINE}}"Dall'altra parte delle{{NLINE}}nostre stanze…{{NPAGE}}Sembra ci sia un corridoio{{NLINE}}che porta alla prua della{{NLINE}}nave.
+{{TXTBX,05}}Momo{{NLINE}}"Vi ho aperto la porta del{{NLINE}}corridoio…
+{{TXTBX,06}}Rei{{NLINE}}"Quindi… chi ci andrà?
+{{TXTBX,01}}Scegli con chi investigare{{NLINE}}il problema…
+Questi letti sono per le{{NLINE}}{{COLRS,2}}donne{{COLRE}}.
+Puoi utilizzare questo{{NLINE}}letto per riposare.{{NLINE}}Vuoi riposare?{{CHOIC,2,0,Sì,No}}
+Questi letti sono per gli{{NLINE}}{{COLRS,2}}uomini{{COLRE}}.
+Puoi utilizzare questi letti{{NLINE}}per riposare, ma non è il{{NLINE}}momento adatto!
+"Sembra che non stiamo{{NLINE}}affondando o cose del{{NLINE}}genere…{{NPAGE}}Ma sarà meglio fare{{NLINE}}attenzione, se colpissimo{{NLINE}}di nuovo qualcosa…{{NPAGE}}Troppi urti e potremmo{{NLINE}}veramente trovarci in{{NLINE}}guai seri…
+"Non è il colmo?{{NPAGE}}Chissà cos'altro ci{{NLINE}}capiterà…
+"Da qui non si vede nulla…{{NPAGE}}Dobbiamo avvicinarci…
+"Pukirapuuuuu?
+"La prua è da quella{{NLINE}}parte, vero?{{NPAGE}}Speriamo che non ci sia{{NLINE}}nulla, anche se…
+C'è un diario…{{NLINE}}Cosa vuoi fare?{{CHOIC,3,2,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+Verifica ID necessaria{{NLINE}}per utilizzare l'ascensore.{{NPAGE}}Eseguire verifica ID?{{CHOIC,0,0,Sì,No}}
+L'ascensore richiede il{{NLINE}}Controllo ID.{{NPAGE}}Eseguire Controllo ID?{{CHOIC,1,0,Sì,No}}
+"Controllo ID…{{PAUSE}}…{{PAUSE}}…{{PAUSE}}{{PAUSE}} OK!
+"Controllo ID{{PAUSE}}…{{PAUSE}}…{{PAUSE}} ERRORE!

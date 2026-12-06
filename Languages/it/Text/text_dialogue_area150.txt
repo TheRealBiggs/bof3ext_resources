@@ -1,0 +1,46 @@
+"Papà, corri!{{NLINE}}Ci sono delle persone che{{NLINE}}hanno bisogno d'aiuto!!{{DURTN,80}}
+"Papà, corri!{{NLINE}}Ci sono delle persone che{{NLINE}}hanno bisogno d'aiuto!!{{DURTN,80}}
+{{TXTBX,06}}"È davvero insolito che{{NLINE}}qualcuno giunga qui{{NLINE}}attraverso il deserto.{{NPAGE}}Siete i benvenuti, amici{{NLINE}}miei.{{NPAGE}}Io sono il capotribù di{{NLINE}}quest'oasi, ma tutti mi{{NLINE}}chiamano Fa'ah.
+{{TXTBX,06}}Fa'ah{{NLINE}}"State tranquilli.{{NPAGE}}Mia moglie si sta{{NLINE}}prendendo cura della{{NLINE}}vostra amica.
+{{TXTBX,06}}Fa'ah{{NLINE}}"Vi prego…{{NPAGE}}Finché non sarete{{NLINE}}completamente guariti…{{NPAGE}}Cercate di godere della{{NLINE}}nostra ospitalità e di{{NLINE}}riposare!
+{{TXTBX,06}}Momo{{NLINE}}"Sei sicura di volerti{{NLINE}}alzare?
+{{TXTBX,05}}Nina{{NLINE}}"Va tutto bene, mi sento{{NLINE}}meglio ora…{{NPAGE}}Mi dispiace di avervi fatto{{NLINE}}preoccupare così tanto.
+{{TXTBX,06}}Nina{{NLINE}}"Cosa stanno facendo{{NLINE}}Ryu e tutti gli altri?
+{{TXTBX,05}}Momo{{NLINE}}"Sono laggiù, a parlare{{NLINE}}con il capotribù, Fa'ah…{{NPAGE}}A proposito di dove siamo{{NLINE}}diretti…
+{{TXTBX,06}}Fa'ah{{NLINE}}"…la Dea?{{DURTN,64}}
+{{TXTBX,06}}Fa'ah{{NLINE}}"Mi spiace…{{NPAGE}}Ma non so di cosa stiate{{NLINE}}parlando…
+{{TXTBX,05}}Garr{{NLINE}}"Saggio Fa'ah…{{NPAGE}}Conosce qualche rovina o{{NLINE}}qualcosa di simile nei{{NLINE}}paraggi?
+{{TXTBX,06}}Fa'ah{{NLINE}}"State cercando delle{{NLINE}}rovine?{{NPAGE}}Allora forse potrei{{NLINE}}aiutarvi!
+{{TXTBX,06}}Fa'ah{{NLINE}}"A nord, oltre la collina…{{NPAGE}}C'è un luogo molto antico{{NLINE}}che tutti noi chiamiamo{{NLINE}}{{COLRS,2}}Caer Xhan{{COLRE}}.{{NPAGE}}Sono le rovine di una città{{NLINE}}molto, molto antica.
+{{TXTBX,05}}Garr{{NLINE}}"Dovremmo andare a{{NLINE}}controllare?
+{{TXTBX,05}}Rei{{NLINE}}"Grazie di tutto…{{NPAGE}}Avete fatto così tanto{{NLINE}}per noi…
+{{TXTBX,06}}"Va tutto bene…{{NPAGE}}Dato che il deserto ci{{NLINE}}dà così poco, cerchiamo{{NLINE}}sempre di condividere{{NPAGE}}quel poco che abbiamo tra{{NLINE}}di noi.
+{{TXTBX,05}}Momo{{NLINE}}"Nina è sveglia, dice che{{NLINE}}sta bene!
+{{TXTBX,06}}Fa'ah{{NLINE}}"Ah! Immagino significhi che{{NLINE}}partirete presto?
+Momo{{NLINE}}"Vi ringraziamo, Fa'ah, per{{NLINE}}tutto l'aiuto datoci.
+{{TXTBX,06}}Fa'ah{{NLINE}}"Oh, non preoccupatevi!{{NPAGE}}Anzi, spero troviate{{NLINE}}presto ciò che state{{NLINE}}cercando!
+{{TXTBX,01}}Scegli tre membri del{{NLINE}}gruppo.
+"Avete bisogno di acqua{{NLINE}}prima di partire per il{{NLINE}}deserto?{{CHOIC,0,1,Sì,No}}
+"Avete bisogno di acqua{{NLINE}}prima di partire per il{{NLINE}}deserto?{{CHOIC,0,1,Sì,No}}
+"Avete bisogno di acqua{{NLINE}}prima di partire per il{{NLINE}}deserto?{{CHOIC,0,1,Sì,No}}
+"Avete bisogno di acqua{{NLINE}}prima di partire per il{{NLINE}}deserto?{{CHOIC,0,1,Sì,No}}
+"Avete bisogno di acqua{{NLINE}}prima di partire per il{{NLINE}}deserto?{{CHOIC,0,1,Sì,No}}
+"Sentitevi liberi di portare{{NLINE}}uno dei miei rakda quando{{NLINE}}uscite…
+"Quello là fuori è il{{NLINE}}deserto…{{NPAGE}}Siete sicuri di aver preso{{NLINE}}tutto ciò di cui avete{{NLINE}}bisogno?
+"Se si sale su quella{{NLINE}}collina, si può vedere{{NLINE}}{{COLRS,2}}Caer Xhan{{COLRE}}.
+"Le Rovine?{{NLINE}}Ma non c'è nulla lì!{{NPAGE}}Perché non restate a{{NLINE}}giocare con noi?
+"Baaaaah!
+"Bwrack!
+"Maaaaaah!
+"Se siete stanchi, abbiamo{{NLINE}}una stanza libera!
+"Se avete bisogno di{{NLINE}}qualcosa, fatemelo{{NLINE}}sapere, ok?
+"Spero che troviate ciò{{NLINE}}che state cercando.
+"Chi dice che non si può{{NLINE}}sopravvivere nel deserto?{{NPAGE}}Guardaci!{{NLINE}}Siamo vivi, no?
+"Credo non ci sia nulla che{{NLINE}}possa uccidere mia moglie!
+Hai già tutta l'acqua{{NLINE}}che puoi portare nella{{NLINE}}borraccia!
+Capisco…{{NPAGE}}Noi condividiamo tutto{{NLINE}}qui, quindi per favore,{{NLINE}}prendete quello che vi{{NPAGE}}serve.
+"Una volta, molto tempo{{NLINE}}fa, andai nel deserto per{{NLINE}}fare un viaggio…{{NPAGE}}Lasciate che vi racconti{{NLINE}}di quando…{{CHOIC,1,1,Mi persi,Sbagliai strada,Non mi interessa, grazie}}
+"Lasciai l'oasi e mi diressi{{NLINE}}verso un posto chiamato{{NLINE}}la Fabbrica…{{NPAGE}}Camminai verso sud per{{NLINE}}{{COLRS,2}}circa una notte{{COLRE}} e mi{{NLINE}}persi…{{NPAGE}}Finii per dirigermi verso{{NLINE}}{{COLRS,2}}ovest{{COLRE}}…{{NPAGE}}Dopo circa {{COLRS,2}}4 notti{{COLRE}} capii{{NLINE}}il mio errore…{{NPAGE}}In quel periodo persi{{NLINE}}qualcosa di {{COLRS,2}}veramente{{COLRE}}{{NLINE}}{{COLRS,2}}prezioso{{COLRE}}…
+"Mentre ero di ritorno dalla{{NLINE}}Fabbrica…{{NPAGE}}Decisi di tornare indietro{{NLINE}}andando ad ovest anziché{{NLINE}}andare ad est…{{NPAGE}}Tornai dopo circa{{NLINE}}{{COLRS,2}}3 notti{{COLRE}}…{{NPAGE}}Scommetto che quel bel{{NLINE}}{{COLRS,2}}equipaggiamento{{COLRE}} che persi{{NLINE}}è ancora lì, sepolto{{NPAGE}}sotto la sabbia…
+"Quand'ero molto più{{NLINE}}giovane, ricordo che{{NLINE}}volevo vedere com'era{{NPAGE}}il confine del deserto…{{NPAGE}}Così, mi diressi verso est{{NLINE}}e verso ovest…{{NPAGE}}Ricordo che c'erano 3{{NLINE}}stelle di fila proprio{{NLINE}}sopra la mia testa{{NPAGE}}quando capii che non{{NLINE}}avrei mai trovato la{{NLINE}}fine del deserto.
+Vuoi aspettare la{{NLINE}}notte prima di andare{{NLINE}}nel deserto?{{CHOIC,2,0,Sì,No}}

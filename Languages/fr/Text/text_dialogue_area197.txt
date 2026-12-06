@@ -1,0 +1,34 @@
+Un monstre affreux{{NLINE}}dort de l'autre côté{{NLINE}}de la vitre.
+Un monstre affreux{{NLINE}}dort de l'autre côté{{NLINE}}de la vitre.
+{{TXTBX,04}}Nina{{NLINE}}"On dirait qu'il{{NLINE}}dort profondément!{{NPAGE}}Pourquoi ne pas le{{NLINE}}laisser ronfler?"
+{{TXTBX,04}}Rei{{NLINE}}"Ce serait une honte{{NLINE}}de le réveiller.{{NPAGE}}Laissons-le en paix!"
+{{TXTBX,04}}Garr{{NLINE}}"Pourquoi le réveiller{{NLINE}}et combattre?"
+{{TXTBX,04}}Momo{{NLINE}}"Il est mignon{{NLINE}}non?{{NPAGE}}Surtout quand{{NLINE}}il dort."
+Momo{{NLINE}}"Eh, voici une{{NLINE}}carte.{{NPAGE}}Peut-être est-elle{{NLINE}}l'une des clés dont{{NLINE}}nous avons besoin?"
+Garr{{NLINE}}"Cette carte est{{NPAGE}}peut-être une clé{{NLINE}}de quelque chose?"
+Rei{{NLINE}}"Ah, oh, cette carte{{NLINE}}là. N'est-ce pas{{NPAGE}}une clé?"
+Nina{{NLINE}}"Non! Cette carte{{NPAGE}}est probablement{{NLINE}}la clé dont nous{{NLINE}}avons besoin. C'est sûr!"
+Nina{{NLINE}}"Sans elle nous ne{{NPAGE}}pouvons certainement{{NLINE}}pas continuer."
+Rei{{NLINE}}"C'est de la folie!{{NPAGE}}Gardons-la plutôt,{{NLINE}}sinon..."
+Garr{{NLINE}}"Hmmmmm,{{NLINE}}on dirait que nous{{NPAGE}}n'avons pas d'autre{{NLINE}}choix que{{NLINE}}de la garder."
+Momo{{NLINE}}"Nous avons besoin{{NLINE}}de la carte, non?"
+Momo{{NLINE}}"Nous n'avons pas le{{NLINE}}choix, n'est-ce pas?{{NPAGE}}Nous devons d'abord{{NLINE}}trouver comment{{NLINE}}couper le gaz!"
+Garr{{NLINE}}"Nous n'avons donc{{NLINE}}pas le choix.{{NPAGE}}Nous devons d'abord{{NLINE}}couper le gaz."
+Rei{{NLINE}}"Zut! Nous sommes{{NLINE}}coincés, non?{{NPAGE}}D'abord couper{{NLINE}}le gaz puis la{{NLINE}}prendre, d'accord"
+Nina{{NLINE}}"Allons-y!{{NPAGE}}Nous devons couper{{NLINE}}le gaz puis{{NLINE}}entrer."
+Couper le gaz{{NLINE}}anesthésiant.
+Il dort toujours.{{NLINE}}Le gaz doit encore{{NLINE}}agir.
+{{TXTBX,06}}Nina{{NLINE}}"Prenons la carte.{{NLINE}}Tout doucement!"
+{{TXTBX,06}}Momo{{NLINE}}"Nous devrions pouvoir{{NLINE}}prendre la carte sans{{NPAGE}}le réveiller."
+{{TXTBX,06}}Garr{{NLINE}}"Il semble que nous{{NLINE}}éviterons le combat."
+{{TXTBX,06}}Rei{{NLINE}}"Haha, c'est{{NLINE}}notre chance!{{NPAGE}}Allez, prenons{{NLINE}}donc la carte!"
+Rei{{NLINE}}"Ou peut-être pas..."
+Garr{{NLINE}}"Les meilleurs{{NLINE}}plans..."
+Momo{{NLINE}}"...et quand{{NLINE}}même pas."
+Nina{{NLINE}}"Je savais que cela{{NLINE}}arriverait!"
+Prenons d'abord{{NLINE}}la carte.
+C'est une carte bon{{NLINE}}marché avec les mots{{NLINE}}{{COLRS,2}}clé de la carte B{{COLRE}}{{NPAGE}}Elle n'a pas{{NLINE}}l'air tellement{{NLINE}}impressionnante!
+Rei{{NLINE}}"Ce n'était donc{{NLINE}}que ça?{{NPAGE}}Toute cette peine{{NLINE}}pour ça?"
+Momo{{NLINE}}"Qui a dit que ce truc{{NLINE}}était important?!"
+Nina{{NLINE}}"Bien, ça n'a pas{{NLINE}}l'air si important.{{NPAGE}}Mais je suis sûr de{{NLINE}}son utilité."
+Garr{{NLINE}}"Hum, elle ne paye{{NLINE}}pas de mine, mais ça{{NPAGE}}peut arriver."

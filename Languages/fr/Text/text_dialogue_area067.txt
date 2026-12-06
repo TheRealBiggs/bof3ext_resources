@@ -1,0 +1,67 @@
+Ne t'avise{{NLINE}}pas de passer{{NLINE}}devant nous!
+Balio{{NLINE}}..Ryu{{NPAGE}}Tu es un drôle{{NLINE}}de petit diable!{{NPAGE}}Je vais te donner{{NLINE}}une raclée.
+{{TXTBX,06}}Sunder{{NLINE}}Je n'aurais jamais{{NLINE}}cru que tu nous{{NPAGE}}causerais autant{{NLINE}}d'ennuis...
+{{TXTBX,04}}Balio{{NLINE}}Nous avons appelé tous{{NLINE}}nos hommes à la{{NPAGE}}rescousse...
+{{TXTBX,06}}Sunder{{NLINE}}Cette fois, tu ne nous{{NLINE}}échapperas pas!{{NPAGE}}{{PAUSE}}Attrapez-le!!
+{{TXTBX,06}}Balio{{NLINE}}Cette race est très,{{NLINE}}très spéciale,{{NPAGE}}pas vrai, Sunder?
+{{TXTBX,06}}Sunder{{NLINE}}Mais il ne résistera{{NLINE}}pas éternellement...{{NPAGE}}Beaucoup nous{{NLINE}}soutiennent encore!
+{{TXTBX,05}}Garr{{NLINE}}..hé!
+{{TXTBX,05}}Garr{{NLINE}}..{{PAUSE}}...{{PAUSE}}...Ceux-là?{{NPAGE}}Ils étaient sur mon{{NLINE}}chemin...
+{{TXTBX,06}}Sunder{{NLINE}}Quo...{{EFCTS}}QUOI?{{EFCTE}}{{EFCTX,02}}
+Balio{{NLINE}}Hé, Garr...{{NPAGE}}Que crois-tu que{{NLINE}}tu sois en train{{NLINE}}de faire au juste?{{NPAGE}}Pourquoi nous{{NLINE}}trahirais-tu, juste{{NLINE}}pour aider ces enfants?
+{{TXTBX,03}}Garr{{NLINE}}C'est mon affaire...{{NLINE}}{{PAUSE}}Quoi qu'il en soit...{{NPAGE}}Je pensais vous{{NLINE}}dire que vous devriez{{NLINE}}les laisser seuls.
+{{TXTBX,03}}Garr{{NLINE}}On dirait que vous{{NLINE}}m'avez trahi{{NPAGE}}le premier...non?
+{{TXTBX,01}}Garr se joint{{NLINE}}au groupe{{NPAGE}}Choisissez 3 membres{{NLINE}}du groupe!
+{{TXTBX,06}}Balio{{NLINE}}Garr...{{NPAGE}}Le chef ne laissera{{NLINE}}pas faire ça aussi{{NLINE}}facilement...
+{{TXTBX,05}}Garr{{NLINE}}Et alors?{{NPAGE}}Je me moque de votre{{NLINE}}chef et de ce{{NLINE}}qu'il pense!
+{{TXTBX,06}}Balio{{NLINE}}Bon...{{PAUSE}}{{PAUSE}}bon...{{NPAGE}}Installons ça{{NLINE}}ici et maintenant!!!
+{{TXTBX,06}}Balio{{NLINE}}On dirait que c'est le{{NLINE}}moment de leur montrer{{NPAGE}}notre véritable{{NLINE}}force, mon{{NLINE}}frère!
+{{TXTBX,06}}Sunder{{NLINE}}Quoi?{{NPAGE}}Tu penses que{{NLINE}}nous...?
+{{TXTBX,06}}Sunder{{NLINE}}Vous êtes tous morts!
+{{TXTBX,06}}Balio et Sunder{{NLINE}}{{EFCTS}}Ouuaaaahhhh{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,06}}Stallion{{NLINE}}Stallion{{NLINE}}Méta{{PAUSE}}morpho{{PAUSE}}se!{{NPAGE}}Personne ne nous a{{NLINE}}jamais vus sous{{NLINE}}cette forme{{NPAGE}}et n'a survécu pour{{NLINE}}raconter cette{{NLINE}}histoire!
+{{TXTBX,06}}Nina{{NLINE}}Merci,{{NLINE}}Garr...!
+{{TXTBX,06}}Nina{{NLINE}}Merci,{{NLINE}}Garr...!
+{{TXTBX,06}}Nina{{NLINE}}Merci,{{NLINE}}Garr...!
+{{TXTBX,05}}Garr{{NLINE}}Il y a longtemps que{{NPAGE}}je voulais m'en{{NLINE}}débarrasser...{{NPAGE}}Le plus important..
+{{TXTBX,05}}Garr{{NLINE}}Quand nous aurons{{NLINE}}ramené la princesse{{NPAGE}}à Vaure, tu viendras{{NLINE}}avec moi à la Tour de{{NLINE}}l'Ange, Ryu...
+{{TXTBX,06}}Nina{{NLINE}}Attendez!{{NPAGE}}Ryu cherche{{NLINE}}ses amis{{NLINE}}disparus, Teepo et{{NPAGE}}Rei...
+{{TXTBX,05}}Garr{{NLINE}}Quelque chose me dit{{NPAGE}}que tu ne les{{NLINE}}retrouveras{{NLINE}}pas vivants!
+{{TXTBX,06}}Nina{{NLINE}}Garr! Qu'est-ce qui{{NLINE}}t'a donné cette idée?
+{{TXTBX,05}}Garr{{NLINE}}Vous savez à qui vous{{NLINE}}avez à faire, pas vrai?{{NPAGE}}Ce sont des gens{{NLINE}}qui veulent{{NLINE}}en tuer d'autres...{{NPAGE}}Il n' est rien arrivé{{NLINE}}à Ryu à cause{{NPAGE}}de ses pouvoirs.{{NLINE}}N'ai-je pas raison?
+{{TXTBX,05}}Garr{{NLINE}}D'abord, il faudrait{{NLINE}}aller à Vaure.{{NPAGE}}Il nous faut{{NLINE}}l'autorisation de{{NLINE}}traverser le pont!
+Bienvenue! Je suis{{NLINE}}Ecarl, le peintre,{{NPAGE}}Retenez bien le{{NLINE}}nom de ma femme{{NLINE}}Kimiko, hein?
+Dernièrement, il y a eu{{NLINE}}beaucoup de bruit ici,{{NLINE}}non?{{NPAGE}}J'avais{{NLINE}}choisi cet endroit{{NLINE}}pour mon atelier, parce{{NPAGE}}que c'est calme ici,{{NLINE}}vous voyez?
+J'ai mangé le Shisu de{{NLINE}}ma femme, oui?{{NLINE}}Et je suis heureux!{{NPAGE}}Je suis heureux,{{NLINE}}donc je peins.
+Shisu? Le Shisu est{{NLINE}}une spécialité d'ici,{{NLINE}}du Ravin d'Ore...{{NPAGE}}Nous pêchons le poisson{{NLINE}}dans le fleuve de Wotan{{NLINE}}pour faire du Shisu
+Uiiih
+Grrrrrrhh
+J'ai établi mon atelier{{NLINE}}ici pour deux{{NLINE}}raisons :{{NPAGE}}D'abord, parce que{{NLINE}}c'est calme...{{NPAGE}}Puis parce que le{{NLINE}}Shisu est si bon.
+Le Shisu est un mets{{NLINE}}rare en dehors du{{NPAGE}}Ravin d'Ore, mais nous{{NLINE}}en mangeons beaucoup{{NLINE}}et souvent!{{NPAGE}}Pour le préparer,{{NLINE}}nous mélangeons les{{NLINE}}grains de l'arbre à riz{{NPAGE}}avec du vinaigre,{{NLINE}}nous en faisons une{{NLINE}}petite boule...{{NPAGE}}Puis nous ajoutons un{{NLINE}}peu de raifort et enfin{{NLINE}}nous posons dessus{{NPAGE}}un filet frais{{NLINE}} de maquereau...{{NPAGE}}Vous voulez{{NLINE}}connaître la recette{{NLINE}}du Shisu?
+Voici Ylikov{{NLINE}}Il est beau,{{NLINE}}n'est-ce pas?
+Son nom est{{NLINE}}Miyuki...elle{{NLINE}}est jolie, hein?
+Je regrette...{{NLINE}}Ma cargaison est{{NLINE}}tombée...{{NPAGE}}Nous ne passerons{{NLINE}}pas ici avant l'arri-{{NLINE}}vée de renfort!
+Si vous voulez aller à{{NLINE}}Vaure...{{NPAGE}}Eh bien, c'est très{{NLINE}}loin, mais vous{{NPAGE}}pourriez essayer de{{NLINE}}contourner le{{NLINE}}Mont Beaume!
+Tu n'es pas en{{NLINE}}mesure de déplacer{{NLINE}}ce fatras tout seul!
+Vous voulez{{NLINE}}convaincre un{{NLINE}}ennemi des poissons?{{NPAGE}}Alors, le Shisu est{{NLINE}}tout indiqué!{{NPAGE}}C'est vraiment bon!{{NLINE}}On sent à peine qu'on{{NLINE}}mange du poisson!
+Je vous montre{{NLINE}}comment le préparer!{{NLINE}}D'abord...{{NPAGE}}On pose le {{COLRS,2}}maquereau{{COLRE}}{{NLINE}}sur le {{COLRS,3}}riz{{COLRE}},{{NLINE}}mis dans du {{COLRS,4}}vinaigre{{COLRE}}.{{NPAGE}}On ajoute autre{{NLINE}}chose {{COLRS,6}}raifort{{COLRE}}{{NPAGE}}et on écrase le{{NLINE}}tout...{{NLINE}}Que veut dire:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+Le maquereau est une{{NLINE}}sorte de poisson qu'on{{NLINE}}n'attrape qu'ici dans{{NPAGE}}le Ravin d'Ore--{{NLINE}}Pour les pêcher,{{NLINE}}il faut aller au lieu{{NPAGE}}de pêche{{NLINE}}{{COLRS,2}}à l'ouest d'ici{{COLRE}}...{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{NLINE}}Que signifie:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+L'arbre à riz est un{{NLINE}}arbre qui pousse{{NLINE}}près de l'eau...{{NPAGE}}Ses grains sont blancs{{NLINE}}et tendres. Ils vont{{NLINE}}très bien avec tous les{{NPAGE}}plats exquis...{{NLINE}}Il y a beaucoup{{NLINE}}d'arbres à riz{{NPAGE}}ici dans la région...{{NPAGE}}Quand on les {{COLRS,2}}secoue{{COLRE}},{{NLINE}}on peut recueillir{{NLINE}}quelques grains...{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{NLINE}}Que signifie:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+Le vinaigre est liquide{{NLINE}}et a un goût légèrement{{NLINE}}acide.{{NPAGE}}Mélangé avec du riz,{{NLINE}}cela donne un{{NPAGE}}goût exquis{{NLINE}}avec le poisson!!!{{NPAGE}}Je n'utilise que le{{NLINE}}vinaigre pris au{{NPAGE}}{{COLRS,2}}Café{{COLRE}} là-bas à{{NLINE}}l'est...{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{NLINE}}Que signifie:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+Le raifort a un{{NLINE}}goût{{NLINE}}spécial qui masque{{NPAGE}}la mauvaise odeur{{NLINE}}du poisson...{{NPAGE}}Il est comme{{NLINE}}la moutarde.{{NPAGE}}On m'a dit qu'on en{{NLINE}}trouvait dans la forêt{{NLINE}}près de la {{COLRS,2}}Mine d'Erg{{COLRE}}.{{NPAGE}}Mais c'est{{NLINE}}assez loin d'ici{{NLINE}}à l'ouest...{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{NLINE}}Que signifie:{{CHOIC,0,2,maquereau'?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+On doit{{NLINE}}plus pétrir{{NLINE}}qu'écraser...{{NPAGE}}Vous savez quoi...?{{NLINE}}Revenez avec{{NLINE}}tous les{{NPAGE}}ingrédients et je{{NLINE}}vous montrerai{{NLINE}}comment faire!{{NPAGE}}Je ne voudrais pas{{NLINE}}vous embrouiller si{{NPAGE}}je vous explique{{NLINE}}tout en une fois!!!{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{NLINE}}Que signifie:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+Comme vous voulez!{{NPAGE}}Revenez quand{{NLINE}}vous aurez tout...{{NPAGE}}Je vous aiderai à{{NLINE}}préparer!
+Vous voulez revoir{{NLINE}}la préparation du{{NLINE}}Shisu?{{NPAGE}}Que signifie:{{CHOIC,0,2,maquereau?,riz?,vinaigre?,raifort?,tout {{COLRS,2}}écraser{{COLRE}}?,Merci!}}
+Vous avez tout,{{NLINE}}n'est-ce pas?
+OK, je vous montre{{NLINE}}comment on{{NLINE}}fait le Shisu!{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}Pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+La taille des filets{{NLINE}}de maquereau dépend{{NLINE}}de la taille du poisson{{NPAGE}}qu'on a attrapé{{NLINE}}..Plus le poisson est{{NPAGE}}gros, plus les filets{{NLINE}}sont grands...{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+Plus vous utilisez de{{NLINE}}riz, plus la boule{{NLINE}}est grosse!{{NPAGE}}Je sais que ça paraît{{NLINE}}logique. Mais: vous ne{{NLINE}}devez pas faire les{{NPAGE}}choses en grand.{{NLINE}}L'important c'est{{NPAGE}}de s'assurer que{{NLINE}}la taille de la boule{{NPAGE}}{{COLRS,2}}correspond à{{NLINE}}celle du filet de{{COLRE}}{{NLINE}}{{COLRS,2}}maquereau{{COLRE}}...{{NPAGE}}C'est vraiment{{NLINE}}important!!!{{NPAGE}}Voulez-vous{{NLINE}}savoir autre{{NLINE}}chose?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+La règle d'or est:{{NLINE}}Respecter la{{NLINE}}proportion de vinaigre{{NPAGE}}et de riz d'environ{{NLINE}}{{COLRS,2}}1 à 4{{COLRE}}!!!{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+Il faut peser et doser{{NLINE}}la quantité de raifort{{NLINE}}à utiliser par rapport{{NPAGE}}à celle du riz et{{NLINE}}à la taille du filet{{NLINE}}de maquereau!{{NPAGE}}Si on a beaucoup de{{NLINE}}poisson, on utilisera{{NLINE}}plus de raifort et{{NPAGE}}si on utilise plus de{{NLINE}}riz que de maquereau,{{NPAGE}}on prendra moins{{NLINE}}de raifort!{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+Attention à ce{{NLINE}}qui suit: il faut{{NLINE}}savoir qu'en pétris-{{NPAGE}}sant le riz,{{NLINE}}celui-ci{{NLINE}}{{COLRS,2}}réduit{{COLRE}}.{{NPAGE}}Bien pétrir signifie{{NLINE}}perdre quelques{{NLINE}}{{COLRS,2}}1 unité de riz{{COLRE}}!{{NPAGE}}Ma mère m'a appris{{NLINE}}qu'on ne doit jamais{{NPAGE}}pétrir plus de{{NLINE}}deux fois!{{NPAGE}}Voulez-vous savoir{{NLINE}}autre chose?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+Vous êtes sûr?{{NLINE}}Voulez-vous connaître{{NLINE}}ma recette?{{CHOIC,2,0,Oui,Non}}
+Eh bien, plus le{{NLINE}}Shisu est gros,{{NLINE}}mieux c'est...{{NPAGE}}Mais l'équilibre est{{NLINE}}plus important que la{{NLINE}}taille!!!{{NPAGE}}Supposons que nous{{NLINE}}ayons un maquereau{{NLINE}}de {{COLRS,2}}10{{COLRE}},{{NPAGE}}il faudra compter{{NLINE}}une portion de riz{{NLINE}}de {{COLRS,2}}8{{COLRE}},{{NPAGE}}la proportion{{NLINE}}de vinaigre{{NLINE}}sera de {{COLRS,2}}2{{COLRE}}{{NPAGE}}et la quantité{{NLINE}}de raifort{{NLINE}}de {{COLRS,2}}4{{COLRE}}!{{NPAGE}}Avez-vous compris?{{NPAGE}}C'est peut-être{{NLINE}}difficile à comprendre,{{NLINE}}mais avec le temps,{{NPAGE}}on s'en sortira vite{{NLINE}}si on fait{{NLINE}}l'expérience!
+C'est peut-être{{NLINE}}difficile à comprendre,{{NLINE}}mais avec le temps,{{NPAGE}}on s'en sortira vite{{NLINE}}si on fait{{NLINE}}l'expérience!
+Voulez-vous réen-{{NLINE}}tendre la recette{{NLINE}}du Shisu?{{CHOIC,1,2,Couper le maquereau,Combien de riz,Combien de vinaigre,Combien de raifort,{{COLRS,2}}pétrir{{COLRE}} le Shisu,Merci pour tout!}}
+    Le sang{{NLINE}}    des étrangers...
+Tu as reçu du{{NLINE}}{{COLRS,2}}riz{{COLRE}}!

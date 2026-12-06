@@ -1,0 +1,38 @@
+{{TXTBX,06}}"Ecco che arrivano!{{NLINE}}Abbassate la testa!!
+Sunder{{NLINE}}"Fermo là…{{NLINE}}Cosa trasporti?
+{{TXTBX,06}}"Uhm… questo… è… un{{NLINE}}carico del vivaio diretto{{NLINE}}a Wyndia…
+Sunder{{NLINE}}"Un carico, eh?{{NPAGE}}Ok… da qui in avanti{{NLINE}}me ne occupo io… ora{{NLINE}}sparisci!
+Sunder{{NLINE}}"Non preoccuparti!{{NPAGE}}Avrò buona cura del{{NLINE}}carico!{{NPAGE}}Ah ah ah ah!!
+"Mi chiedo cosa stia{{NLINE}}combinando quel ragazzo…
+"Scommetto che adesso è{{NLINE}}una star…{{NLINE}}Oh oh oh oh!
+"Oh oh oh oh!
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"Questa è l'entrata per la{{NLINE}}strada a sud.
+Nina{{NLINE}}"C'è una casetta laggiù…{{NPAGE}}Andiamo a vedere cosa ha{{NLINE}}da dire il proprietario…
+Nina{{NLINE}}"Non sarebbe saggio{{NLINE}}andarsene…{{NPAGE}}Non senza sapere dove si{{NLINE}}siano diretti…
+"Ehi, tesoro…{{NLINE}}Un altro piccolo{{NLINE}}visitatore.
+"Oh, cielo!{{NLINE}}Oh oh oh oh!
+{{TXTBX,05}}Nina{{NLINE}}"Ryu!!
+{{TXTBX,05}}Balio{{NLINE}}"Non fare nulla di stupido,{{NLINE}}mio piccolo draghetto…
+{{TXTBX,05}}Balio{{NLINE}}"Bravissimo, vedi moccioso,{{NLINE}}è inutile fare resistenza…
+{{TXTBX,05}}Balio{{NLINE}}"Ad ogni modo, a noi frega{{NLINE}}zero di te…
+{{TXTBX,05}}Balio{{NLINE}}"Ma infastidiscici e le cose{{NLINE}}si metteranno male, intesi?{{NPAGE}}Non lo permetteremo.
+{{TXTBX,05}}Balio{{NLINE}}"Le cose prenderebbero{{NLINE}}una piega peggiore se ti{{NPAGE}}ritrasformassi in drago{{NLINE}}mentre cerchiamo di farti{{NLINE}}fuori…
+{{TXTBX,05}}Balio{{NLINE}}"Non preoccuparti…{{NPAGE}}Abbiamo pensato a tutto,{{NLINE}}sai?{{NPAGE}}Basta chiacchiere!{{NLINE}}Buona notte!
+Nina{{NLINE}}"Volete usare il ponte{{NLINE}}orientale, giusto?{{DURTN,48}}
+Nina{{NLINE}}"Ma questa volta…{{NPAGE}}Non penso che Papà…{{NLINE}}{{PAUSE}}Cioè… il Re… vi lascerà{{NLINE}}andare…{{NPAGE}}Pensa che sia colpa{{NLINE}}vostra se sono scappata{{NLINE}}la prima volta, Ryu…
+Nina{{NLINE}}"Ma ho un'idea!
+Nina{{NLINE}}"Ryu, hai sgominato il{{NLINE}}mercato nero della mafia.{{NPAGE}}Ti manca solo un'ultima{{NLINE}}impresa da sfoggiare ed{{NLINE}}anche papino dovrà{{NPAGE}}ammettere che sei un{{NLINE}}eroe!
+Nina{{NLINE}}"Ricordi il vivaio?{{NPAGE}}Dove venivano coltivate{{NLINE}}le piante usando l'energia{{NLINE}}chrysm…?
+Nina{{NLINE}}"Ultimamente pare stiano{{NLINE}}succedendo cose strane…{{NPAGE}}Perciò stavo pensando{{NLINE}}che potremmo andare a{{NLINE}}controllare…
+Nina{{NLINE}}"…{{PAUSE}}Perché non mi aiutate?{{NPAGE}}Sono sicura che il Re vi{{NLINE}}perdonerebbe…{{NPAGE}}Se mi aiutaste a risolvere{{NLINE}}questo problema… siete{{NLINE}}d'accordo?
+Nina{{NLINE}}"Davvero!?{{NLINE}}Evviva!
+Nina{{NLINE}}"Andiamo allora!{{NPAGE}}Il vivaio si trova seguendo{{NLINE}}questa strada verso est!
+"Suppongo che Wyndia sia{{NLINE}}un bel posticino…{{NPAGE}}Ma per una volta, vorrei{{NLINE}}andare in un posto più{{NLINE}}lontano…

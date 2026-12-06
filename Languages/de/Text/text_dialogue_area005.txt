@@ -1,0 +1,81 @@
+{{TXTBX,81}} {{NLINE}}       Frühling!!{{DURTN,32}}
+{{TXTBX,81}}     Und so kam der{{NLINE}} {{NLINE}}   Frühling doch noch.{{DURTN,64}}
+{{TXTBX,81}}   Der Frühling kam in{{NLINE}}   die Berge und Wälder{{NLINE}}   und zu den Menschen.{{DURTN,64}}
+{{TXTBX,81}}     Und die Tugend{{NLINE}}  der jungen Burschen,{{NLINE}}  die das Dorf vor der{{NLINE}} wilden Nue retteten...{{DURTN,64}}
+{{TXTBX,81}} ...eroberte ihnen einen{{NLINE}}   Platz in den Herzen{{NLINE}}    der Dorfbewohner!{{DURTN,64}}
+Teepo:{{NLINE}}"Ich bin zuhause!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Ich ging auch in den{{NLINE}}Westen des Waldes,{{NPAGE}}suchte nach Tieren{{NLINE}}und Beeren...{{PAUSE}}{{PAUSE}}{{NPAGE}}Und schaut her, was{{NLINE}}ich fand!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Nun brauchen wir uns{{NLINE}}wegen Nahrungsmangels{{NPAGE}}keine Sorgen mehr zu{{NLINE}}machen. Richtig, Rei?{{NPAGE}}Gut, daß wir nun das{{NLINE}}Untier los sind, eh?"
+{{TXTBX,05}}Rei:{{NLINE}}"...Ich denke, ja."
+{{TXTBX,05}}Teepo:{{NLINE}}"Eh!{{NPAGE}}Gehen wir doch runter{{NLINE}}ins Dorf und zeigen,{{NLINE}}wer's getan hat.{{NPAGE}}Erzählen denen, wer's{{NLINE}}Monster erlegt hat!"
+{{TXTBX,05}}Rei:{{NLINE}}"Hmmm...{{PAUSE}}...{{PAUSE}}...{{NPAGE}}Ich weiß nicht. Ich{{NLINE}}denke, es ist besser,{{NLINE}}nicht damit zu prahlen."
+{{TXTBX,05}}Teepo:{{NLINE}}"W...{{PAUSE}}{{PAUSE}} warum nicht?"
+{{TXTBX,05}}Rei:{{NLINE}}"Aber andererseits{{NPAGE}}...{{PAUSE}}...{{PAUSE}}...warum{{NLINE}}sollten wir nicht mal{{NLINE}}schauen, was so über{{NPAGE}}uns geredet wird?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Dann gehen wir also?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Dann komm', los!"
+ {{NLINE}}Dies ist eine Demo von{{NLINE}}{{INSTS}}Breath of Fire III{{INSTE}}.{{NPAGE}}Fragen Sie Ihren{{NLINE}}Händler nach weiteren{{NPAGE}}Infos zur Vollversion{{NLINE}}dieses Spieles.{{NPAGE}}Danke für's Spielen!{{NLINE}} {{NLINE}}    Ihr BoFIII-Team  
+"Ich wunderte mich,{{NLINE}}was da die ganze Zeit{{NLINE}}über passiert...{{NPAGE}}Aber nun gibt es wie-{{NLINE}}der genug Wild. Die{{NLINE}}Lage sieht gut aus!"
+Eine Pause gefällig?{{CHOIC,0,0,Ja,Nein}}
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"...Ryu!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Es ist Nacht! Also{{NLINE}}los, an die Arbeit!"
+{{TXTBX,05}}Rei:{{NLINE}}"Keiner hat bemerkt,{{NLINE}}daß wir gestern Nacht{{NPAGE}}eingebrochen sind..."
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war megacool,{{NLINE}}nicht wahr, Rei?{{NPAGE}}Dieser McNeil sah so{{NLINE}}dämlich aus!{{NPAGE}}Es gibt keinen, der{{NLINE}}uns übertreffen kann!{{NLINE}}Wir sind die Besten!!"
+{{TXTBX,05}}Rei:{{NLINE}}"Das ist doch etwas{{NLINE}}übertrieben.{{NPAGE}}Aber ich muß sagen,{{NLINE}}die Sache lief echt{{NLINE}}gut heute nacht, nicht?"
+{{TXTBX,06}}Teepo:{{NLINE}}"Ich kann's nicht ab-{{NLINE}}warten, ihre Gesich-{{NPAGE}}ter zu sehen, wenn{{NLINE}}sie bemerken, was wir{{NLINE}}getan haben!"
+{{TXTBX,05}}Rei:{{NLINE}}"Selbst die Leute{{NLINE}}aus dem Dorf werden{{NPAGE}}uns nun mit gehörigem{{NLINE}}Respekt behandeln..."
+{{TXTBX,06}}Teepo:{{NLINE}}"Ja, das werden sie!{{NPAGE}}Wir haben in letzter{{NLINE}}Zeit nichts gestohlen,{{NLINE}}wir haben die{{NPAGE}}Nue erlegt. Komm'{{NLINE}}jetzt, gehen wir{{NLINE}}runter ins Dorf, um{{NPAGE}}von jedem einzelnen{{NLINE}}zu hören, wie dankbar{{NLINE}}man uns jetzt ist!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NPAGE}}Ich bin ein 'Eye Goo'.{{NLINE}}Ich bringe Euch alles{{NLINE}}über das Kämpfen bei.{{NPAGE}}Kommt erst zurück,{{NLINE}}wenn Ihr eine{{NLINE}}Ausrüstung habt!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NPAGE}}Ich bin ein 'Eye Goo'.{{NLINE}}Ich bringe Euch alles{{NLINE}}über das Kämpfen bei.{{NPAGE}}Kommt erst zurück,{{NLINE}}wenn Ihr eine{{NLINE}}Ausrüstung habt!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NPAGE}}Ich bin ein 'Eye Goo'.{{NLINE}}Ich bringe Euch alles{{NLINE}}über das Kämpfen bei.{{NPAGE}}Kommt erst zurück,{{NLINE}}wenn Ihr eine{{NLINE}}Ausrüstung habt!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NPAGE}}Ich bin ein 'Eye Goo'.{{NLINE}}Ich bringe Euch alles{{NLINE}}über das Kämpfen bei.{{NPAGE}}Kommt erst zurück,{{NLINE}}wenn Ihr eine{{NLINE}}Ausrüstung habt!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NPAGE}}Ich bin ein 'Eye Goo'.{{NLINE}}Ich bringe Euch alles{{NLINE}}über das Kämpfen bei.{{NPAGE}}Kommt erst zurück,{{NLINE}}wenn Ihr eine{{NLINE}}Ausrüstung habt!"
+"Oh, {{PAUSE}}keine Angst!{{NLINE}}Ich tue Euch nichts!{{NLINE}}Ich bin ein 'Eye Goo'.{{NPAGE}}Es kommt aus heiterem{{NLINE}}Himmel, ok, aber ich{{NLINE}}will Euch was zeigen."{{NPAGE}}Erzähl' was über:"{{CHOIC,2,1,'Untersuchen','Fähigkeiten','Beweglichkeit',Vielen Dank erstmal!}}
+"Im Kampf setzen die{{NLINE}}Monster alle Fähig-{{NLINE}}keiten gegen Euch ein.{{NPAGE}}Ihr könnt die Tricks{{NLINE}}selbst erlernen mit{{NLINE}}dem Befehl 'Untersuchen'{{NPAGE}}Wenn es nicht gleich{{NLINE}}auf Anhieb klappt:{{NLINE}}Nochmal versuchen!"{{NPAGE}}Erzähl' was über:{{CHOIC,2,1,'Untersuchen','Fähigkeiten','Beweglichkeit',Vielen Dank erstmal!}}
+"Und stets beachten:{{NLINE}}Monster haben Fähig-{{NLINE}}keiten, die sie nur{{NPAGE}}manchmal einsetzen.{{NLINE}}Wenn sie verwundet{{NLINE}}sind zum Beispiel..."{{NPAGE}}Erzähl' was über:{{CHOIC,2,1,'Untersuchen','Fähigkeiten','Beweglichkeit',Vielen Dank erstmal!}}
+"Wenn man gegen ein{{NLINE}}Monster kämpft, das{{NLINE}}sehr flink ist, erhält{{NPAGE}}man einen zusätzlichen{{NLINE}}Angriff, indem man die{{NPAGE}}Ausrüstung leicht hält.{{NPAGE}}Denn so steigert man{{NLINE}}die Beweglichkeit!"{{NPAGE}}Erzähl' was über:{{CHOIC,2,1,'Untersuchen','Fähigkeiten','Beweglichkeit',Vielen Dank erstmal!}}
+"Alles klar dann...{{NLINE}}Seid vorsichtig!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Okay. Auf geht's!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Okay. Auf geht's!"
+Das ist Dein Tagebuch.{{NPAGE}}Willst Du etwas über{{NLINE}}Deine bisherige Reise{{NLINE}}eintragen?{{CHOIC,1,0,Ja,Nein}}
+"Auch wenn ich nicht{{NLINE}}so aussehe, weiß ich{{NPAGE}}einige Dinge über{{NLINE}}Camps.{{NPAGE}}Kommt später mit den{{NLINE}}Freunden wieder, und{{NPAGE}}ich sage Euch alles,{{NLINE}}was ich weiß. Okay?"
+"Nur keine Angst! Ich{{NLINE}}will Euch nur etwas{{NLINE}}über Camps erzählen."{{NPAGE}}Erzähl' was über:{{CHOIC,3,1,Heilung,Fähigkeitsmerkmale,Die Meister-Liste,Nein, danke.}}
+"Bist Du bewußtlos und{{NLINE}}verläßt die Schlacht,{{NLINE}}werden Deine{{NPAGE}}{{COLRS,2}}Maximum SP fallen{{COLRE}},{{NLINE}}okay? Nun, vielleicht{{NLINE}}weißt Du's nicht, Du{{NPAGE}}kannst Deine SP im{{NLINE}}Camp nicht heilen!{{NPAGE}}Wenn Du wieder auf{{NLINE}}Vordermann kommen{{NPAGE}}willst, mußt Du ein{{NLINE}}Gasthaus aufsuchen.{{NPAGE}}Erzähl' was über:"{{CHOIC,3,1,Heilung,Fähigkeitsmerkmale,Die Meister-Liste,Nein, danke.}}
+"Hier findest Du die Fä-{{NLINE}}higkeiten, die Du mit{{NLINE}}'Sieh' erlernt hast!{{NPAGE}}Du kannst jemanden{{NLINE}}anderen die Fähigkeit{{NLINE}}lehren! Aber, um das{{NPAGE}}zu tun, brauchst Du{{NLINE}}die Fähigkeit 'Tinte'."{{NPAGE}}Berichte über:{{CHOIC,3,1,Heilen,Fähigkeiten,Meister,Nein danke}}
+Weltweit gibt's hier{{NLINE}}und dort Leute, die{{NLINE}}man {{COLRS,2}}Meister{{COLRE}} nennt!{{NPAGE}}Infos zu Meistern, die{{NLINE}}man getroffen hat,{{NLINE}}können im Camp{{NPAGE}}abgerufen werden...{{NLINE}}Je nachdem, welchen{{NPAGE}}Meister man hat, wenn{{NLINE}}man eine Stufe{{NPAGE}}aufsteigt, ändern sich{{NLINE}}die eigenen Werte{{NLINE}}und Fähigkeiten. Des-{{NPAGE}}halb schaut Euch gut{{NLINE}}an, ob er der ist, den{{NLINE}}Ihr braucht...!{{NPAGE}}Noch etwas...?{{NPAGE}}Erzähl' was über:"{{CHOIC,3,1,Heilung,Fähigkeitsmerkmale,Die Meister-Liste,Nein, danke.}}
+"Alles klar...{{NLINE}}Seid sehr vorsichtig!"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"
+"Schon gehört, daß {{NLINE}}jemand letzte Nacht{{NLINE}}im Dorf Geld an die{{NPAGE}}Leute verschenkt hat?{{NLINE}}Ich frage mich nur,{{NPAGE}}wer würde sowas{{NLINE}}Verrücktes tun...?"

@@ -1,0 +1,40 @@
+{{TXTBX,81}} {{NLINE}}    Mt. Myrneg{{DURTN,64}}
+"Jajajajaja... {{NLINE}}¡Estás acabado!  {{NPAGE}}¡Sin tu {{COLRS,2}}fuego{{COLRE}} ni {{NLINE}}tu aliento {{COLRS,1}}helado{{COLRE}}, {{NLINE}}no eres nada! 
+{{TXTBX,06}}Balio{{NLINE}}"...¡Un momento!{{NPAGE}}¡Espera un{{NLINE}}segundo!{{DURTN,32}}
+{{TXTBX,06}}Balio{{NLINE}}"We don't want to{{NLINE}}fight...{{DURTN,48}}
+Balio{{NLINE}}"How can we say we're{{NLINE}}sorry,{{NPAGE}}your magnificent{{NLINE}}excellent dragoness!?
+Balio{{NLINE}}"If we'd know it was{{NLINE}}you...{{PAUSE}} We...we...
+Balio{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Since it{{NLINE}}has come to this,{{NPAGE}}the only way we can{{NLINE}}make amends is with{{NLINE}}our lives!!
+Balio{{NLINE}}"Please, your{{NLINE}}excellency!{{NPAGE}}Our lives{{NLINE}}are yours!!
+{{TXTBX,06}}Sunder{{NLINE}}"Hahahah...Dummy!
+{{TXTBX,05}}Balio{{NLINE}}"See?{{NPAGE}}Even the mighty{{NLINE}}Brood doesn't stand a{{NLINE}}chance against us!
+{{TXTBX,06}}Sunder{{NLINE}}"Hey, bro!{{PAUSE}}{{NPAGE}}We're pretty strong,{{NLINE}}ain't we?
+{{TXTBX,05}}Balio{{NLINE}}"You bet,{{PAUSE}} bro!{{NPAGE}}We're stronger than{{NLINE}}anyone or anything!
+Balio & Sunder{{NLINE}}"Bwah-ha-ha-ha-ha-ha!
+{{TXTBX,06}}Sunder{{NLINE}}"¿¡Qué!? 
+{{TXTBX,05}}Balio{{NLINE}}"¡¡In...{{PAUSE}}inconcebible!!
+{{TXTBX,06}}Sunder{{NLINE}}"¡Hermano! {{NLINE}}¿¡Q-{{PAUSE}}qué está pasando!?
+{{TXTBX,05}}Balio{{NLINE}}"...No es humano... {{NLINE}}¿Es que es inmortal?
+{{TXTBX,06}}Sunder{{NLINE}}"¡Aaaah! ¡Hermano...{{PAUSE}}!{{NLINE}}¡Larguémonos de aquí!
+{{TXTBX,05}}Balio{{NLINE}}"¡Espera! {{NPAGE}}Tengo una idea...¡hemos{{NLINE}}encontrado la gallina{{NLINE}}de los huevos de oro!
+"Jeejeejee...No voy{{NLINE}}a hacerte daño... {{NLINE}}Mi nombre es Tallman.{{NPAGE}}Puedo hablarte sobre{{NLINE}}los puntos débiles de{{NLINE}}algunas criaturas...{{NPAGE}}¿Te interesa? {{NLINE}}{{CHOIC,0,0,Sí ,No}}
+"Jejejee...{{NLINE}}Por ejemplo, hablemos{{NLINE}}del Eye Goo...{{NPAGE}}Su punto débil son{{NLINE}}sus ojos, por lo{{NLINE}}que si le atacas{{NPAGE}}con {{COLRS,2}}Ceguera{{COLRE}}, quizás{{NLINE}}ocurra algo...{{NLINE}}Piénsalo...{{NPAGE}}¿Y qué le ocurriría a{{NLINE}}un monstruo de Nuez si{{NLINE}}le atacases con {{COLRS,2}}fuego{{COLRE}}?{{NPAGE}}Te hice un favor {{NLINE}}contándote esto, así{{NLINE}}que hazme tú otro.{{NPAGE}}No uses {{COLRS,1}}magia de{{NLINE}}hielo{{COLRE}} contra nosotros,{{NLINE}}¿vale?
+"Hey, espera un poco,{{NLINE}}¿quieres? Aún no he {{NLINE}}terminado...     
+"Espera, dije que..
+Sunder{{NLINE}}"Buff...{{PAUSE}}...{{PAUSE}}...{{DURTN,48}}
+Sunder{{NLINE}}"Vamos, hermano...{{NLINE}}¿hmm...? 
+Sunder{{NLINE}}"¡No eres mi{{NLINE}}hermano!{{NPAGE}}¿Q{{PAUSE}}-quién eres?{{NLINE}}Espera..¡Se supone{{NLINE}}que estás muerto!
+Sunder{{NLINE}}"¡¡F-FANTASMA!! {{NLINE}}¡Ayuda!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"¿Fantasma? ¿De qué{{NLINE}}estás hablando?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Ayudame, hermano! {{NLINE}}¡Ven aquí! {{DURTN,32}}
+{{TXTBX,06}}Sunder {{NLINE}}"¡Mira! ¡El está {{NLINE}}muerto! Es decir...{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Está vivo!{{NLINE}}¡¡Es un {{EFCTS}}zombieeee!!{{EFCTE}}{{EFCTX,00}}
+{{TXTBX,05}}Balio{{NLINE}}"Menuda sorpresa..{{NLINE}}¿En serio está vivo?
+{{TXTBX,06}}Sunder{{NLINE}}"¡Tengo miedo! {{NLINE}}¡¡Es un {{EFCTS}}vampiro!!{{EFCTE}}{{EFCTX,00}}{{DURTN,96}}
+{{TXTBX,05}}Balio{{NLINE}}"A lo mejor no lo{{NLINE}}rematamos bien...
+{{TXTBX,05}}Balio {{NLINE}}"No... Está muerto...{{NLINE}}{{PAUSE}}¡Observa!  {{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"¿Ha muerto?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Los zombies muertos{{NLINE}}no me dan miedo!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"¿Le hemos matado esta{{NLINE}}vez..?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Le vencimos! ¡¡Somos{{NLINE}}los mejores!! {{DURTN,32}}
+{{TXTBX,81}}  Mucha sangre fue{{NLINE}} derramada para llegar{{NLINE}}   hasta aquí... 

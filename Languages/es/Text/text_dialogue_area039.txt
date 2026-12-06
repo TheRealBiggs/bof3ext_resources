@@ -1,0 +1,166 @@
+{{TXTBX,81}} Castillo Wyndia{{DURTN,48}}
+{{TXTBX,81}} Castillo Wyndia{{DURTN,48}}
+{{TXTBX,03}}Rey{{NLINE}}"¿Es cierto que es{{NLINE}}un dragón? {{DURTN,32}}
+{{TXTBX,06}}Balio{{NLINE}}"Realmente lo es...{{NLINE}}Su Majestad. {{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Sí! ¡Es un{{NLINE}}auténtico dragón!{{DURTN,32}}
+{{TXTBX,05}}Rey{{NLINE}}"Hmmm...Si es verdad{{NLINE}}lo que decís...{{NPAGE}}Se trata de un asunto{{NLINE}}serio...  {{DURTN,32}}
+Balio{{NLINE}}"Sí...ellos intentaron{{NLINE}}destruir el mundo...{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Hey, hermano... {{NLINE}}Esto funciona...   {{DURTN,32}}
+Balio{{NLINE}}"Su Majestad, le {{NLINE}}entrego...{{PAUSE}}{{PAUSE}} ¡el dragón!{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Hermano...{{DURTN,16}}
+{{TXTBX,05}}Rey{{NLINE}}"¿Qué es esto{{PAUSE}}...?{{DURTN,32}}
+Balio{{NLINE}}"¡Oh no! ¡Ha vuelto a {{NLINE}}ser un niño!   {{DURTN,16}}
+{{TXTBX,06}}Sunder{{NLINE}}"¡Intenta golpearle{{NLINE}}de nuevo! {{DURTN,16}}
+Balio{{NLINE}}"¡Eh, niño! ¡Vuelve a{{NLINE}}transformarte! ¡Vamos!{{DURTN,32}}
+{{TXTBX,05}}Rey{{NLINE}}"{{EFCTS}}¡¡Basta!!{{EFCTE}}{{EFCTX,00}} ¡¡Exijo una {{NLINE}}explicación!!     {{DURTN,32}}
+{{TXTBX,05}}Rey{{NLINE}}"¡¡Arresten a estos{{NLINE}}hombres y al 'dragón'!!{{DURTN,32}}
+{{TXTBX,04}}Rey{{NLINE}}"Vaya, parece que fue {{NLINE}}toda una aventura {{DURTN,48}}
+Nina{{NLINE}}"No sé qué habría {{NLINE}}hecho yo sola.  {{NPAGE}}De no haber sido por {{NLINE}}Ryu y los demás...   
+{{TXTBX,06}}Rey{{NLINE}}"Ya veo...{{PAUSE}}{{NPAGE}}Discúlpeme, Señor{{NLINE}}Ryu, por dudar{{NLINE}}de usted y pensar{{NPAGE}}que era uno de esos{{NLINE}}charlatanes...{{NPAGE}}En nombre de la Reina{{NLINE}}le ofrezco su gratitud,{{NLINE}}y la mía  
+{{TXTBX,06}}Caballero{{NLINE}}"Pero Su Majestad... {{NPAGE}}Me cuesta creer{{NLINE}}que un niño sea {{NPAGE}}capaz de llevar a{{NLINE}}cabo tales hazañas 
+Nina{{NLINE}}"¡Pero Ryu no es{{NLINE}}un niño cualquiera! {{NPAGE}}Padre, Ryu es un {{NLINE}}drag...{{DURTN,16}}
+{{TXTBX,05}}Garr{{NLINE}}"¡Ejem! erm...¡Cof,{{NLINE}}cof!{{NPAGE}}Por cierto, Su{{NLINE}}Majestad...{{NPAGE}}Estábamos planeando{{NLINE}}viajar hacia las{{NLINE}}tierras del este... 
+{{TXTBX,06}}Rey{{NLINE}}"¡Claro! {{PAUSE}}Necesitan{{NLINE}}un pasaporte, ¿cierto?{{NPAGE}}¡Si tanto les urge,{{NLINE}}haré que les {{NLINE}}entreguen uno {{NPAGE}}inmediatamente! 
+Nina{{NLINE}}"¡Espera!...{{PAUSE}} {{NLINE}}Entonces... {{NPAGE}}¿Ya os marcháis? 
+Momo{{NLINE}}"Nina...Princesa,{{NPAGE}}Volveremos a vernos
+{{TXTBX,06}}Rey{{NLINE}}"Por supuesto{{NPAGE}}Si su viaje les trae{{NLINE}}de vuelta aquí, su{{NPAGE}}presencia será{{NLINE}}bienvenida en el{{NLINE}}Castillo
+Nina{{NLINE}}"..{{PAUSE}}..{{PAUSE}}..¿Por qué{{NLINE}}tenían que irse{{NPAGE}}tan pronto?
+Nina{{NLINE}}"Oh, bueno...{{NPAGE}}Si hubiese ido con{{NLINE}}ellos, sólo les{{NLINE}}retrasaría...{{NPAGE}}No necesitan a una{{NLINE}}princesa causándoles{{NLINE}}problemas
+Nina{{NLINE}}"¿Qué fue eso?
+"He oído voces{{NLINE}}desde el salón...{{NPAGE}}Me pregunto qué ha{{NLINE}}pasado
+"¡Princesa Nina! {{NPAGE}}Por favor, no se {{NLINE}}acerque--es peligroso 
+"¡Tengo que trabajar {{NLINE}}duro para que me {{NLINE}}asciendan!   
+"Oye...eso me{{NLINE}}recuerda...{{NPAGE}}Ese soldado que{{NLINE}}salió a buscar a la{{NLINE}}Princesa Nina...{{NPAGE}}¿llegó a regresar?
+"Si estudias con este{{NLINE}}maestro, tu vitalidad{{NLINE}}mejorará... {{NPAGE}}Pero yo soy un {{NLINE}}intelectual, así que{{NLINE}}prefiero a alguien {{NPAGE}}que me enseñe magia... 
+"¿Has oído hablar de{{NLINE}}los {{COLRS,2}}maestros{{COLRE}}?{{NPAGE}}Si estudias con uno,{{NLINE}}tus habilidades{{NLINE}}evolucionarán{{NPAGE}}según sea su{{NLINE}}especialidad...
+"Hay muchos {{COLRS,2}}maestros{{COLRE}} {{NLINE}}como yo en el mundo... {{NPAGE}}Enseñando a la gente {{NLINE}}todo tipo de técnicas {{NLINE}}y habilidades distintas
+"La cocina está por{{NLINE}}ahí abajo
+"Parece que algo la{{NLINE}}asustó mientras estaba{{NLINE}}limpiando...{{NPAGE}}y tiró el plato al{{NLINE}}suelo 
+"Algo...{{PAUSE}}algo pasó{{NLINE}}rozando mi pié y{{NLINE}}me asustó...  {{NPAGE}}Y dejé caer el{{NLINE}}plato...  
+No toques--está{{NLINE}}afilado
+"Qué chica tan torpe...{{NPAGE}}Seguramente sólo fuese{{NLINE}}una rata o algo{{NLINE}}parecido... 
+"¡Oh, Princesa Nina!{{NLINE}}¡No sabes lo preocupado{{NLINE}}que estuve!{{NPAGE}}¡Me alegro tanto de{{NLINE}}que estés a salvo! 
+"Ese chico...Ryu... {{NLINE}}Es increíble, ¿verdad? {{NPAGE}}Protegiendo a la {{NLINE}}Princesa Nina de esa {{NLINE}}forma, él solo...  
+"Princesa...¿A dónde{{NLINE}}crees que vas?  {{NPAGE}}No puedes marcharte{{NLINE}}sola así sin más   
+"Me siento patético{{NLINE}}por no haber podido{{NLINE}}proteger a la{{NPAGE}}Princesa...{{NLINE}}¡La próxima vez{{NLINE}}no fallaré!{{NPAGE}}Bueno, seguramente{{NLINE}}no haya próxima{{NLINE}}vez, pero... 
+"Las habitaciones de{{NLINE}}los reyes están {{NLINE}}arriba   
+"Los cuartos de los{{NLINE}}sirvientes están{{NLINE}}por ahí
+"Nina...{{NLINE}}Estás bien...qué{{NLINE}}alegría..
+"La Reina Sheila se{{NLINE}}pondrá mejor, ahora{{NLINE}}que la Princesa Nina{{NPAGE}}ha vuelto sana y salva
+"La Reina estaba tan{{NLINE}}preocupada por ti,{{NLINE}}Princesa, que se{{NPAGE}}desmayó... {{NPAGE}}¡Por favor, no la{{NLINE}}asustes así otra{{NLINE}}vez! 
+"¡Ah! ¡Princesa Nina! {{NPAGE}}Si estás buscando al{{NLINE}}Rey, está aquí con el{{NLINE}}Caballero Vincent  
+"Quizás Nina sólo{{NLINE}}quiere jugar, como {{NLINE}}los demás niños... 
+"De todos modos,{{NLINE}}hay que vigilarla{{NLINE}}mejor...{{NPAGE}}Una Princesa no debe{{NLINE}}actuar de forma tan{{NLINE}}impulsiva
+"Esos bandidos{{NLINE}}planeaban pedir un{{NLINE}}rescate por la{{NPAGE}}Princesa, ¿no es así? 
+"Aunque hayan salvado{{NLINE}}a la princesa... {{NPAGE}}¡Esos invitados{{NLINE}}eran unos brutos{{NLINE}}maleducados! {{NPAGE}}Especialmente ese{{NLINE}}tipo, Garr... 
+"Como mantuvimos en{{NLINE}}secreto lo de tu{{NLINE}}desaparición,{{NPAGE}}no podemos festejar{{NLINE}}tu regreso a casa por{{NLINE}}todo lo alto
+"Princesa Nina...{{NPAGE}}¡Algún día tienes{{NLINE}}que contarme cómo{{NLINE}}conseguiste escapar{{NPAGE}}de esos horrendos{{NLINE}}bandidos!
+"¿¡Te habían raptado,{{NLINE}}Princesa Nina!?{{NPAGE}}¡No tenía ni idea...!
+"Usamos esta máquina{{NLINE}}para analizar el{{NLINE}}movimiento del viento...{{NPAGE}}Así intentamos{{NLINE}}comprender su {{NLINE}}comportamiento 
+ {{NLINE}} "Guerra de los{{NLINE}} Dragones: 1"{{NPAGE}}Pretendiendo apoderarse{{NLINE}}del mundo, los dragones{{NPAGE}}iniciaron una guerra...
+ {{NLINE}}"Libro del Vuelo-1" {{NPAGE}}Hubo un tiempo en que{{NLINE}}la gente de Wyndia{{NLINE}}era capaz de volar  
+ {{NLINE}} "Guerra de los{{NLINE}} Dragones: 2"{{NPAGE}}Los dragones malditos{{NLINE}}fueron entonces{{NLINE}}destruidos por las{{NPAGE}}fuerzas del mundo{{NLINE}}que querían someter
+ {{NLINE}} "Libro del Vuelo-2"{{NPAGE}}Con el tiempo, ese{{NLINE}}poder se fue{{NLINE}}debilitando,{{NPAGE}}y finalmente perdimos{{NLINE}}la habilidad de volar
+ {{NLINE}} "Libro del Vuelo-3"{{NPAGE}}Pero no fuimos la{{NLINE}}única raza que perdió{{NLINE}}algo...{{NPAGE}}Mucha gente perdió{{NLINE}}sus poderes especiales{{NLINE}}con el paso del tiempo
+"No, no era una{{NLINE}}rata... {{NPAGE}}Era algo así...{{NLINE}}como...{{PAUSE}}¡Iiih!{{NLINE}}¡Ahí está otra vez! 
+Nina{{NLINE}}"¡Hey! ¡Se parecía a{{NLINE}}Honey!  
+Guardia{{NLINE}}"¡¡P-p-p-{{PAUSE}}princesa!!{{NLINE}}¡No puedes irte!{{NPAGE}}¡El Rey me matará{{NLINE}}si te dejo marchar...!
+Nina{{NLINE}}"Sí, {{PAUSE}}madre {{NPAGE}}Siento haberte{{NLINE}}preocupado tanto  
+Sheila{{NLINE}}"...Tú...eres mi{{NLINE}}tesoro... {{NPAGE}}El tesoro de Wyndia...{{NLINE}}Recuérdalo siempre, {{NPAGE}}e intenta no hacer{{NLINE}}nada que nos traiga{{NLINE}}la tristeza...  
+Nina{{NLINE}}"Sí, madre... {{NLINE}}Lo siento... 
+"Nina{{NLINE}}..Por favor, no{{NLINE}}vuelvas a irte...
+"Princesa, ¿qué es{{NLINE}}eso? ¿¡Está vivo!? 
+"¿Qué? {{PAUSE}}¿Una cosa{{NLINE}}extraña?{{NPAGE}}No, no he visto nada{{NLINE}}raro pasar por aquí... 
+"Bueno, creo que vi{{NLINE}}algo pequeño correr{{NLINE}}hacia allí...
+"Juraría que acabo{{NLINE}}de ver pasar algo{{NLINE}}corriendo por aquí..
+"¡Algo muy pequeño{{NLINE}}ha pasado corriendo{{NLINE}}por aquí! {{NPAGE}}Me pregunto qué{{NLINE}}sería, ¿eh, Princesa? 
+"¿Era una rata eso {{NLINE}}que pasó?  
+"No era una rata {{NPAGE}}Parecía algún tipo{{NLINE}}de máquina minúscula {{NPAGE}}Me pregunto qué sería 
+"¡Acabo de ver algo{{NLINE}}corriendo hacia su{{NLINE}}habitación, Princesa! 
+{{TXTBX,03}}Rey{{NLINE}}"...{{PAUSE}}...{{PAUSE}}¿Y qué {{NLINE}}pasó en la Planta?{{DURTN,32}}
+{{TXTBX,03}}Rey{{NLINE}}"...{{PAUSE}}...{{PAUSE}}¿Y qué {{NLINE}}pasó en la Planta?{{DURTN,32}}
+{{TXTBX,04}}Nina{{NLINE}}"Pues...{{PAUSE}}...{{PAUSE}}...{{DURTN,32}}
+{{TXTBX,05}}Rey{{NLINE}}"Hmmm... {{NPAGE}}Así que crees que las{{NLINE}}cosechas mejoradas {{NLINE}}son peligrosas... {{NPAGE}}Quizás deberíamos {{NLINE}}clausurar la Planta...
+{{TXTBX,05}}Rey {{NLINE}}"Gracias, Nina {{NPAGE}}¡Buen trabajo! 
+Nina{{NLINE}}"No lo hice todo{{NLINE}}yo sola... 
+Nina{{NLINE}}"No hubiera podido{{NLINE}}completar mi misión {{NPAGE}}sin la ayuda de{{NLINE}}Rei... 
+{{TXTBX,05}}Rey{{NLINE}}"Levántese, Señor{{NLINE}}Rei...{{NPAGE}}Gracias por su{{NLINE}}asistencia 
+{{TXTBX,05}}Rey {{NLINE}}"Si lo he oído{{NLINE}}bien, {{NPAGE}}desea viajar a las{{NLINE}}tierras del Este,{{NLINE}}¿no es cierto? 
+{{TXTBX,05}}Rey{{NLINE}}"Le prepararemos un{{NLINE}}pasaporte...{{NPAGE}}¡Mientras tanto,{{NLINE}}disfrute de nuestra{{NLINE}}hospitalidad! 
+Nina {{NLINE}}"Por favor, señor{{NLINE}}Rei, sígame...  {{NPAGE}}Yo le mostraré el {{NLINE}}castillo   
+¡Aún no tienes el{{NLINE}}pasaporte!  
+"Gracias por ayudar a{{NLINE}}Nina.... {{NPAGE}}Por favor, disfrute{{NLINE}}de su estancia aquí{{NLINE}}mientras preparamos{{NPAGE}}su pasaporte 
+"Me alegra que te{{NLINE}}encargues de tareas{{NLINE}}cada vez más{{NPAGE}}importantes, pero...{{NLINE}}también debes{{NLINE}}prestarle atención{{NPAGE}}a tu madre de vez{{NLINE}}en cuando, ¿eh? 
+"¡Cuéntenos su{{NLINE}}aventura en la aldea{{NLINE}}McNeil y la lucha{{NPAGE}}contra la organización{{NLINE}}clandestina de Syn{{NLINE}}City! 
+"Su esfuerzo nos {{NLINE}}sirve de inspiración, {{NLINE}}Princesa...   
+"Si trabajo lo{{NLINE}}suficiente...tal vez{{NLINE}}llegue a caballero 
+"Estamos asombrados{{NLINE}}con su trabajo,{{NLINE}}Princesa...{{NPAGE}}Pero tenga cuidado{{NLINE}}de no excederse
+"Hemos oído rumores{{NLINE}}acerca de monstruo{{NLINE}}con aspecto de tigre {{NPAGE}}¿También os{{NLINE}}encargásteis de él? 
+"McNeil está abajo,{{NLINE}}encarcelado... 
+"No sabía que los{{NLINE}}vegetales mejorados{{NLINE}}fuesen peligrosos... {{NPAGE}}Creí que el único{{NLINE}}problema era su{{NLINE}}mal sabor... 
+"Syn City es ese{{NLINE}}lugar que hay al{{NLINE}}oeste, ¿no?{{NPAGE}}He oído que también{{NLINE}}te encargaste de la{{NLINE}}mafia de allí 
+"¿Usarán aquí vegetales{{NLINE}}mejorados para la {{NLINE}}comida...? 
+"Gracias por ayudar a{{NLINE}}la Princesa Nina {{NPAGE}}¡Muchas gracias!
+"¡Oh, Princesa Nina!{{NPAGE}}¡Estamos todos tan {{NLINE}}contentos de que haya {{NLINE}}regresado sana y salva!
+"Supongo que la{{NLINE}}Princesa prefiere{{NLINE}}pasar el tiempo {{NPAGE}}fuera del castillo... 
+"¡Si haces todo ese{{NLINE}}trabajo de una sola{{NLINE}}vez,{{NPAGE}}te quedarás sin{{NLINE}}excusas para salir{{NLINE}}del castillo!
+"Eres increíble,{{NLINE}}Princesa... {{NPAGE}}¡Han resuelto tú sola{{NLINE}}todos esos problemas! 
+"¡A este paso, vas a{{NLINE}}dejarnos sin trabajo!{{NLINE}}    
+"Las habitaciones{{NLINE}}del servicio están{{NLINE}}por ahí
+"Su habitación está  {{NLINE}}arriba, Princesa Nina 
+"Bienvenida, Princesa{{NLINE}}Nina  
+"Por ahí está la{{NLINE}}cocina 
+"¿Has encontrado ya {{NLINE}}algún otro maestro? 
+"¡El entrenamiento  {{NLINE}}aún es muy duro!  
+"¡Trabajaré duro y{{NLINE}}seguiré su ejemplo,{{NLINE}}Princesa! 
+"Aún estamos{{NLINE}}ocupados haciendo{{NLINE}}el pasaporte...
+"El pasaporte pronto{{NLINE}}estará listo..
+"Quizás deba dejar el{{NLINE}}castillo y buscarme{{NLINE}}un hombre guapo, {{NPAGE}}como hizo usted,{{NLINE}}Princesa 
+"Ese muchacho que {{NLINE}}ha traido con usted {{NPAGE}}es bastante atractivo,{{NLINE}}Princesa  
+"Has vuelto, ¿eh,{{NLINE}}Princesa?
+"Me pregunto cómo de{{NLINE}}grande es el mundo
+"He oído que ayudaste {{NLINE}}a la Princesa Nina...{{NPAGE}}Te lo agradezco  
+"Ha vuelto sana y{{NLINE}}salva...qué alegría 
+"¡Desde que aquellos{{NLINE}}rufianes nos{{NLINE}}arrebataron a la{{NPAGE}}Princesa Nina, decidí{{NLINE}}no volver a confiar en{{NLINE}}ningún visitante! 
+"¡No dejes que te{{NLINE}}rapte, Princesa{{NLINE}}Nina! {{NPAGE}}¡Démosle su pasaporte{{NLINE}}y que se marche de{{NLINE}}aquí! 
+"La Reina siempre {{NLINE}}piensa en usted, {{NLINE}}Princesa Nina... 
+"Debería dejar el{{NLINE}}trabajo policial{{NLINE}}a los soldados {{NPAGE}}y estar al cuidado{{NLINE}}de su madre, Princesa{{NLINE}}Nina 
+"Nina...{{NLINE}}Has regresado   
+Nina{{NLINE}}"Sí...{{PAUSE}}..{{PAUSE}}{{NLINE}}Estoy en casa
+Sheila{{NLINE}}"He oído que tuviste{{NLINE}}éxito en tu misión...{{NPAGE}}Me alegra oir eso.{{NLINE}}Pero... 
+Sheila{{NLINE}}"Perteneces a{{NLINE}}Wyndia...{{NPAGE}}Y me perteneces a{{NLINE}}mí... 
+Nina{{NLINE}}"Madre... 
+Sheila{{NLINE}}"Te lo digo por tu{{NLINE}}tu propio bien {{NPAGE}}No toleraré más este{{NLINE}}comportamiento{{NLINE}}impulsivo... {{NPAGE}}¿Entendido?  
+{{TXTBX,06}}Nina {{NLINE}}"¿Pero qué crees{{NLINE}}que estás haciendo? {{NPAGE}}¡Rebuscando entre las{{NLINE}}cosas de una señorita!{{NPAGE}}¡Y encima delante de {{NLINE}}ella! 
+Rei {{NLINE}}"¡Ah! ¡Discúlpame! {{NPAGE}}Recuerda que he sido{{NLINE}}un ladrón casi toda {{NLINE}}mi vida...  
+Nina{{NLINE}}"Me pregunto si{{NLINE}}estará todo listo...
+{{TXTBX,05}}"Tenga, su pasaporte  
+ {{NLINE}}¡Recibes {{COLRS,2}}pasaporte{{COLRE}}!
+{{TXTBX,06}}Rey{{NLINE}}"Mis disculpas por el{{NLINE}}retraso, señor Rei{{NPAGE}}Ahora que ya está{{NLINE}}todo preparado,{{NPAGE}}relájese y disfrute{{NLINE}}de su estancia
+{{TXTBX,03}}Nina{{NLINE}}"Padre, ¿lo has{{NLINE}}olvidado?{{NPAGE}}El señor Rei está{{NLINE}}de viaje de negocios{{NLINE}}y tiene mucha prisa{{NPAGE}}No estaría bien{{NLINE}}retenerle aquí{{NLINE}}demasiado tiempo 
+Nina{{NLINE}}"Acompañaré a Rei{{NLINE}}a la puerta 
+Rei {{NLINE}}"Gracias, su Altitu...{{NLINE}}uh, su Alteza... {{NPAGE}}Voy a partir de...{{NLINE}}uh, quiero decir...{{NLINE}}que me marcho... 
+Rey {{NLINE}}"Muy bien... {{NPAGE}}¡Que tenga un buen{{NLINE}}viaje, señor Rei! 
+{{TXTBX,05}}Rei{{NLINE}}¿Qué prisa hay?{{NPAGE}}¡Nunca rechazo una{{NLINE}}cena gratis!
+{{TXTBX,06}}Nina{{NLINE}}"Debes darte prisa.{{NPAGE}}¡Antes de que todos{{NLINE}}descubran a Ryu y{{NLINE}}a los demás! 
+{{TXTBX,06}}Nina {{NLINE}}"Esta vez no podré{{NLINE}}ir con vosotros{{NPAGE}}Por favor, dile a Ryu{{NPAGE}}que yo...{{PAUSE}}sé que él{{NLINE}}es un dragón bueno,{{NLINE}}¿vale?
+{{TXTBX,04}}Sheila{{NLINE}}"ALTO 
+Sheila {{NLINE}}"Rei...o quien{{NLINE}}quiera que seas... {{NPAGE}}Eres amigo de ese{{NLINE}}villano de Ryu,{{NLINE}}¿¡no es así!? 
+{{TXTBX,06}}Rey {{NLINE}}"¿¡Qué!? ¿¡Es cierto!?
+{{TXTBX,05}}Guardia {{NLINE}}"¡No hay duda! {{NPAGE}}¡Yo le vi hablando{{NLINE}}con la misma gente{{NPAGE}}que estuvo aquí{{NLINE}}hace unos cuantos{{NLINE}}años! 
+Nina{{NLINE}}"¡Padre, puedo{{NLINE}}explicarlo!{{NPAGE}}Siento no habértelo{{NLINE}}dicho nada más{{NLINE}}llegar..{{NPAGE}}¡Pero Ryu no es{{NLINE}}una mala persona!
+Sheila{{NLINE}}"Te están engañando...{{NPAGE}}¡Estos bandidos...{{NLINE}}ellos te están{{NLINE}}mintiendo!
+{{TXTBX,05}}Nina{{NLINE}}"¡Ryu no es ningún{{NLINE}}bandido!{{NPAGE}}El es un hombre noble{{NLINE}}y fuerte, con un{{NLINE}}objetivo...
+Sheila{{NLINE}}"¡No sabes nada!{{NPAGE}}¡No me importa lo{{NLINE}}que ellos sean! {{NPAGE}}¡Estas no son gente{{NLINE}}que debas considerar{{NLINE}}tus amigos! 
+{{TXTBX,05}}Nina{{NLINE}}"¡Eres tú quien no{{NLINE}}tiene ni idea, Madre!{{NPAGE}}¡Sobre el Brood!{{NLINE}}¡Sobre la mafia de{{NLINE}}Syn City!{{NPAGE}}¡Sobre las reliquias{{NLINE}}de la Edad Tecnológica!{{NPAGE}}¿Tienes idea de lo{{NLINE}}que hay fuera del{{NLINE}}castillo, Madre? 
+{{TXTBX,05}}Rei {{NLINE}}"Hey, cálmese...    {{DURTN,32}}
+{{TXTBX,05}}Rei{{NLINE}}"Todos los polluelos{{NLINE}}dejan el nido algún{{NPAGE}}día...¿o no?
+{{TXTBX,06}}Sheila {{NLINE}}"¿¡C-{{EFCTS}}ómo te...!?{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,05}}Rei{{NLINE}}"Mire... {{NPAGE}}Soy lo que{{NLINE}}usted dice...un{{NLINE}}ladronzuelo... {{NPAGE}}Pero Ryu es diferente
+{{TXTBX,05}}Rei{{NLINE}}"Ryu es del tipo{{NLINE}}de hombre que puede...{{NPAGE}}No, que cambiará el{{NLINE}}mundo{{NPAGE}}Así que no me{{NLINE}}sorprende que él{{NLINE}}le preocupe...
+{{TXTBX,06}}Rey{{NLINE}}"¿Pero qué hacéis? {{NLINE}}¡Arrestadle! 
+{{TXTBX,05}}Rei  {{NLINE}}"¡A correr...!  
+Nina{{NLINE}}"¡Sigamos a Honey!{{DURTN,48}}
+Nina{{NLINE}}"Una vez seguí a {{NLINE}}Honey... {{DURTN,48}}
+Nina{{NLINE}}"¡y conseguí salir{{NLINE}}del castillo!  {{DURTN,48}}
+Es el ropero de {{NLINE}}Nina... 

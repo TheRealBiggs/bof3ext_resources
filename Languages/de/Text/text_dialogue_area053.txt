@@ -1,0 +1,242 @@
+{{TXTBX,06}}Momo:{{NLINE}}"Hey, hat jemand{{NLINE}}Mausi gesehen?"
+{{TXTBX,06}}Momo:{{NLINE}}"Hey, hat jemand{{NLINE}}Mausi gesehen?"
+{{TXTBX,06}}Momo:{{NLINE}}"Wo ist sie nun{{NLINE}}wieder hin?"
+{{TXTBX,06}}Momo:{{NLINE}}"Mausiii, woooo{{NLINE}}biiiist Duuuuu?"
+{{TXTBX,03}}Nina:{{NLINE}}"...Ryu?{{NLINE}}Garr?"
+{{TXTBX,06}}Momo:{{NLINE}}"Nina,{{PAUSE}} was ist das?"
+{{TXTBX,05}}Nina:{{NLINE}}"Momo!{{NPAGE}}Es ist Mausi.{{PAUSE}}{{NLINE}}Sie, sie ist..."
+Momo:{{NLINE}}"Hmmmm,{{NPAGE}}sie scheint kein Krys{{NLINE}}mehr zu haben.{{NPAGE}}Warum bringt Ihr sie{{NLINE}}nicht ins Zelt?"
+Garr:{{NLINE}}"Momo soll{{NPAGE}}das tun. Sie weiß, was{{NLINE}}gut für Mausi ist."
+Garr:{{NLINE}}"Ⅲbrigens.{{NPAGE}}Da ist etwas, das ich{{NLINE}}Euch sagen muß."
+Garr:{{NLINE}}"Wenn wir unser Ziel,{{NLINE}}die östlichen Länder,{{NPAGE}}erreichen,{{NLINE}}werdet Ihr alles über{{NLINE}}die Brut erfahren."
+Garr:{{NLINE}}"Je nachdem aber,{{NLINE}}was geschieht, sterbt{{NPAGE}}Ihr vielleicht auch."
+Nina:{{NLINE}}"Sterben.{{PAUSE}}Ihr meint,{{NLINE}}Nina könnte sterben?"
+Nina:{{NLINE}}"Warum habt Ihr das{{NLINE}}über Ryu gesagt?{{NPAGE}}Er will doch nur{{NLINE}}etwas über die Dra-{{NLINE}}chen erfahren, oder?"
+Garr:{{NLINE}}"Ihr müßt{{NLINE}}verstehen, daß man,{{NPAGE}}hat man mit etwas{{NLINE}}zu tun, das genug{{NPAGE}}Macht besitzt, die{{NLINE}}Welt zu zerstören...
+Garr:{{NLINE}}"...auf alles gefaßt{{NLINE}}sein muß."
+Nina:{{NLINE}}"Ryu ist{{NLINE}}kein fieser Drache.{{NPAGE}}Er setzt seine Macht{{NLINE}}immer ein, um mich zu{{NLINE}}schützen. Er ist gut!"
+Nina:{{NLINE}}"Ich, ich gehe auch!"
+Nina:{{NLINE}}"Ryu soll nicht irgend-{{NLINE}}wo alleine ohne mich{{NPAGE}}sterben!{{NPAGE}}Ryu ist kein{{NLINE}}böser Drache!"
+{{TXTBX,06}}Momo:{{NLINE}}"Nach den ganzen{{NLINE}}Strapazen gibt es{{NPAGE}}hier kein Schiff!?"
+Garr:{{NLINE}}"Auch die Straße kann{{NLINE}}nicht benutzt werden.{{NPAGE}}Ich fürchte, wir{{NLINE}}sitzen hier fest."
+{{TXTBX,06}}Momo:{{NLINE}}"Wenn wir den Leucht-{{NLINE}}turm reparieren,{{NPAGE}}kann das Schiff{{NLINE}}vielleicht kommen."
+Garr:{{NLINE}}"Egal wie gut Ihr im{{NLINE}}Umgang mit Maschinen{{NPAGE}}seid, ich glaube nicht,{{NLINE}}daß die Gilde Fremde{{NLINE}}an den Turm läßt."
+{{TXTBX,06}}Momo:{{NLINE}}"Nun, dann hängen{{NLINE}}wir hier wohl fest!"
+{{TXTBX,05}}Nina:{{NLINE}}"Sagt mal,{{NPAGE}}denkt Ihr, Shadis{{NLINE}}mag Beyd?"
+{{TXTBX,06}}Momo:{{NLINE}}"Nun, {{PAUSE}}mag{{NLINE}}sein.{{NPAGE}}Aber was hat das{{NLINE}}damit zu{{NLINE}}tun?"
+{{TXTBX,05}}Nina:{{NLINE}}"Und Beyd ist in{{NLINE}}Shadis verliebt, ja?"
+{{TXTBX,05}}Nina:{{NLINE}}"Er ist zu schüchtern,{{NLINE}}es ihr zu sagen."
+{{TXTBX,05}}Nina:{{NLINE}}"Ich weiß!{{NPAGE}}Ich rede mit Beyd{{NLINE}}und sage ihm, was er{{NLINE}}ihr sagen soll. Wenn{{NPAGE}}er nichts tut, ist es{{NLINE}}doch Shadis gegenüber{{NLINE}}nicht fair."
+{{TXTBX,06}}Garr:{{NLINE}}"Es mag täuschen,{{NPAGE}}aber ich bin auch{{NLINE}}ein Urkanier."
+{{TXTBX,06}}Garr:{{NLINE}}"Leute wie ich,{{NLINE}}die Urkankrieger,{{NPAGE}}werden Wächter{{NLINE}}genannt, denn{{NPAGE}}wir schützen unsere{{NLINE}}Leute vor Gefahren."
+{{TXTBX,04}}Nina:{{NLINE}}"Ryu, Garr. Seid{{NLINE}}Ihr immer noch wach?"
+{{TXTBX,06}}Garr:{{NLINE}}"Worüber ich Euch{{NLINE}}erzählte,{{NPAGE}}daß Ihr sterben{{NLINE}}könntet..."
+{{TXTBX,06}}Garr:{{NLINE}}"Vergeßt es einfach!{{NPAGE}}Ihr werdet verstehen,{{NLINE}}wenn wir dort sind."
+{{TXTBX,05}}Garr:{{NLINE}}"Schlafprobleme, hä?"
+{{TXTBX,05}}Garr:{{NLINE}}"Ich bitte Dich um{{NLINE}}Entschuldigung, Ryu,"
+{{TXTBX,05}}Garr:{{NLINE}}"...nicht nur, weil ich{{NLINE}}versucht habe, Dich{{NPAGE}}zu töten, sondern...{{NLINE}}ich weiß nicht,{{NLINE}}ob es..."
+{{TXTBX,05}}Garr:{{NLINE}}"okay ist, Dich einfach{{NLINE}}mitzunehmen auf meine{{NPAGE}}Suche nach Gott."
+Garr:{{NLINE}}"Aber warum billigt{{NPAGE}}Gott den Versuch,{{NLINE}}die Brut zu{{NLINE}}vernichten. Eine Fra-{{NPAGE}}ge, auf die Euch{{NLINE}}eine Antwort zu-{{NLINE}}steht."
+Garr:{{NLINE}}"Nach dem Abstieg aus{{NLINE}}den Bergen ziehen{{NPAGE}}wir nach Osten, Rich-{{NLINE}}tung Wyndia, und dann{{NPAGE}}Richtung östliche Län-{{NLINE}}der, zum Engelsturm."
+{{TXTBX,05}}Nina:{{NLINE}}"...Momo?"
+{{TXTBX,06}}Momo:{{NLINE}}"Hä? Was?"
+{{TXTBX,05}}Nina:{{NLINE}}"Vielen Dank für Eure{{NLINE}}Hilfe, Ryu.{{NPAGE}}Dank Euch konnten{{NLINE}}wir dem Problem{{NPAGE}}in der Anlage Herr{{NLINE}}werden."
+{{TXTBX,06}}Momo:{{NLINE}}"Oh, das?{{NPAGE}}Nun, mein Vater schien{{NLINE}}für das Werk mitver-{{NLINE}}antwortlich zu sein.{{NPAGE}}Also mußte ich früher{{NLINE}}oder später sowieso{{NLINE}}etwas unternehmen."
+{{TXTBX,06}}Momo:{{NLINE}}"Mein Vater{{NPAGE}}reparierte diese{{NLINE}}Maschine und wollte{{NLINE}}mit ihr meine tote{{NPAGE}}Mutter zurückholen.{{NPAGE}}Aber er brach es ab{{NLINE}}und begann mit der{{NLINE}}Entwicklung des{{NPAGE}}angereicherten Korns."
+{{TXTBX,05}}Nina:{{NLINE}}"Ich frage mich,{{NPAGE}}warum Dein Vater die{{NLINE}}Versuche einstellte."
+{{TXTBX,06}}Momo:{{NLINE}}"Ich denke, weil{{NLINE}}er begriff,{{NPAGE}}daß es nichts Unna-{{NLINE}}türlicheres gibt, als{{NLINE}}die Toten zum Leben{{NPAGE}}zu erwecken."
+{{TXTBX,06}}Momo:{{NLINE}}"Er liebte Maschinen{{NPAGE}}und wußte wohl{{NLINE}}nicht viel über{{NLINE}}andere Dinge. Aber er{{NPAGE}}war nicht dumm."
+{{TXTBX,05}}Nina:{{NLINE}}"Nun, egal,{{NLINE}}danke.{{NPAGE}}Ryu kann jetzt die{{NLINE}}Vergebung des Königs{{NLINE}}erlangen und in die{{NPAGE}}östlichen Lande reisen."
+{{TXTBX,06}}Momo:{{NLINE}}"Ich ziehe vielleicht{{NPAGE}}mit den anderen und{{NLINE}}Ryu{{NLINE}}gen Osten."
+{{TXTBX,06}}Momo:{{NLINE}}"Es ist sinnlos, bei{{NLINE}}der Anlage zu blei-{{NPAGE}}ben. Ich hoffe immer{{NLINE}}noch, das Schiff in{{NLINE}}Rhapala zu kriegen."
+Nina:{{NLINE}}"Und so geschah{{NLINE}}das also."
+{{TXTBX,05}}Rei:{{NLINE}}"Nun, das heißt,{{NLINE}}wir können in näch-{{NPAGE}}ster Zeit wohl keine{{NLINE}}Hilfe vom König von{{NLINE}}Wyndia erwarten?"
+Nina:{{NLINE}}"Sorry,{{NPAGE}}ich war gerade inGedanken woanders."
+{{TXTBX,06}}Garr:{{NLINE}}"Du solltest Dir kei-{{NLINE}}nen Kopf drum machen.{{NPAGE}}Viel wichtiger ist,{{NLINE}}daß wir die Brücke{{NLINE}}vor den Männern des{{NPAGE}}Königs erreichen."
+ {{NLINE}}Wähle Deine{{NLINE}}Team-Mitglieder!
+{{TXTBX,01}}Am nächsten Tag{{NLINE}}ging Nina los,{{NLINE}}um Beyd zu treffen.
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+ {{NLINE}}Was möchtest Du tun?{{CHOIC,0,2,Pausieren,Speichern,Mitstreiter wechseln,Fähigkeitsliste,Meisterliste,Beenden}}
+Laßt uns schlafen!

@@ -1,0 +1,8 @@
+C'è scritto:{{NLINE}}'Allineamento Antenna del{{NLINE}}Portale'{{NPAGE}}Vuoi continuare a{{NLINE}}leggere?{{CHOIC,0,0,Sì,No}}
+C'è scritto:{{NLINE}}'Allineamento Antenna del{{NLINE}}Portale'{{NPAGE}}Vuoi continuare a{{NLINE}}leggere?{{CHOIC,0,0,Sì,No}}
+Cambiare l'orientamento{{NLINE}}dell'antenna con i Tasti{{NLINE}}Direzionali{{NPAGE}}Cercare l'angolo con la{{NLINE}}minor quantità di rumore{{NPAGE}}Una volta trovato,{{NLINE}}premere il Tasto {{COLRS,1}}{{SYM81}}{{COLRE}} per{{NLINE}}terminare l'allineamento{{NPAGE}}Vuoi allineare l'antenna?{{CHOIC,1,0,Sì,No}}
+Vuoi allineare l'antenna?{{CHOIC,1,0,Sì,No}}
+…{{PAUSE}}…{{PAUSE}}…Non è successo{{NLINE}}niente…{{NPAGE}}Non sembra essere la{{NLINE}}giusta angolazione…
+Allineamento antenna{{NLINE}}completato…{{NPAGE}}Modalità Interattiva del{{NLINE}}Portale attivata
+L'antenna funziona{{NLINE}}correttamente…{{NPAGE}}Il portale dovrebbe ora{{NLINE}}essere operativo…
+L'interruttore della porta{{NLINE}}si trova sul terminale al{{NLINE}}centro della stanza.{{NPAGE}}Utilizzare le piattaforme{{NLINE}}mobili per accedervi.

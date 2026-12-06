@@ -1,0 +1,255 @@
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Agresiva, caza en{{NLINE}}manadas.{{NLINE}}{{COLRS,2}}Uso: Restaura PV{{COLRE}}{{NLINE}}Long. Media:  30CM
+Como un pez-globo,{{NLINE}}pero sin veneno{{NLINE}}{{COLRS,2}}Uso: Lucha{{COLRE}}{{NLINE}}Long. Media:  35CM
+Pez de río--come {{NLINE}}gusanos y peces  {{NLINE}}{{COLRS,2}}Uso: Restaura HP{{COLRE}}{{NLINE}}Long. Media:  50CM
+River fish--lives{{NLINE}}in deep water{{NLINE}}{{COLRS,2}}Use: Restores AP{{COLRE}}{{NLINE}}Av. Length:  50CM
+Catfish with red{{NLINE}}fins--likes to eat{{NLINE}}frogs{{NLINE}}Av. Length:  60CM
+Strong fish--goes{{NLINE}}for any lure{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length:  30CM
+Lives in fresh{{NLINE}}water--likes worms{{NLINE}}{{COLRS,2}}Use: Combat{{COLRE}}{{NLINE}}Av. Length:  60CM
+Rarely-seen large-{{NLINE}}mouthed bass{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length:  65CM
+Legendary fish{{NLINE}}named for a king{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length: 150CM
+Large jellyfish{{NLINE}}Not a good catch{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length:  20CM
+Small fish that{{NLINE}}lives in shallows{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length:  15CM
+Aggressive fish--{{NLINE}}goes for any lure{{NLINE}}{{COLRS,2}}Use: Cure poison{{COLRE}}{{NLINE}}Av. Length:  15CM
+Deep-water fish--{{NLINE}}likes small fish{{NLINE}}{{COLRS,2}}Use: Restores AP{{COLRE}}{{NLINE}}Av. Length:  30CM
+Large sea fish--{{NLINE}}goes for any lure{{NLINE}}{{COLRS,2}}Use: Restores HP{{COLRE}}{{NLINE}}Av. Length:  45CM
+Deep-water fish--{{NLINE}}Difficult to catch{{NLINE}}{{COLRS,2}}Use: Restores AP{{COLRE}}{{NLINE}}Av. Length:  45CM
+Deep-water fish--{{NLINE}}tastes good fried{{NLINE}}{{COLRS,2}}Use: Combat{{COLRE}}{{NLINE}}Av. Length:  50CM
+Deep-water fish--{{NLINE}}hunts small fish{{NLINE}}{{COLRS,2}}Use: Combat{{COLRE}}{{NLINE}}Av. Length:  75CM
+Octopus with{{NLINE}}electric attack{{NLINE}}{{COLRS,2}}Use: Combat{{COLRE}}{{NLINE}}Av. Length:  90CM
+King of the seas--{{NLINE}}Powerful fish that{{NLINE}}likes small fish{{NLINE}}Av. Length: 120CM
+Large, ocean-{{NLINE}}dwelling mammal{{NLINE}}{{COLRS,2}}Use: Full HP{{COLRE}}{{NLINE}}Av. Length: 180CM
+Pez de río--el  {{NLINE}}favorito de Wyndia{{NLINE}}Long. media:  50CM
+Merchant who{{NLINE}}travels the{{NLINE}}world's seas{{NLINE}}Av. Length: 150CM
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Worm Lure{{NLINE}}Good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Lure with{{NLINE}}leaden{{NLINE}}sinker{{NLINE}} {{NLINE}}{{COLRS,2}}Level 2{{COLRE}}
+Fast lead{{NLINE}}sinker{{NLINE}}with worm{{NLINE}} {{NLINE}}{{COLRS,2}}Level 3{{COLRE}}
+Large,{{NLINE}}weighted{{NLINE}}lure{{NLINE}} {{NLINE}}{{COLRS,2}}Level Top{{COLRE}}
+Lure that{{NLINE}}looks like{{NLINE}}a frog--{{NLINE}}swims{{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Frog lure{{NLINE}}with lead{{NLINE}}sinker{{NLINE}} {{NLINE}}{{COLRS,2}}Level 2{{COLRE}}
+Frog lure{{NLINE}}with good{{NLINE}}balance{{NLINE}} {{NLINE}}{{COLRS,2}}Level 3{{COLRE}}
+Floating{{NLINE}}frog lure{{NLINE}}--sinks{{NLINE}}when moved{{NLINE}}{{COLRS,2}}Level Top{{COLRE}}
+Fish lure{{NLINE}}Tends to{{NLINE}}sink{{NLINE}} {{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Fish lure{{NLINE}}--stays on{{NLINE}}surface--{{NLINE}}low range{{NLINE}}{{COLRS,2}}Level 2{{COLRE}}
+Fish lure{{NLINE}}--sinks{{NLINE}}when moved{{NLINE}} {{NLINE}}{{COLRS,2}}Level 3{{COLRE}}
+Fish lure{{NLINE}}--limited{{NLINE}}range{{NLINE}} {{NLINE}}{{COLRS,2}}Level Top{{COLRE}}
+Fish lure{{NLINE}}--sinks{{NLINE}}and floats{{NLINE}} {{NLINE}}{{COLRS,2}}Level 1{{COLRE}}
+Fish lure{{NLINE}}--sinks{{NLINE}}when moved{{NLINE}} {{NLINE}}{{COLRS,2}}Level 2{{COLRE}}
+Fish lure{{NLINE}}--has{{NLINE}}good{{NLINE}}balance{{NLINE}}{{COLRS,2}}Level 3{{COLRE}}
+Fish lure{{NLINE}}--good for{{NLINE}}deep-water{{NLINE}}fish{{NLINE}}{{COLRS,2}}Level Top{{COLRE}}
+Shiny coin{{NLINE}}Heavy--{{NLINE}}sinks fast{{NLINE}}manillo's{{NLINE}}favorite
+Designed{{NLINE}}to tempt{{NLINE}}all kinds{{NLINE}}of fish{{NLINE}}{{COLRS,2}}Level Top{{COLRE}}
+Caña para{{NLINE}}principiante{{NLINE}}Débil-- {{NLINE}}Rango corto
+Buen rango{{NLINE}}pero{{NLINE}}no muy{{NLINE}}resistente
+Buena caña{{NLINE}}--fuerte y{{NLINE}}con buen{{NLINE}}rango 
+Gran rango{{NLINE}}y fuerza--{{NLINE}}difícil de{{NLINE}}manejar   {{NLINE}} 
+La caña{{NLINE}}más fuerte{{NLINE}}--puede{{NLINE}}con todo
+La mejor{{NLINE}}caña--gran{{NLINE}}rango y{{NLINE}}fuerza{{NLINE}}extrema 
+CUIDADO
+CUIDADO
+CUIDADO
+CUIDADO
+CUIDADO
+Pesc
+CONT 
+SALR
+¿Quieres terminar?  
+¡Llevas demasiado!{{NLINE}}Tienes que dejarlo{{NLINE}}ir...
+¡Llevas demasiado!{{NLINE}}Sueltas el pez
+¡Bienvenido a la {{NLINE}}Tienda de Manillo!
+¿Quieres{{NLINE}}comprar algo?{{NLINE}}  Sí{{NLINE}}  No
+¿Eso es todo?              Sí  No
+Is {{PRMTR,0}} OK?
+TRADEITEM
+NEEDED
+OWNED
+Yes No
+No.Owned
+No.Equipped
+Hey! Don't be so greedy!
+How many do you want?
+Equip. caña y cebo
+Equip. caña y cebo
+Eq. caña 
+Eq. cebo  
+Selecciona una caña
+Elige cebo a equipar
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Datos peces 
+Botón direccional:cambia página
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Cómo pescar
+Botón direccional:cambia página
+ Fundamentos 
+Botón {{COLRS,1}}{{SYM81}}{{COLRE}}: Ajusta lanzamiento
+         Rebobina 
+B. direccional: Mueve caña  
+   Lanzar 
+Pulsa {{COLRS,1}}{{SYM81}}{{COLRE}} para acumular 
+fuerza y para lanzar. 
+Cambia la dirección  
+con botón direccional. 
+Mover anzuelo  
+Botón {{COLRS,1}}{{SYM81}}{{COLRE}}: rebobinar
+Botón direccional: 
+Unos cebos flotan 
+y otros se hunden
+Vigila la profundidad
+y mantén libre el cebo
+  Técnicas  
+Atrae a los peces 
+con una técnica
+Usa el botón {{COLRS,1}}{{SYM81}}{{COLRE}} y la dirección
+para marcar un ritmo   
+2 pasos...
+3 pasos...
+5 pasos...
+7 pasos...
+  Recogida  
+Mueve el cursor            
+siguiendo al pez     
+El botón Direccional mueve
+el cursor de caña 
+Usa el botón{{COLRS,1}}{{SYM81}}{{COLRE}} para
+tirar del pez   
+Long. línea = 60M
+Lín se rompe a los 60M
+Mov.caña
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM
+Tipo de animal{{NLINE}}que flota y es fácil{{NLINE}}de cazar. {{NLINE}}Long. Media:  20CM

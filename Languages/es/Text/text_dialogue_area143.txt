@@ -1,0 +1,107 @@
+{{TXTBX,06}}"Vosotros...{{PAUSE}}¿habéis{{NLINE}}salido de ese {{NLINE}}edificio? 
+{{TXTBX,06}}"Vosotros...{{PAUSE}}¿habéis{{NLINE}}salido de ese {{NLINE}}edificio? 
+{{TXTBX,06}}"¿Qué es esto..?
+{{TXTBX,06}}"¡Compañeros!{{NLINE}}¡Celebrémoslo! 
+{{TXTBX,05}}"Sentíos como en casa{{NPAGE}}Soy Griol, el {{NLINE}}patriarca de esta{{NLINE}}aldea 
+{{TXTBX,05}}Griol{{NLINE}}"Todos nosotros...{{NPAGE}}somos iguales que tú.{{NLINE}}Somos del Brood, {{NLINE}}maestro Ryu
+{{TXTBX,05}}Griol {{NLINE}}"No te alarmes, {{NLINE}}Guardián... {{NPAGE}}Entregamos nuestro{{NLINE}}poder y huímos durante{{NLINE}}la Gran Guerra 
+Garr  {{NLINE}}"¿Para esconderos de{{NLINE}}los Guardianes? 
+{{TXTBX,06}}Anciana {{NLINE}}"Je je je--¡Exacto! {{NPAGE}}¡Nos preparábamos {{NLINE}}para este momento! 
+{{TXTBX,06}}Nina{{NLINE}}"¿Este momento?{{NLINE}}¿A qué se refiere?
+{{TXTBX,05}}Griol{{NLINE}}"Ya lo descubrirás...{{NLINE}}pronto 
+{{TXTBX,05}}Griol{{NLINE}}"Por ahora, relajaos,{{NLINE}}por favor... {{NPAGE}}Oh, Príncipe Dragón,{{NLINE}}y sus nobles{{NLINE}}compañeros...
+{{TXTBX,06}}Anciana {{NLINE}}"Por favor, come...  {{NPAGE}}Esta carne te hará {{NLINE}}recuperar las fuerzas {{NLINE}}tras tu largo viaje 
+"Hemos estado esperando{{NLINE}}tu llegada desde hace{{NLINE}}muchas generaciones...{{NPAGE}}Ryu, Príncipe de los{{NLINE}}Dragones...  
+{{TXTBX,04}}"Tras nuestra derrota,{{NLINE}}nuestro enemigo{{NLINE}}intentó hacernos {{NPAGE}}desaparecer de la faz{{NLINE}}del planeta... {{NPAGE}}Para sobrevivir,{{NLINE}}nuestra gente tuvo que{{NLINE}}entregar su poder {{NPAGE}}o sepultarse en las{{NLINE}}profundidades de la{{NLINE}}tierra... 
+{{TXTBX,06}}"Quienes quedaron{{NLINE}}bajo tierra... {{NPAGE}}Casi todos entraron{{NLINE}}en un profundo sueño{{NLINE}}tras concebir un niño{{NPAGE}}Durmieron, esperando{{NLINE}}el día en que el{{NLINE}}Brood volviera a {{NPAGE}}caminar sobre la tierra
+"¡Y por fin llegó{{NLINE}}ese día!  {{NPAGE}}¡El Príncipe despertará{{NLINE}}pronto! 
+{{TXTBX,05}}"Ryu...Has venido{{NLINE}}hasta aquí... {{NPAGE}}A la ciudad olvidada{{NLINE}}del Brood, Dragnier...
+{{TXTBX,05}}"Llámalo destino{{NLINE}}si quieres...{{NPAGE}}Podemos decirte dónde{{NLINE}}encontrar lo que{{NLINE}}estás buscando...{{NPAGE}}Dónde se encuentra{{NLINE}}tu enemigo, la diosa{{NLINE}}Myria
+{{TXTBX,05}}"Ryu...{{NLINE}}Cuando tu verdadero{{NLINE}}poder despierte...{{NPAGE}}Deberás...enfrentarte{{NLINE}}a la diosa...    
+"Ryu{{NLINE}}¿Estás despierto?
+{{TXTBX,05}}Anciana {{NLINE}}"Ryu... {{NPAGE}}Te quedaste dormido{{NLINE}}después del banquete...{{NPAGE}}Si buscas a tus {{NLINE}}compañeros, están {{NLINE}}todos ahí fuera... 
+"Debe haber sido un {{NLINE}}viaje duro hasta {{NLINE}}llegar aquí 
+{{TXTBX,05}}Rei{{NLINE}}"Al fin despiertas..
+{{TXTBX,05}}Rei{{NLINE}}"El Brood es realmente{{NLINE}}impresionante... {{NPAGE}}Quién iba a pensar{{NLINE}}que seguirían vivos,{{NPAGE}}y viviendo en un{{NLINE}}lugar como éste...
+{{TXTBX,05}}Rei {{NLINE}}"Me pregunto cómo se{{NLINE}}sentirá Garr ahora 
+{{TXTBX,05}}Rei {{NLINE}}"Es decir, estando {{NLINE}}aquí rodeado de gente {{NPAGE}}que solían ser sus {{NLINE}}enemigos... 
+{{TXTBX,05}}Rei {{NLINE}}"Está allí enfrente, {{NLINE}}y parece deprimido...  {{NPAGE}}Intentemos animarle... 
+"Ya no tenemos poderes{{NLINE}}como los tuyos, oh,{{NLINE}}príncipe...{{NPAGE}}Entregamos nuestro{{NLINE}}poder y esperamos{{NLINE}}el día en que llegaras{{NPAGE}}y cumplieras con{{NLINE}}tu destino
+"Nos enseñaron que{{NLINE}}los Guardianes eran {{NPAGE}}nuestros antiguos{{NLINE}}enemigos...Pero tu{{NLINE}}amigo es uno de ellos{{NPAGE}}¿Seguro que él es de{{NLINE}}confianza? 
+"Mira, Ryu...{{NLINE}}¿A que es mono? {{NPAGE}}Esto es un rakda 
+"Las antiguas leyendas{{NLINE}}dicen que nuestros{{NLINE}}salvadores vendrán{{NPAGE}}andando por un{{NLINE}}camino de luz...{{NPAGE}}Al fin habéis{{NLINE}}llegado...
+"muuf
+"muuf muuf
+"muuuuf
+"puu puu...{{NPAGE}}{{COLRS,2}}Parece que podemos{{NLINE}}{{COLRS,2}}descansar en estas{{NLINE}}{{COLRS,2}}camas...{{COLRE}}{{NPAGE}}{{COLRS,2}}Pero ahora no es{{NLINE}}{{COLRS,2}}el momento {{COLRE}}
+"Príncipe de los{{NLINE}}Dragones...{{NPAGE}}Deben haber estado{{NLINE}}esperando tu llegada{{NLINE}}para que restaures {{NPAGE}}el poder del{{NLINE}}Brood... {{NPAGE}}Sí que han sido{{NLINE}}pacientes, ¿verdad? 
+"¿Necesitas alguna {{NLINE}}cosa?    
+Deberíamos ir a ver{{NLINE}}a Garr antes de{{NLINE}}marcharnos... 
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{NPAGE}}Incluso si ellos{{NLINE}}olvidaron la Guerra...{{NPAGE}}Sigo siendo el peor{{NLINE}}enemigo de cada persona{{NLINE}}de esta aldea...
+Garr{{NLINE}}"Toda esta gente... {{NPAGE}}Tienen sospechas por {{NLINE}}el hecho de que {{NLINE}}tú, Ryu, me hayas {{NPAGE}}traido aquí contigo... 
+Garr{{NLINE}}"Te acompañé en este{{NLINE}}viaje{{NPAGE}}porque he perdido{{NLINE}}mi fe y porque llegué{{NLINE}}a dudar de mis {{NPAGE}}propios actos en{{NLINE}}tiempos pasados...
+Garr{{NLINE}}"Pero sé que esa no{{NLINE}}es razón suficiente{{NPAGE}}para que los hombres{{NLINE}}y mujeres de esta aldea{{NLINE}}confíen en mí
+Garr{{NLINE}}"La Guerra aún no ha{{NLINE}}terminado{{NPAGE}}en el corazón de{{NLINE}}estas personas
+{{TXTBX,06}}Rei{{NLINE}}"Puede ser, Garr... {{NPAGE}}Pero, ¿por qué{{NLINE}}pones esa cara tan{{NLINE}}deprimente? 
+{{TXTBX,06}}Rei{{NLINE}}"Vale...{{NPAGE}}tal vez esta gente{{NLINE}}quiera que Ryu use{{NLINE}}su poder para enseñarle{{NPAGE}}a tu dios un par{{NLINE}}de cosas... 
+{{TXTBX,06}}Rei{{NLINE}}"Y tal vez no sea{{NLINE}}muy realista pensar{{NPAGE}}que podemos ir a ver{{NLINE}}a Dios y sonsacarle{{NLINE}}la verdad..
+{{TXTBX,06}}Rei{{NLINE}}"Aún así...{{NPAGE}}Tú fuiste quien dijo{{NLINE}}que permaneciésemos{{NLINE}}juntos{{NPAGE}}si queríamos obtener{{NLINE}}respuestas...
+{{TXTBX,06}}Rei{{NLINE}}"¿Sabes qué? {{NPAGE}}Creo que te comes{{NLINE}}el coco demasiado,{{NLINE}}¿eh? 
+{{TXTBX,06}}Rei{{NLINE}}"De todos modos, {{NPAGE}}no importa lo que{{NLINE}}piensen los{{NLINE}}aldeanos...{{NPAGE}}¡Lo importante es{{NLINE}}lo que piense Ryu!{{NPAGE}}¿Me equivoco?
+{{TXTBX,03}}Griol{{NLINE}}"Ryu... {{NPAGE}}El Anciano desea{{NLINE}}hablar contigo... 
+{{TXTBX,03}}Griol{{NLINE}}"Es el mayor de{{NLINE}}todos nosotros...{{NPAGE}}Es el único Brood{{NLINE}}que recuerda la{{NLINE}}Gran Guerra... 
+{{TXTBX,03}}Griol{{NLINE}}"Baja por el pozo del{{NLINE}}centro de la aldea{{NPAGE}}El Anciano te espera{{NLINE}}ahí, bajo tierra
+"El Anciano es la {{NLINE}}historia viviente de{{NLINE}}nuestra raza...  
+"El Anciano te espera{{NLINE}}allí abajo...  {{NPAGE}}Entra cuando estés{{NLINE}}preparado... 
+"El Guardián eligió{{NLINE}}creer en el dios{{NLINE}}equivocado...
+{{TXTBX,06}}Griol  {{NLINE}}"Parece que has {{NLINE}}descubierto el   {{NPAGE}}poder del Infinito... 
+{{TXTBX,06}}Griol {{NLINE}}"Bien, entonces... {{NPAGE}}Te diré dónde {{NLINE}}podrás encontrar a{{NLINE}}la diosa...  
+{{TXTBX,06}}Griol{{NLINE}}"Debes partir {{NPAGE}}y viajar lejos,{{NLINE}}hacia el norte...¡al{{NLINE}}{{COLRS,2}}Desierto de la Muerte{{COLRE}}!
+{{TXTBX,03}}Griol{{NLINE}}"Horis te guiará{{NLINE}}cuando llegues...
+{{TXTBX,05}}Nina{{NLINE}}"Entonces, antes de{{NLINE}}partir, {{NPAGE}}deberíamos hablar{{NLINE}}con Horis, ¿no?
+{{TXTBX,05}}Garr{{NLINE}}"Gracias...{{NPAGE}}Debemos hablar con{{NLINE}}el Señor Horis antes{{NLINE}}de partir, ¿cierto?
+{{TXTBX,05}}Rei{{NLINE}}"¿Que hablemos con él{{NLINE}}antes de irnos? {{NPAGE}}Captado 
+{{TXTBX,05}}Momo {{NLINE}}"Debemos hablar con{{NLINE}}él, ¿no?  
+{{TXTBX,06}}Griol   {{NLINE}}"Así es...   {{NLINE}}Horis os orientará  
+{{TXTBX,06}}Griol {{NLINE}}"Todos esperábamos{{NLINE}}este día... {{NPAGE}}¡El día en que nuestro{{NLINE}}salvador llegase para{{NLINE}}vengarnos! {{NPAGE}}...{{PAUSE}}...{{PAUSE}}...Buena suerte,{{NLINE}}Ryu...Todos confíamos{{NLINE}}en ti  
+"Estos rakdas son {{NLINE}}muy útiles para viajar {{NLINE}}por el desierto... {{NPAGE}}Pueden llevar una {{NLINE}}gran carga encima... 
+"¿Te contó el Anciano{{NLINE}}nuetra trágica{{NLINE}}historia?{{CHOIC,5,0,Sí ,No}}
+"Bien, ¿estás listo{{NLINE}}para partir?{{NPAGE}}Yo os acompañaré{{NLINE}}hasta el desierto...{{CHOIC,6,1,Vamos ,Espera}}
+"muuf
+"muuf muuf
+"¡muuf!
+"El Desierto de la{{NLINE}}Muerte está tras{{NPAGE}}un lugar llamado{{NLINE}}{{COLRS,2}}la Fábrica{{COLRE}},{{NLINE}}al norte...{{NPAGE}}Horis te contará{{NLINE}}el resto...
+"Me lo imagino... {{NPAGE}}El destino del guerrero{{NLINE}}Brood es combatir{{NLINE}}contra la diosa 
+"¿¡Qué!? {{NPAGE}}¿¡No dijo que debías{{NLINE}}luchar contra la{{NLINE}}diosa!? {{NPAGE}}¡Debes estar de broma!
+"Vaya...{{NLINE}}Si ese es el caso,{{NLINE}}entonces..
+"¿De veras?{{NLINE}}Avísame cuando{{NLINE}}estés listo
+Horis{{NLINE}}"Lleva este rakda{{NLINE}}contigo...
+Horis{{NLINE}}"Bien, ¿estás listo{{NLINE}}para partir?{{NPAGE}}Yo os acompañaré{{NLINE}}hasta el desierto...{{CHOIC,6,1,Vamos ,Espera}}
+Aquí deberías poder{{NLINE}}descansar... {{NPAGE}}¿Quieres dormir{{NLINE}}aquí? {{CHOIC,7,0,Sí ,No}}
+Ladon{{NLINE}}"¿Hmmm...{{PAUSE}}...{{PAUSE}}?{{NPAGE}}¿Quién me despierta{{NLINE}}de mi sueño?{{NPAGE}}¡Tú...{{PAUSE}}{{PAUSE}}eres Ryu!{{NPAGE}}Así que al fin{{NLINE}}llegó el día... {{NPAGE}}Soy el antiguo{{NLINE}}dios dragón, Ladon{{NPAGE}}Sé muy bien cual{{NLINE}}es tu misión... {{NPAGE}}¿Necesitas de mi{{NLINE}}asistencia? {{CHOIC,0,0,Sí ,No}}
+{{NPAGE}}Sé muy bien cual{{NLINE}}es tu misión... {{NPAGE}}¿Necesitas de mi{{NLINE}}asistencia? {{CHOIC,0,0,Sí ,No}}
+...{{PAUSE}}...{{PAUSE}}Muy bien,{{NPAGE}}veo que ha despertado{{NLINE}}el poder que yace {{NLINE}}en tu interior...{{NPAGE}}Estás preparado para{{NLINE}}recibir lo que voy{{NLINE}}a entregarte
+...{{PAUSE}}...{{PAUSE}}Aún no estás{{NLINE}}preparado...{{NPAGE}}Tu verdadero poder aún{{NLINE}}no ha despertado...{{NPAGE}}Cuando lo haya hecho,{{NLINE}}entonces vuelve aquí{{NPAGE}}Adios...por ahora 
+Adios...por ahora 
+Ladon{{NLINE}}"Eres tú, Ryu{{NLINE}}Nuestra esperanza...
+¿Hay alguien más que{{NLINE}}busque mi ayuda? {{CHOIC,1,0,Sí ,No}}
+Parece que todos{{NLINE}}están recibiendo ya{{NLINE}}mi poder...  
+¿Sientes que ya{{NLINE}}no necesitas mi{{NLINE}}poder?  {{CHOIC,2,0,Sí ,No}}
+Ninguno de vosotros {{NLINE}}está recibiendo mi  {{NLINE}}poder...    
+"¡Entonces, le otorgo{{NLINE}}a {{PRMTR,0}} parte de mi{{NLINE}}poder! 
+¿Hay alguien más{{NLINE}}que necesite mi{{NLINE}}poder? {{CHOIC,3,0,Sí ,No}}
+"Muy bien, entonces...{{NLINE}}Retiro mis poderes {{NLINE}}a {{PRMTR,0}}
+¿Hay alguien más que{{NLINE}}ya no requiera de{{NLINE}}mi poder?{{CHOIC,4,0,Sí ,No}}
+Has llegado lejos,{{NLINE}}{{PRMTR,0}}, y has demostrado{{NLINE}}tu habilidad...{{NPAGE}}Así pues, te concederé{{NLINE}}otro de mis poderes{{NPAGE}}¡{{PRMTR,0}} aprendió  {{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+¿Quién aprenderá?    
+¿Quién abandonará?
+¿Está bien así?            Sí  No
+¿Quieres abandonar?        Sí  No
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}
+Antes era conocido {{NLINE}}como Ladon, el Dios {{NLINE}}Dragón... {{NPAGE}}Pero ahora le llaman {{NLINE}}dios de los viajeros {{NPAGE}}¿Quieres salvar? {{CHOIC,8,0,Sí ,No}}

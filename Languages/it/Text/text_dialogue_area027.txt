@@ -1,0 +1,139 @@
+{{TXTBX,05}}Teepo{{NLINE}}"…Ryu…
+{{TXTBX,05}}Teepo{{NLINE}}"Non hai la sensazione{{NLINE}}di essere osservato?
+{{TXTBX,05}}Teepo{{NLINE}}"Non sembra che ci siano{{NLINE}}guardie…
+{{TXTBX,05}}Teepo{{NLINE}}"Ho una stranissima{{NLINE}}sensazione…
+{{TXTBX,05}}Teepo{{NLINE}}"C-{{PAUSE}}credo sia solo la mia{{NLINE}}immaginazione…
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,81}}A nessuno è consentito{{NLINE}}violare la sacralità{{NLINE}}dell'antica dimora{{NPAGE}}dei McNeil!
+{{TXTBX,06}}Teepo{{NLINE}}"Cos'è stato!?{{NLINE}}Chi va là?{{PAUSE}}{{NPAGE}}Fatti vedere!
+{{TXTBX,04}}"Sono… Torast…{{NLINE}}Lo spirito del quinto{{NLINE}}McNeil…
+{{TXTBX,06}}Teepo{{NLINE}}"Dovremmo avere paura{{NLINE}}di te?{{NPAGE}}Ah!{{NLINE}}Abbiamo ucciso la Nue!{{NLINE}}Non ti temiamo!
+{{TXTBX,04}}Torast{{NLINE}}"Ah! Idiota!{{NPAGE}}Pensi che noi McNeil siamo{{NLINE}}alla stregua di animali del{{NLINE}}genere?{{NPAGE}}Potrai riflettere sul tuo{{NLINE}}errore nella tomba!
+{{TXTBX,04}}Torast{{NLINE}}"C-{{PAUSE}}chi siete!?{{NPAGE}}Perdonatemi, miei{{NLINE}}congiunti…{{NLINE}}Vi ho deluso…{{NPAGE}}Uuugh!
+{{TXTBX,06}}Teepo{{NLINE}}"Quello era… un fantasma?{{NPAGE}}Spero di no… odio i{{NLINE}}fantasmi… mi danno i{{NLINE}}brividi…
+ {{NLINE}}"I McNeil… Gen.1"{{NPAGE}}Questo libro contiene{{NLINE}}gli ostacoli affrontati{{NLINE}}dal primo McNeil.
+ {{NLINE}}"I McNeil… Gen.2"{{NPAGE}}In questo libro sono{{NLINE}}contenute le imprese{{NLINE}}del secondo McNeil.
+ {{NLINE}}"I McNeil… Gen.3"{{NPAGE}}Contiene tutti i precetti{{NLINE}}morali del terzo McNeil.
+ {{NLINE}}"I McNeil… Gen.4"{{NPAGE}}Contiene racconti{{NLINE}}interessanti riguardo{{NLINE}}il quarto McNeil.
+ {{NLINE}}"I McNeil… Gen.5"{{NPAGE}}Racconta le avventure{{NLINE}}vissute dal quinto McNeil.
+ {{NLINE}}"I McNeil… Gen.6"{{NPAGE}}Non c'è molto riguardo{{NLINE}}il sesto McNeil…{{NLINE}}Una vera noia.
+ {{NLINE}}"La Famiglia McNeil"{{NPAGE}}Un bellissimo libro, ma{{NLINE}}carente riguardo al{{NLINE}}contenuto.
+Un libro mastro che{{NLINE}}mostra il flusso di denaro{{NLINE}}in entrata ed in uscita{{NPAGE}}dalla villa.{{NPAGE}}Nonostane tutte le tasse{{NLINE}}che raccoglie, sembra che{{NLINE}}McNeil sia in rosso…
+Teepo{{NLINE}}"C'è qualcuno qui fuori…
+{{TXTBX,06}}McNeil{{NLINE}}"Benvenuti, miei piccoli{{NLINE}}amici…{{NPAGE}}Sono McNeil, il proprietario{{NLINE}}di questa villa.
+{{TXTBX,05}}Teepo{{NLINE}}"Davvero?{{NPAGE}}Beh, questo rende tutto{{NLINE}}più semplice!{{NPAGE}}Sei il cattivo che stiamo{{NLINE}}cercando!
+{{TXTBX,06}}McNeil{{NLINE}}"Oh oh oh oh!{{NLINE}}Il cattivo? Io?{{NPAGE}}E perché sarei il{{NLINE}}cattivo?{{NPAGE}}Perché esigo le tasse{{NLINE}}dalla mia gente?{{NPAGE}}Che cosa c'è di male in{{NLINE}}questo?
+{{TXTBX,05}}Teepo{{NLINE}}"Che cosa c'è, Ryu?
+{{TXTBX,05}}Teepo{{NLINE}}"Cosa!?{{NPAGE}}È un impostore!?
+{{TXTBX,06}}McNeil{{NLINE}}"Oh oh oh oh!{{NLINE}}Un impostore? Io?{{NPAGE}}No… sono McNeil…{{NPAGE}}Kassen McNeil, lo spirito{{NLINE}}del terzo McNeil!
+{{TXTBX,06}}Kassen{{NLINE}}"Siete davvero convinti di{{NLINE}}potervi appropriare di ciò{{NPAGE}}che per generazioni{{NLINE}}abbiamo accumulato?
+{{TXTBX,06}}Kassen{{NLINE}}"Ohhhhh!! Impossibile!{{NLINE}}Mi avete sconfitto!!{{NPAGE}}Ma non sono l'ultimo!{{NLINE}}Non avete affrontato{{NLINE}}l'ultimo dei McNeil!
+{{TXTBX,05}}Teepo{{NLINE}}"Potevano avvisarci che{{NLINE}}la villa fosse infestata!{{NPAGE}}Ehi, Ryu com'è che tu{{NLINE}}piagnucolone come sei non{{NLINE}}hai paura dei fantasmi?
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,81}}Qui si ferma il{{NLINE}}vostro cammino!
+{{TXTBX,05}}"Vi meritate un plauso per{{NLINE}}essere giunti fin qui…{{NLINE}}Tuttavia…
+{{TXTBX,06}}Teepo{{NLINE}}"Tutti i fantasmi hanno il{{NLINE}}vizio di parlare tanto?
+{{TXTBX,05}}Non proseguirete oltre.{{NLINE}}Io, Galtel, il 12° McNeil,{{NLINE}}non ve lo consentirò!{{NPAGE}}La vostra attività di{{NLINE}}ladri finisce oggi!
+{{TXTBX,06}}Teepo{{NLINE}}"Sai che ti dico…{{NPAGE}}Ho sempre pensato ai{{NLINE}}fantasmi come ad esseri{{NLINE}}spaventosi…
+{{TXTBX,06}}Teepo{{NLINE}}"Ma se sono tutti come{{NLINE}}questi qui…{{NPAGE}}Allora non hanno nulla di{{NLINE}}spaventoso, dico bene?
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,85}}Fermi dove siete!{{NLINE}}Non crediate di poterne{{NLINE}}uscire vivi!{{NPAGE}}Io, l'ottavo…
+{{TXTBX,05}}Teepo{{NLINE}}"Sappiamo già tutto!{{NPAGE}}Sei un McNeil, giusto?{{NLINE}}Forza, meglio farla finita!
+{{TXTBX,05}}Teepo{{NLINE}}"Credi che forse…{{NPAGE}}Avrei dovuto lasciargli{{NLINE}}dire il suo nome?
+{{TXTBX,05}}Teepo{{NLINE}}"Beh, pazienza…{{NLINE}}Andiamo, Ryu.
+"Per usare l'ascensore{{NLINE}}premere l'interruttore.
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,05}}Teepo{{NLINE}}"{{EFCTS}}Figo!{{EFCTE}}{{EFCTX,03}}{{NLINE}}È un ascensore!
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,06}}Teepo{{NLINE}}"È una fortuna che i{{NLINE}}fantasmi non siano venuti{{NPAGE}}mentre dormivamo, eh?
+{{TXTBX,05}}Rei{{NLINE}}"Finiamola alla svelta e{{NLINE}}e torniamocene a casa{{NPAGE}}così potremo farci una{{NLINE}}bella dormita!
+Che ci fa un letto da{{NLINE}}queste parti?
+Vuoi riposarti?{{CHOIC,2,1,Sì,No}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,85}}Galtel{{NLINE}}"Sei stato sconfitto anche{{NLINE}}tu, bis-bisnonno?{{DURTN,32}}
+{{TXTBX,80}}Doksen{{NLINE}}"{{COLRS,1}}Uff!{{COLRE}} Mi hanno sistemato in{{NLINE}}un baleno.{{DURTN,32}}
+{{TXTBX,80}}Torast{{NLINE}}"Dobbiamo far qualcosa al{{NLINE}}più presto!{{DURTN,32}}
+{{TXTBX,86}}Kassen{{NLINE}}"Non ci rimane altro che il{{NLINE}}McNeil in vita, il 13°.{{DURTN,32}}
+{{TXTBX,81}}Kanzei{{NLINE}}"Mmmm… ma non credo che{{NLINE}}sia all'altezza.{{DURTN,32}}
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+Non vorrai fuggire via,{{NLINE}}non è vero?
+La porta è sbarrata…
+Un volto arcigno…
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+{{TXTBX,81}} {{DURTN,0}}
+Vuoi usare l'ascensore?{{CHOIC,0,0,Sì,No}}
+Vuoi usare l'ascensore?{{CHOIC,1,0,Sì,No}}
+"Non saprei… c'è qualcosa{{NLINE}}in questa casa che mi da{{NLINE}}i brividi…{{NPAGE}}Non riesco a dormire…{{NLINE}}Se volete usare il letto,{{NLINE}}fate pure.{{CHOIC,3,1,Grazie,Un'altra volta}}
+"Non solo il sindaco è{{NLINE}}tirchio…{{NLINE}}Ma è anche un fifone!{{NPAGE}}Ha così paura dei ladri{{NLINE}}da aver sbarrato tutte{{NLINE}}le porte!
+"Benché lavori qui, odio{{NLINE}}questa villa…{{NPAGE}}È enorme… sembra un{{NLINE}}labirinto… ed è come se{{NLINE}}fosse infestata.
+"In certe notti…{{NLINE}}Benché non ci sia{{NLINE}}nessuno…{{NPAGE}}Sento delle voci provenire{{NLINE}}da quella stanza…
+"Vi siete guardati intorno,{{NLINE}}vero?{{NPAGE}}Persino le porte della{{NLINE}}cucina sono blindate!{{NPAGE}}Non so se abbia paura{{NLINE}}dei ladri o cosa, ma{{NLINE}}fidatevi, non è normale!
+"Un tempo la villa era{{NLINE}}piena di personale.{{NPAGE}}Ma visto che il sindaco è{{NLINE}}troppo tirchio, se ne{{NLINE}}sono andati tutti…{{EFCTE}}
+Ti senti molto meglio dopo{{NLINE}}esserti riposato.{{NPAGE}}Vuoi salvare?{{CHOIC,4,0,Sì,No}}
+Vuoi salvare?{{CHOIC,4,0,Sì,No}}

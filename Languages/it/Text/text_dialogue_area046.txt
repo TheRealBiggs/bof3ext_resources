@@ -1,0 +1,56 @@
+"L'accesso al ponte è{{NLINE}}precluso se privi di una{{NLINE}}autorizzazione regale.
+"L'accesso al ponte è{{NLINE}}precluso se privi di una{{NLINE}}autorizzazione regale.
+"Non ho tempo da perdere!{{NLINE}}Sono occupato, {{PAUSE}}capito?
+"Sta chiedendo:{{NLINE}}'Avete mica visto questi{{NLINE}}ragazzini?'
+"Cos'è successo?{{NLINE}}Cosa vorrà Balio da una{{NLINE}}coppia di ragazzini?{{NPAGE}}{{COLRS,3}}Nessuno ci ha visti…{{COLRE}}{{NPAGE}}{{COLRS,3}}Faremmo meglio a tenere{{NLINE}}un basso profilo.{{COLRE}}
+"Oh cielo…{{NPAGE}}Chi sono questi tizi?{{NPAGE}}Che cosa vogliono?
+"Mmmm… ll loro aspetto{{NLINE}}non è rassicurante.
+"Uhm… uhm… dove ho{{NLINE}}messo quel passaporto?
+"gnam, gnam… {{PAUSE}}non li ho{{NLINE}}visti…
+"Le persone che stanno{{NLINE}}cercando devono aver{{NLINE}}combinato qualcosa.
+"Ci sono un branco di tizi{{NLINE}}inquietanti anche sulla{{NLINE}}strada ad ovest…{{NPAGE}}Cosa starà succedendo?
+"C'è un po' di baraonda{{NLINE}}in città, ma forse vi{{NLINE}}andrebbe di riposare?
+"Piantala di mangiare ed{{NLINE}}apri le orecchie!{{NLINE}}Hai visto questi ragazzi?{{NPAGE}}{{COLRS,3}}Sembra uno degli uomini di{{COLRE}}{{NLINE}}{{COLRS,3}}Balio…{{COLRE}}{{NLINE}}{{COLRS,3}}Come sarà arrivato qui!?{{COLRE}}
+Soldato{{NLINE}}"Ooops! {{PAUSE}}Spiacente!{{NPAGE}}Nessuno può passare{{NLINE}}senza il passaporto…
+"Se attraverserete il{{NLINE}}ponte arriverete ad una{{NLINE}}città portuale…{{NPAGE}}Però non so dove siano{{NLINE}}dirette le navi attraccate{{NLINE}}lì…
+"C'erano qui dei tipi poco{{NLINE}}raccomandabili…{{NPAGE}}Chissà cos'erano venuti{{NLINE}}a fare?
+"Ho sentito che dall'altra{{NLINE}}parte del mare c'è un{{NLINE}}posto pieno di macchine.
+"Oh no!{{NLINE}}Ho perso il passaporto!
+"(gnam gnam){{NLINE}}Meglio filare subito.{{NLINE}}(gnam gnam)
+"Davvero?{{NPAGE}}Avrei voluti esserci per{{NLINE}}vederlo…
+"Sono di ritorno dal{{NLINE}}Torneo dei Campioni…{{NPAGE}}Ci vado ogni anno.
+"Gli uomini del Re stanno{{NLINE}}cercando qualcuno…
+"Ahhh…{{NLINE}}Principessa Nina…
+Garr{{NLINE}}"Una volta passata la{{NLINE}}frontiera…{{NPAGE}}Saremo nelle terre{{NLINE}}orientali…
+Garr{{NLINE}}"Una volta passata la{{NLINE}}frontiera…{{NPAGE}}Saremo nelle terre{{NLINE}}orientali…
+Garr{{NLINE}}"Una volta passata la{{NLINE}}frontiera…{{NPAGE}}Saremo nelle terre{{NLINE}}orientali…
+Garr{{NLINE}}"Una volta passata la{{NLINE}}frontiera…{{NPAGE}}Saremo nelle terre{{NLINE}}orientali…
+Garr{{NLINE}}"Non credo avremo problemi{{NLINE}}con il passaporto, ma…
+Garr{{NLINE}}"Il discorso cambia avendo{{NLINE}}la Principessa in fuga…
+Guardia{{NLINE}}"Prego, favorite il{{NLINE}}passaporto…
+Guardia{{NLINE}}"Prego, favorite il{{NLINE}}passaporto…
+Guardia{{NLINE}}"Sembra tutto in ordine.
+Guardia{{NLINE}}"Mmm…? Principessa Nina?
+Guardia{{NLINE}}"Mi perdoni… ma chi è{{NLINE}}questa giovane?
+{{TXTBX,05}}Garr{{NLINE}}"È mia figlia.{{NLINE}}C'è qualche problema?
+Guardia{{NLINE}}"F-f-f-figlia!?
+{{TXTBX,06}}Guardia{{NLINE}}"Intendete… voglio dire…{{NPAGE}}Per vostra figlia, si{{NLINE}}intende una vostra{{NLINE}}consanguinea, giusto?
+Garr{{NLINE}}"C'è un qualche altro{{NLINE}}significato che ignoro?
+{{TXTBX,05}}Guardia{{NLINE}}"Uh… beh, ora che me lo{{NLINE}}fa notare…{{NPAGE}}Immagino abbia preso dal{{NLINE}}padr…{{NPAGE}}Voglio dire, madre!{{NLINE}}Sì, in effetti è molto{{NLINE}}bella!{{NPAGE}}Uhm, mi scuso per avervi{{NLINE}}importunato.{{NLINE}}Potete passare!
+"Perché bisogna avere il{{NLINE}}permesso del Re per{{NLINE}}attraversare il ponte?{{NPAGE}}Ora che ci penso…{{NLINE}}Non lo so neanch'io!
+"Il permesso del Re serve{{NLINE}}per motivi di sicurezza…{{NPAGE}}In questo modo i criminali{{NLINE}}non possono andare e{{NLINE}}venire a loro piacimento.
+"Sono in viaggio in giro per{{NLINE}}il mondo…{{NPAGE}}Ho persino visitato la{{NLINE}}miniera in cui c'è stato{{NLINE}}l'incidente con il drago…
+"Sto andando a Rottamia{{NLINE}}per comprare alcune{{NLINE}}macchine.{{NPAGE}}Chissà se sarà in servizio{{NLINE}}la nave di Rhapala?
+"Benvenuti!{{NLINE}}Cercate una una stanza?
+"Non vendiamo passaporti,{{NLINE}}ma abbiamo tutto il resto!
+"Sono stato in viaggio{{NLINE}}nella regione di Urkan.{{NPAGE}}Ho visto quella vecchia{{NLINE}}rovina che chiamano la{{NLINE}}Torre Angelica…
+"È bello viaggiare ma{{NLINE}}bisogna stare attenti{{NLINE}}ai mostri in agguato,{{NPAGE}}come per quella tigre{{NLINE}}mangia-uomini…
+"Io sono il Gourmet{{NLINE}}Viaggiatore…{{NPAGE}}Viaggio in tutto il{{NLINE}}mondo per assaggiare{{NLINE}}le specialità locali…{{NPAGE}}La migliore che abbia mai{{NLINE}}provato era lo shisu…{{NLINE}}Era davvero fantastico!
+"Prego, potete passare.
+"Un momento, per favore…{{NPAGE}}{{PAUSE}}Sembra tutto in ordine…{{NLINE}}Prego, potete passare.
+Soldato{{NLINE}}"Scusatemi…{{NPAGE}}Devo controllare i vostri{{NLINE}}passaporti.
+Soldato{{NLINE}}"Questi passaporti sono{{NLINE}}scaduti…{{NPAGE}}Mi dispiace, non posso{{NLINE}}farvi passare.
+Lee{{NLINE}}"Ooops!{{NPAGE}}Non pensavo che mi{{NLINE}}avresti trovata…{{NPAGE}}Sei piuttosto bravo a{{NLINE}}questo gioco, lo sapevi?{{NPAGE}}Vado a casa, a Wyndia…{{NLINE}}Vieni a trovarci qualche{{NLINE}}volta!
+Lee{{NLINE}}"Ooops!{{NPAGE}}Non pensavo che mi{{NLINE}}avresti trovata…{{NPAGE}}Sei piuttosto bravo a{{NLINE}}questo gioco, lo sapevi?{{NPAGE}}Vado a casa, a Wyndia…{{NLINE}}Vieni a trovarci qualche{{NLINE}}volta!
+Soldato{{NLINE}}"Scusatemi…{{NLINE}}Passaporto, prego.
+Soldato{{NLINE}}"Sembra tutto in ordine…{{NLINE}}Potete passare.

@@ -1,0 +1,17 @@
+{{TXTBX,81}}Nina {{NLINE}}"Qué casa tan enorme, {{NLINE}}¿verdad...?  
+Nina {{NLINE}}"Qué casa tan enorme, {{NLINE}}¿verdad...?  
+Nina{{NLINE}}"Ojalá nos dejen{{NLINE}}quedarnos aquí.{{NPAGE}}Tenemos que preguntar{{NLINE}}a alguien cómo volver{{NLINE}}a Wyndia
+"Hay un montón de{{NLINE}}trastos viejos por{{NLINE}}aquí...{{NPAGE}}Se me ocurre que{{NLINE}}podría ponerme a{{NLINE}}venderlos y{{NPAGE}}ganarme una pasta...{{NPAGE}}Es igual.{{NLINE}}¿Quieres algo? 
+"Si vas a explorar{{NLINE}}el interior de la{{NLINE}}torre,{{NPAGE}}necesitarás algunas{{NLINE}}provisiones, ¿eh? 
+{{TXTBX,05}}Tipo desaliñado{{NLINE}}"Eh, tú...responde,{{NLINE}}tenemos prisa{{NPAGE}}¿Has visto a una{{NLINE}}pareja de niños{{NLINE}}por aquí?
+{{TXTBX,06}}Mercader{{NLINE}}"Hmmmm...{{NPAGE}}Solo soy un humilde{{NLINE}}vendedor, ¿'abes?{{NPAGE}}Si qui'es saber{{NLINE}}lo que sé 'e los{{NLINE}}niños...{{NPAGE}}Te costará un poco,{{NLINE}}¿'abes? 
+"Aquí vive una{{NLINE}}mujer muy rara...{{NPAGE}}Un ratón de{{NLINE}}biblioteca, ¿sabes?{{NPAGE}}Ha puesto todo{{NLINE}}tipo de trampas{{NLINE}}por aquí...
+Cuando los 4 cristales{{NLINE}}conectados al cristal{{NLINE}}mayor estén llenos{{NPAGE}}de energía mágica,{{NLINE}}se te mostrarán tres{{NLINE}}destinos distintos...{{NPAGE}}Si buscas un nuevo{{NLINE}}destino, regresa aquí
+¡Peligro!{{NLINE}}¡Chrysm de alto grado!{{NPAGE}}¡El lugar está lleno{{NLINE}}de monstruos atraidos{{NLINE}}por él!{{NPAGE}}¡Entra bajo tu{{NLINE}}responsabilidad!{{NLINE}} - Momo
+"Hmmm..{{NLINE}}Peligroso no ser.{{NLINE}}Nombre ser Workbot..{{NPAGE}}Batallas yo{{NLINE}}explicar..{{CHOIC,0,2,Enemigos mecánicos,Ataques de aliento,Enemigos que usan magia,Vacunas,Escapar,Nada }}
+"Máquinas como Workbot{{NLINE}}enemigos ser...{{NPAGE}}Máquinas locas{{NLINE}}ellas ser...{{NPAGE}}Robot con armadura{{NLINE}}difícil ser, armadura{{NLINE}}tener que destruir {{NPAGE}}Qué más explicar...{{CHOIC,0,2,Mechanical enemies,Breath attacks,Magic-using enemies,Inoculations,Escaping,No more}}
+"Vida del usuario{{NLINE}}alterar fuerza del{{NLINE}}aliento...{{NPAGE}}Aliento ser débil{{NLINE}}si escasa vida ser...{{NPAGE}}Contar más...{{CHOIC,0,2,Enemigos mecánicos,Ataques de aliento,Enemigos que usan magia,Vacunas,Escapar,Nada }}
+"Ignorar defensa{{NLINE}}enemiga hace la{{NLINE}}magia...{{NPAGE}}Si muchos magos{{NLINE}}pelear, quitar{{NLINE}}armadura mejor ser...{{NPAGE}}Mayor velocidad,{{NLINE}}turno EXtra, más{{NLINE}}daño...{{NPAGE}}Qué más explicar...{{CHOIC,0,2,Enemigos mecánicos,Ataques de aliento,Enemigos que usan magia,Vacunas,Escapar,Nada }}
+Si muchos enemigos{{NLINE}}usar fuego, vacunarse{{NLINE}}antes mejor ser... {{NPAGE}}Hasta ir a domir{{NLINE}}durar el efecto de{{NLINE}}la vacuna... {{NPAGE}}Qué más explicar...{{CHOIC,0,2,Enemigos mecánicos,Ataques de aliento,Enemigos que usan magia,Vacunas,Escapar,Nada }}
+Si pensar que no poder{{NLINE}}ganar, escapar mejor{{NLINE}}será... {{NPAGE}}Técnica nueva usar{{NLINE}}para intentar luego...{{NPAGE}}Saber que comando{{NLINE}}de escape ser botón{{NLINE}}R1, ¿verdad? {{NPAGE}}Qué más explicar...{{CHOIC,0,2,Enemigos mecánicos,Ataques de aliento,Enemigos que usan magia,Vacunas,Escapar,Nada }}
+"Probar muchas cosas{{NLINE}}ser mejor... {{NPAGE}}Algún punto débil {{NLINE}}todos tener 

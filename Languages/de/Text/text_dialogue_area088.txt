@@ -1,0 +1,34 @@
+Region Urkanien.
+Von der Transportgilde{{NLINE}}erbaute Straße, infolge{{NPAGE}}der letzten Erup-{{NLINE}}tion nicht passierbar.
+Von der Transportgil-{{NLINE}}de erbaute Straße.{{NPAGE}}Da jetzt wieder{{NLINE}}Schiffe verkehren,{{NLINE}}kaum befahren.
+Heimat des kulturell{{NLINE}}einzigartigen{{NLINE}}Volkes der Urkanier.
+Ein den Urkaniern{{NLINE}}heiliges Gebiet.
+Friedhof der Brut, die{{NLINE}}von den Urkaniern im{{NLINE}}großen Krieg getötet{{NPAGE}}wurde. Selbst im Tod{{NLINE}}bewahrt er ihre Macht.
+Dorf der Maschinen-{{NLINE}}gilde, umgeben von{{NLINE}}hohen Schrotthaufen.
+Schiffswerft. Die{{NPAGE}}Transport- und die{{NLINE}}Maschinengilde machen{{NLINE}}hier ihre Geschäfte.
+Strand, an dem Ma-{{NLINE}}schinenteile ange-{{NLINE}}spült werden.
+Da ist eine Hütte.
+Nina:{{NLINE}}"Der {{COLRS,2}}Stahlstrand{{COLRE}}!{{NLINE}}Der in Urkanien..?"
+"Die Welt, aus der{{NLINE}}Du kamst,...überfüllt{{NLINE}}mit Leben..."{{DURTN,48}}
+"Die beiden Welten{{NLINE}}sind durch den weit-{{NLINE}}ten, rauhen Ozean ge-{{NPAGE}}trennt, den man die{{NLINE}}Ⅰußere See nennt."
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Für die fetten Brok-{{NLINE}}ken bekanntes Gebiet.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+In diesem Flußbett{{NLINE}}sollen die besten{{NLINE}}Fische der Welt sein.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Von der Ⅰußeren und{{NLINE}}der Mittleren See ge-{{NLINE}}bildetes Gezeitenbecken.{{NPAGE}}{{COLRS,4}}Ziel: Fisch{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}{{NPAGE}}{{PRMTR,5}}{{NLINE}}{{PRMTR,6}}{{NLINE}}{{PRMTR,7}}{{NPAGE}}{{PRMTR,8}}{{NLINE}}{{PRMTR,9}}{{NLINE}}{{PRMTR,10}}
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Du siehst eine{{NLINE}}duftende{{NLINE}}Blumenwiese.
+Die Blumenwiese{{NLINE}}reagiert auf das{{NLINE}}Feendiadem...{{NPAGE}}Möchtest Du das{{NLINE}}{{COLRS,2}}Feendiadem{{COLRE}} benutzen?{{CHOIC,0,0,Ja,Nein}}

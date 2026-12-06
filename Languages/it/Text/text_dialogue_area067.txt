@@ -1,0 +1,67 @@
+"Non provate nemmeno{{NLINE}}a pensarci di poterci{{NLINE}}sfuggire…{{NPAGE}}Ora tornate indietro{{NLINE}}e affrontate le{{NLINE}}conseguenze!
+Balio{{NLINE}}"…Ryu!{{NPAGE}}Devo ammetterlo…{{NPAGE}}Sei un ragazzino davvero{{NLINE}}fastidioso.
+{{TXTBX,06}}Sunder{{NLINE}}"Mai avrei pensato creassi{{NLINE}}tutti questi problemi…
+{{TXTBX,04}}Balio{{NLINE}}"Abbiamo chiamato a{{NLINE}}raccolta tutti i nostri{{NPAGE}}uomini in zona…
+{{TXTBX,06}}Sunder{{NLINE}}"Questa volta non ci{{NLINE}}sfuggirete!{{NPAGE}}{{PAUSE}}Prendeteli!!
+{{TXTBX,06}}Balio{{NLINE}}"Questi membri della Stirpe{{NLINE}}sono tosti, eh, Sunder?
+{{TXTBX,06}}Sunder{{NLINE}}"Ma non potrà resistere{{NLINE}}per sempre…{{NPAGE}}A chiudervi le vie di fuga{{NLINE}}abbiamo messo un sacco{{NLINE}}di uomini…
+{{TXTBX,05}}Garr{{NLINE}}"…uff!
+{{TXTBX,05}}Garr{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Loro?{{NPAGE}}Mi erano d'intralcio…
+{{TXTBX,06}}Sunder{{NLINE}}"Co…{{EFCTS}}COSA!?{{EFCTE}}{{EFCTX,02}}
+Balio{{NLINE}}"Ehi, Garr…{{NLINE}}Cosa credi di fare?{{NPAGE}}Perché tradirci per{{NLINE}}aiutare dei ragazzini!?
+{{TXTBX,03}}Garr{{NLINE}}"Sono affari miei…{{NLINE}}{{PAUSE}}A proposito…{{NPAGE}}Non vi avevo detto di{{NLINE}}lasciarli andare?
+{{TXTBX,03}}Garr{{NLINE}}"A me pare siate stati voi{{NLINE}}i primi a tradire o no?
+{{TXTBX,01}}Garr si unisce al gruppo.{{NPAGE}}Scegli i tre membri del{{NLINE}}gruppo.
+{{TXTBX,06}}Balio{{NLINE}}"Garr…{{NPAGE}}Il capo non ti lascerà{{NLINE}}fare i comodi tuoi…
+{{TXTBX,05}}Garr{{NLINE}}"E allora?{{NPAGE}}Non mi importa di cosa{{NLINE}}pensi il tuo capo.
+{{TXTBX,06}}Balio{{NLINE}}"È così dunque,{{PAUSE}}{{PAUSE}} capisco…{{NPAGE}}Allora…{{PAUSE}} sistemeremo la{{NLINE}}questione, ora e subito.
+{{TXTBX,06}}Balio{{NLINE}}"Sembra sia giunta l'ora…{{NPAGE}}Di mostrare il nostro{{NLINE}}vero potere, fratello.
+{{TXTBX,06}}Sunder{{NLINE}}"Cosa!?{{NPAGE}}Non vorrai per caso…?
+{{TXTBX,06}}Sunder{{NLINE}}"Siete morti!
+{{TXTBX,06}}Balio e Sunder{{NLINE}}"{{EFCTS}}Uuuuurrrrraaaaa!{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,06}}Stallion{{NLINE}}"Stallion Meta{{PAUSE}}morfo{{PAUSE}}siii!{{NPAGE}}Nessuno che ci abbia mai{{NLINE}}visto in questa forma ha{{NLINE}}vissuto abbastanza a{{NPAGE}}lungo per raccontarlo!
+{{TXTBX,06}}Nina{{NLINE}}"Grazie, Garr…
+{{TXTBX,06}}Nina{{NLINE}}"Grazie, Garr…
+{{TXTBX,06}}Nina{{NLINE}}"Grazie, Garr…
+{{TXTBX,05}}Garr{{NLINE}}"Non hai nulla di cui{{NLINE}}ringraziarmi…{{NPAGE}}Avevo già in mente di{{NLINE}}tagliare i ponti con loro.{{NPAGE}}Oltrettutto…
+{{TXTBX,05}}Garr{{NLINE}}"Una volta riportata la{{NLINE}}Principessa a Wyndia,{{NPAGE}}dovrai venire con me alla{{NLINE}}Torre Angelica, Ryu…
+{{TXTBX,06}}Nina{{NLINE}}"Un momento!{{NPAGE}}Ryu è alla ricerca dei{{NLINE}}suoi amici scomparsi, si{{NLINE}}chiamano Teepo e Rei.
+{{TXTBX,05}}Garr{{NLINE}}"Qualcosa mi dice…{{NPAGE}}Che non li troverai vivi…
+{{TXTBX,06}}Nina{{NLINE}}"Garr! Come puoi dire una{{NLINE}}cosa simile!
+{{TXTBX,05}}Garr{{NLINE}}"Sapete con chi avete a{{NLINE}}che fare… vero?{{NPAGE}}Sono persone che non{{NLINE}}esitano a far fuori{{NLINE}}qualcuno…{{NPAGE}}Il solo motivo per cui{{NLINE}}Ryu è ancora vivo è{{NLINE}}per via del suo potere{{NPAGE}}o mi sbaglio?
+{{TXTBX,05}}Garr{{NLINE}}"Per prima cosa, andiamo{{NLINE}}a Wyndia…{{NPAGE}}Ci serve un permesso per{{NLINE}}attraversare il ponte.
+"Benvenuti! Sono Ecarl,{{NLINE}}il pittore! Avete già{{NLINE}}sentito parlar di me?{{NPAGE}}Vi prego di ricordare il{{NLINE}}nome di mia moglie, è{{NLINE}}Kimiko, intesi?
+"Ormai potersene stare{{NLINE}}tranquilli è dura, non{{NLINE}}credete?{{NPAGE}}Ho comprato questo{{NLINE}}posto per il mio studio{{NLINE}}per la sua quiete.
+"Ho mangiato lo shisu di{{NLINE}}mia moglie.{{NLINE}}E sono felice!{{NPAGE}}Sono felice, quindi dipingo.
+"Lo shisu? È una delle{{NLINE}}specialità di Maekyss…{{NPAGE}}Si prepara col pesce del{{NLINE}}fiume Maekyss.
+"miao
+"prrrrrrrrrr
+"Ho costruito il mio studio{{NLINE}}qui per due ragioni.{{NPAGE}}Una, è perché qui è{{NLINE}}tranquillo…{{NPAGE}}La seconda è perché lo{{NLINE}}shisu è troppo buono.
+"Lo shisu è un piatto{{NLINE}}raro fuori di Maekyss,{{NLINE}}ma lo mangiamo spesso…{{NPAGE}}Si prepara impastando{{NLINE}}semi di shaly con aceto{{NLINE}}in una terrina…{{NPAGE}}Poi, si aggiunge un po'{{NLINE}}di rafano ed infine, si{{NLINE}}avvolge con una bella{{NPAGE}}fetta fresca di succoso{{NLINE}}sgombro.{{NPAGE}}A che vi serve sapere{{NLINE}}come preparare lo shisu?
+"Lui è Ylikov.{{NLINE}}È carino, vero?
+"Lei si chiama Miyuki…{{NLINE}}Non è carina?
+"Mi dispiace…{{NLINE}}Ma come vedete il mio{{NLINE}}carro si è ribaltato…{{NPAGE}}Non si potrà passare{{NLINE}}finché non verranno ad{{NLINE}}aiutarmi a spostarlo…
+"Se volete raggiungere{{NLINE}}Wyndia…{{NPAGE}}Beh, è una strada più{{NLINE}}lunga, ma…{{NPAGE}}Potete sempre provare{{NLINE}}a fare il giro dal Monte{{NLINE}}Boumore.
+Non sei abbastanza forte{{NLINE}}da spostarlo da solo…
+"Volete far mangiare{{NLINE}}pesce a qualcuno che{{NLINE}}lo detesta!?{{NPAGE}}Allora lo shisu è la scelta{{NLINE}}migliore!{{NPAGE}}È una vera bontà!{{NLINE}}Nemmeno si accorgerà di{{NLINE}}star mangiando pesce!
+"Ok, lasciate che vi spieghi{{NLINE}}la preparazione.{{NPAGE}}Prima di tutto…{{NPAGE}}Mettete lo {{COLRS,2}}sgombro{{COLRE}} sopra{{NLINE}}i {{COLRS,3}}semi di shaly{{COLRE}} che avrete{{NLINE}}messo nell'{{COLRS,4}}aceto{{COLRE}}, poi{{NPAGE}}mettete un pizzico di{{NLINE}}{{COLRS,6}}rafano{{COLRE}} e spremete tutto{{NLINE}}insieme…{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Lo sgombro è un tipo di{{NLINE}}pesce che potete pescare{{NLINE}}solo nel Fiume Maekyss.{{NPAGE}}Se volete pescarlo, a{{NLINE}}{{COLRS,2}}ovest{{COLRE}} di qui troverete{{NLINE}}un punto di pesca…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Lo shaly è un tipo di{{NLINE}}albero che cresce vicino{{NLINE}}all'acqua…{{NPAGE}}I suoi semi sono morbidi,{{NLINE}}bianchi e si abbinano con{{NLINE}}svariate pietanze…{{NPAGE}}Nei paraggi sono presenti{{NLINE}}molti alberi di shaly, se{{NLINE}}{{COLRS,2}}scossi{{COLRE}} otterrete dei semi.{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"L'aceto è un liquido dal{{NLINE}}sapore un po' aspro…{{NPAGE}}Mescolandolo con i semi di{{NLINE}}shaly, il sapore del pesce{{NLINE}}ne verrà esaltato!{{NPAGE}}Vado sempre al '{{COLRS,2}}Caffè{{COLRE}}'{{NLINE}}su ad est a farmene dare{{NLINE}}un po' dal custode…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Il rafano ha un sapore{{NLINE}}unico, simile alla senape,{{NLINE}}blocca l'odore del pesce…{{NPAGE}}Ho sentito dire che si può{{NLINE}}trovare nella foresta{{NLINE}}vicina alla {{COLRS,2}}Miniera Dauna{{COLRE}},{{NPAGE}}ma è molto lontana ed a{{NLINE}}ovest di qui…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Beh, è più simile ad{{NLINE}}impastare che spremere…{{NPAGE}}Facciamo così, tornate{{NLINE}}quando avrete tutti gli{{NLINE}}ingrediendi e vi mostrerò{{NPAGE}}i passaggi per preparare{{NLINE}}il piatto. D'accordo?{{NPAGE}}Il procedimento è lungo,{{NLINE}}rischierei di confondervi{{NLINE}}adesso…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Non c'è di che…{{NPAGE}}Tornate pure quando{{NLINE}}avrete preso tutto…{{NPAGE}}Vi aiuterò a preparare{{NLINE}}la ricetta!
+"Volete che vi ricordi come{{NLINE}}si prepara lo shisu?{{CHOIC,0,2,Cos'è lo sgombro?,Semi di shaly?,Aceto?,Rafano?,{{COLRS,2}}Spremiamo{{COLRE}} insieme?,Grazie}}
+"Avete trovato tutto,{{NLINE}}vero?
+"Bene allora, vi insegnerò{{NLINE}}a preparare lo shisu!{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"Le fette di sgombro{{NLINE}}saranno più grandi o più{{NLINE}}piccole in base alle{{NPAGE}}dimensioni del pesce…{{NLINE}}Più grande è il pesce, più{{NLINE}}grandi saranno le fette.{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"Più semi di shaly userete,{{NLINE}}più grossa sarà la palla.{{NPAGE}}So che è ovvio, ma solo{{NLINE}}perché si può fare una{{NLINE}}palla più grande, non{{NPAGE}}significa che dobbiate{{NLINE}}farla!{{NPAGE}}Il trucco è assicurarsi{{NLINE}}che la dimensione della{{NLINE}}palla {{COLRS,2}}corrisponda{{COLRE}} alla{{NPAGE}}{{COLRS,2}}fetta di sgombro{{COLRE}}, è molto{{NLINE}}importante…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"Come regola generale,{{NLINE}}dovreste mantenere il{{NLINE}}rapporto tra aceto e{{NPAGE}}semi di shaly di {{COLRS,2}}1/4{{COLRE}} o giù{{NLINE}}di lì.{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"Dovrete bilanciare la{{NLINE}}quantità di rafano con la{{NLINE}}quantità di sgombro e di{{NPAGE}}semi di shaly che avrete{{NLINE}}usato…{{NPAGE}}Se userete molto sgombro,{{NLINE}}allora usatene tanto, se{{NLINE}}userete più semi che{{NPAGE}}sgombro, allora mettetene{{NLINE}}meno…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"La cosa più importante{{NLINE}}da ricordare è che man{{NLINE}}mano che si impasta,{{NPAGE}}lo shaly si {{COLRS,2}}restringe{{COLRE}}…{{NPAGE}}Su un buon impasto{{NLINE}}perderai circa{{NLINE}}{{COLRS,2}}1 seme di shaly{{COLRE}}…{{NPAGE}}Mia madre mi ha insegnato{{NLINE}}che non bisogna impastare{{NLINE}}mai per più di due volte…{{NPAGE}}C'è altro che volete{{NLINE}}sapere?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+"Siete sicuri?{{NLINE}}Volete sentire di nuovo la{{NLINE}}mia ricetta?{{CHOIC,2,0,Sì,No}}
+"Beh, più grande è lo{{NLINE}}shisu, meglio è…{{NPAGE}}Ma, più importante delle{{NLINE}}dimensioni, è l'equilibrio.{{NPAGE}}Se si mettono{{NLINE}}   {{COLRS,2}}10{{COLRE}}{{NLINE}}parti di sgombro,{{NPAGE}}allora ne serviranno{{NLINE}}   {{COLRS,2}}8{{COLRE}}{{NLINE}}di semi di shaly,{{NPAGE}}   {{COLRS,2}}2{{COLRE}}{{NLINE}}di aceto e…{{NPAGE}}   {{COLRS,2}}4{{COLRE}}{{NLINE}}di rafano.{{NPAGE}}Semplice, no?{{NPAGE}}"La spiegazione potrebbe{{NLINE}}essere nebulosa, ma una{{NLINE}}volta all'opera capirete!
+"La spiegazione potrebbe{{NLINE}}essere nebulosa, ma una{{NLINE}}volta all'opera capirete!
+"Volete sentire di nuovo{{NLINE}}come preparare lo shisu?{{CHOIC,1,2,Affettare lo sgombro,Quanti semi di shaly,Quanto aceto,Quanto rafano,{{COLRS,2}}Impastare{{COLRE}} lo shisu,Grazie di tutto}}
+{{TXTBX,81}}Il sangue degli{{NLINE}}estranei…
+Trovi {{COLRS,2}}semi di shaly{{COLRE}}!

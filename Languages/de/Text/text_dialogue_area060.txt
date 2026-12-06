@@ -1,0 +1,7 @@
+{{TXTBX,05}}Nina:{{NLINE}}"Puh, das war Glück!{{NPAGE}}Danke, daß Du{{NLINE}}mich geschützt{{NLINE}}hast, Garr!"
+{{TXTBX,06}}Garr:{{NLINE}}"Mmmm, habe{{NPAGE}}gehört, daß Dich{{NPAGE}}Ryu schon öf-{{NLINE}}ters gerettet hat."
+{{TXTBX,06}}Garr:{{NLINE}}"Und da dachte ich{{NLINE}}mir, daß Du Ryu dazu{{NPAGE}}bringen wirst, seine{{NLINE}}Macht auszuüben."
+{{TXTBX,04}}Garr:{{NLINE}}"Wenn er nämlich{{NLINE}}seine Macht nicht{{NPAGE}}einsetzen kann, ver-{{NLINE}}geuden wir nur Zeit,{{NLINE}}weißt Du?"
+{{TXTBX,05}}Nina:{{NLINE}}"Du meinst, Nina setzt{{NLINE}}die Macht der Brut{{NPAGE}}nur wegen mir ein? Nur,{{NLINE}}um mich zu schützen?"
+Nina:{{NLINE}}"Wenn das stimmt,{{NLINE}}will ich stärker wer-{{NPAGE}}den und auch lernen,{{NLINE}}wie man kämpft!"
+Nina:{{NLINE}}"Dann muß Nina{{NLINE}}nicht die Macht der{{NPAGE}}Brut einsetzen, und{{NLINE}}wir bekommen keine{{NLINE}}Probleme, {{PAUSE}}oder?"

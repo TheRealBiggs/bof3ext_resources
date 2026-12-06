@@ -1,0 +1,175 @@
+Une vraie grande victoire!
+L'ennemi a été exterminé!
+Bataille gagnée!
+L'ennemi est battu!
+Le puissant adversaire est mort!
+{{PRMTR,0}}EXP reçu!
+Tu as trouvé {{PRMTR,0}} Zenny!
+{{PRMTR,0}} est passé niveau {{PRMTR,1}}!
+Force augmentée de {{PRMTR,4}} points
+Défense augmentée de {{PRMTR,5}} points
+Agilité augmentée de {{PRMTR,6}} points
+Intell. augmentée de {{PRMTR,7}} points
+PV augmenté de {{PRMTR,2}} points
+PC augmenté de {{PRMTR,3}} points
+Tu as un objet!
+Impossible de s'échapper!
+Fuite réussie...
+Votre groupe a été détruit
+{{PRMTR,0}} a appris {{COLRS,2}}{{PRMTR,8}}{{COLRE}}!
+{{PRMTR,0}} a appris {{COLRS,2}}{{PRMTR,9}}{{COLRE}}!
+Magies suppl inefficaces!
+EXP pour niv. suiv.:
+Tu prends l'initiative!
+L'adversaire a l'initiative!
+Poison
+{{PRMTR,0}} se reprend par sa volonté
+{{PRMTR,0}}: Ne m'éliminez pas!
+{{PRMTR,0}}: C'est supposé faire mal?
+{{PRMTR,0}}: Maintenant je suis fâché!
+{{PRMTR,0}}:Je pense que j'ai glissé...
+{{PRMTR,0}}: Hé, ça fait mal!
+{{PRMTR,0}}: Aïeeee!
+{{PRMTR,0}} se reprend par sa volonté
+{{PRMTR,0}}: Ne m'éliminez pas!
+{{PRMTR,0}}: ouahhh!
+Cette compétence ne s'apprend pas
+{{PRMTR,0}} a appris {{PRMTR,1}}!
+{{PRMTR,0}} s'est réveillé!
+Le groupe se réveille
+Le monstre se réveille
+{{PRMTR,0}} retrouve la santé!
+Le groupe retrouve la santé!
+Le monstre retrouve la santé!
+{{PRMTR,0}}: PV et santé rétablis
+PV et santé du groupe rétablis
+Payer le prix pour sortir!
+Le habits masculin est déchiré!
+Utilisation de matériel
+Choisir un équipement
+Changer d'équipement
+Choisir un autre objet
+Trop chargé!!
+Pas d'objets!
+Utilisé par d'autres joueurs
+Pas suffisamment de PC!
+Magie inutilisable!
+Tu t'es précipité {{COLRS,2}}{{PRMTR,0}}{{COLRE}}!
+Tu n'as rien pu voler!
+On ne porte rien!
+BijouAme a éclaté!
+Enorme chance! coul chance
+Bonne chance! coul. chance
+Chanceux couleur de chance
+Malchanceux Coul. chance
+Gro. malchance coul chance
+a atteint le niv. maximum
+Choix de relations existantes
+Commencer relation génétique
+Choisir la meilleure relation
+Donne propriétés des flammes
+Donne propriétés du gel
+Donne propriétés électriques
+Donne propriétés d'ombre
+Donne propriétés des rayons
+Donne une formation efficace
+Donne une formation défensive
+Donne une formation magique
+Donne une formation générale
+Améliore les compétences
+Améliore caractérist. spéciales
+Inverse compétence et propriété
+Provoque changement aléatoire
+Influence énigmatique...???
+Influence énigmatique...???
+Inconnu
+Allie ta force avec les alliés
+Déclenche puissance de la race
+Accepter cette relation
+Sélectionner un gène
+{{COLRS,1}}{{SYM81}}{{COLRE}} : Oui {{COLRS,6}}{{SYM83}}{{COLRE}} : classer favoris
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Sélectionner données à mémoriser
+Mémoriser où?
+D'accord pour écraser?   oui non
+Sélectionner relation
+Empereur
+Trygon
+Feu
+Dragonet
+Tiamate
+Dieudrag
+Puff-Goo
+Minidrag
+Hybride
+Dragon
+Guerrier
+Behemoth
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Force augmente de {{PRMTR,4}} points
+Défense augmente de {{PRMTR,5}} points
+Agilité augmente de {{PRMTR,6}} points
+Intell. augmente de {{PRMTR,4}} points
+PV augmente de {{PRMTR,2}} points
+PC augmente de {{PRMTR,3}} points
+{{PRMTR,0}} défend...
+{{PRMTR,0}} défend...
+{{PRMTR,0}} est fâché!
+{{PRMTR,0}} hurle comme une furie!
+{{PRMTR,0}} a gagné en compétence!
+{{PRMTR,0}} est gelé!
+{{PRMTR,0}} bouge!
+{{PRMTR,0}} perd en régénération!
+{{PRMTR,0}}: Finissons!
+{{PRMTR,0}} souffre!
+{{PRMTR,0}} perd protection
+{{PRMTR,0}}s armure est déchirée!
+ALERTE! AUX ARMES!
+Barrage antifeu détruit!
+Barrage antigel détruit!
+Barrage antifoudre détruit!
+Barrage c. les rayons détruit!
+Le bouclier de {{PRMTR,0}} est réparé!
+{{PRMTR,0}} est fâché!
+{{PRMTR,0}} perd 1 bout de viande!
+{{PRMTR,0}} panique!
+{{PRMTR,0}} est paralysé
+{{PRMTR,0}} veut récupérer l'objet!
+{{PRMTR,0}}: perd des forces...
+{{PRMTR,0}} absorbe les flammes!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

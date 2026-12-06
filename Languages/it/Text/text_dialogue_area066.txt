@@ -1,0 +1,7 @@
+{{TXTBX,86}}Cosa hai fatto!!{{DURTN,48}}
+{{TXTBX,86}}Cosa hai fatto!!{{DURTN,48}}
+{{TXTBX,86}}Che ti passa per la testa!{{NLINE}}Stupido!! Idiota!!{{DURTN,48}}
+{{TXTBX,80}}Ma… la Dea ci ha detto{{NLINE}}che sono un male oscuro{{NLINE}}da estirpare…{{DURTN,48}}
+{{TXTBX,86}}E non hai mai pensato{{NLINE}}che potesse sbagliarsi,{{NLINE}}razza di imbecille!?{{DURTN,48}}
+{{TXTBX,86}}Ti farò incontrare la{{NLINE}}tua stupida Dea!{{DURTN,48}}
+{{TXTBX,85}}Deis…! Mostra più{{NLINE}}rispetto per la nostra{{NLINE}}Dea… altrimenti…{{DURTN,48}}

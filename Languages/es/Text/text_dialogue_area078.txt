@@ -1,0 +1,224 @@
+{{TXTBX,05}}Balio{{NLINE}}"Chicos...{{NPAGE}}Espero que esto{{NLINE}}os haya enseñado{{NLINE}}cómo es la vida
+{{TXTBX,06}}Sunder {{NLINE}}"Al final, somos los{{NLINE}}fuertes los que {{NPAGE}}triunfamos,{{NLINE}}¿verdad, hermano? 
+{{TXTBX,05}}Balio{{NLINE}}"Los fuertes consiguen{{NLINE}}lo que quieren... {{NPAGE}}Y los débiles no{{NLINE}}pueden evitarlo...{{NPAGE}}Es como el Desafío{{NLINE}}de los Campeones 
+Nina{{NLINE}}"Pero...si entramos en{{NLINE}}ese torneo y ganamos...{{NPAGE}}seremos fuertes y{{NLINE}}conseguiremos lo que{{NLINE}}queremos:{{NPAGE}}¡Ser libres!
+{{TXTBX,06}}Sunder{{NLINE}}"¿¡Eh!? {{PAUSE}}¿¡Quieres{{NLINE}}entrar en el Torneo!?
+{{TXTBX,06}}Sunder {{NLINE}}"Hasta ahora hemos{{NLINE}}sido amables con {{NPAGE}}vosotros porque{{NLINE}}sois rehenes{{NLINE}}valiosos... {{NPAGE}}¡Pero nuestra paciencia{{NLINE}}tiene un límite! 
+{{TXTBX,06}}Sunder{{NLINE}}"Rendíos ya y dejad{{NLINE}}de resistiros... {{NPAGE}}Nos encargaremos{{NLINE}}de vosotros, pero{{NPAGE}}no te preocupes,{{NLINE}}Princesa...a ti no{{NLINE}}te tocaremos 
+Nina{{NLINE}}"¡No!{{NPAGE}}¡Suéltanos!{{NLINE}}¡No dejaré que les{{NLINE}}hagas daño!{{NPAGE}}¡Déjanos entrar{{NLINE}}en el Torneo!
+{{TXTBX,06}}Sunder{{NLINE}}"Oh-oh...Se están{{NLINE}}poniendo rebeldes{{NPAGE}}Hermano, deshagámonos{{NLINE}}ya de ellos
+{{TXTBX,05}}Balio{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Espera,{{NLINE}}Sunder...{{NPAGE}}Puede que no sea{{NLINE}}mala idea, después{{NLINE}}de todo...
+{{TXTBX,06}}Sunder{{NLINE}}"Pero...si ellos{{NLINE}}entran, no habrá {{NPAGE}}nadie que piense{{NLINE}}que puedan ganar...{{PAUSE}}{{NLINE}}Hey, espera... 
+{{TXTBX,05}}Balio{{NLINE}}"Exacto, hermano...{{NPAGE}}Nadie apostará por{{NLINE}}ellos...por lo que{{NLINE}}si consiguen ganar,{{NPAGE}}nos llevaremos todo{{NLINE}}el dinero...
+{{TXTBX,05}}Balio{{NLINE}}"Bien, Princesa,{{NLINE}}os dejaremos entrar{{NPAGE}}Incluso os daré{{NLINE}}permiso para entrenar,{{NLINE}}comprar armas, {{NPAGE}}o lo que queráis,{{NLINE}}hasta que empiece{{NLINE}}el Campeonato 
+{{TXTBX,05}}Balio{{NLINE}}"Bien, Princesa,{{NLINE}}os dejaremos entrar{{NPAGE}}Incluso os daré{{NLINE}}permiso para entrenar,{{NLINE}}comprar armas, {{NPAGE}}o lo que queráis,{{NLINE}}hasta que empiece{{NLINE}}el Campeonato 
+{{TXTBX,05}}Balio{{NLINE}}"Bien, Princesa,{{NLINE}}os dejaremos entrar{{NPAGE}}Incluso os daré{{NLINE}}permiso para entrenar,{{NLINE}}comprar armas, {{NPAGE}}o lo que queráis,{{NLINE}}hasta que empiece{{NLINE}}el Campeonato 
+{{TXTBX,05}}Balio{{NLINE}}"Bien, Princesa,{{NLINE}}os dejaremos entrar{{NPAGE}}Incluso os daré{{NLINE}}permiso para entrenar,{{NLINE}}comprar armas, {{NPAGE}}o lo que queráis,{{NLINE}}hasta que empiece{{NLINE}}el Campeonato 
+{{TXTBX,05}}Balio{{NLINE}}"Bien, Princesa,{{NLINE}}os dejaremos entrar{{NPAGE}}Incluso os daré{{NLINE}}permiso para entrenar,{{NLINE}}comprar armas, {{NPAGE}}o lo que queráis,{{NLINE}}hasta que empiece{{NLINE}}el Campeonato 
+{{TXTBX,05}}Balio{{NLINE}}"Pero ni se os ocurra{{NLINE}}escapar...{{NPAGE}}Tenemos la carretera{{NLINE}}bien vigilada...{{NPAGE}}Y además, uno de{{NLINE}}vosotros se quedará{{NLINE}}aquí como rehén
+{{TXTBX,06}}Sunder{{NLINE}}"Sí que eres listo,{{NLINE}}hermano...{{NPAGE}}Nunca se me habría{{NLINE}}ocurrido eso...{{NPAGE}}Vale, así que Ryu{{NLINE}}y la Princesa entrarán{{NLINE}}en el Campeonato...{{NPAGE}}¿Y quién se quedará{{NLINE}}como rehén?{{CHOIC,0,1,Momo,Peco}}
+{{TXTBX,05}}Balio {{NLINE}}"De acuerdo, está {{NLINE}}decidido...  
+{{TXTBX,05}}Balio {{NLINE}}"De acuerdo, está {{NLINE}}decidido...  
+{{TXTBX,06}}Balio{{NLINE}}"Bien, Ryu{{NPAGE}}Contamos contigo{{NLINE}}para ganar ese{{NLINE}}campeonato{{NPAGE}}Después de todo,{{NLINE}}fuiste capaz de{{NLINE}}meternos en apuros
+{{TXTBX,06}}Balio {{NLINE}}"Si pierdes, será{{NLINE}}tu final... {{NPAGE}}Y no volverás a{{NLINE}}escapar de nosotros...{{NLINE}}¿Entendido? 
+Sunder {{NLINE}}"¿Quieres cambiar al{{NLINE}}rehén? 
+Sunder{{NLINE}}"¿Quién será?  {{CHOIC,1,1,Momo,Peco}}
+"¿Estás listo? {{CHOIC,5,0,Sí ,Aún no }}
+"¿Qué? ¿Quieres{{NLINE}}cambiar de rehén?{{NPAGE}}¿Es que todavía no{{NLINE}}te decides?
+Momo{{NLINE}}"No te preocupes  {{NLINE}}por mi...  {{NPAGE}}Puedes ir sin mi...  {{NLINE}}     {{NPAGE}}Aunque hayan dicho que{{NLINE}}me harian {{SYM81}}{{SYM81}} y  {{NLINE}}{{SYM81}}{{SYM81}}     {{NPAGE}}Y que después me  {{NLINE}}harian {{SYM81}}{{SYM81}}{{SYM81}}...{{NLINE}}No creo que me maten  {{NPAGE}}¿Pero que significa   {{NLINE}}{{SYM81}}{{SYM81}} y {{SYM81}}{{SYM81}}{{SYM81}}?{{NLINE}}            
+Momo{{NLINE}}"No te preocupes  {{NLINE}}por mi...  {{NPAGE}}Puedes ir sin mi...  {{NLINE}}     {{NPAGE}}Aunque hayan dicho que{{NLINE}}me harian {{SYM81}}{{SYM81}} y  {{NLINE}}{{SYM81}}{{SYM81}}     {{NPAGE}}Y que después me  {{NLINE}}harian {{SYM81}}{{SYM81}}{{SYM81}}...{{NLINE}}No creo que me maten  {{NPAGE}}¿Pero que significa   {{NLINE}}{{SYM81}}{{SYM81}} y {{SYM81}}{{SYM81}}{{SYM81}}?{{NLINE}}            
+Peco{{NLINE}}"¿pukyu?{{NPAGE}}{{COLRS,6}}Es un poco extraño{{COLRE}}{{NLINE}}{{COLRS,6}}tener una cebolla{{COLRE}}{{NLINE}}{{COLRS,6}}como rehén     {{COLRE}}
+"¿A quién quieres{{NLINE}}dejar como rehén?{{NLINE}}   {{CHOIC,3,1,Nina,Momo}}
+"¿A quién quieres{{NLINE}}dejar como rehén?{{NLINE}}   {{CHOIC,3,1,Nina,Momo}}
+"¿Quién se queda{{NLINE}}como rehén?  {{CHOIC,4,1,Nina,Peco}}
+Sunder {{NLINE}}"¿Ya eres feliz?   
+Balio {{NLINE}}"Date prisa... {{NPAGE}}Nunca se sabe si{{NLINE}}cambiaremos de {{NLINE}}opinión 
+Balio{{NLINE}}"Bien, entonces...{{NPAGE}}Ryu, Nina, y{{NLINE}}Momo van a luchar,{{NLINE}}¿De acuerdo?   {{CHOIC,5,0,Sí   ,No   }}
+Balio{{NLINE}}"Bien, entonces...{{NPAGE}}Ryu, Nina, y{{NLINE}}Peco van a luchar,{{NLINE}}¿De acuerdo?   {{CHOIC,6,0,Sí   ,No   }}
+Balio{{NLINE}}"Vale, dile a Sunder{{NLINE}}que quieres cambiar{{NPAGE}}de rehén... {{NLINE}}Pero recuerda que {{NPAGE}}Ryu y Nina deben{{NLINE}}participar, ¿eh? 
+Balio{{NLINE}}"¡No!{{NPAGE}}¡La Princesa debe{{NLINE}}participar en el{{NLINE}}torneo!{{NPAGE}}Dile a Sunder {{NLINE}}que cambiarás {{NLINE}}de rehenes  
+"Avísame cuando {{NLINE}}estés listo...  {{NPAGE}}Te llevaré hacia{{NLINE}}la primera pelea{{CHOIC,7,1,Listo,Aún no}}
+"Enséñame de que{{NLINE}}estás hecho..{{PAUSE}}{{NLINE}}pequeño dragón
+"Nadie pensaba que{{NLINE}}un puñado de niños {{NLINE}}como ustedes ganaría.{{NPAGE}}Gracias a ustedes, me{{NLINE}}fue muy bien... {{NLINE}}je je jee...{{NPAGE}}Sigue esfozándote,{{NLINE}}¿eh?
+{{TXTBX,05}}Balio{{NLINE}}"Tú eres quien{{NLINE}}deseaba entrar en la {{NPAGE}}competición,{{NLINE}}¿no es cierto,{{NLINE}}Princesa? {{NPAGE}}¿Significa eso que{{NLINE}}ya estás preparada{{NLINE}}para la acción? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,06}}Sunder{{NLINE}}"¿Que hay, tío? 
+{{TXTBX,05}}Balio{{NLINE}}"Quizás fué la pelea{{NLINE}}con Emitai..{{NPAGE}}Pero ellos cada vez se{{NLINE}}hacen más populares
+{{TXTBX,06}}Sunder{{NLINE}}"Quizás, pero cuando{{NLINE}}fui a verlos...{{NPAGE}}Se les veía bastante{{NLINE}}deprimidos...  
+{{TXTBX,06}}Sunder{{NLINE}}"Creo que saben{{NLINE}}que no podrán ganar{{NPAGE}}la siguiente...
+{{TXTBX,05}}Balio{{NLINE}}"Eso es...{{NPAGE}}No me extraña, sabiendo{{NLINE}}que ahora tendrán que{{NLINE}}luchar con Garr{{NPAGE}}Me sabe mal{{NLINE}}por las personas que{{NLINE}}apostaron por ellos,{{NPAGE}}Pero haremos mucho {{NLINE}}dinero esta vez    {{NLINE}}     
+{{TXTBX,06}}Sunder{{NLINE}}"Y cuando esto{{NLINE}}termine... {{NPAGE}}Podremos hacer lo{{NLINE}}que queramos con{{NLINE}}ellos {{NPAGE}}¿Verdad, hermano?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¿Ya se acabó? ¿Se{{NLINE}}han marchado todos?
+"¡Argggggggg!{{NLINE}}¡No puedo esperar{{NLINE}}al próximo año!
+"¡El Desafío ha{{NLINE}}terminado! ¡Muchas{{NLINE}}gracias por venir!
+"¡Garr ganó!{{NLINE}}¡Sin duda!   {{NPAGE}}No me equivoco...{{NLINE}}¡Acabó todo!   
+"La salida está aquí 
+"Gracias... {{NLINE}}Vuelva otra vez   
+"Hora de regresar a mi{{NLINE}}verdadero trabajo...{{NPAGE}}Claro que nos{{NLINE}}quedaremos a limpiar{{NLINE}}un poco...
+"¡Enhorabuena,{{NLINE}}chicos!{{NPAGE}}¡Que tengáis suerte{{NLINE}}el próximo año!
+"Habéis perdido...{{NLINE}}¡Pero fue un gran{{NLINE}}combate!  
+"El Coliseo cerrará{{NLINE}}sus puertas por un{{NLINE}}tiempo 
+"¿Es cierto que{{NLINE}}Garr os tomó como{{NLINE}}premio? {{NPAGE}}¿Qué querrá de un{{NLINE}}puñado de niños,{{NLINE}}de todos modos? 
+"Si yo ganara, pediría{{NLINE}}mucho dinero...{{NPAGE}}Es mucho más difícil{{NLINE}}conseguir dinero que{{NLINE}}niños, ¿no crees?
+Probablemente no{{NLINE}}merezca la pena{{NLINE}}entrar...  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+¡Ese no es el  {{NLINE}}camino!  
+{{TXTBX,06}}Garr{{NLINE}}"Estos chicos me{{NLINE}}pertenecen,{{NPAGE}}así que los{{NLINE}}llevaré conmigo
+Garr{{NLINE}}"Puedo hacer lo que {{NLINE}}quiera con lo que es{{NPAGE}}mío, ¿cierto?{{NLINE}}Muy bien, chicos...{{NLINE}}{{PAUSE}}ahora podéis marcharos
+Nina{{NLINE}}"Quiero ir a casa..
+Nina{{NLINE}}"¿Sí? ¡¿Podemos irnos?!
+Garr{{NLINE}}"Eso es todo.  
+{{TXTBX,06}}Sunder{{NLINE}}"Eh, hermano...{{NLINE}}¿Qué ocurre? 
+Balio{{NLINE}}"¡Ni idea!{{NPAGE}}No sé qué estará{{NLINE}}planeando Garr...
+{{TXTBX,06}}Sunder{{NLINE}}"¿Crees que Garr{{NLINE}}va a traicionarnos?
+Balio {{NLINE}}"Si así fuese... {{NLINE}}tendríamos problemas 
+Balio{{NLINE}}"No podemos{{NLINE}}dejarles ir...{{NPAGE}}No después de todo{{NLINE}}lo que nos hicieron 
+Balio{{NLINE}}"¡Blegh! ¡Fuera!{{NLINE}}¡Largo de aquí!
+Sunder{{NLINE}}"¡Vete! ¡No molestes,{{NLINE}}niño! 
+{{TXTBX,05}}Nina{{NLINE}}"¿Por qué nos ayudó,{{NLINE}}Sr. Garr? 
+{{TXTBX,06}}Garr{{NLINE}}"Umm...{{PAUSE}}Porque... {{NPAGE}}existe una antigua {{NLINE}}raza que posee {{NLINE}}un poder increíble, {{NPAGE}}llamada 'el Brood'... {{NLINE}}Os he ayudado porque {{NLINE}}Ryu...  
+{{TXTBX,06}}Garr{{NLINE}}"Ryu...es Brood   
+{{TXTBX,05}}Garr{{NLINE}}"Ryu...  {{NPAGE}}No voy a pedirte nada{{NLINE}}a cambio... {{NPAGE}}Pero si quisieras {{NLINE}}saber más sobre tu  {{NLINE}}raza, el Brood...  
+{{TXTBX,05}}Garr{{NLINE}}"Hay un lugar al{{NLINE}}este de aquí, llamado{{NPAGE}}'la Torre Angel'...{{NLINE}}Te estaré esperando{{NLINE}}allí 
+"Yo aposté por{{NLINE}}Muchi...me pregunto{{NLINE}}si ganará 
+"Yo aposté por{{NLINE}}Muchi...me pregunto{{NLINE}}si ganará 
+"Yo aposté por{{NLINE}}Emitai...{{NPAGE}}Bueno...¡A veces{{NLINE}}se gana y otras{{NLINE}}se pierde!  
+"Esta es la Arena{{NLINE}}de los Reyes,{{NPAGE}}donde los líderes{{NLINE}}de cada equipo{{NLINE}}pelean uno a uno{{NPAGE}}Sin trucos, ayudas,{{NLINE}}ni nada. ¡Es combate{{NLINE}}cuerpo a cuerpo!
+"Si ganas aquí... {{NPAGE}}¡Serás el Campeón {{NLINE}}Absoluto!  
+"¿Viste al Dodai {{NLINE}}que trabaja aquí? {{NPAGE}}¡No podría meterme  {{NLINE}}en la lava como  {{NLINE}}lo hace él!  
+"Me pregunto cuánta {{NLINE}}gente se quemará este {{NLINE}}año...  {{NPAGE}}Je je je jeee  
+"En el Salón del{{NLINE}}Fuego, los luchadores{{NLINE}}pueden atacar las{{NPAGE}}plataformas de sus{{NLINE}}oponentes...{{NPAGE}}¡Si tu plataforma{{NLINE}}cae, habrás perdido!
+"¡Este es el Salón{{NLINE}}del Fuego!{{NPAGE}}Aquí, los luchadores{{NLINE}}de cada equipo pelean{{NPAGE}}en dinámicos combates{{NLINE}}uno-contra-uno... 
+"Verás, en este lugar,{{NLINE}}pelearás en aquellas {{NLINE}}plataformas sostenidas{{NPAGE}}por los  {{NLINE}}{{COLRS,2}}Dodai{{COLRE}}...así que la{{NPAGE}}gente pequeña como tú {{NLINE}}tiene ventaja...  
+"¡Garr vuelve a ser{{NLINE}}el favorito de este{{NLINE}}añó! 
+"Escuché que este año,{{NLINE}}unos niños entraron{{NLINE}}al torneo{{NPAGE}}¡No puedo creerlo!{{NLINE}}¡El torneo debe ser{{NLINE}}sólo para hombres!{{NPAGE}}Hombre contra Hombre,{{NLINE}}Fuerza contra Fuerza,{{NLINE}}¡De eso se trata!
+"¿Vas a combatir aquí?{{NPAGE}}Asegúrate de conseguir{{NLINE}}un buen Dodai     
+"¡El Salón del Fuego{{NLINE}}tiene las mejores{{NPAGE}}peleas y los mejores{{NLINE}}finales!{{NPAGE}}Si caes, irás justo{{NLINE}}a la lava, ¿verdad?
+"A diferencia de{{NLINE}}las otras arenas,{{NLINE}}aquí no hay reglas{{NPAGE}}especiales{{NLINE}}Son simples batallas{{NLINE}}uno-contra-uno.{{NPAGE}}¡Como debe ser!
+"Los competidores no{{NLINE}}escogen la arena donde{{NLINE}}lucharán...  {{NPAGE}}A veces, quienes usan{{NLINE}}magia, deben luchar{{NPAGE}}en la Sala de Magia{{NLINE}}Nula...  
+"Esta es la sala de{{NLINE}}espera para la Sala{{NLINE}}de Magia Nula{{NPAGE}}Obviamente, ambas{{NLINE}}están conectadas
+"Quizás me arriesgue{{NLINE}}y apueste por ese{{NLINE}}muchacho, Ryu...
+"¿Deathmask contra {{NLINE}}Kenichi? No sé... {{NPAGE}}Tal vez deba apostar {{NLINE}}en otro combate...  
+"¡Lo aposté todo al{{NLINE}}equipo de Patrio!{{NPAGE}}¡Vamos, Patriooooo!{{NLINE}}¡¡Vamos!!
+"No hay forma de{{NLINE}}que unos niños ganen,{{NPAGE}}¡Apostaré 1000{{NLINE}}zennys por Patrio! 
+"¡No creo que dejen{{NLINE}}pelear a cualquier{{NLINE}}chico!{{NPAGE}}¡Debe de ser alguien{{NLINE}}especial! 
+"{{CHRTR}}, tu primera{{NLINE}}pelea es en el{{NLINE}}Salón de Fuego,{{NPAGE}}contra el equipo{{NLINE}}Patrio. ¡Suerte!
+"¡G-gané!{{NLINE}}¡¡El premio gordo!!
+"El equipo de Kenichi {{NLINE}}parece poderoso,{{NPAGE}}Pero no lograrán {{NLINE}}vencer a Garr
+"¡Perdí!{{NLINE}}¡Argggggggggghhhhhhhh!
+"¡Eso fue pura suerte,{{NLINE}}no volverá a pasar!{{NPAGE}}¡Yo apuesto por{{NLINE}}Emitai!
+"¡Debí apostar{{NLINE}}por los niños!{{NPAGE}}Pero la próxima{{NLINE}}será contra Emitai...{{NPAGE}}Hmmm...será un{{NLINE}}combate difícil 
+"¡Ryu!{{NPAGE}}Tu segunda pelea{{NLINE}}será contra el equipo{{NLINE}}Emitai{{NPAGE}}En el Salón de Magia{{NLINE}}Nula
+"¡Voy a apostar por {{NLINE}}Ryu! 
+"Aunque Emitai no{{NLINE}}pudo usar su magia, {{NPAGE}}¡Es increíble que haya{{NLINE}}perdido! {{NPAGE}}Quizas estos niños {{NLINE}}van en serio... 
+"¿Cómo pudo un niño{{NLINE}}llegar a la final?{{NPAGE}}¡Esto está amañado!{{NLINE}}¡En serio! 
+"¡Deja de llorar {{NLINE}}y apuesta por Ryu {{NLINE}}la próxima vez! 
+"¡El combate final  {{NLINE}}será en el Salón de {{NLINE}}los Reyes!  
+"¿Viste como peleó {{NLINE}}Garr? ¡Ha estado{{NLINE}}increíble!  
+"Es increíble lo{{NLINE}}fuerte que es Garr.{{NPAGE}}¡Venció a tres tipos{{NLINE}}de esa forma!
+"¡Yo aposté por {{NLINE}}Garr!  
+"¿Viste lo que le {{NLINE}}ocurrió a Kenichi {{NLINE}}y su equipo? 
+"Kenichi no tuvo{{NLINE}}tiempo ni de atacar{{NLINE}}la plataforma de Garr
+"Ahí está la sala{{NLINE}}de espera para el{{NLINE}}Salón de los Reyes..{{NPAGE}}¡Sólo participantes!
+"Ahí está la sala{{NLINE}}de espera para el{{NLINE}}Salón de los Reyes..{{NPAGE}}¡Sólo participantes!
+"Ahí está la sala{{NLINE}}de espera para el{{NLINE}}Salón de los Reyes..{{NPAGE}}¡Sólo participantes!
+"Ahí está la sala{{NLINE}}de espera para el{{NLINE}}Salón de los Reyes..{{NPAGE}}¡Sólo participantes!
+"Ahí está la sala{{NLINE}}de espera para el{{NLINE}}Salón de los Reyes..{{NPAGE}}¡Sólo participantes!
+"Participantes para{{NLINE}}el Salón de Fuego,{{NLINE}}por aquí...{{NPAGE}}¿Eh? ¿Tú vas a{{NLINE}}combatir? 
+"¿Deathmask y {{NLINE}}Kenichi...? {{NPAGE}}Ninguno de ellos {{NLINE}}logrará vencer a {{NLINE}}Garr...  
+"Emitai es un{{NLINE}}mago, ¿verdad?{{NPAGE}}¿Como peleará en el{{NLINE}}Salón de Magia Nula?{{NLINE}}
+"Qué suerte tenéis,{{NLINE}}¿eh? ¡Pelear contra{{NLINE}}un mago en el Salón{{NPAGE}}de Magia Nula! 
+"Garr entró solo{{NLINE}}a pelear aún sabiendo{{NLINE}}que es un torneo{{NPAGE}}por equipos..{{NPAGE}}¡Fijo que será el{{NLINE}}ganador!
+"Qué pena..{{NPAGE}}Ni siquiera ustedes{{NLINE}}juntos pudieron{{NLINE}}vencer a Garr...
+"Tu próxima batalla{{NLINE}}será en el Salón de{{NLINE}}los Reyes{{NPAGE}}Hasta ahora vas{{NLINE}}muy bien... 
+"En el Salón de{{NLINE}}Magia Nula pelean{{NPAGE}}hombres de verdad.{{NLINE}}¡Sin magia alguna!
+"¡Claro que Deathmask{{NLINE}}ganará! {{NPAGE}}¡¿Como podría perder {{NLINE}}contra alguien como {{NLINE}}Kenichi!?
+"¡Bah!...¿Y quién es ese{{NLINE}}Deathmask? {{NPAGE}}¡Kenichi tiene a {{NLINE}}Chomoi y Galypaw en {{NLINE}}su equipo!  
+"No hay mucha gente{{NLINE}}ahora, pero una vez{{NLINE}}que empiecen los{{NPAGE}}combates, ¡todo esto{{NLINE}}se llenará!
+"A ver...Los ganadores{{NLINE}}del primer combate{{NLINE}}serán... {{NPAGE}}¡Los equipos de Patrio,{{NLINE}}Emitai y Kenichi!{{NLINE}}¡Seguro! 
+"Pasen por aquí,{{NLINE}}con su ticket... 
+"Lo lamento, pero{{NLINE}}no quedan tickets{{NLINE}}por vender {{NPAGE}}Sólo asientos{{NLINE}}reservados
+"En realidad, yo era{{NLINE}}el administrador...{{NPAGE}}Pero Balio y Sunder me{{NLINE}}quitaron el puesto y me{{NLINE}}pusieron a trabajar{{NPAGE}}aquí...{{NLINE}}¿Quieres un panfleto?
+"Ja ja ja ja{{NLINE}}Emitai ganó... {{NPAGE}}Ja ja ja ja...¡No{{NLINE}}puedo parar de reir!
+"Perdí...{{NLINE}}Perdí todo mi{{NLINE}}dinero...
+"¡Kenichi no vale {{NLINE}}nada!  {{NPAGE}}¡¿Cómo pretende {{NLINE}}ganarle a Garr!?  
+"¡Vaya con Deathmask!{{NLINE}}¡Ja! 
+"Veamos...{{NLINE}}En la siguente pelea,{{NLINE}}los ganadores serán...{{NPAGE}}¡Garr, y Emitai!{{NPAGE}}¡Fijo!
+"Eres bastante fuerte,{{NLINE}}¿verdad? {{NPAGE}}Yo no pensaba que {{NLINE}}fueras a ganar  
+"Garr es el{{NLINE}}siguiente, ¿eh? {{NPAGE}}¡Mandará a su{{NLINE}}oponente directo{{NLINE}}a la lava! 
+"Seguro que fue{{NLINE}}fácil para el Dodai{{NLINE}}sostener a unos niños
+"¡Garr no tendrá{{NLINE}}problema alguno{{NLINE}}contra Kenichi!
+"Me siento mal por{{NLINE}}el Dodai...{{NPAGE}}Debe ser duro tener{{NLINE}}que sostener a alguien{{NLINE}}como Garr 
+"Escuché que pelearías{{NLINE}}contra Garr en la {{NLINE}}batalla final {{NPAGE}}¡Suerte! 
+e! 
+"¿¡Ni siquiera en{{NLINE}}tres-contra-uno {{NLINE}}lograron vencer {{NPAGE}}a Garr!? {{NLINE}}¡Vaya un equipo el{{NLINE}}de Kenichi! 
+"Es lo que hay... {{NLINE}}¡Piensa con quien{{NLINE}}lucharon! 
+"El ganador de la{{NLINE}}final será...¡Ryu!{{NPAGE}}¡Definitivamente! {{NLINE}}¡No hay duda! 

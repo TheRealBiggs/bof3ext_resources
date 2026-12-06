@@ -1,0 +1,43 @@
+Norden: McNeildorf.{{NLINE}}Osten: Nach Wyndia.{{NLINE}}Westen: Zur Daunamine.
+Die Brücke ist kaputt.{{NLINE}}Du wirst nicht{{NLINE}}rübergehen können!
+Herbst.
+{{TXTBX,03}}"Halt, halt, halt!"{{DURTN,32}}
+{{TXTBX,03}}"Wer hat Euch er-{{NLINE}}laubt, diese Straße zu{{NLINE}}benutzen?"{{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo:{{NLINE}}"Heh, Rei...{{NPAGE}}Vielleicht sollten{{NLINE}}wir jetzt aufhören?"
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo:{{NLINE}}"Komm', Ryu,{{NLINE}}wir gehen heim."
+{{TXTBX,06}}Rei:{{NLINE}}"Hey, wart mal!!!{{NLINE}}Sein Name ist Ryu?{{NPAGE}}Wie konntest Du das{{NLINE}}wissen, Teepo?"
+{{TXTBX,05}}"K...k keine Ahnung!{{NPAGE}}Ich meinte, dachte,{{NLINE}} nur das könnte sein{{NLINE}}Name sein."
+{{TXTBX,06}}Rei:{{NLINE}}"Sag', ist Dein Name{{NLINE}}wirklich Ryu?"
+{{TXTBX,06}}Rei:{{NLINE}}"Hmmm...{{NPAGE}}Sind wohl schon selt-{{NLINE}}samere Dinge passiert."
+"Was denkst Du, was{{NLINE}}Du tust? Rauben?{{NLINE}}Vergiß es! Noch nie{{NPAGE}}ist jemand mit Geld{{NLINE}}diese Straße lang{{NLINE}}gekommen!!!"
+"Was denkst Du, was{{NLINE}}Du tust? Rauben?{{NLINE}}Vergiß es! Noch nie{{NPAGE}}ist jemand mit Geld{{NLINE}}diese Straße lang{{NLINE}}gekommen!!!"
+Teepo:{{NLINE}}"Hier arbeiten wir!{{NLINE}}Auf dem Yrall Weg."
+{{TXTBX,01}}Teepo:{{NLINE}}"Diese Straße führt{{NLINE}}direkt nach Wyndia."{{DURTN,48}}
+{{TXTBX,06}}Teepo:{{NLINE}}"Eines Tages jagen{{NLINE}}wir diesen Ort hoch{{NPAGE}}und brechen zu einer{{NLINE}}echten Stadt auf wie{{NLINE}}Wyndia, ne, Rei?"
+Rei:{{NLINE}}"Nun, {{PAUSE}}anstatt zu{{NLINE}}jammern, laßt uns mal{{NPAGE}}nachdenken, wo wir{{NLINE}}heute was zu Essen{{NLINE}}herbekommen, ok?"
+Rei:{{NLINE}}"Wir verstecken uns{{NLINE}}und warten,{{NPAGE}}bis jemand vorbeikommt!{{NLINE}}Hinter dem Baum da.{{NPAGE}}Die Stelle gefällt{{NLINE}}mir gut."
+"Bedaure, aber Ihr{{NLINE}}habt hier zu warten!"
+"Wir sind Bevoll-{{NLINE}}mächtigte von Burg{{NLINE}}Wyndia...{{NPAGE}}Der König befahl uns,{{NLINE}}das gesamte Gebiet{{NLINE}}abzuriegeln!"
+Man darf hier nicht{{NLINE}}passieren.
+"Bedaure, meine Herren!{{NPAGE}}Wir müssen Sie{{NLINE}}bitten, eine Zeit lang{{NLINE}}hier zu warten."
+"Wir gehen Gerüchten{{NLINE}}nach, wonach jemand{{NLINE}}Lebensmittel aus dem{{NPAGE}}McNeil Dorf schmuggelt{{NLINE}}und zum Schwarzmarkt{{NLINE}}bringt."
+"Keiner darf den Ort{{NLINE}}betreten oder ver-{{NLINE}}lassen, bis unsere{{NPAGE}}Nachforschungen{{NLINE}}beendet sind."
+Garr:{{NLINE}}"Schätze, wir stecken{{NLINE}}hier momentan fest.{{NPAGE}}Laßt uns gehen und{{NLINE}}sehen, was im Dorf{{NLINE}}so abgeht, hm?"
+"Wir dürfen keinen{{NLINE}}durchlassen, bis Mc-{{NLINE}}Neil auf der Burg ist!"
+"Wir bitten um Geduld!"
+"Der König befahl{{NLINE}}uns, das Dorf weiter{{NLINE}}zu bewachen!"
+"Wir halten die Augen{{NLINE}}offen, Prinzessin!!!"
+"Planen Eure Hoheit,{{NLINE}}die Untersuchungen{{NPAGE}}fortzusetzen? Seien{{NLINE}}Sie bitte{{NLINE}}vorsichtig!"
+"Stellen Sie Nachfor-{{NLINE}}schungen in Sündstadt{{NPAGE}}an? Viel Glück!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns'n{{NPAGE}}Namen gemacht haben!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns'n{{NPAGE}}Namen gemacht haben!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns'n{{NPAGE}}Namen gemacht haben!"
+Teepo:{{NLINE}}"Wo wollt Ihr hin?{{NPAGE}}Wir können noch nicht{{NLINE}}nach Wyndia. Laßt uns{{NLINE}}warten, bis wir uns'n{{NPAGE}}Namen gemacht haben!"

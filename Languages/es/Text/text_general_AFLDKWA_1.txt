@@ -1,0 +1,454 @@
+ 
+Restaura 20PV
+Restaura 40PV
+Restaura 100PV
+Repone todo PV 
+Restaura 100PV a todos a la vez
+Restaura 20PM
+Restaura 100PM
+Puede curar estados raros 
+Cura veneno 
+Cura ceguera   
+Cura petrificacion 
+Cura estados anómalos   
+Revive a un aliado  
+Restaura PV y estado a todos
+Usar en lucha 
+Aumenta tu PV máximo
+Aumenta tu PM máximo
+Aumenta tu Poder   
+Aumenta tu Defensa   
+Aumenta tu Agilidad  
+Aumenta tu Inteligencia   
+Aumenta tu Voluntad    
+Detiene el tiempo por 3 turnos
+Efecto misterioso en un enemigo  
+Sube Poder  
+Sube Defensa  
+Sube Agilidad 
+Sube Inteligencia  
+Sube Voluntad   
+Protege del sueño  
+Protege de la confusión
+Protege de la ceguera  
+Protege de ataques de hielo
+Protege de ataques de fuego
+Protege de ataques eléctricos 
+Protege de ataques mortales
+Sube defensa contra estado raro 
+Protege contra ataque espiritual 
+Aumenta % de ataques sorpresa   
+Aumenta la puntería 
+Aumenta % de encuentros enemigos
+Reduce % de encuentros enemigos 
+Restaura PV al caminar   
+Aumenta Defensa contra todo  
+Revive al portador una vez  
+Economiza PM en un 25%
+Economiza PM en un 50%
+Util en las compras
+Parece valioso  
+Sirve para pescar
+Pdr4  Pes1
+Pdr6  Pes1
+Pdr8  Pes2
+Pdr15 Pes3
+Pdr12 Pes1 Elemento Santo
+Pdr23 Pes2
+Pdr32 Pes4
+Pdr43 Pes8
+Pdr38 Pes4 Elemento Fuego 
+Pdr48 Pes1 Elem. Viento  
+Pdr54 Pes2
+Pdr59 Pes3
+Pdr55 Pes4 Sube % de críticos
+Pdr67 Pes2 Elemento Hielo 
+Pdr70 Pes4 Elemento Santo
+Pdr76 Pes3 Elemento Fuego 
+Pdr82 Pes10 Elemento Eléctrico
+Pdr91 Pes4
+Pdr99 Pes7 Mata-diablos
+Pdr105 Pes4
+Pdr110 Pes2 Fuerza heroica 
+Pdr130 Pes4 Elemento Fuego 
+Pdr125 Pes4 Fuerza divina  
+Pdr158 Pes8 Elemento Eléctrico
+Pdr180 Pes4
+Contiene poder de Ashura
+Pdr51 Pes1 Causa muerte súbita   
+Pdr2  Pes5
+Pdr1  Pes1
+Pdr6  Pes1
+Pdr12 Pes3
+Pdr20 Pes2 Sube Int  
+Pdr28 Pes4
+Pdr34 Pes3 Elem. Viento  
+Pdr43 Pes3 Elemento Fuego 
+Pdr50 Pes3
+Pdr61 Pes4 Sube Int  
+Pdr69 Pes10 Elemento Eléctrico
+Pdr73 Pes3 Resiste ataque mortal
+Pdr80 Pes5 Sube Int  
+Pdr16 Pes2
+Pdr24 Pes3
+Pdr33 Pes4
+Pdr41 Pes4
+Pdr42 Pes4 Elemento Fuego 
+Pdr50 Pes2
+Pdr62 Pes4
+Pdr78 Pes12
+Pdr68 Pes4 Elem. Viento  
+Pdr80 Pes6 Elemento Hielo 
+Pdr88 Pes4 Mata-diablos
+Pdr99 Pes10 Muy precisa
+Pdr110 Pes6 Mata-dragones
+Pdr108 Pes2 Elemento Santo
+Pdr6  Pes1
+Pdr10 Pes1
+Pdr18 Pes1
+Pdr25 Pes1 Elemento Fuego 
+Pdr34 Pes1
+Pdr46 Pes1
+Pdr55 Pes1 Elemento Tierra
+Pdr64 Pes1
+Pdr73 Pes1 Causa muerte súbita   
+Pdr85 Pes1 Mata-dragones
+Pdr36 Pes1 Aumenta psique   
+Pdr61 Pes1
+Pdr85 Pes1 Sube % de críticos
+Pdr108 Pes1 Causa muerte súbita   
+Def2 Pes3
+Def4 Pes4
+Def5 Pes3
+Def7 Pes4
+Def6 Pes4
+Def9 Pes3
+Def12 Pes6
+Def16 Pes4
+Def19 Pes5
+Def21 Pes6
+Def19 Pes2
+Def18 Pes6 Resiste fuego
+Def26 Pes6
+Def16 Pes1
+Def38 Pes8 Protege del fuego
+Def32 Pes6
+Def41 Pes0 AntiViento,Rayo,Tierra
+Def45 Pes4
+Def45 Pes3 Te hace nomuerto
+Def51 Pes8 Resiste hielo
+Def57 Pes8
+Def53 Pes3 Raises Int
+Def58 Pes6
+Def62 Pes3 Armd. bendita
+Def64 Pes0 Sube Agil. 
+Def72 Pes8
+Def65 Pes6 Evita at.psíquico
+Def82 Pes12 Sube Pdr  
+Def72 Pes4  Armd. bendita
+Def73 Pes6 Absorbe el fuego
+Def80 Pes8 Regenera PV   
+Def75 Pes4 Arm. sagrada
+Def1 Pes0
+Def2 Pes0
+Def3 Pes1
+Def6 Wgt2
+Def8 Pes2
+Def6 Pes1
+Def12 Pes1
+Def15 Pes0
+Def14 Pes0
+Def18 Pes1
+Def18 Pes1 Protege de ceguera  
+Def17 Pes1 Sube Pdr  
+Def22 Pes1 Resiste fuego
+Def21 Pes2
+Def23 Pes1 Armd. bendita
+Def26 Pes2 Evita at. mortal
+Def30 Pes2 Absorbe el fuego
+Def1 Pes0
+Def3 Pes1
+Def5 Pes1
+Def8 Pes2
+Def12 Pes2
+Def17 Pes3
+Def21 Pes1
+Def25 Pes3 Resiste fuego
+Def28 Pes3
+Def28 Pes3 Resiste hielo
+Def28 Pes1 Sube Pdr  
+Def33 Pes3
+Def16 Pes1 Resiste estado raro 
+Def45 Pes5
+Def34 Pet3 Sube Int  
+Def42 Pes3 Protege de fuego
+Def44 Pes2 Sube Poder  
+Pdr58 Pes1
+Pdr50 Pes1 Atributo: Fuego
+Pdr50 Pes1 Atributo: Hielo
+Pdr78 Pes1
+Pdr80 Pes1 Produce sueño
+Pdr166 Pes1
+Pdr96 Pes1 Produce ceguera  
+Pdr78 Pes1 Muy precisa
+Pdr158 Pes1
+Pdr118 Pes1 Produce confusión
+Pdr198 Pes1
+Pdr155 Pes1 Elemento Santo
+Pdr150 Pes15 Roba vida 
+Está quemado
+Cura todo el PV y...
+Pez 
+Piezas motor
+¡Objeto importante, no perder!
+Modifica Notas de Habilidad 
+Para entrar en Aldea de Hadas 
+Agua--necesaria en el desierto 
+Cura heridas leves a un aliado 
+Cura heridas leves a un aliado 
+Cura heridas leves a un aliado 
+Cura heridas medias a un aliado 
+Cura heridas graves a un aliado
+Cura heridas medias a todos      
+Cura heridas graves a todos     
+Cura veneno 
+Cura estados anómalos   
+Puede revivir a un aliado      
+Revive a un aliado 
+Roba PM a un enemigo 
+Roba PV a un enemigo 
+Lower chance of meeting enemies
+Escapa de mazmorras  
+Aumenta Def. a aliado 
+Aumenta Def. a todos  
+Aumenta Agil. a aliado 
+Aumenta Pdr. a aliado 
+Aumenta Def. Mágica a aliado
+Bloquea magia de los enemigos
+Baja Agil. a un enemigo
+Baja Pdr. a un enemigo
+Baja Def. a un enemigo
+Ataque de Fuego individual
+Ataque de Fuego a todos    
+Ataque de Fuego a todos    
+Ataque de Hielo individual
+Ataque de Hielo individual
+Ataque de Hielo a todos    
+Ataque Eléctrico a todos      
+Ataque Eléctrico a todos      
+Ataque Eléctrico a un enemigo
+Ataque Viento individual 
+Ataque de Viento a todos  
+Terremoto (ataque a todos)       
+Ataque Fuego&Viento individual 
+Ataque Fuego&Viento a todos     
+Mata no-muerto
+Mata a un enemigo 
+Adormece a los enemigos    
+Induce confusión a un enemigo 
+Baja PM a enemigos   
+Meteoro (ataque contra todos)
+El reloj detiene el tiempo
+Ataque salto (daño al azar)
+Ataque salto (daño al azar)
+Causa golpe crítico si acierta 
+Ataque (individual);pulsa botones
+Ataque eléctrico; paraliza
+Ataque de Fuego individual
+Ataca con espada mágica       
+Ataque; reduce Inteligencia
+Ataque; provoca ceguera  
+Ataque envenenador    
+Pierdes ganas de combatir 
+1-3 ataques; mitad daño 
+Ataca todo; pierdes mitad de PV
+Ataque individual; baja Defensa 
+Daño causado varía con Agil.
+Daño causado varía con Def.
+Ataque; anula sig. jugada
+Mov. instantáneo; crítico 
+Ataca a múltiples enemigos
+Ataque Santo individual; Poder{{SYM81}}2
+Daño grave; baja PV MAX
+Ataque; usable cada cierto tiempo
+Ataque individual; ignora defensa
+Al enemigo le duele la espalda..
+El enemigo te observa...     
+Inmuniza contra ataques normales 
+Contraataca al recibir ataques 
+Induce confusión en un enemigo
+Absorbe PV a un objetivo
+Ataque Viento individual 
+Baja Agil a un objetivo
+Baja Pdr a un objetivo
+Cura heridas leves a un aliado 
+Cura heridas leves a un aliado 
+Aumenta Pdr a aliado  
+Aumenta Pdr a aliado  
+Ejecuta hechizo al azar
+Ejecuta hechizo al azar
+Aumenta Pdr a aliados 
+Sube Pdr 1 turno; máximo {{SYM81}}2 
+Aumenta tu Inteligencia   
+Sube Pdr 3 turnos;después mueres 
+Sube puntería temporalmente
+Sube Def y % de contraataque
+Paraliza a un objetivo
+Ataque con hueso; confunde  
+Fuego;daño alterado por PV
+Hielo;daño alterado por PV
+Adormece a los enemigos    
+Frost attack; induces sleep
+Causa ceguera a los enemigos   
+Envenena a todos  
+Transforma en huevo     
+Ataque de Fuego a todos    
+Ataque; causa confusión  
+Ataque no elemental  
+Mueres;daño grave al enemigo 
+Anula lamagia de ayuda   
+Causa daños graves al azar   
+Muestra datos enemigo 
+Ataque preciso; mitad de daño 
+Sube habilidades;usable a ratos  
+Casts Death on random target
+Aumenta Pdr; pierdes el control  
+Roba objetos a enemigo
+Baja a la mitad PV de enemigos 
+Ataque helado;baja Agil  
+Predice resultado de batalla
+Apuntar   
+Fuego santo; anula campo de magia
+Prende fuego a enemigos    
+Ataque contra todo;multielemento
+Restaura algo de PV y PM
+Ataque de fuego individual
+Ataque doble a un objetivo 
+Aliento;daño varía con PV  
+Aliento;daño varía con PV  
+Fuego;daño alterado por PV
+Hielo;daño alterado por PV
+Eléctrico;daño varía con PV  
+Santo;daño varía con PV  
+Causa muerte a todos
+Fuego;daño alterado por PV
+Hielo;daño alterado por PV
+Eléctrico;daño varía con PV  
+Santo;daño varía con PV  
+Neutral;daño alterado por PV
+Neutral;daño alterado por PV
+Ataque de Fuego individual
+Ataque de Hielo individual
+Ataque Eléctrico individual  
+Ataque Santo individual  
+Usable con 0PM; hechizo al azar 
+Ataque triple a un enemigo 
+Steal PV from one target
+Ataque Eléctrico individual  
+Ataque de fuego individual
+La respuesta será el daño    
+La respuesta será el daño    
+Hace débil al fuego a un objetivo 
+Hace débil al fuego a un objetivo 
+Hace débil al fuego a un objetivo 
+Transformar en dragón  
+Ataque; daño extra a demonios 
+Sube prob. de encontrar objeto  
+Convierte objetivo en no-muerto
+Daño=PV;usuario casi muerto   
+Sube Int al usarlo; máx. {{SYM81}}2  
+Un golpe de práctica 
+Ataque individual; no es letal  
+Acapara EXP   
+Aumenta Pdr bajando la Def a 0 
+Restaura PV y estado  
+Revive a todo el grupo...¿?  
+Ataca con una bola de pura magia
+Cancela jugada de un enemigo 
+Invulnerable por 1 turno  
+Comparte PM con aliado  
+Restaura 5PV
+Fuego
+Hielo
+Trueno
+Sombra
+Radiante
+Poder
+Defensor
+Eldritch
+Milagro
+Grave
+Agudo
+Inverso
+Mutant
+???
+Trance
+Fallo
+Fusión
+Infinito
+Propiedades de Fuego 
+Propiedades de Hielo 
+Propiedades Eléctricas  
+Propiedades de Sombra 
+Propiedades Luminosas  
+Concede una forma poderosa     
+Concede una forma de gran defensa
+Concede una forma inteligente
+Concede una forma gigante     
+Mejora habilidades
+Mejora propiedades especiales   
+Invierte habilidad y propiedad 
+Habilidades y propiedades al azar
+Al combinar...¿?
+Al combinar...¿?
+¿?     
+Combina poder con aliados  
+Libera todo el poder del Brood   
+Santo;daño varía con PV  
+Fuego;daño alterado por PV
+Tierra;daño varía con PV  
+Tierra;daño varía con PV  
+Ataque Fuego&Viento a todos     
+Viento;daño varía con PV 
+Viento;daño varía con PV 
+Causa confusión;baja habilidad 
+Meteoro;daño varía con PV 
+Restaura 1PV
+Restaura 1PV
+Restaura 20PV
+Cura veneno 
+Restaura 40PV
+Restaura 5PM
+Terremoto (ataque contra todos)  
+Restaura 80PV
+Causa ceguera a un objetivo    
+Restaura 80PV a aliados       
+Restaura 240PV a aliados       
+Restaura 1PV
+Restaura 20PV
+Cura el veneno a los aliados 
+Restaura 5PM
+Restaura 80PV
+Restaura 20PM
+Causa ceguera a los enemigos    
+Terremoto (ataque contra todos)  
+Ataque Eléctrico individual  
+Restaura 240PV a aliados       
+Restaura PV y estado a aliados 
+¡Descuentos de 20-30%!
+Una cartera vieja y gastada 
+No puedes deshacerte de esto    
+Pasaporte (necesario en aduanas) 
+Permite atravesar el Monte Zublo
+Necesario en el Barco Negro   
+Símbolo del Gremio Porteador    
+Disco para reiniciar el portal   
+Lista de piezas necesarias 
+Para marineros
+Llave para arrancar el portal 
+Permite paso al Nivel Secreto A 
+Permite paso al Nivel Secreto B 
+Inusable
+Aumenta ganancias-Peso 10
+Revive al portador una vez  
+Revive al portador una vez  

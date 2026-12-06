@@ -1,0 +1,13 @@
+Momo{{NLINE}}"¡Creo que ya sabemos{{NLINE}}todos que cuando ella{{NPAGE}}echa a correr así,{{NLINE}}significa que algo{{NLINE}}va mal...!
+Momo{{NLINE}}"¡Creo que ya sabemos{{NLINE}}todos que cuando ella{{NPAGE}}echa a correr así,{{NLINE}}significa que algo{{NLINE}}va mal...!
+Nina{{NLINE}}"Y allá va Honey{{NLINE}}otra vez...
+Rei{{NLINE}}"Sí que es activa{{NLINE}}esta pequeñaja,{{NPAGE}}¿no crees?
+Garr{{NLINE}}"Supongo que quiere{{NLINE}}que la sigamos, ¿no?{{NPAGE}}Como la otra vez... 
+{{TXTBX,04}}Momo {{NLINE}}"Eres una máquina {{NLINE}}asombrosa,  {{NPAGE}}¿lo sabes, Honey?  
+{{TXTBX,04}}Nina{{NLINE}}"¿Qué más será capaz{{NLINE}}de hacer? 
+{{TXTBX,04}}Rei{{NLINE}}"¿Cómo puede abrir una{{NPAGE}}puerta tan enorme{{NLINE}}siendo tan pequeña? 
+{{TXTBX,04}}Garr{{NLINE}}"Hmmm... ¿Cómo {{NLINE}}funcionará esto...? 
+{{TXTBX,06}}"{{SOUND,0A}}......Atención{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}Código de navegador{{NLINE}}{{SOUND,0B}}para funciones de alto{{NLINE}}{{SOUND,0A}}nivel aceptado...{{SOUND,0C}}{{NPAGE}}{{SOUND,0B}}Modo enciclopedia {{NLINE}}{{SOUND,0A}}activado.{{SOUND,0C}}
+"{{SOUND,0A}}Bienvenidos... {{NLINE}}{{SOUND,0B}}Servimos a la gran {{NLINE}}{{SOUND,0A}}diosa...{{SOUND,0C}} {{NPAGE}}{{SOUND,0B}}Antes de ver a {{NLINE}}{{SOUND,0A}}la Santa Myria,  {{NLINE}}{{SOUND,0B}}escuchadnos, por favor{{SOUND,0C}}
+"{{SOUND,0A}}La santa Myria os {{NLINE}}{{SOUND,0B}}aguarda...     {{SOUND,0C}}
+{{TXTBX,81}}Deis {{NLINE}}"Tranquila...  {{NPAGE}}{{PAUSE}}Saben cuidar de sí {{NLINE}}mismos mejor de lo que{{NLINE}}tú crees...  

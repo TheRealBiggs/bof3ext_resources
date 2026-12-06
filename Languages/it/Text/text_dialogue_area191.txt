@@ -1,0 +1,240 @@
+"Dovremmo dirigerci a nord,{{NLINE}}giusto?{{NPAGE}}Finché riusciremo a{{NLINE}}vedere le stelle, dovremmo{{NLINE}}essere a posto…
+"Dovremmo dirigerci a nord,{{NLINE}}giusto?{{NPAGE}}Finché riusciremo a{{NLINE}}vedere le stelle, dovremmo{{NLINE}}essere a posto…
+"Se ci accampiamo di notte{{NLINE}}e camminiamo di giorno,{{NLINE}}non riusciremo a vedere{{NPAGE}}le stelle e ci perderemo!
+"Non è assurdo?{{NPAGE}}Ovunque guardiamo non{{NLINE}}c'è altro che sabbia!{{NPAGE}}Come facciamo a sapere{{NLINE}}da che parte stiamo{{NLINE}}andando in questo modo?
+"Abbiamo un lungo viaggio{{NLINE}}davanti a noi…{{NPAGE}}Sarà meglio conservare{{NLINE}}l'acqua il più possibile…
+"Sprecheresti solo energia{{NLINE}}camminando durante il{{NLINE}}giorno, sai?
+"Accidenti!{{NLINE}}Fa così caldo che mi sto{{NLINE}}sciogliendo come un gelato!
+"Va un po' meglio di notte…{{NPAGE}}Ma non chiedermi di uscire{{NLINE}}là fuori di giorno!
+"pusuuuu
+"Diamine… non c'è da{{NLINE}}stupirsi se lo chiamano{{NLINE}}il Deserto della Morte!
+"Mi domando cosa mangino{{NLINE}}tutti questi mostri nel{{NLINE}}deserto…{{NPAGE}}Probabilmente persone{{NLINE}}che vanno a spasso{{NLINE}}come noi nel deserto…
+"L'acqua non durerà a{{NLINE}}lungo se camminiamo{{NLINE}}durante il giorno…
+"Non dimenticatevi di{{NLINE}}controllare la direzione{{NLINE}}con le stelle quando vi{{NPAGE}}accampate…
+"Mi domando quanto sia{{NLINE}}grande questo deserto…
+"Sto bene…{{NLINE}}Credo che ce la faremo,{{NLINE}}Ryu!
+"Ryu, non dovremmo{{NLINE}}aspettare le luci del{{NLINE}}giorno per accamparci?
+"Io sto tenendo duro…{{NPAGE}}Ma credo che la nostra{{NLINE}}piccola ingegnera non se{{NLINE}}la stia passando bene…
+"La Dea ci sta forse{{NLINE}}mettendo alla prova…?
+"Stiamo solo sprecando{{NLINE}}le nostre energie andando{{NLINE}}in giro di giorno, sai…
+"Io? Io sto bene!{{NLINE}}Dovresti preoccuparti{{NLINE}}di… come-si-chiama…{{NPAGE}}Quel coso con la pelliccia!
+"Ehi, perché non ci{{NLINE}}riposiamo di giorno e{{NLINE}}camminiamo di notte?
+"pisupisu… pisu{{NPAGE}}{{COLRS,6}}Sembra abbia difficoltà a{{NLINE}}dormire…{{COLRE}}{{NPAGE}}{{COLRS,6}}Che non sopporti il caldo?{{COLRE}}
+"Sei sicuro che stiamo{{NLINE}}andando nella giusta{{NLINE}}direzione?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}… Scusa…{{NLINE}}Va tutto bene, mi fido di{{NLINE}}te!
+"Garr ed io stiamo bene!{{NLINE}}Non preoccuparti, lascia{{NLINE}}i combattimenti a noi!
+"Sarebbe meglio se non{{NLINE}}camminassimo di giorno,{{NLINE}}Ryu…
+"Che sia il modo in cui la{{NLINE}}Dea vuol dirci…{{NPAGE}}Che non vuole incontrarci?
+"Accidenti… lasciami{{NLINE}}riposare un momento…
+"Ci siamo quasi, vero?{{NLINE}}Veeero?
+"Non riesco a camminare{{NLINE}}di giorno!{{NLINE}}Fa troppo caldo!
+"Dimmi se questo non è il{{NLINE}}colmo…
+"Perché la Dea ha voluto{{NLINE}}creare un luogo del{{NLINE}}genere!?
+"Perché… perché dobbiamo{{NLINE}}affrontare tutto questo?
+"upupu?
+"Riesci già a vedere l'oasi?
+"Siamo senza acqua…{{NPAGE}}Saremo nei guai se non{{NLINE}}arriveremo presto…
+"Quanto ancora la Dea{{NLINE}}vuole metterci alla prova?
+"Come mai non siamo{{NLINE}}ancora arrivati?{{NPAGE}}Non dovevamo già essere{{NLINE}}lì?
+"pu…{{PAUSE}}{{EFCTS}}ki{{EFCTE}}{{EFCTX,02}}…{{NPAGE}}{{COLRS,6}}Sembra che anche lui{{NLINE}}abbia bisogno d'acqua.{{COLRE}}
+"C'è qualcosa che non va!{{NLINE}}Ci siamo persi!{{NPAGE}}Sicuramente ci siamo{{NLINE}}persi!
+"Mi sto stufando di tutta{{NLINE}}questa sabbia!
+"Mmmm…
+"Ne ho abbastanza di{{NLINE}}tutto questo…
+"Sto bene… andiamo{{NLINE}}avanti, Ryu!
+"Sei sicuro che ne valga{{NLINE}}la pena fare tutto ciò?
+"Mi domando se riusciremo{{NLINE}}a mantenere questo{{NLINE}}passo…
+"Non ce la faccio più…{{NLINE}}Mi sento morire…
+"pukuku, kuku…{{NPAGE}}{{COLRS,6}}Sembra stia dormendo…{{NLINE}}Dovrebbe stare bene{{NLINE}}ancora per un po'…{{COLRE}}
+"Mi dispiace, Ryu…{{NLINE}}Ma non credo di farcela…
+"Cosa dovremmo fare,{{NLINE}}Ryu? Di questo passo{{NLINE}}non ce la faremo…
+"Forse dovremmo tornare{{NLINE}}indietro e riprovarci…
+"Torniamo a caaaaasa!{{PAUSE}}…{{PAUSE}}
+"pukiriri!?{{NPAGE}}{{COLRS,6}}Qualunque cosa stia{{NLINE}}dicendo, Ryu deve{{NLINE}}decidere, ed in fretta!{{COLRE}}
+"Starò bene…{{NLINE}}Ce la caveremo, non è{{NLINE}}vero, Ryu?
+"Possiamo solo sperare{{NLINE}}che il deserto finisca{{NLINE}}prima di noi…
+"Mi domando se ce la{{NLINE}}faremo…
+"Accidenti…
+"pukiriririrri!{{NPAGE}}{{COLRS,6}}Qualunque cosa stia{{NLINE}}dicendo, sembra un{{NLINE}}incoraggiamento…{{COLRE}}
+"Io…{{PAUSE}} non so per quanto{{NLINE}}potremo andare avanti{{NLINE}}in questo modo…
+"No, questa volta non le{{NLINE}}batte tutte…
+"È questa… la nostra{{NLINE}}fine…?
+"…{{PAUSE}}…{{PAUSE}}…Pa…pà…
+"…{{PAUSE}}…{{PAUSE}}…{{PAUSE}}…
+"Per prima cosa, andiamo{{NLINE}}a nord.{{NPAGE}}Questa volta ce la{{NLINE}}faremo, Ryu!
+"È molto facile perdersi{{NLINE}}qui, perciò facciamo{{NLINE}}attenzione…
+"Questa volta ce la{{NLINE}}faremo… non è vero?
+"Stiamo tutti bene…{{NPAGE}}Finché non sbaglieremo{{NLINE}}strada, possiamo farcela!
+"È troppo grande…{{NLINE}}Cerchiamo di non{{NLINE}}perderci, ok?
+"Stiamo andando bene…{{NLINE}}Questa volta ce la{{NLINE}}faremo di sicuro!
+"Io sto bene…{{NLINE}}Come stanno gli altri?
+"Se è il tuo destino quello{{NLINE}}di incontrare la Dea,{{NLINE}}Ryu, ce la faremo!
+"Li sto contando…{{NPAGE}}Mancano ancora 5 o 6{{NLINE}}giorni per uscire dal{{NLINE}}deserto…
+"Come se la stanno{{NLINE}}cavando l'ingegnera e{{NLINE}}la Principessa?{{NPAGE}}È meglio se le tieni{{NLINE}}d'occhio…
+"La strada per giungere{{NLINE}}alla verità è sempre{{NLINE}}lunga, eh Ryu?
+"Dovremmo riuscire a{{NLINE}}vedere l'oasi a nord…{{NPAGE}}Se la vedete altrove,{{NLINE}}è solo un miraggio, quindi{{NLINE}}fate attenzione!
+"Ancora un piccolo sforzo,{{NLINE}}vero Ryu?
+"Inizio a pensare che{{NLINE}}l'intero mondo sia fatto{{NLINE}}di sabbia!
+"Pensa… se il mondo{{NLINE}}finisse…{{NPAGE}}Questo è probabilmente{{NLINE}}ciò che diventerebbe…
+"Sono arrivato fin qui!{{NLINE}}Di certo non mi arrenderò{{NLINE}}adesso!
+"Hai visto l'oasi?{{NLINE}}Quella vera, non il{{NLINE}}miraggio!
+"Ho fame… pensi che{{NLINE}}potremmo mangiare{{NLINE}}quel rakda?{{NPAGE}}Ma poi non saremmo{{NLINE}}più in grado di tornare{{NLINE}}indietro, vero…?
+"Dea… dacci la forza…
+"Forse dovremmo{{NLINE}}arrenderci…
+"Hai preso di nuovo la{{NLINE}}direzione sbagliata?
+"Hai preso di nuovo la{{NLINE}}direzione sbagliata?
+"Ne ho abbastanza di{{NLINE}}tutta questa sabbia…
+"Mmmmmm…
+"C'è qualcosa che non va!{{NLINE}}Ci stiamo mettendo troppo{{NLINE}}tempo!
+"Penso di essere ancora{{NLINE}}tutto intero…{{NPAGE}}Questa volta ce la{{NLINE}}faremo di sicuro!
+"Non vorrai dirmi che vuoi{{NLINE}}andartene e ricominciare{{NLINE}}tutto da capo, vero!?
+"Non credo che riusciremo{{NLINE}}a mantenere questo{{NLINE}}passo…
+"Non ce la posso fare!{{NLINE}}Non ce la posso fare…
+"kupuu, kupuu
+"Non ce la faremo, vero?
+"Usiamo il rakda e{{NLINE}}andiamocene da qui.
+"Dovremmo andarcene{{NLINE}}prima che le cose si{{NLINE}}mettano male!
+"Sono cotto… sfinito…
+"Forse il deserto non{{NLINE}}può essere veramente{{NLINE}}attraversato…{{EFCTE}}
+"Pensi ancora che ce la{{NLINE}}possiamo fare, Ryu?
+"Non so se ce la possiamo{{NLINE}}fare…
+"Non ce la posso fare!{{NLINE}}Non riesco più a fare un{{NLINE}}altro passo…
+"Lasciami in pace…
+"Accidenti…
+Se lo uccidi adesso, non{{NLINE}}potrai continuare…
+Puoi utilizzare il{{NLINE}}rakda per tornare{{NLINE}}al campo base…{{CHOIC,0,0,Ritorna,Rimani}}
+Tornare al campo base?{{CHOIC,1,0,Sì,No}}
+Non avendo scelta,{{NLINE}}Ryu uccide il rakda…{{NPAGE}} {{NLINE}}Ricevi carne di rakda
+Cosa vuoi fare?{{CHOIC,2,1,Riposa,Salva,Cambia i membri,Tomo Abilità,Lista dei Maestri,Esci}}
+"C'è scritto come{{NLINE}}raggiungere l'oasi…{{NPAGE}}Vuoi leggerlo?{{CHOIC,3,1,Sì,No}}
+Per prima cosa, segui{{NLINE}}la Stella Polare a {{COLRS,2}}nord{{COLRE}}…{{NPAGE}}Poi, quando riesci a{{NLINE}}vedere "Venere"{{NLINE}}direttamente ad ovest,{{NPAGE}}dirigiti ad {{COLRS,2}}ovest{{COLRE}}…{{NPAGE}}Continua verso ovest{{NLINE}}finché non riesci più{{NLINE}}a vedere "Venere"…{{NPAGE}}A quel punto vai di{{NLINE}}nuovo a {{COLRS,2}}nord{{COLRE}}…{{NPAGE}}Dopo aver camminato{{NLINE}}verso nord per circa{{NLINE}}tre notti, dovresti{{NPAGE}}riuscire a vedere l'oasi.
+Vuoi levare le tende?{{CHOIC,4,1,Prima riposati,Leva le tende,Non levare le tende}}
+C'è un diario…{{NLINE}}Ma non è il momento{{NLINE}}adatto ora.
+C'è un diario…{{NLINE}}Ma non è il momento{{NLINE}}adatto ora.
+Garr{{NLINE}}"Questo caldo deve essere{{NLINE}}stato troppo per lei…
+{{TXTBX,04}}Momo{{NLINE}}"Chi può biasimarla?{{NPAGE}}Combattere quel mostro{{NLINE}}dopo aver camminato per{{NLINE}}così tanti giorni…
+{{TXTBX,05}}Nina{{NLINE}}"Mi dispiace, Ryu…{{NPAGE}}Eravamo così vicini…
+Garr{{NLINE}}"Non saremo in grado di{{NLINE}}continuare con lei in{{NPAGE}}queste condizioni.
+Garr{{NLINE}}"Che possiamo fare,{{NLINE}}Ryu?
+"Non possiamo spostare{{NLINE}}Nina finché è in queste{{NLINE}}condizioni…
+"Nina sta bene?{{NPAGE}}Anch'io non sono{{NLINE}}esattamente in gran{{NLINE}}forma, ma…
+"puuuuuuuuu{{NPAGE}}{{COLRS,6}}Sembra preoccupato…{{COLRE}}
+"Uuuu…{{PAUSE}} mmmmm…{{NPAGE}}Mi dispiace…{{NLINE}}Non voglio rallentarvi in{{NLINE}}questo modo…
+"Non è colpa sua…{{NLINE}}Forse non siamo solo{{NLINE}}destinati a farcela…
+{{TXTBX,06}}Rei{{NLINE}}"Quanto è messa male la{{NLINE}}Principessa?
+{{TXTBX,06}}Rei{{NLINE}}"Giusto…{{NPAGE}}Ed eravamo anche così{{NLINE}}vicini…!
+{{TXTBX,06}}Rei{{NLINE}}"Immagino che…{{NPAGE}}Dovremmo utilizzare il{{NLINE}}rakda e ricominciare da{{NLINE}}capo.{{NPAGE}}Voglio dire, ormai{{NLINE}}sappiamo che strada{{NLINE}}fare, no?
+Non potrai andare da{{NLINE}}nessuna parte finché{{NLINE}}Nina non si riprenderà.
+I rakda…{{NPAGE}}Forti, robusti ed in{{NLINE}}grado di sopravvivere{{NLINE}}al deserto, possono{{NPAGE}}riportare al campo{{NLINE}}base chiunque si sia{{NLINE}}perso nel deserto…{{NPAGE}}Ma i rakda hanno anche{{NLINE}}un altro talento…
+La loro carne contiene{{NLINE}}acqua ed altre sostanze{{NLINE}}nutritive che possono{{NPAGE}}rianimare una persona{{NLINE}}colpita da un colpo di{{NLINE}}calore…
+ {{NLINE}}Ricevi carne di rakda
+Rei{{NLINE}}"Quindi… hai ucciso il{{NLINE}}rakda, eh?
+Rei{{NLINE}}"Non saremo più in grado{{NLINE}}di tornare indietro ora…{{NPAGE}}Sono stupito, Ryu…{{NPAGE}}Non credevo l'avresti mai{{NLINE}}fatto…
+Rei{{NLINE}}"Beh, sbrigati a portare la{{NLINE}}carne alla Principessa!
+Rei{{NLINE}}"Non preoccuparti…{{NLINE}}Ce la faremo!{{NPAGE}}Non moriremo in un{{NLINE}}postaccio del genere…{{NPAGE}}O almeno, non finché ci{{NLINE}}sei ancora te in giro…
+"…{{PAUSE}}…{{PAUSE}}…Mentre ti{{NLINE}}guardavo uccidere{{NLINE}}quel rakda…{{NPAGE}}Per qualche ragione,{{NLINE}}mi ha ricordato quella{{NLINE}}volta che abbiamo{{NPAGE}}combattuto insieme la{{NLINE}}Nue…{{NPAGE}}È strano, non credi?
+{{TXTBX,82}} {{NLINE}} {{NLINE}}Con il sacrificio{{NLINE}} {{NLINE}}della vita del rakda,{{NLINE}} {{NLINE}}Ryu riesce a salvare{{NLINE}} {{NLINE}}la vita a Nina…
+"Consumeremo tutte le{{NLINE}}energie camminando di{{NLINE}}giorno…
+"Consumeremo tutte le{{NLINE}}energie camminando di{{NLINE}}giorno…
+"Consumeremo tutte le{{NLINE}}energie camminando di{{NLINE}}giorno…
+"Consumeremo tutte le{{NLINE}}energie camminando di{{NLINE}}giorno…
+"Dobbiamo risparmiare{{NLINE}}quanta più acqua{{NLINE}}possibile…{{NPAGE}}Non ha senso usarla{{NLINE}}finché non ne avremo{{NLINE}}veramente bisogno…
+"Ne ho avuto abbastanza{{NLINE}}del deserto…
+"Odio il caldo!
+"pishuuuuu
+"Dove siamo diretti,{{NLINE}}esattamente?
+"Come va con l'acqua?
+"È molto più grande di{{NLINE}}quanto immaginassi…
+"Non c'è nient'altro che{{NLINE}}sabbia qui?
+"pupukiiii
+"Uh… non vorei dirlo…{{NLINE}}ma… ci siamo persi?
+"……
+"Non c'è niente qui…{{NLINE}}Dovremmo tornare{{NLINE}}indietro…
+"Sono sfinito!
+"pipiusuuu
+"Penso che dovremmo{{NLINE}}tornare indietro…
+"Siamo arrivati al{{NLINE}}massimo delle nostre{{NLINE}}possibilità…
+"Perché non usiamo il{{NLINE}}rakda e ce ne torniamo{{NLINE}}indietro?
+"Voglio andare a casa…
+"pupupuuuun
+"uuuhhhh…
+"Dovremmo arrenderci e{{NLINE}}tornare indietro…
+"Non abbiamo più acqua,{{NLINE}}vero?
+"Torniamo indietro…
+"pusun
+Puoi utilizzare il{{NLINE}}rakda per tornare{{NLINE}}al campo base…{{CHOIC,5,1,Non ritornare,Ritorna all'oasi,Ritorna alla fabbrica}}
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!
+Non abbiamo bisogno di{{NLINE}}riposare ora…{{NLINE}}Andiamo!

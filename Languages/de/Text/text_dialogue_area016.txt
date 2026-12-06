@@ -1,0 +1,34 @@
+Du hörst eine be-{{NLINE}}drohliche Stimme...
+Aus irgendeinem Grund{{NLINE}}möchtest Du nicht{{NLINE}}hochklettern...
+{{INSTS}} {{NLINE}}   Zedernwald.{{INSTE}}
+↙Westen{{NLINE}}   Daunamine.
+  Yrallien.
+Ein lebendiger und{{NLINE}}üppiger Wald! Als{{NLINE}}Jagdgebiet genutzt.
+Die Straße hoch zum{{NLINE}}Glausberg ist hübsch.{{NPAGE}}Aber achtet auf das{{NLINE}}Monster!!!
+Ein rauher Berg...{{NPAGE}}Wird meist von den{{NLINE}}Leuten gemieden...Der{{NLINE}}Ort, wo Nue lebte.
+Das Dorf, wo die{{NLINE}}Pachtbauern von{{NLINE}}McNeil leben.
+Des Bürgermeisters{{NLINE}}Ländereien. Reich an{{NLINE}}Weizen und Vieh.
+Eine der Haupt-{{NLINE}}straßen verbindet{{NLINE}}Wyndia mit den Minen.{{NPAGE}}Es gibt Hinweise auf{{NLINE}}Räuber, die hier re-{{NLINE}}gelmäßig auftauchen!
+Ein steiler Bergweg{{NLINE}}verbindet die Mine{{NLINE}}mit der Hauptstraße.
+Es gibt eine kleine{{NLINE}}Hütte hier.
+Ein menschenfressender{{NLINE}}Tiger soll angeblich{{NLINE}}hier im Wald leben.
+Das Dorf kämpft ums{{NLINE}}Ⅲberleben, seit McNeil{{NLINE}}verhaftet wurde.
+Durch Wyndia be-{{NLINE}}schütztes Gebiet, nach{{NLINE}}McNeils Verhaftung.
+Der riesige{{NLINE}}Yggdrasil-Baum wurde{{NLINE}}abgeholzt.
+Dieses hübsche Dorf{{NLINE}}lädt zum Verweilen{{NLINE}}ein...
+Der Wald ist sehr{{NLINE}}dicht.{{NPAGE}}Vermutlich kein guter{{NLINE}}Ort, um im Schlaf-{{NLINE}}anzug rumzulaufen.
+Die Brücke ist kaputt.{{NPAGE}}McNeil ist vermutlich{{NLINE}}zu geizig, um sie{{NLINE}}reparieren zu lassen!
+Es tummeln sich eine{{NLINE}}Menge Fische hier im{{NLINE}}Strom.{{NPAGE}}{{COLRS,4}}Ziel Fisch:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Es tummeln sich eine{{NLINE}}Menge Fische hier im{{NLINE}}Strom.{{NPAGE}}{{COLRS,4}}Ziel Fisch:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Es tummeln sich eine{{NLINE}}Menge Fische hier im{{NLINE}}Strom.{{NPAGE}}{{COLRS,4}}Ziel Fisch:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Du erkennst eine{{NLINE}}bekannte Form unter{{NLINE}}den Fischen.{{NPAGE}}{{COLRS,4}}Ziel Fisch:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Eine der meist be-{{NLINE}}suchten Angelstellen,{{NLINE}}voller großer Fische.{{NPAGE}}{{COLRS,4}}Ziel Fisch:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Du siehst ein{{NLINE}}duftendes Feld{{NLINE}}voller Blumen.
+Das Blumenfeld{{NLINE}}reagiert auf{{NLINE}}das Feendiadem.{{NPAGE}}Willst Du das {{COLRS,2}}Feen-{{NLINE}}diadem{{COLRE}} benutzen?{{CHOIC,0,0,Ja,Nein}}

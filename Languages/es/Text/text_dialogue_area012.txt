@@ -1,0 +1,17 @@
+{{TXTBX,05}}Garr  {{NLINE}}"¿Quieres ir solo?  
+{{TXTBX,05}}Garr  {{NLINE}}"¿Quieres ir solo?  
+{{TXTBX,05}}Garr{{NLINE}}"Hmmm...{{NPAGE}}Supongo que sabes{{NLINE}}algo más que yo{{NLINE}}sobre ese tigre...{{NPAGE}}En ese caso, te{{NLINE}}estaré esperando{{NLINE}}aquí
+"No creo que tengas{{NLINE}}ningún problema, {{NLINE}}pero ve con cuidado 
+{{TXTBX,06}}Rei{{NLINE}}"{{PAUSE}}...{{PAUSE}}...¿Ryu? {{NLINE}}¿Eres tú? 
+{{TXTBX,06}}Rei{{NLINE}}"¿Eras tú...con {{NLINE}}quien peleé? 
+{{TXTBX,06}}Rei{{NLINE}}"Ja...{{PAUSE}}¡Ja ja ja ja!{{NLINE}}¡¡Así que eras tú!!{{NPAGE}}¡Ja ja ja ja ja!
+{{TXTBX,06}}Rei{{NLINE}}"¿No es esto el colmo?{{NPAGE}}¡Jamás me imaginé que{{NLINE}}me vencerías tú, Ryu!{{NPAGE}}¡No me contuve en{{NLINE}}absoluto! 
+{{TXTBX,06}}Rei{{NLINE}}"Bueno...es decir...{{NPAGE}}Me alegra saber que{{NLINE}}estás bien, Ryu.{{NLINE}}Pensaba que...
+{{TXTBX,06}}Rei{{NLINE}}"Al otro lado del{{NLINE}}Camino Ogro, {{NPAGE}}hay un mercado negro.{{NPAGE}}Los tipos que quisieron{{NLINE}}matarnos--los que{{NLINE}}contrató McNeil--{{NPAGE}}vinieron de ahí... 
+{{TXTBX,06}}Rei{{NLINE}}"Me llevó un tiempo,{{NPAGE}}pero al fin les he{{NLINE}}localizado... Mantuve{{NLINE}}un ojo en el camino,{{NPAGE}}viendo quién iba al{{NLINE}}mercado o volvía de{{NLINE}}él 
+{{TXTBX,06}}Rei{{NLINE}}"Me dediqué a{{NLINE}}atacarles...{{NPAGE}}Pensaba que os{{NLINE}}vengaría a ti y{{NLINE}}a Teepo,{{NPAGE}}pero mira cómo he{{NLINE}}acabado...
+{{TXTBX,06}}Rei{{NLINE}}"Ahora me siento{{NLINE}}algo mejor...{{NPAGE}}sabiendo que al{{NLINE}}menos tú estás vivo{{NLINE}}y sano... 
+{{TXTBX,06}}Rei {{NLINE}}"¡Pero no pararé! {{NPAGE}}¡No hasta que enseñe a{{NLINE}}esos tipos a no meterse{{NLINE}}con mi familia!  
+Garr{{NLINE}}"¿Qué le sucedió al{{NLINE}}tigre come-hombres?
+Garr {{NLINE}}"¿A la aldea...?  
+"¡pío!" 

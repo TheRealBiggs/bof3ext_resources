@@ -1,0 +1,163 @@
+"Bienvenue à Tapa,{{NLINE}}le village{{NLINE}}de l'Urkanois."
+"Bienvenue à Tapa,{{NLINE}}le village{{NLINE}}de l'Urkanois."
+"Bienvenue,{{NLINE}}grand Garde."
+"Voici la salle{{NLINE}}de prière.{{NPAGE}}Une fois par jour,{{NLINE}}nous venons ici{{NLINE}}pour prier Dieu."
+"Avez-vous déjà{{NLINE}}rencontré le{{NLINE}}Patriarche, Garde?"
+"Reposez-vous en{{NLINE}}paix, voyageurs."
+"Et si ce n'était pas{{NLINE}}le Garde!{{NPAGE}}Votre présence{{NLINE}}nous honore."
+"Hé? {{PAUSE}}La Tour de{{NLINE}}l'Ange? Pourquoi?{{NPAGE}}C'est à l'est{{NLINE}}du village.{{NPAGE}}C'est un de{{NLINE}}nos sanctuaires."
+"Puisse Dieu être avec{{NLINE}}vous, Garde."
+"La tour à l'est du{{NLINE}}village doit être une{{NPAGE}}ruine de l'époque où on{{NLINE}}faisait la guerre,{{NLINE}}il y a des années."
+"Vous êtes un de ceux{{NLINE}}qui combattaient{{NLINE}}l'ennemi, exact?"
+"Ouaaaahhhhh!"
+"Sudama, le Patriarche{{NLINE}}de notre peuple, habite{{NLINE}}là au-dessus."
+"Le Patriarche vous{{NLINE}}attend là-haut, Garde{{NLINE}}Garr."
+"Le Patriarche{{NLINE}}médite.{{NPAGE}}Personne ne peut{{NLINE}}entrer."
+"Le Patriarche est{{NLINE}}en méditation. Mais{{NPAGE}}je suis sûr qu'il est{{NLINE}}prêt à vous voir,{{NLINE}}Garde."
+"Le village a cette{{NLINE}}architecture pour{{NPAGE}}que les ennemis ne{{NLINE}}puissent pas attaquer{{NLINE}}facilement."
+"Protégez-nous,{{NLINE}}puissant Garde."
+"Vous avez traversé{{NLINE}}le volcan? On dit{{NPAGE}}qu'un vieil homme{{NLINE}}fou habite{{NLINE}}là-bas.{{NPAGE}}Vous l'avez vu?"
+"Vous êtes de retour.{{NLINE}}Comment est le monde{{NLINE}}extérieur?"
+"Il y a longtemps,{{NPAGE}}une force maligne{{NLINE}}a essayé de détruire{{NLINE}}le monde. Un ange{{NPAGE}}est apparu pour{{NLINE}}assister l'Urkanois{{NPAGE}}dans le combat contre{{NLINE}}le Mal."
+"Je sais! Je sais!{{NLINE}}Cet ange était un{{NLINE}}Garde, pas vrai?"
+"Monsieur le professeur,{{NLINE}}que signifie 'maligne'?"
+"Nous apprenons{{NLINE}}l'histoire!"
+"Quand je suis assis là{{NLINE}}et médite, je sens{{NLINE}}que mon coeur se{{NPAGE}}purifie. C'est une{{NLINE}}façon de purifier{{NLINE}}coeur et esprit."
+"Quand je vous vois,{{NLINE}}Garde, je sens{{NPAGE}}la puissance et la{{NLINE}}majesté de Dieu."
+"Enfant, j'écoutais{{NLINE}}les histoires de{{NLINE}}Dieu et du Mal.{{NPAGE}}J'aimais les{{NLINE}}récits de{{NLINE}}combats."
+"Pourquoi ne{{NLINE}}dites-vous rien{{NLINE}}aux enfants? Ils{{NPAGE}}aimeraient sûrement{{NLINE}}entendre l'histoire{{NLINE}}d'un véritable ange."
+"Nous, Urkanois{{NLINE}}sommes toujours{{NLINE}}prêts à combattre{{NPAGE}}si le Mal frappe de{{NLINE}}nouveau le pays."
+"Avez-vous trouvé le{{NLINE}}Mal, Garde?"
+"N'est-ce pas agréable{{NLINE}}que le sol soit{{NLINE}}propre quand on le{{NPAGE}}balaie? C'est idiot,{{NLINE}}mais j'aime ça."
+"Garde! Quelque chose{{NLINE}}ne va pas? Pourquoi{{NLINE}}êtes-vous revenu?"
+"Par temps clair,{{NLINE}}on peut voir la{{NLINE}}tour d'ici."
+"Oh, Garde Garr,{{NLINE}}allez-vous à la{{NLINE}}tour?{{NPAGE}}Avez-vous{{NLINE}}déjà rencontré{{NLINE}}le Patriarche?"
+"Pas de problème.{{NPAGE}}Si ça arrive,{{NLINE}}tous les Gardes{{NLINE}}viendront nous aider."
+"Que ferons-nous si{{NLINE}}le Mal revient?"
+"Oh, Dieu puissant.{{NLINE}}Donne-nous la force et{{NLINE}}libère-nous du Mal.{{NPAGE}}Comme le monde est{{NLINE}}en paix, nous n'avons{{NPAGE}}pas besoin de prier{{NLINE}}aussi intensément,{{NLINE}}pas vrai?"
+"Le Patriarche habite{{NLINE}}là au-dessus."
+"Avez-vous déjà{{NLINE}}rencontré le{{NLINE}}Patriarche, Garde?"
+"Il nous est interdit{{NLINE}}de prononcer tout{{NLINE}}haut le nom de Dieu et{{NPAGE}}de nos ennemis."
+"Nous ne devons pas{{NLINE}}oublier nos prières à{{NPAGE}}Dieu. Même si{{NLINE}}le monde est{{NLINE}}libéré du Mal."
+"Après la victoire sur{{NLINE}}le Mal, presque tous{{NLINE}}les anges sont tombés{{NPAGE}}dans un sommeil{{NLINE}}profond."
+"Nos armes ont été{{NLINE}}bénies de Dieu."
+"As-tu besoin de{{NLINE}}quelque chose?"
+"Vous pourriez vous{{NLINE}}rafraîchir à la{{NLINE}}source.{{NPAGE}}Comme dans une auberge{{NLINE}}du monde extérieur."
+"Bienvenue. Nous{{NLINE}}n'avons pas la force{{NLINE}}de Dieu, mais nous{{NPAGE}}pouvons vous{{NLINE}}donner une autre force.{{NPAGE}}Voulez-vous{{NLINE}}boire un coup?"
+"Je ne pars pas en{{NLINE}}guerre ou{{NLINE}}quoi que ce soit.{{NPAGE}}Je n'ai pas besoin{{NLINE}}de boire."
+"Je suis devenu{{NLINE}}Garde de la tour, donc{{NPAGE}}je ferais mieux de{{NLINE}}boire un coup."
+"Je suppose que si{{NLINE}}nous étions aussi forts{{NLINE}}que les Gardes, nous{{NPAGE}}n'aurions pas besoin{{NLINE}}de boire, pas vrai?"
+"Ça ressemble drôlement{{NLINE}}à Garr."
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}..."
+"Ce lieu est pour ceux{{NLINE}}qui servent Dieu afin{{NLINE}}de se purifier."
+Ça paraît lourd, mais{{NLINE}}Garr pourrait{{NLINE}}sûrement le déplacer."
+{{TXTBX,05}}Sudama{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...C'est{{NLINE}}toi, Garr?"
+{{TXTBX,05}}Sudama{{NLINE}}"Bienvenue.{{NPAGE}}Tu es donc décidé{{NLINE}}à aider tes{{NLINE}}camarades?"
+Garr{{NLINE}}"Quelque chose comme{{NLINE}}ça, je pense."
+{{TXTBX,05}}Sudama{{NLINE}}"C'est donc vrai.{{NPAGE}}Il n'y a plus rien de{{NLINE}}mauvais sur terre."
+{{TXTBX,05}}Sudama{{NLINE}}"Je pense que votre in-{{NLINE}}tuition était mauvaise.{{NPAGE}}Cela veut dire qu'il{{NLINE}}est temps de partir{{NLINE}}pour votre sommeil{{NPAGE}}profond, Garde{{NLINE}}Garr."
+{{TXTBX,05}}Sudama{{NLINE}}Bon, {{PAUSE}}allez{{NLINE}}à la tour.{{NPAGE}}Je dis aux{{NLINE}}veilleurs que vous{{NLINE}}arrivez.
+{{TXTBX,05}}Sudama{{NLINE}}"Bonne chance, Garr."
+"Bienvenue à Tapa{{NLINE}}d'Urk, patrie du{{NLINE}}peuple d'Urk."
+"Bienvenue à Tapa{{NLINE}}d'Urk, patrie du{{NLINE}}peuple d'Urk."
+"Bienvenue à Tapa{{NLINE}}d'Urk, patrie du{{NLINE}}peuple d'Urk."
+"Bienvenue à Tapa{{NLINE}}d'Urk, patrie du{{NLINE}}peuple d'Urk."
+"Bienvenue à Tapa{{NLINE}}d'Urk, patrie du{{NLINE}}peuple d'Urk."
+"Voici la salle de{{NLINE}}prière, le Patriarche{{NLINE}}habite là au-dessus."
+"Vous a-t-on dit que{{NLINE}}le Garde est toujours{{NLINE}}avec nous?"
+"Vous voulez dire celui{{NLINE}}qui a déserté{{NLINE}}à la guerre?{{NPAGE}}Ou le Garde Garr?"
+"La Tour de l'Ange{{NLINE}}nous protège du{{NLINE}}Mal."
+"La Tour de l'Ange{{NLINE}}garde prisonnier un mal{{NLINE}}que nous combattons.{{NPAGE}}Lequel? Quel{{NLINE}}Mal, demandez-vous?{{NPAGE}}Nous ne pouvons{{NLINE}}pas en parler."
+"Parfois, notre Dieu{{NLINE}}apparaît à la{{NLINE}}Tour de l'Ange.{{NPAGE}}Pourtant, personne ne{{NLINE}}l'y a vu ces derniers{{NLINE}}temps."
+"Il y a aussi un Garde{{NLINE}}qui a disparu pendant{{NLINE}}la Grande Guerre."
+"Je sais, je sais!{{NPAGE}}C'était le Garde{{NLINE}}Gaist,hein,{{NPAGE}}Monsieur le{{NLINE}}professeur?"
+"Nous étudions{{NLINE}}l'histoire."
+"Hum, je vois.{{NLINE}}Intéressant{{NLINE}}à savoir."
+"Je médite."
+"Je fais justement{{NLINE}}une corde."
+"Je paresse."
+"On me dit qu'il y a un{{NLINE}}village sur la falaise{{NLINE}}à l'ouest d'ici."
+"Apparemment, on ne{{NLINE}}peut prendre la route{{NLINE}}qu'à marée basse."
+"Merci.{{NLINE}}Que Dieu vous garde."
+"Si le Mal devait{{NLINE}}revenir, je serais{{NPAGE}}Garde et je{{NLINE}}vous protégerais!"
+"Scrich scrich scrich!"
+"Surprenant qu'ils{{NLINE}}soient tous au{{NLINE}}courant de leurs{{NPAGE}}histoires de Dieu{{NLINE}}et du Mal.{{NPAGE}}Je ne dois bien sûr{{NLINE}}pas dire ça trop haut,{{NLINE}}mais..."
+"Ouuf."
+"Cui-cui."
+"Tuiiit."
+"C'est ici qu'habite{{NLINE}}notre Patriarche{{NLINE}}Sudama."
+"Zzz..."
+"Le Patriarche a{{NLINE}}beau avoir l'air de{{NLINE}}dormir. Je suis{{NPAGE}}sûr qu'il médite{{NLINE}}sur le monde{{NLINE}}autour de lui."
+"C'est ici que se{{NLINE}}purifient les{{NLINE}}serviteurs de Dieu."
+On dirait Garr.
+"Ce monde vit parce{{NLINE}}que les Gardes l'ont{{NLINE}}sauvé du Mal. Nous{{NPAGE}}devons penser{{NLINE}}à leur dédier nos{{NLINE}}prières."
+"Cherches-tu des armes?{{NLINE}}Les nôtres ont été{{NLINE}}bénies par Dieu!"
+"Vous faut-il{{NLINE}}des objets?"
+"Nous devons toujours{{NLINE}}veiller à ce que le{{NLINE}}Mal, prisonnier de{{NPAGE}}la Tour de l'Ange, ne{{NLINE}}se ravive pas."
+"Le Mal ne m'inquiète{{NLINE}}pas tant que je suis{{NLINE}}heureux."
+"Les gens qui prient{{NLINE}}sont moins nombreux{{NLINE}}qu'avant. Je pense que{{NPAGE}}c'est le cours normal{{NLINE}}des choses."
+"Fatigué? Nous pouvons{{NLINE}}t'encourager!"
+"Miaou?"
+"Veux-tu te{{NLINE}}rafraîchir?{{NLINE}}Entre!"
+"Garde!{{NLINE}}Vous êtes encore là?"
+"Salut, Garde.{{NLINE}}Voulez-vous voir{{NLINE}}le Patriarche?"
+"Ah, Garde.{{NLINE}}Nous parlions{{NLINE}}justement de vous."
+"Garde, vous ne{{NLINE}}retournez donc pas{{NLINE}}à la Tour de l'Ange?"
+"Garde Garr!{{NPAGE}}Nous parlions justement{{NLINE}}du Garde lâche."
+"Garde Garr.{{NLINE}}On m'a dit que{{NLINE}}vous viviez{{NPAGE}}dans les rochers{{NLINE}}à l'ouest?"
+"C'est le bruit qui{{NLINE}}court."
+"Puisse Dieu être avec{{NLINE}}vous, Garde."
+"Si le Mal revient,{{NLINE}}moi aussi, je me{{NLINE}}ferai Garde!"
+"Ils parlent tous de{{NLINE}}Dieu et du Mal.{{NPAGE}}Ce n'est qu'un{{NLINE}}tas de légendes!{{NPAGE}}Pourquoi le Garde ne{{NLINE}}revient-il pas{{NLINE}}à la Tour?"
+"Bienvenue,{{NLINE}}GardeGarr."
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}..."
+{{TXTBX,05}}Sudama{{NLINE}}"...Garr?"
+{{TXTBX,05}}Sudama{{NLINE}}"Vous êtes encore là?{{NPAGE}}N'ayez pas peur Garde,{{NLINE}}le Mal n'existe plus.{{NPAGE}}Il est temps{{NLINE}}de vous reposer."
+{{TXTBX,05}}Sudama{{NLINE}}"Qu'y a-t-il? Votre{{NLINE}}mission est terminée."
+{{TXTBX,06}}Garr{{NLINE}}"Honorable Patriarche.{{NPAGE}}Dieu n'est pas apparu{{NLINE}}dans la tour."
+{{TXTBX,05}}Sudama{{NLINE}}"C'est parce qu'il{{NLINE}}subsiste un doute dans{{NPAGE}}votre coeur! Il{{NLINE}}faut vous libérer de{{NLINE}}vos doutes!{{NPAGE}}Sauf si vous voulez{{NLINE}}finir comme Gaist."
+{{TXTBX,06}}Garr{{NLINE}}"Oh, honorable..{{NPAGE}}Savez-vous où est{{NLINE}}Gaist?"
+{{TXTBX,06}}Garr{{NLINE}}"Dites-le moi,{{NLINE}}oh, Patriarche.{{NPAGE}}Je dois voir Gaist{{NLINE}}pour me libérer{{NLINE}}de mes doutes!"
+{{TXTBX,05}}Sudama{{NLINE}}"Au-delà de la caverne{{NLINE}}de la mer,{{NPAGE}}vers l'ouest.{{NLINE}}On m'a dit qu'un Garde{{NPAGE}}qui a refusé de{{NLINE}}combattre vit là-bas."
+{{TXTBX,05}}Sudama{{NLINE}}"Mais, Garr...{{NPAGE}}Vous ne devez pas{{NLINE}}devenir comme{{NLINE}}Gaist.{{NPAGE}}Préservez votre foi!{{NLINE}}Ne doutez pas de la{{NLINE}}sagesse de Dieu!"
+"Allez vers l'ouest.{{NLINE}}vous y trouverez{{NLINE}}Gaist."
+"Libérez-vous de{{NLINE}}vos doutes, Garr."
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+"Notre Dieu nous apprend{{NLINE}}à combattre le mal{{NPAGE}}partout où nous le{{NLINE}}trouvons.{{NPAGE}}Même maintenant{{NLINE}}où le monde est{{NLINE}}libéré du Mal, nous{{NPAGE}}devons être armés{{NLINE}}et rester forts."{{NPAGE}}Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+Voyageur, nous pouvons{{NLINE}}t'enseigner la sagesse{{NLINE}}de Dieu.{{CHOIC,0,0,Oui,Non}}
+Hondara{{NLINE}}"Je vois que vous êtes{{NLINE}}sages et avisés. Bien,{{NPAGE}}continuez et{{NLINE}}exercez-vous pour{{NLINE}}accéder à la{{NPAGE}}sagesse de{{NLINE}}Dieu!"
+Hondara{{NLINE}}"C'est faux.{{NPAGE}}Vous attendez trop{{NLINE}}la mort de vos{{NLINE}}ennemis. J'ai{{NPAGE}}appris qu'il y a{{NLINE}}quelque part dans{{NLINE}}le monde un combat{{NPAGE}}qui permet au{{NLINE}}guerrier de{{NLINE}}combattre sans{{NPAGE}}tuer ses{{NLINE}}ennemis. Même{{NPAGE}}si vous combattez{{NLINE}}le Mal au nom de{{NLINE}}Dieu, vous devez{{NPAGE}}respecter et{{NLINE}}préserver la vie."
+Au revoir{{NLINE}}et que Dieu soit{{NLINE}}avec vous."
+"Dieu est toujours{{NLINE}}avec nous.{{NPAGE}}Que puis-je faire{{NLINE}}pour vous?"
+Quelqu'un veut-il{{NLINE}}s'entraîner?{{CHOIC,1,0,Oui,Non}}
+Mais vous suivez tous{{NLINE}}les enseignements{{NLINE}}de Dieu!
+Tu veux abandonner{{NLINE}}les enseignements{{NLINE}}de Dieu?{{CHOIC,2,0,Oui,Non}}
+Mais aucun de vous ne{{NLINE}}suit les enseignements{{NLINE}}de Dieu.
+"{{PRMTR,0}} désormais,{{NLINE}}vous êtes, comme moi,{{NLINE}}un disciple de Dieu!"
+Quelqu'un d'autre{{NLINE}}veut suivre les{{NLINE}}enseignements de Dieu?{{CHOIC,3,0,Oui,Non}}
+C'est regrettable,{{NLINE}}mais {{PRMTR,0}} s'est détourné{{NLINE}}de la lumière.
+Quelqu'un d'autre veut{{NLINE}}abandonner les{{NLINE}}enseignements de Dieu?{{CHOIC,4,0,Oui,Non}}
+En reconnaissance{{NLINE}}de votre entraînement{{NLINE}}constant et de votre{{NPAGE}}foi en Dieu, je vous{{NLINE}}remets ce cadeau!{{NPAGE}}{{PRMTR,0}} a appris{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Qui veut devenir apprenti?
+Qui ne veut plus être apprenti?
+Est-ce acceptable?        Oui Non
+Veux-tu abandonner?       Oui Non

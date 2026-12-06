@@ -1,0 +1,130 @@
+{{TXTBX,81}}   Spring in McNeil{{DURTN,32}}
+"Primavera...ah
+"Parece que esta vez{{NLINE}}tendremos buena{{NLINE}}cosecha.{{NPAGE}}¡Eso significa que{{NLINE}}podemos estar{{NLINE}}tranquilos!
+"No sólo nos tenemos{{NLINE}}que preocupar de la{{NLINE}}cosecha...{{NPAGE}}En el campo, también{{NLINE}}hay impuestos que{{NLINE}}pagar...{{NPAGE}}Me gustaría mudarme{{NLINE}}a una ciudad real...{{NLINE}}como Wyndia
+"No sois tan malos {{NLINE}}como yo creía...  {{NLINE}}¡Buen trabajo! 
+"¿Qué hacéis a estas {{NLINE}}horas de la noche? {{NPAGE}}¿Dormir por el día y{{NLINE}}estar despierto de {{NLINE}}noche? Qué tontería.. 
+"Ya sé, ya sé... {{NPAGE}}Ya que nos habéis{{NLINE}}ayudado, os daré un{{NLINE}}trato especial. 
+"No creí que fuéseis{{NLINE}}a conseguirlo...{{NPAGE}}Supongo que ahora{{NLINE}}tendré que trataros{{NLINE}}como a los demás{{NPAGE}}clientes, ¿eh?
+"¿Eh? ¿Queréis algunas{{NLINE}}armas? ¿Qué vais a{{NLINE}}perseguir ahora?  
+"Aún en primavera, es{{NLINE}}agradable sentarse{{NLINE}}junto al fuego
+"No estoy vagueando...{{NLINE}}Estoy descansando...{{NLINE}}zzzzz..
+"(sigh)...{{NPAGE}}Me pregunto si el Sr. {{NLINE}}McNeil podría bajar {{NLINE}}los impuestos... 
+"¿Qué? ¿Un viaje hasta{{NLINE}}Wyndia?  {{NPAGE}}¡No podríamos aspirar{{NLINE}}a algo así!  
+"Creo que si compartes {{NLINE}}tu cosecha y la guardas{{NLINE}}aquí, siempre serás  {{NPAGE}}pobre...  
+"Sheesh...
+"Apuesto a que McNeil {{NLINE}}tiene montañas de {{NLINE}}dinero...{{NPAGE}}¿Y yo? ¡Yo no tengo{{NLINE}}nada!
+"¡¡Eh, patanes!!{{NPAGE}}¡Sí que tenéis valor,{{NLINE}}para mostrar vuestras{{NLINE}}caras por aquí!
+"¿Loki?{{NLINE}}Creo que fue a la {{NLINE}}granja 
+"Entráis en la casa{{NLINE}}del Sr. McNeil y{{NLINE}}tomáis su dinero..{{NPAGE}}y lo soltáis por{{NLINE}}todo el pueblo...{{NPAGE}}¿En qué estabais{{NLINE}}pensando?
+"Me despierto, y veo{{NLINE}}el dinero ahí en la{{NLINE}}puerta..{{NPAGE}}Luego llega corriendo{{NLINE}}desde la mansión uno{{NLINE}}de los hombres del{{NPAGE}}alcalde..{{NPAGE}}Es otra de vuestras{{NLINE}}bromas, ¿verdad?
+"Lo siento--no hay {{NLINE}}nada para ti
+"¿Yo? Yo no he cogido{{NLINE}}nada...{{NPAGE}}Si os referís al dinero{{NLINE}}que encontré, se lo {{NLINE}}devolví al Sr. McNeil
+"¡Por vuestra culpa, {{NLINE}}ahora McNeil cree que{{NLINE}}todos somos ladrones! 
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Teepo{{NLINE}}"Qué raro... no hay{{NLINE}}nadie aquí... {{NPAGE}}Les dije a todos que{{NLINE}}hoy vendríamos a la {{NLINE}}aldea...  
+Rei{{NLINE}}"¿Habías ido{{NLINE}}diciéndolo por ahí?{{NPAGE}}¡Lo sabía!
+Teepo{{NLINE}}"Je je...  
+Rei{{NLINE}}"Hey, Teepo..{{NLINE}}¿Qué ocurre aquí?
+{{TXTBX,05}}Hombre{{NLINE}}"Rei..
+{{TXTBX,05}}Anciano{{NLINE}}"¿Es cierto lo que{{NLINE}}dicen? {{NPAGE}}¿Vosotros tres {{NLINE}}matasteis al Nue?
+Rei{{NLINE}}"Bueno... um.. {{PAUSE}}Sí
+{{TXTBX,06}}Hombre  {{NLINE}}"Así que Bunyan decía {{NLINE}}la verdad...  
+{{TXTBX,06}}Anciana{{NLINE}}"¿Arriesgasteis{{NLINE}}vuestras vidas...{{NPAGE}}por nosotros?
+Rei{{NLINE}}"Sí... Podria decirse{{NLINE}}así...  
+{{TXTBX,06}}Jefe aldea{{NLINE}}"¡¡Bien hecho!!
+{{TXTBX,06}}Jefe aldea{{NLINE}}"Parece que os {{NLINE}}juzgamos mal, chicos..{{NPAGE}}Lo sentimos...{{PAUSE}}y os{{NLINE}}lo agradecemos... 
+Anciana{{NLINE}}"¡De verdad, gracias!{{NPAGE}}Si hubiese sabido{{NLINE}}antes que erais así..{{NLINE}}bueno, entonces... 
+Hombre{{NLINE}}"¡Ya no tendréis que{{NLINE}}seguir robando! {{NPAGE}}Nosotros os daremos{{NLINE}}comida. ¡No tenéis{{NLINE}}más que pedirla! 
+{{TXTBX,05}}Rei{{NLINE}}"¿No es esto el{{NLINE}}colmo...?{{NPAGE}}¿Qué te parece todo{{NLINE}}esto? ¡Ahora somos{{NLINE}}héroes!
+{{TXTBX,06}}Teepo{{NLINE}}"No se tú...{{NPAGE}}pero yo ahora me{{NLINE}}siento alguien{{NLINE}}importante..
+"Je je...{{PAUSE}}{{NLINE}}Vosotros sois{{NLINE}}diferentes.{{NPAGE}}Estoy impresionado...{{NLINE}}En serio... lo estoy.
+"¿Yo? Mi nombre es{{NLINE}}Loki. Parece que sois{{NLINE}}{{COLRS,2}}héroes{{COLRE}}, ¿eh?{{NPAGE}}Salvasteis la aldea,{{NLINE}}¿no?{{NPAGE}}Sip, es cierto que {{NLINE}}sois héroes... {{NLINE}}sip, {{PAUSE}} sí, correcto
+"Sip, sí que sois{{NLINE}}diferentes... Es decir,{{NLINE}}matasteis a ese Nue,{{NPAGE}}algo que nadie había {{NLINE}}podido hacer...{{NPAGE}}{{PAUSE}}...{{PAUSE}}...Por eso, al{{NLINE}}ver que sois tan{{NLINE}}fuertes...{{PAUSE}} {{NPAGE}}quiero pediros vuestra{{NLINE}}ayuda... {{CHOIC,0,0,¡Sí!,No...}}
+"¡Oh! ¿Me ayudaréis?{{NLINE}}¡Sabía que lo haríais!{{NPAGE}}Al final del camino,{{NLINE}}hay una granja con{{NLINE}}una pequeña choza...{{NPAGE}}Nos veremos luego {{NLINE}}allí...¿de acuerdo?{{NLINE}}¡Tenemos un trato!
+"¿Eh..?{{PAUSE}} ¿Qué queréis{{NLINE}}decir? {{NPAGE}}Pensé que los héroes{{NLINE}}se dedicaban a ayudar{{NLINE}}a la gente....
+Id a la choza al final {{NLINE}}del camino. Allí   {{NLINE}}hablaremos...     
+"Sólo escucha lo que{{NLINE}}te voy a decir...{{NPAGE}}No te hara daño{{NLINE}}hacerlo, ¿verdad?{{CHOIC,1,1,Vaaale,¡Dije NO!  }}
+{{TXTBX,81}}Los heroes del Bosque{{NLINE}}  Cedar no lo sabian, {{NLINE}}     pero...   {{DURTN,48}}
+{{TXTBX,81}}  sus verdaderos {{NLINE}}problemas empezarían{{NLINE}} al dia siguiente...{{DURTN,48}}
+"Parece que se dejaron{{NLINE}}llevar demasiado por{{NLINE}}la ira, ¿no crees?   
+"Parece que se dejaron{{NLINE}}llevar demasiado por{{NLINE}}la ira, ¿no crees?   
+"Aún creo que el{{NLINE}}Sr. McNeil se ha{{NLINE}}excedido...{{NPAGE}}Es decir, quemar{{NLINE}}vuestra casa de esa{{NLINE}}forma...
+"Seguro que a Rei le{{NLINE}}pareció divertido...{{NPAGE}}Pero aun así, no {{NLINE}}debieron haber ido {{NLINE}}tras Lord McNeil... 
+"¿Loki?{{NLINE}}No lo sé...{{NPAGE}}No le he visto por{{NLINE}}aquí estos días..
+"Sí, todos odiamos {{NLINE}}pagar impuestos...{{NPAGE}}¡Pero sabemos lo que{{NLINE}}nos puede pasar si {{NLINE}}intentamos hacer algo!
+"Claro, eran un  {{NLINE}}grupo de chicos  {{NLINE}}ruidosos, pero...{{NPAGE}}Es decir... ¿fueron{{NLINE}}manipulados? 
+"Claro, te venderé{{NLINE}}armas, pero ándate con{{NLINE}}más cuidado esta vez
+"Yo te venderé objetos{{NLINE}}y herramientas. 
+"Ya no tengo que{{NLINE}}preocuparme de que me{{NLINE}}roben mis ganancias...{{NPAGE}}Ahora deja de merodear{{NLINE}}por aquí, ¿me oyes? 
+"Hemos venido a{{NLINE}}capturar al alcalde{{NLINE}}tirano
+"¡Señor!{{NPAGE}}¿Se deshará de ese{{NLINE}}tigre come-hombres{{NLINE}}también? 
+"¡No veo nada! {{NLINE}}¡No oigo nada! {{NLINE}}¡Y no sé nada! 
+"Cierto..
+"Ya veo...devolvieron{{NLINE}}a la gente el dinero{{NLINE}}de los impuestos
+"Exacto... Fueron unos{{NLINE}}chicos quienes lo{{NLINE}}devolvieron... {{NPAGE}}Ahora que lo pienso,{{NLINE}}quizás no lo hicieron{{NLINE}}con mala intención...
+"¡Con razón los{{NLINE}}impuestos eran{{NLINE}}tan altos aquí! {{NPAGE}}¡McNeil se quedaba{{NLINE}}con el dinero! 
+"guau 
+"Se lo estoy{{NLINE}}diciendo...{{NPAGE}}El alcalde nos estafa,{{NLINE}}y un tigre come-hombres{{NLINE}}anda suelto... {{NPAGE}}¿Qué harán al respecto?{{NPAGE}}¿No se supone que{{NLINE}}vienen a protegernos?
+"S{{PAUSE}}-sí, bueno, pero{{NLINE}}sabes, humm... 
+"No me importa lo que {{NLINE}}hizo McNeil...  {{NPAGE}}Yo sólo vendo armas
+"Quizás sigamos con la{{NLINE}}investigación por un{{NLINE}}tiempo... {{NPAGE}}Sabemos que el {{NLINE}}alcalde tiene algunos{{NLINE}}contactos sospechosos,{{NPAGE}}y queremos descubrirlos{{NLINE}}a todos, ¿sabes?  
+¡Tenemos sólo el {{NLINE}}mejor material! 
+"Hmmmm...{{NPAGE}}Justo como pensaba--{{NLINE}}no hay mucho que ver{{NLINE}}en estos sitios...{{NPAGE}}Oh, bueno... 
+Creo que es{{NLINE}}bastante linda...
+"Las tropas de {{NLINE}}Wyndia no vinieron{{NLINE}}a por ese tigre...{{NPAGE}}Vinieron a arrestar{{NLINE}}al alcalde... 
+Garr{{NLINE}}"Hmm...Sería agradable{{NLINE}}dormir en una cama{{NPAGE}}para variar...{{NLINE}}¿Hay una posada? 
+"¡Bienvenidos! {{NLINE}}¿Pasaréis la noche {{NLINE}}aquí?  
+{{TXTBX,05}}Anciana{{NLINE}}"Hay problemas en la{{NLINE}}aldea McNeil...{{NPAGE}}Un tigre salvaje{{NLINE}}anda suelto,{{NPAGE}}y el alcade está bajo{{NLINE}}investigación por{{NLINE}}algo que hizo...{{NPAGE}}Pero mi local sigue{{NLINE}}abierto--tengo que{{NLINE}}ganarme el pan, ¿eh?
+{{TXTBX,06}}Garr{{NLINE}}"Un tigre, ¿eh?{{NPAGE}}Me pregunto si será el{{NLINE}}mismo que se nos escapó{{NLINE}}en el Camino Ogro
+{{TXTBX,05}}Anciana {{NLINE}}"¿¡Escapó!? ¿¡Entonces {{NLINE}}no le matásteis!? 
+{{TXTBX,06}}Garr {{NLINE}}"¿Deberíamos...?  
+{{TXTBX,05}}Anciana {{NLINE}}"Hace unos días, {{NLINE}}vimos a ese tigre  {{NPAGE}}lastimado...¡Huyó {{NLINE}}hacia el Bosque Cedar,{{NLINE}}al norte de aquí!  
+{{TXTBX,05}}Anciana{{NLINE}}"No os estoy acusando{{NLINE}}ni nada... {{NPAGE}}¡Pero no deberíais {{NLINE}}acercaros al bosque! {{NPAGE}}¡No hay nada más {{NLINE}}peligroso que cazar{{NLINE}}un animal herido! 
+{{TXTBX,06}}Garr{{NLINE}}"Quizás no tengamos{{NLINE}}la culpa, pero, {{NPAGE}}¿Les gustaría que{{NLINE}}nos encargáramos{{NLINE}}nosotros del tigre?
+{{TXTBX,05}}Anciana {{NLINE}}"¿En serio? ¡Oh, eso{{NLINE}}sería maravilloso! {{NPAGE}}¡Os haré un descuento{{NLINE}}especial para{{NLINE}}agradecéroslo!  
+{{TXTBX,05}}Anciana{{NLINE}}"Buena suerte
+"¡Sí, sí, está abierto!{{NPAGE}}¡Pero no creáis que {{NLINE}}vais a tener siempre {{NLINE}}un descuento!   
+"Je je je...Es cierto,{{NLINE}}señor... {{NPAGE}}El alcalde McNeil no {{NLINE}}hace nada bueno desde{{NLINE}}hace años...¡Sí, señor!
+"Parece que este tipo {{NLINE}}le guarda rencor a  {{NLINE}}McNeil por alguna razón
+"¡Auch! ¡Auch!...{{NLINE}}Duele...¡¡Duele!! 
+"¡No puedo creerlo! {{NLINE}}¡Delante de nuestros{{NLINE}}ojos! 
+"Alguien pasó{{NLINE}}corriendo y agredió{{NLINE}}a este hombre... {{NPAGE}}¡Y después corrió {{NLINE}}hacia la mansión! 
+"Me pregunto si {{NLINE}}ese era Rei... {{NPAGE}}¡Oh, no! ¡Debe haber{{NLINE}}vuelto para vengarse{{NLINE}}de nosotros...!  
+"Creo que este hombre{{NLINE}}hizo enfadar a alguien{{NLINE}}de alguna manera 
+"Me pregunto...¿qué{{NLINE}}debería cenar esta{{NLINE}}noche? 
+"Me pregunto...¿qué{{NLINE}}debería cenar esta{{NLINE}}noche? 
+"Ahora que lo{{NLINE}}pienso....{{NPAGE}}Los únicos que{{NLINE}}compraban armas por{{NLINE}}aquí eran aquellos{{NPAGE}}pequeños pillos... 
+"Ahora que lo {{NLINE}}mencionas, ¿a dónde {{NLINE}}habrá ido Loki...?  
+"(suspiro)...No creo {{NLINE}}que los impuestos {{NLINE}}vayan a bajar... 
+"Echad un vistazo...{{NLINE}}Tenemos una gran{{NLINE}}selección de objetos.
+"¡Hola!  
+"Déjame decirte...{{NPAGE}}Verás tantas cosas,{{NLINE}}si vives lo{{NLINE}}suficiente...
+"¿El alcalde de aquí,{{NLINE}}McNeil? Da un poco{{NLINE}}de miedo... 
+"¡Cuando crezca, seré{{NLINE}}un soldado y pelearé{{NLINE}}con los malos!
+"Hay rumores de{{NLINE}}que el Sr. McNeil{{NLINE}}tiene...contactos...{{NPAGE}}Sabéis de lo que{{NLINE}}hablo, ¿no? 
+"Parece que Loki huyó{{NLINE}}una vez más...  {{NPAGE}}Esta vez le han {{NLINE}}aporreado tan fuerte{{NLINE}}que quizás nunca vuelva
+"Quizás la vida sea{{NLINE}}más fácil a partir{{NLINE}}de ahora...
+"Si cambian al alcalde,{{NLINE}}¿cambiará también el{{NLINE}}nombre de la aldea? 
+"¡No entréis de esa{{NLINE}}manera cuando estoy {{NLINE}}limpiando! 
+"Yo pagaría impuestos{{NLINE}}caros...{{NPAGE}}Si la Princesa Nina{{NLINE}}fuese la alcaldesa...
+"Esta es la aldea que{{NLINE}}antes era conocida{{NLINE}}como Aldea McNeil
+"Al fin y al cabo, no{{NLINE}}creo que importe quién{{NLINE}}sea el alcalde...{{NPAGE}}Seguiremos viviendo{{NLINE}}aquí y trabajando{{NLINE}}aqui, ¿no es cierto?
+"He venido a ver qué{{NLINE}}ocurría, pero ya ha{{NLINE}}terminado todo...
+"Ah...{{NPAGE}}Creo que nuestro{{NLINE}}propósito en la vida{{NLINE}}es ser granjeros...
+"Estaba preocupado {{NLINE}}sobre lo que pasaria{{NLINE}}no estando el alcalde...{{NPAGE}}Pero creo que nada ha{{NLINE}}cambiado mucho. 
+"Hace un buen tiempo,{{NLINE}}¿no creéis?
+"Las cosas van mucho {{NLINE}}mejor ahora que tenemos{{NLINE}}a un oficial de Wyndia{{NPAGE}}en la aldea. 
+"Parece que tendremos{{NLINE}}una buena siembra...{{NPAGE}}No puedo esperar a {{NLINE}}ver la cosecha
+"La luz del sol es muy{{NLINE}}agradable, ¿no crees?
+"Usamos solo los {{NLINE}}mejores colchones,{{NLINE}}para que sea seguro{{NPAGE}}que pasen una buena{{NLINE}}noche. 
+"¡Bienvenido! Tenemos{{NLINE}}todo tipo de medicina{{NLINE}}en esta tienda.  
+"Las armas te dan{{NLINE}}poder. Asegúrate de{{NLINE}}comprar lo mejor

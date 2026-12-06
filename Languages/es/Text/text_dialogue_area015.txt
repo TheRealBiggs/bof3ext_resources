@@ -1,0 +1,94 @@
+{{TXTBX,81}}McNeil Manor, spring{{DURTN,32}}
+"Ese reparador... {{NLINE}}Dice que no cobra {{NLINE}}mucho...{{NPAGE}}Pero el gobernador es{{NLINE}}muy exigente, así{{NLINE}}que no creo que{{NPAGE}}sea capaz de mantener{{NLINE}}el bajo costo...
+"Sois vosotros los {{NLINE}}que acabaron con el {{NLINE}}monstruo, ¿no?{{NPAGE}}Si sois tan fuertes,{{NLINE}}¿por qué andáis por{{NLINE}}ahí robando a la {{NPAGE}}gente, eh? 
+"El gobernador sólo{{NLINE}}pagará si puede estar{{NLINE}}seguro que {{NPAGE}}ningún ladrón podrá{{NLINE}}traspasar el nuevo{{NLINE}}muro.
+"Espera...¿entonces eso{{NLINE}}significa que no nos{{NPAGE}}pagarán hasta que{{NLINE}}alguien entre?{{NPAGE}}¿Eh?{{NPAGE}}Es decir, ¿si alguien{{NLINE}}logra entrar no nos{{NLINE}}pagarán?{{NPAGE}}Eso significa{{NLINE}}que nunca nos pagarán{{NLINE}}entonces, ¿o no?
+"Gracias por deshaceros{{NLINE}}del monstruo...{{NPAGE}}Pensé que sólo érais{{NLINE}}un grupo de gamberros,{{NPAGE}}pero vosotros, chicos,{{NLINE}}no sois tan malos {{NLINE}}como parecíais. 
+"¿Qué estáis haciendo{{NLINE}}aquí, hmmm?{{NPAGE}}No habréis venido con{{NLINE}}la intención de robar{{NLINE}}al Gobernador, ¿eh? 
+"McNeil no nos paga{{NLINE}}lo que nos merecemos...{{NPAGE}}Aún cuando hemos hecho{{NLINE}}un gran trabajo con{{NLINE}}este muro suyo..
+"¿Eh? ¿El nuevo muro?{{NPAGE}}Creo que está al {{NLINE}}norte.. pero no podréis{{NLINE}}entrar por ese camino..{{NPAGE}}Los reparadores {{NLINE}}hicieron un gran {{NLINE}}trabajo. 
+"Jeje...Buena suerte{{NPAGE}}Si os cansáis, venid{{NLINE}}a descansar cuando{{NLINE}}queráis..{{CHOIC,0,1,Dormir,Seguir}}
+Loki {{NLINE}}"Cuando os recuperéis,{{NLINE}}intentadlo otra vez..{{NPAGE}}¡Pronto llegará el día{{NLINE}}en el que podré {{NLINE}}disfrutar la vida{{NPAGE}}sin preocuparme por{{NLINE}}el trabajo!
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"Existe un rumor de que{{NLINE}}uno de nosotros dejó{{NLINE}}entrar a los ladrones..{{NPAGE}}¿Será cierto ese{{NLINE}}rumor?
+"El alcalde está{{NLINE}}muy enojado porque{{NLINE}}esos ladrones se{{NPAGE}}burlaron de él...  
+"Los aldeanos tuvieron{{NLINE}}la sensatez de devolver{{NLINE}}el dinero robado{{NPAGE}}pero hara falta{{NLINE}}mas que eso para{{NLINE}}curar el orgullo del{{NPAGE}}alcalde...        
+"¡Alguien entró en la {{NLINE}}mansion! {{NPAGE}}¡Ya no me van a pagar!{{NLINE}}¡Estoy arruinado!  
+"Es cierto que hay{{NLINE}}altos impuestos.. {{NPAGE}}Pero es mejor pagarlos{{NLINE}}que enfurecer a McNeil{{NLINE}}y quedarnos sin {{NPAGE}}trabajo... 
+"Sólo entre nosotros..{{NPAGE}}He oído rumores de que{{NLINE}}McNeil está relacionado{{NLINE}}con gente bastante{{NPAGE}}sospechosa, si sabéis{{NLINE}}lo que significa...
+"¡No puedo creer que{{NLINE}}alguien pasara {{NPAGE}}a través del {{NLINE}}{{COLRS,2}}muro {{COLRE}}perfecto!  
+ ¡No roben las vacas! 
+"Haré un buen trabajo {{NLINE}}de aquí en adelante...{{NPAGE}}¡Si la cago, quién{{NLINE}}sabe qué me haría el{{NLINE}}jefe! 
+"Haré un buen trabajo {{NLINE}}de aquí en adelante...{{NPAGE}}¡Si la cago, quién{{NLINE}}sabe qué me haría el{{NLINE}}jefe! 
+"Haré un buen trabajo {{NLINE}}de aquí en adelante...{{NPAGE}}¡Si la cago, quién{{NLINE}}sabe qué me haría el{{NLINE}}jefe! 
+"Me pregunto a quién{{NLINE}}contrató el alcalde {{NLINE}}para que se encargara{{NPAGE}}de Rei...
+"Sólo entre nosotros...{{NPAGE}}Parece que los rumores{{NLINE}}sobre los contactos{{NLINE}}del alcalde eran{{NPAGE}}ciertos...   
+"Investigamos la casa {{NLINE}}por sospecha de ventas{{NLINE}}ilegales de productos{{NPAGE}}agrícolas...  
+"¿Y cómo eran esos{{NLINE}}hombres de apariencia{{NLINE}}sospechosa? 
+"Pues, sabes.....{{NLINE}}Era algo como....
+"Esos guardias de{{NLINE}}Wyndia son geniales,{{NLINE}}¿verdad?{{NPAGE}}Quizás renuncie a{{NLINE}}este trabajo...{{NPAGE}}y vaya a Wyndia y me{{NLINE}}una a la guardia...
+"Me gustaría ser un{{NLINE}}guardia del alcalde..{{NPAGE}}Eso sí sería vida...{{NLINE}}El castillo es{{NLINE}}demasiado aburrido.
+"¿En serio? ¿Vuestro{{NLINE}}salario es tan bajo?{{NPAGE}}Aún en el castillo{{NLINE}}pagan mejor.
+"El alcalde es un{{NLINE}}tipo muy avaro..{{NPAGE}}¡He trabajado aquí por{{NLINE}}mucho tiempo y nunca{{NLINE}}recibí un aumento!
+"¿Sabéis que toda{{NLINE}}esta gente vino{{NLINE}}desde Wyndia?{{NPAGE}}¡Su lider es un{{NLINE}}chico MUY lindo!{{NPAGE}}Me gustaría ir{{NLINE}}a Wyndia..{{NPAGE}}Todos esos chicos{{NLINE}}guapos...
+"Sólo entre nosotros...{{NPAGE}}Yo sabía que algo{{NLINE}}como esto iba a {{NLINE}}pasar.. sip, así es.
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"OK, ahí esta la{{NLINE}}mansion...{{NPAGE}}Separémonos y busquemos{{NLINE}}una forma de entrar
+{{TXTBX,06}}Rei{{NLINE}}"Con cuidado..
+"Qué tal si simplemente{{NLINE}}llamamos a la puerta{{NLINE}}y decimos...{{NPAGE}}¡Venimos a devolver a{{NLINE}}la gente el dinero que{{NLINE}}habéis robado!
+"¿Tienes miedo? {{NPAGE}}Es sólo un viejo{{NLINE}}adinerado... Nada{{NLINE}}como el Nue... 
+"Esto no es problema {{NLINE}}para mí...  {{NPAGE}}Pero no sé sí Ryu {{NLINE}}será capaz de hacerlo..
+"Hey, nosotros logramos{{NLINE}}acabar con el Nue. {{NPAGE}}¡Ese viejo de McNeil{{NLINE}}se echará a temblar {{NLINE}}sólo con vernos! 
+{{TXTBX,06}}Rei{{NLINE}}"¿Qué ocurre?{{NLINE}}¿Viste algo? 
+Rei{{NLINE}}"Hey...{{NPAGE}}No es ese el muro{{NLINE}}que estaban reparando{{NLINE}}ayer...?   
+Rei{{NLINE}}"Hmm..{{NLINE}}Me pregunto..
+{{TXTBX,06}}Teepo{{NLINE}}"..¡Rei!
+Teepo{{NLINE}}¿Estás bien?
+{{TXTBX,06}}Rei{{NLINE}}"¿No es esto el{{NLINE}}colmo..?{{NPAGE}}Así que...la{{NLINE}}{{COLRS,2}}reparación perfecta{{COLRE}},{{NLINE}}¿eh...?
+Rei{{NLINE}}"Esto no es exactamente{{NLINE}}lo que planeé...{{NPAGE}}Pero aprovecharé esta{{NLINE}}oportunidad..
+Rei{{NLINE}}"¡Allá vamos!
+Por aquí no se va{{NLINE}}a la mansión... 
+Teepo{{NLINE}}"Pues, verás...{{PAUSE}}{{NPAGE}}Estaba pensando...{{NPAGE}}quiza...aquí hay algo{{NLINE}}que es digno de  {{NLINE}}tomarse, lo ves....{{NPAGE}}¿verdad, Rei?
+Teepo{{NLINE}}"Pues, verás...{{PAUSE}}{{NPAGE}}Estaba pensando...{{NPAGE}}quiza...aquí hay algo{{NLINE}}que es digno de  {{NLINE}}tomarse, lo ves....{{NPAGE}}¿verdad, Rei?
+Rei{{NLINE}}"¡Tienes razón! {{NPAGE}}¡No la cagamos del{{NLINE}}todo!  
+Rei{{NLINE}}"OK, OK, ya{{NLINE}}entiendo... {{NPAGE}}Me esforzaré más,{{NLINE}}ya no llores, Ryu
+Teepo{{NLINE}}"Ja ja ja...Perdón{{NPAGE}}Ya no la cagaremos{{NLINE}}de nuevo. 
+Garr{{NLINE}}"Creo que ya lo{{NLINE}}entiendo... {{DURTN,48}}
+Garr{{NLINE}}"Por qué Rei odia{{NLINE}}tanto a esa gente...{{DURTN,48}}
+Garr{{NLINE}}"El alcalde estaba{{NLINE}}tras esto, ¿no?  {{DURTN,48}}
+Garr{{NLINE}}"Tal vez no debería{{NLINE}}decir esto, pero...{{NPAGE}}¿Tú no quieres vengarte{{NLINE}}de ellos, Ryu?{{NPAGE}}¿Igual que Rei? 
+Garr{{NLINE}}"Ya veo...{{NPAGE}}Supongo que las cosas{{NLINE}}saldrían de control{{NLINE}}si usaras tu poder...
+"Sr. McNeil, ha sido{{NLINE}}hallado culpable de{{NLINE}}contrabando...
+"¡En nombre del Rey{{NLINE}}de Wyndia, quedan{{NLINE}}todos arrestados!
+{{TXTBX,06}}McNeil{{NLINE}}"¡N-n-n-o! Todo esto{{NLINE}}es un error.{{NPAGE}}¡No fui yo! ¡En serio!
+"Sabemos una o dos {{NLINE}}cosas sobre tus amigos{{NLINE}}Balio y Sunder {{NPAGE}}...los que trabajan{{NLINE}}para la organización{{NLINE}}que nos dijeron... {{NPAGE}}pero ellos... 
+{{TXTBX,05}}Garr{{NLINE}}"Murieron, {{PAUSE}}¿cierto?
+Nina{{NLINE}}"¿Garr?{{NLINE}}...¿¡Ryu!?
+{{TXTBX,05}}Garr{{NLINE}}"Cuánto tiempo... {{NPAGE}}Este es el infame {{NLINE}}alcalde, ¿eh? 
+{{TXTBX,05}}Garr{{NLINE}}"Nosotros podemos {{NLINE}}contarte un par de{{NPAGE}}cosas sobre esa{{NLINE}}organización, pero{{NLINE}}primero... {{NPAGE}}Creo que deberías {{NLINE}}mandarle hacia {{NLINE}}Wyndia sin más demora 
+Nina{{NLINE}}"Muy bien, Garr 
+Nina{{NLINE}}"Regresa al castillo{{NPAGE}}y lleva al Sr. McNeil{{NLINE}}contigo
+Nina{{NLINE}}"Bien...{{PAUSE}}¡por favor,{{NLINE}}decidme qué pasó! 
+"McNeil está{{NLINE}}relacionado con{{NLINE}}algunos indeseables
+"¡Tendré los ojos{{NLINE}}abiertos, señor!
+"La investigación {{NLINE}}terminó
+"¡Los guardias de{{NLINE}}Wyndia eran estupendos!{{NPAGE}}¡Seguro que McNeil se{{NLINE}}veía patético cuando{{NLINE}}se lo llevaron!
+"Ahora que nos{{NLINE}}libramos de McNeil...{{NPAGE}}Me pregunto si los{{NLINE}}impuestos bajarán... 
+"Me pregunto qué {{NLINE}}pasará ahora...  {{NPAGE}}Si ya no hay alcalde, {{NLINE}}ya no necesitarán más {{NLINE}}guardaespaldas, ¿no?  
+"Ahora que McNeil no{{NLINE}}está...{{NPAGE}}¿Quién va a pagarme{{NLINE}}lo que me deben?
+"Me pregunto si sería{{NLINE}}Loki quien dio el{{NLINE}}chivatazo sobre McNeil{{NPAGE}}El también es un{{NLINE}}tipo sospechoso...{{NPAGE}}Seguramente tendría{{NLINE}}envidia de McNeil...  
+"Sabes, yo creía que{{NLINE}}esta era una aldea{{NLINE}}aburrida sin nada{{NPAGE}}importante, ¡pero{{NLINE}}pasan cosas muy {{NLINE}}interesantes por aquí!
+"Dicen que Wyndia{{NLINE}}dirigirá la mansión{{NLINE}}desde ahora... {{NPAGE}}¿Significa eso que{{NLINE}}yo seré un soldado{{NLINE}}de Wyndia? 

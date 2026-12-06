@@ -1,0 +1,38 @@
+{{TXTBX,06}}"¡Aquí vienen!  {{NLINE}}¡¡Rápido, escondeos!!
+Sunder{{NLINE}}"Aaalto ahí...{{NLINE}}¿Qué es eso?
+{{TXTBX,06}}"Um...Esto es{{NPAGE}}un cargamento de la{{NLINE}}Planta para Wyndia...
+Sunder{{NLINE}}"¿Un cargamento? {{NPAGE}}Yo haré la entrega...{{NLINE}}¡Ahora lárgate! 
+Sunder{{NLINE}}"¡Tranquilo!{{NPAGE}}¡Tendré cuidado con{{NLINE}}esto!{{NPAGE}}¡¡Ja ja ja ja ja!!
+"Me pregunto que será{{NLINE}}de aquel niño...
+"Ahora debe ser{{NLINE}}una estrella...{{NLINE}}Jojojojojojo 
+"Jojojojojojojojo
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Por aquí se entra a{{NLINE}}la carretera
+Nina{{NLINE}}"Allí hay una pequeña{{NLINE}}casa...{{NPAGE}}Vayamos y veamos{{NLINE}}si el dueño puede{{NLINE}}decirnos algo..
+Nina{{NLINE}}"No sería buena idea{{NLINE}}seguir adelante...{{NPAGE}}No sin saber en qué{{NLINE}}dirección han ido... 
+"Hey, abuela...{{NLINE}}Otro pequeño visitante
+"¡Oh, vaya!{{NLINE}}Jojojojo 
+{{TXTBX,05}}Nina{{NLINE}}"¡Ryu!
+{{TXTBX,05}}Balio {{NLINE}}"No intentes nada,{{NPAGE}}mi pequeño amigo{{NLINE}}reptil... 
+{{TXTBX,05}}Balio{{NLINE}}"Eso es--ya lo ves,{{NPAGE}}es inútil que te{{NLINE}}resistas, enano..
+{{TXTBX,05}}Balio {{NLINE}}"En realidad no nos {{NLINE}}importas mucho...  
+{{TXTBX,05}}Balio{{NLINE}}"Pero las cosas{{NLINE}}se complicarían{{NPAGE}}si nos delatas,{{NLINE}}¿sabes? No lo{{NLINE}}permitiremos
+{{TXTBX,05}}Balio {{NLINE}}"Pero sería aún peor{{NLINE}}si intentáramos {{NPAGE}}matarte ahora y te {{NLINE}}transformases en un{{NLINE}}dragón...  
+{{TXTBX,05}}Balio{{NLINE}}"Tranquilo..{{NPAGE}}Lo tenemos todo{{NLINE}}planeado, ¿ves?{{NPAGE}}¡Bien, basta de{{NLINE}}charla! ¡A dormir!
+Nina{{NLINE}}"Tenemos que usar el {{NLINE}}puente del Este, ¿no?{{DURTN,48}}
+Nina{{NLINE}}"Pero esta vez...{{NPAGE}}No creo que papá{{NLINE}}{{PAUSE}}...que el Rey me{{NLINE}}deje ir...{{NPAGE}}El cree que fue culpa{{NLINE}}tuya que me escapara{{NLINE}}la última vez, Ryu...
+Nina {{NLINE}}"¡Tengo una idea!  
+Nina{{NLINE}}"Ryu, tú{{NLINE}}desarticulaste la{{NPAGE}}mafia del mercado{{NLINE}}negro, ¿verdad?{{NPAGE}}¡Sólo necesitas{{NLINE}}hacer un mérito más,{{NPAGE}}y hasta él admitirá{{NLINE}}que eres un verdadero{{NLINE}}héroe! 
+Nina{{NLINE}}"¿Recuerdas la Planta? {{NPAGE}}¿Donde cultivaban{{NLINE}}vegetales con{{NLINE}}energía chrysm...? 
+Nina{{NLINE}}"Parece que algo raro{{NLINE}}está pasando allí{{NPAGE}}últimamente...He{{NLINE}}estado pensando que{{NLINE}}debería acercarme a{{NPAGE}}comprobarlo...
+Nina{{NLINE}}"...{{PAUSE}}¿Por qué no me{{NLINE}}ayudas?{{NPAGE}}Estoy segura de que el{{NLINE}}rey te perdonará...{{NPAGE}}si me ayudas con este{{NLINE}}problema...¿eh? 
+Nina{{NLINE}}"¿¡Sí!? ¡Genial!
+Nina{{NLINE}}"¡Vamos allá!{{NPAGE}}¡La Planta está al{{NLINE}}Este y camino abajo! 
+"Wyndia es un buen{{NLINE}}lugar, supongo...{{NPAGE}}Pero me gustaría{{NLINE}}visitar otros sitios{{NLINE}}lejos de aquí...

@@ -1,0 +1,19 @@
+"Die See wirft ein{{NLINE}}fernes Echo meiner{{NLINE}}fahlen Existenz.{{NPAGE}}Meine Ahnen, jene, die{{NLINE}}mich gebaren, sind die{{NLINE}}Fische da herinnen."{{NPAGE}}"Ich wünsche von Euch{{NLINE}}zu erfahren: Achtet{{NLINE}}Ihr das Leben, welches{{NPAGE}}Ihr in Händen haltet{{NLINE}}und fühlt, wie's sich{{NLINE}}windet am üblen Haken?{{NPAGE}}Glaubt Ihr, Angeln{{NLINE}}sei das höchste{{NLINE}}aller Spiele?"{{CHOIC,0,1,...Ja,Spül' mit Pril?}}
+"Ich wünsche von Euch{{NLINE}}zu erfahren: Achtet{{NLINE}}Ihr das Leben, welches{{NPAGE}}Ihr in Händen haltet{{NLINE}}und fühlt, wie's sich{{NLINE}}windet am üblen Haken?{{NPAGE}}Glaubt Ihr, Angeln{{NLINE}}sei das höchste{{NLINE}}aller Spiele?"{{CHOIC,0,1,...Ja,Spül' mit Pril?}}
+"Es wäre vorteilhaft{{NLINE}}für Euch, mich zu{{NLINE}}achten und mir{{NPAGE}}nachzueifern.{{NLINE}}Eure Reise wird{{NLINE}}davon profitieren,{{NPAGE}}wenn Ihr daran denkt,{{NLINE}}dem Sport treu{{NLINE}}zu bleiben!"
+"Achtet meiner Worte{{NLINE}}und jene meiner{{NLINE}}Ahnen.{{NPAGE}}Ihr müßt den üblen{{NLINE}}Haken fliegen{{NLINE}}lassen.{{NPAGE}}Ihr müßt {{COLRS,2}}angeln.{{COLRE}}"{{NPAGE}}"Gehabt Euch wohl.{{NPAGE}}Denket daran,{{NLINE}}meine Ahnen nicht{{NLINE}}zu vergessen."
+"Gehabt Euch wohl.{{NPAGE}}Denket daran,{{NLINE}}meine Ahnen nicht{{NLINE}}zu vergessen."
+"Meine Augen trügen{{NLINE}}mich! Ihr habt Euch{{NLINE}}stark verändert, seit{{NPAGE}}sich unsere Wege das{{NLINE}}letzte Mal kreuzten.{{NPAGE}}Wie ergeht es Euch{{NLINE}}heute?"
+"Sind unter Euch{{NLINE}}welche, die mich{{NLINE}}Meister nennen wollen?"{{CHOIC,1,0,Ja,Nein}}
+"Jubelt und seid{{NLINE}}glücklich!{{NPAGE}}Denn seid Ihr nicht{{NLINE}}alle bereits meine{{NLINE}}Jünger?"
+"Ich frage Euch erneut:{{NLINE}}Wünscht Ihr aus mei-{{NLINE}}nen Diensten zu treten?"{{CHOIC,2,0,Ja.,Nein.}}
+"Wenn meine Augen mich{{NLINE}}nicht trügen...{{NPAGE}}Keiner unter Euch{{NLINE}}nennet mich{{NLINE}}Meister!"
+"So sei es! Du mögest{{NLINE}}mein Lehrling{{NLINE}}sein!"
+"Ist da noch jemand,{{NLINE}}der mich Meister{{NLINE}}nennen möchte?"{{CHOIC,3,0,Ja.,Nein.}}
+"Du wünschest, meine{{NLINE}}Dienste zu verlassen?{{NPAGE}}Oh, Deine Worte{{NLINE}}schneiden scharf wie{{NLINE}}Rasierklingen!"
+"Sind da noch andere,{{NLINE}}die meine Dienste{{NLINE}}verlassen möchten?"{{CHOIC,4,0,Ja,Nein}}
+"{{PRMTR,0}},{{NLINE}}ich möchte Dir dies{{NLINE}}vermachen!"{{NPAGE}}{{PRMTR,0}} hat{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}} gelernt!
+Wer möchte ein Lehrling werden?
+Wer will die Lehrstelle kündigen?
+Ist das okay?             Ja Nein
+Möchtes Du aufhören?      Ja Nein

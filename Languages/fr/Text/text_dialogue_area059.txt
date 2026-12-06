@@ -1,0 +1,26 @@
+Durandal{{NLINE}}"Que veux-tu?{{NPAGE}}Moi? Je ne sais rien,{{NLINE}}non, rien du tout.{{NPAGE}}Je ne suis qu'un{{NLINE}}petit gars dans{{NLINE}}une petite ville."{{NPAGE}}Si tu le veux{{NPAGE}}vraiment, je peux{{NLINE}}essayer de faire{{NLINE}}quelque chose pour toi.{{NPAGE}}Que veux-tu?{{CHOIC,0,0,Vas-y!,Oublie!}}
+Si tu le veux{{NPAGE}}vraiment, je peux{{NLINE}}essayer de faire{{NLINE}}quelque chose pour toi.{{NPAGE}}Que veux-tu?{{CHOIC,0,0,Vas-y!,Oublie!}}
+Tu m'as l'air sérieux.{{NLINE}}Je dois donc faire de{{NLINE}}mon mieux pour toi.
+D'ici que nous nous{{NLINE}}revoyions...
+D'ici que nous nous{{NLINE}}revoyions...
+Durandal{{NLINE}}"Pas vu depuis{{NLINE}}longtemps!{{NPAGE}}J'me suis aussi{{NLINE}}entraîné et pense avoir{{NLINE}}trouvé le truc.{{NPAGE}}J'ai besoin encore d'un{{NLINE}}peu de temps..."
+Quelqu'un d'autre veut{{NLINE}}devenir mon apprenti?{{CHOIC,1,0,Oui,Non}}
+Hé?{{NLINE}}Ils sont tous là?
+Je sais que je suis{{NLINE}}mauvais. Tu veux donc{{NLINE}}abandonner?{{CHOIC,2,0,Oui,Non}}
+Hé?{{NLINE}}Personne ne veut que{{NLINE}}je le forme,hein!?
+"Eh bien!{{NPAGE}}Moi, Durandal, je te{{NLINE}}nomme{{NLINE}}mon apprenti, {{PRMTR,0}}!"
+Quelqu'un d'autre veut{{NLINE}}devenir mon apprenti?{{CHOIC,3,0,Oui,Non}}
+"Bon, {{PRMTR,0}},{{NLINE}}Je te renvoie de{{NLINE}}mon service.{{NPAGE}}Je t'avais dit que je{{NLINE}}n'étais pas bon."
+Quelqu'un d'autre veut{{NLINE}}abandonner?{{CHOIC,4,0,Oui,Non}}
+"Hum, {{PRMTR,0}} a l'air{{NLINE}}prêt pour une{{NLINE}}nouvelle leçon.{{NPAGE}}Je te montre ce{{NLINE}}truc. C'est tout ce que{{NLINE}}je peux offrir.{{NPAGE}}{{PRMTR,0}} a{{NLINE}}appris {{COLRS,2}}{{PRMTR,1}}{{COLRE}}!"
+Qui veut devenir apprenti?
+Qui ne veut plus être apprenti?
+D'accord?                 Oui Non
+Veux-tu abandonner?       Oui Non
+{{TXTBX,05}}Nina{{NLINE}}"Où sommes-nous?"
+{{TXTBX,05}}Nina{{NLINE}}"Où sommes-nous?"
+{{TXTBX,05}}Nina{{NLINE}}"Où sommes-nous?"
+Rei{{NLINE}}"Hé, Mausi!{{NLINE}}Que diable as-tu fait?"
+{{TXTBX,05}}Nina{{NLINE}}"Laissez-nous sortir{{NLINE}}d'ici et visiter{{NPAGE}}les alentours.
+Nina{{NLINE}}"Nous sommes à la{{NLINE}}frontière de Vaure!"
+{{TXTBX,05}}Rei{{NLINE}}"Alors, pas de temps{{NLINE}}à perdre.{{NPAGE}}Il vaut mieux rattraper{{NLINE}}Ryu{{NLINE}}et les autres!"

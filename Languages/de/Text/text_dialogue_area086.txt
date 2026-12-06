@@ -1,0 +1,21 @@
+Sie ist von der anderen{{NLINE}}Seite abgeschlossen.
+Sie ist von der anderen{{NLINE}}Seite abgeschlossen.
+{{TXTBX,05}}Momo:{{NLINE}}"Mausi, warte!"
+Momo:{{NLINE}}"Mausi, wo willst Du{{NLINE}}denn hin?"
+{{TXTBX,05}}Nina:{{NLINE}}"Moment mal,{{NLINE}}Ist das nicht...!?"
+{{TXTBX,03}}Nina:{{NLINE}}"Warte, wenn es dort{{NLINE}}ist, wo ich es vermute."
+{{TXTBX,06}}Nina:{{NLINE}}"Wie ich es mir dachte!{{NPAGE}}Die Männer der Maschi-{{NLINE}}nengilde waren über-{{NLINE}}rascht, mich zu sehen.{{NPAGE}}Sie wollten wissen,{{NLINE}}wie wir reinkamen."
+Rei:{{NLINE}}"Du glaubst es ein-{{NLINE}}fach nicht! Nach{{NPAGE}}all' dem Ⅰrger über{{NLINE}}die äußere See zu ge-{{NLINE}}langen. Und dann lan-{{NPAGE}}den wir wieder an un-{{NLINE}}serem Ausgangpunkt!"
+Rei:{{NLINE}}"Auf diese Weise{{NPAGE}}werden wir Gott wohl{{NLINE}}nie finden!"
+{{TXTBX,05}}Garr:{{NLINE}}"Hmmm, wir sind{{NPAGE}}wohl wieder da, wo{{NLINE}}wir angefangen haben!{{NPAGE}}Wo sollen wir jetzt{{NLINE}}suchen?"
+{{TXTBX,06}}Nina:{{NLINE}}"Mit dem Portal{{NPAGE}}dauert es nur ein{{NLINE}}Augenzwinkern!{{NPAGE}}Vielleicht ist die{{NLINE}}Welt nicht so groß,{{NLINE}}wie wir denken, hm?"
+Momo:{{NLINE}}"So ist es!"
+Momo:{{NLINE}}"Portale sind Relikte{{NPAGE}}aus der Vergangenheit,{{NLINE}}aus der Zeit Gottes!{{NPAGE}}Stell' Dir vor - die{{NLINE}}Welt muß recht klein{{NLINE}}sein für Gott!"
+Momo:{{NLINE}}"Gott,{{NPAGE}}oder eher die Leute,{{NLINE}}die die Maschinen{{NLINE}}gebaut haben,{{NPAGE}}müssen die Portale{{NLINE}}zum Reisen um die{{NLINE}}Welt benutzt haben!"
+{{TXTBX,06}}Nina:{{NLINE}}"Du meinst wohl, daß{{NPAGE}}Gott und die Maschi-{{NLINE}}nen irgendwas mitein-{{NLINE}}der zu tun haben?"
+Momo:{{NLINE}}"Nun,{{NPAGE}}ich weiß es nicht{{NLINE}}genau, aber..."
+{{TXTBX,05}}Garr:{{NLINE}}"Hmmm,{{NPAGE}}also meinst Du, die{{NLINE}}Maschinen sind ein{{NLINE}}Geschenk von Gott?"
+Momo:{{NLINE}}"Ja, genau!{{NPAGE}}Du sprichst mir aus{{NLINE}}der Seele!"
+Momo:{{NLINE}}"Vielleicht kommen{{NLINE}}wir Gott näher, wenn{{NPAGE}}wir die Portale benut-{{NLINE}}zen, hm?"
+Momo:{{NLINE}}"Wir sollten das{{NLINE}}Portal ausprobieren.{{NPAGE}}Laßt uns gehen!"
+{{TXTBX,01}}Bitte wähle drei{{NLINE}}Team-Mitglieder.

@@ -1,0 +1,40 @@
+{{TXTBX,81}} {{NLINE}}Monte Myrneg{{DURTN,64}}
+"Ah ah ah ah!{{NLINE}}Sei finito!{{NPAGE}}Non sei niente senza{{NLINE}}il {{COLRS,2}}fuoco{{COLRE}} o il {{COLRS,1}}gelo{{COLRE}} ad{{NLINE}}aiutarti!
+{{TXTBX,06}}Balio{{NLINE}}"…Fermo!{{NPAGE}}Fermo!{{NLINE}}Aspetta un secondo!{{DURTN,32}}
+{{TXTBX,06}}Balio{{NLINE}}"Non vogliamo combattere…{{DURTN,48}}
+Balio{{NLINE}}"Come possiamo chiedervi{{NLINE}}scusa, vostra magnifica{{NPAGE}}ed eccelsa dragonessa!?
+Balio{{NLINE}}"Se avessimo saputo chi{{NLINE}}eri…{{PAUSE}} Noi… noi…
+Balio{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Visto che siamo{{NLINE}}arrivati a ciò, l'unico{{NPAGE}}modo per chiedere{{NLINE}}perdono è con le nostre{{NLINE}}vite!!
+Balio{{NLINE}}"Vi prego, vostra{{NLINE}}eccellenza!{{NPAGE}}Le nostre vite sono sue!!
+{{TXTBX,06}}Sunder{{NLINE}}"Ah ah ah… scemi!
+{{TXTBX,05}}Balio{{NLINE}}"Visto?{{NPAGE}}Neanche la potente Stirpe{{NLINE}}può nulla contro di noi!
+{{TXTBX,06}}Sunder{{NLINE}}"Ehi, fratello!{{PAUSE}}{{NPAGE}}Siamo proprio forti, non{{NLINE}}è vero?
+{{TXTBX,05}}Balio{{NLINE}}"Ci puoi scommettere,{{NLINE}}{{PAUSE}}fratello!{{NPAGE}}Siamo i più forti del{{NLINE}}mondo!
+Balio & Sunder{{NLINE}}"Buah-ah-ah-ah-ah-ah!
+{{TXTBX,06}}Sunder{{NLINE}}"Ma che…!?
+{{TXTBX,05}}Balio{{NLINE}}"Ma…{{PAUSE}} cosa gli succede!?
+{{TXTBX,06}}Sunder{{NLINE}}"Ehi, fratello…!{{NLINE}}Che…{{PAUSE}} sta succedendo!?
+{{TXTBX,05}}Balio{{NLINE}}"…Non è umano…{{NLINE}}Che sia invincibile?
+{{TXTBX,06}}Sunder{{NLINE}}"Porca miseria!{{NLINE}}Filiamocela fratello…{{PAUSE}}{{NPAGE}}Squagliamocela!
+{{TXTBX,05}}Balio{{NLINE}}"Aspetta un momento,{{NLINE}}fratello!{{NPAGE}}Ho un'idea… potremmo{{NLINE}}aver tra le mani la nostra{{NLINE}}gallina dalle uova d'oro…
+"Eh eh eh!{{NLINE}}Non intendo farti del{{NLINE}}male… sono Catrames.{{NPAGE}}Se ti interessa, posso{{NLINE}}parlarti delle diverse{{NLINE}}debolezze dei mostri?{{CHOIC,0,0,Sì,No}}
+"Eh eh eh!{{NLINE}}Beh, per esempio, prendi{{NLINE}}le Melme…{{NPAGE}}Il loro punto debole sono{{NLINE}}gli occhi, quindi se li{{NLINE}}colpisci con {{COLRS,2}}Cecità{{COLRE}} forse{{NPAGE}}accadrà qualcosa…{{NLINE}}Pensaci…{{NPAGE}}Cosa accadrebbe se{{NLINE}}colpissi i tipi fatti di noce{{NLINE}}con il {{COLRS,2}}fuoco{{COLRE}}?{{NPAGE}}Ti ho fatto un favore{{NLINE}}svelandoti queste cose,{{NLINE}}ora ne faresti uno a me?{{NPAGE}}Non usare la magia di{{NLINE}}{{COLRS,1}}gelo{{COLRE}} su di noi, d'accordo?
+"Ehi, aspetta!{{NLINE}}Sai, mi ci vorrà un po'{{NLINE}}per finire…
+"Ti ho detto, un attimo…
+Sunder{{NLINE}}"Accidenti…{{PAUSE}}…{{PAUSE}}…{{DURTN,48}}
+Sunder{{NLINE}}"Va bene, fratello,{{NLINE}}andiamo… eh…?
+Sunder{{NLINE}}"Tu non sei mio fratello!!{{NPAGE}}C{{PAUSE}}-chi sei?{{NLINE}}Un attimo… tu dovresti{{NLINE}}essere morto!
+Sunder{{NLINE}}"UN F-F-FA-FANTASMA!!{{NLINE}}Aiuto!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"Fantasma!? Di che stai{{NLINE}}parlando?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Aiuto! Aiutami, fratello!{{NLINE}}Svelto, vieni!{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Gu-guarda! È morto!{{NLINE}}Voglio dire, vedi…{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"È vivo!{{NLINE}}È uno {{EFCTS}}zombiiiii!!{{EFCTE}}{{EFCTX,00}}
+{{TXTBX,05}}Balio{{NLINE}}"Questa sì che è una{{NLINE}}sorpresa.{{NPAGE}}Come fa ad essere ancora{{NLINE}}vivo?
+{{TXTBX,06}}Sunder{{NLINE}}"Ho paura!{{NLINE}}È un {{EFCTS}}vampiroo!!{{EFCTE}}{{EFCTX,00}}{{DURTN,96}}
+{{TXTBX,05}}Balio{{NLINE}}"Che non gli avessimo{{NLINE}}dato… il colpo di grazia?
+{{TXTBX,05}}Balio{{NLINE}}"No… no, è morto…{{NLINE}}{{PAUSE}}idiota!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"È morto?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Oh… non ho paura di uno{{NLINE}}zombi stecchito!{{DURTN,32}}
+{{TXTBX,05}}Balio{{NLINE}}"Lo abbiamo fatto secco{{NLINE}}questa volta…?{{DURTN,32}}
+{{TXTBX,06}}Sunder{{NLINE}}"Lo abbiamo sconfitto!{{NLINE}}Siamo i più forti!!{{DURTN,32}}
+{{TXTBX,81}}Si è versato tanto{{NLINE}}sangue per raggiungere{{NLINE}}questo punto…

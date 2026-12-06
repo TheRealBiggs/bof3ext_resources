@@ -1,0 +1,148 @@
+Méduse facile{{NLINE}}à attraper.{{NLINE}} {{NLINE}}Taille moy.: 20 cm
+Chasse{{NLINE}}en banc.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 30 cm
+Poisson-bouclier{{NLINE}}non venimeux.{{NLINE}}{{COLRS,2}}Combat{{COLRE}}{{NLINE}}Taille moy.: 35 cm
+Poisson d'eau douce.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}} {{NLINE}}Taille moy.: 50cm
+Poisson d'eau douce,{{NLINE}}en eau profonde.{{NLINE}}{{COLRS,2}}Renouvelle les PC{{COLRE}}{{NLINE}}Taille moy.: 50cm
+Poisson-chat à na-{{NLINE}}geoires rouges, aime{{NLINE}}les grenouilles.{{NLINE}}Taille moy.: 60cm
+Poisson puissant{{NLINE}}prend les appâts.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 30cm
+Vit en eau douce{{NLINE}}aime les vers.{{NLINE}}{{COLRS,2}}Utiliser: Combat{{COLRE}}{{NLINE}}Taille moy.: 60cm
+Sorte de grande{{NLINE}}perche rare.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 65cm
+Poisson royal{{NLINE}}légendaire.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 150cm
+Grande méduse{{NLINE}}mauvaise prise.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 20cm
+Petit poisson vit en{{NLINE}}eau peu profonde.{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 15cm
+Poisson agressif{{NLINE}}prend les appâts.{{NLINE}}{{COLRS,2}}Contrepoison{{COLRE}}{{NLINE}}Taille moy.: 15cm
+Poisson des fonds{{NLINE}}aime petits poissons{{NLINE}}{{COLRS,2}}Renouvelle les PC{{COLRE}}{{NLINE}}Taille moy.: 30cm
+Grand poisson de mer{{NLINE}}prend de tout{{NLINE}}{{COLRS,2}}Renouvelle les PV{{COLRE}}{{NLINE}}Taille moy.: 45cm
+Poisson des fonds{{NLINE}}difficile à attraper{{NLINE}}{{COLRS,2}}Renouvelle les PC{{COLRE}}{{NLINE}}Taille moy.: 45cm
+Habitant des grands{{NLINE}}fonds, bon grillé.{{NLINE}}{{COLRS,2}}Combat{{COLRE}}{{NLINE}}Taille moy.: 50cm
+Poisson des fonds{{NLINE}}chasse les petits.{{NLINE}}{{COLRS,2}}Combat{{COLRE}}{{NLINE}}Taille moy.: 75cm
+Pieuvre aux{{NLINE}}attaques électriques{{NLINE}}{{COLRS,2}}Combat{{COLRE}}{{NLINE}}Taille moy.: 90cm
+Roi de la mer, {{NLINE}}puissant, aimant{{NLINE}}les petits poissons.{{NLINE}}Taille moy.: 120cm
+Grand mammifère{{NLINE}}marin.{{NLINE}}{{COLRS,2}}Max. PV{{COLRE}}{{NLINE}}Taille moy.: 180cm
+Poisson d'eau douce{{NLINE}}plat local de Vaure.{{NLINE}} {{NLINE}}Taille moy.: 50cm
+Marchand sillonnant{{NLINE}}les mers du monde.{{NLINE}} {{NLINE}}Taille moy.: 150cm
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Vers pour les{{NLINE}}poissons des{{NLINE}}grands fonds.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Appât avec{{NLINE}}plomb.{{NLINE}} {{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 2{{COLRE}}
+Plomb rapide{{NLINE}}avec vers.{{NLINE}} {{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 3{{COLRE}}
+Appât avec{{NLINE}}beaucoup de{{NLINE}}lest.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau Supérieur{{COLRE}}
+Appât qui{{NLINE}}nage comme{{NLINE}}une grenouille.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Appât de{{NLINE}}grenouille{{NLINE}}avec plomb.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 2{{COLRE}}
+Appât de{{NLINE}}grenouille bien{{NLINE}}équilibré.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 3{{COLRE}}
+Appât de{{NLINE}}grenouille à la{{NLINE}}dérive qui coule{{NLINE}}si on le bouge.{{NLINE}}{{COLRS,2}}Niveau Supérieur{{COLRE}}
+Appât de poisson{{NLINE}}Tendance à{{NLINE}}couler.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Appât de poisson{{NLINE}}flottant{{NLINE}}Utilisation{{NLINE}}restreinte.{{NLINE}}{{COLRS,2}}Niveau 2{{COLRE}}
+Appât de poisson{{NLINE}}qui coule si{{NLINE}}on le bouge.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 3{{COLRE}}
+Appât de poisson{{NLINE}}Utilisation{{NLINE}}limitée.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau Supérieur{{COLRE}}
+Appât de poisson{{NLINE}}qui coule et{{NLINE}}flotte.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 1{{COLRE}}
+Appât de poisson{{NLINE}}qui coule si on{{NLINE}}le bouge.{{NLINE}} {{NLINE}}{{COLRS,2}}Niveau 2{{COLRE}}
+Appât de poisson{{NLINE}}utilisations{{NLINE}}diverses,{{NLINE}}bien équilibré.{{NLINE}}{{COLRS,2}}Niveau 3{{COLRE}}
+Appât de poisson{{NLINE}}plonge profond,{{NLINE}}remonte{{NLINE}}lentement.{{NLINE}}{{COLRS,2}}Niveau Supérieur{{COLRE}}
+Pièce brillante{{NLINE}}lourde, coule{{NLINE}}vite. Préférée{{NLINE}}de Manillos.
+Conçu pour{{NLINE}}attirer diverses{{NLINE}}espèces de{{NLINE}}poissons.{{NLINE}}{{COLRS,2}}Niveau Supérieur{{COLRE}}
+Ligne pour{{NLINE}}débutants.{{NLINE}}Casse vite{{NLINE}}Faible portée.
+Grande portée,{{NLINE}}mais le fil{{NLINE}}casse vite.
+Ligne{{NLINE}}équilibrée{{NLINE}}grande portée{{NLINE}}et très{{NLINE}}lestable.
+Ligne avec{{NLINE}}la plus grande{{NLINE}}portée tension{{NLINE}}élevée difficile{{NLINE}}à tenir.
+Ligne la plus{{NLINE}}puissante{{NLINE}}peut attraper{{NLINE}}tous les{{NLINE}}poissons.
+Meilleure ligne{{NLINE}}grande portée{{NLINE}}et puissance{{NLINE}}élevée.
+Attention!
+Attention!
+Attention!
+Attention!
+Attention!
+Fish
+Réessayer
+Quitter
+Veux-tu arrêter?
+Trop d'objets!{{NLINE}}Tu vas être obligé de{{NLINE}}le laisser.
+Trop d'objets!Libérer le poisson...
+ Bienvenue au{{NLINE}} Magasin{{NLINE}} Manillo!
+ Veux-tu acheter{{NLINE}} quelque chose?{{NLINE}}   Oui{{NLINE}}   Non
+Autre chose?              Oui Non
+{{PRMTR,0}}, c'est OK?
+DENREE
+NECESSAIRE
+POSSEDE
+Oui Non
+No.Possession
+No.équipé
+Eh! Ne sois pas si avide!
+Combien en veux-tu?
+Installe la ligne et les appâts.
+Installe la ligne et les appâts.
+Arme la ligne.
+Installe les appâts.
+Sélectionne la ligne.
+Sélectionne les appâts.
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Infos de pêche
+Tourner la page:gauche/droite
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Comment pêcher.
+Tourner la page:gauche/droite
+     Bases
+{{COLRS,1}}{{SYM81}}{{COLRE}}: force du lancer
+Enrouler le moulinet
+gauche/droite: bouge la ligne
+     Lancer
+Installer: appuyer sur {{COLRS,1}}{{SYM81}}{{COLRE}};
+Lancer: appuyer à nouveau.
+Changer de direction avec
+la touche directionnelle
+Bouger l'appât.
+Enrouler le moulinet{{COLRS,1}}{{SYM81}}{{COLRE}}.
+Touche directionnelle:
+Plusieurs appâts montent ou
+flottent, si on les tire.
+Regarde le profondimètre,
+et laisse l'appât libre.
+   Techniques
+Utilise ta technique,
+pour attirer des poissons.
+Crée un rythme avec la {{COLRS,1}}{{SYM81}}{{COLRE}} &
+la touche de direction.
+Compter 2..
+Compter 3..
+Compter 5..
+Compter 7..
+    Attraper
+Bouger le curseur, pour
+suivre le curseur du poisson.
+Bouger le curseur avec la
+touche directionnelle.
+avec la touche{{COLRS,1}}{{SYM81}}{{COLRE}}.
+Attraper le poisson
+Longueur du fil = 60 m
+Le fil casse au-delà de 60 m
+Bouger la ligne

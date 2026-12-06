@@ -1,0 +1,240 @@
+"Nous allons marcher{{NLINE}}vers le nord.{{NPAGE}}Tant que nous verrons{{NLINE}}les étoiles, nous{{NLINE}}serons sur le{{NPAGE}}bon chemin."
+"Nous allons marcher{{NLINE}}vers le nord.{{NPAGE}}Tant que nous verrons{{NLINE}}les étoiles, nous{{NLINE}}serons sur le{{NPAGE}}bon chemin."
+"Si nous campons{{NLINE}}la nuit et{{NLINE}}marchons le jour{{NPAGE}}nous ne verrons{{NLINE}}pas d'étoiles et nous{{NLINE}}nous perdrons!"
+"C'est vraiment à{{NLINE}}peine croyable!{{NPAGE}}Où qu'on regarde,{{NLINE}}du sable! Comment{{NPAGE}}voulez-vous savoir{{NLINE}}quel est le{{NLINE}}bon chemin?"
+"Notre route sera{{NLINE}}longue. Nous devons{{NLINE}}économiser notre eau."
+"Marcher le jour est une{{NLINE}}pure perte d'énergie,{{NLINE}}tu sais?"
+"Oh, il fait si chaud!{{NLINE}}Je halète comme{{NLINE}}un chien!"
+"La nuit ça va un{{NLINE}}peu mieux. Rien au{{NPAGE}}monde n'arriverait{{NLINE}}à me faire{{NLINE}}marcher de jour!"
+"Psuddel.
+"Ouah! Pas étonnant{{NLINE}}qu'on l'appelle le{{NLINE}}désert de la mort!"
+"J'aimerais savoir{{NLINE}}ce que mangent les{{NLINE}}monstres. Probablement{{NPAGE}}des gens comme{{NLINE}}nous qui se promènent{{NLINE}}dans le désert, non?"
+"Notre eau ne suf-{{NLINE}}fira pas si nous{{NLINE}}marchons de jour."
+"N'oubliez pas de{{NLINE}}vérifier la direction{{NPAGE}}des étoiles avant de{{NLINE}}démonter les tentes."
+"Quelle est la longueur{{NLINE}}de ce désert?
+"Je vais bien. Je{{NLINE}}crois que nous y{{NLINE}}arriverons, Ryu!"
+"Ryu, ne vaut-il pas{{NLINE}}mieux attendre l'aube{{NLINE}}pour camper?"
+"Je tiens le coup{{NLINE}}mais je crois que{{NLINE}}notre petit technicien{{NPAGE}}pourrait avoir{{NLINE}}des problèmes."
+"Est-ce une épreuve{{NLINE}}de Dieu?"
+"Nous gaspillons{{NLINE}}juste notre énergie{{NPAGE}}si nous marchons{{NLINE}}de jour, savez-vous?"
+"Moi? Je vais bien!{{NLINE}}Faites-vous plutôt du{{NPAGE}}souci pour le type{{NLINE}}qui porte le manteau{{NLINE}}de fourrure!"
+"Hé, pourquoi ne pas{{NLINE}}se reposer le jour{{NLINE}}et marcher la nuit?"
+"pisuuupyu{{NPAGE}}{{COLRS,6}}semble avoir{{NLINE}}des problèmes pour{{NLINE}}s'endormir.{{COLRE}}{{NPAGE}}{{COLRS,6}}La chaleur{{NLINE}}l'incommode peut-être?"{{COLRE}}
+"Etes-vous sûrs que{{NLINE}}nous sommes dans la{{NLINE}}bonne direction?{{NPAGE}}.{{PAUSE}}.{{PAUSE}}.Désolé.{{NLINE}}Tout va bien. Nous{{NLINE}}y arriverons!
+"Garr et moi allons{{NLINE}}bien! Pas de souci,{{NPAGE}}laissez-nous{{NLINE}}combattre!"
+"Nous ne devrions{{NLINE}}pas marcher{{NLINE}}de jour, Ryu!"
+"Dieu veut-il nous{{NLINE}}dire qu'il n'est{{NPAGE}}pas possible de{{NLINE}}rencontrer un{{NLINE}}Dieu?"
+"Ah, laissez-moi{{NLINE}}juste me reposer{{NLINE}}une minute!"
+"Nous y sommes{{NLINE}}presque, non?"
+"Je ne peux pas{{NLINE}}marcher de jour, il{{NLINE}}fait trop chaud!"
+"Ça c'est{{NLINE}}le comble!"
+"Pourquoi Dieu{{NLINE}}voudrait-il créer un{{NLINE}}endroit pareil?"
+"Pourquoi devons-{{NLINE}}nous subir{{NLINE}}tout cela?
+"Upipu?"
+"Apercevez-vous{{NLINE}}déjà l'oasis?"
+"Nous n'avons{{NLINE}}plus d'eau. Nous{{NPAGE}}aurons de gros{{NLINE}}problèmes si nous{{NLINE}}n'arrivons pas bientôt."
+"Combien de fois{{NLINE}}Dieu veut-il encore{{NLINE}}nous éprouver?"
+"Pourquoi ne{{NLINE}}sommes-nous{{NLINE}}pas encore arrivés?{{NPAGE}}Nous devrions y être{{NLINE}}depuis longtemps"
+"Pu.{{PAUSE}}ki{{EFCTX,02}}.{{NPAGE}}{{COLRS,6}}semble avoir{{NLINE}}aussi besoin d'eau."{{COLRE}}
+"Quelque chose ne va{{NLINE}}pas! Nous sommes{{NLINE}}perdus, c'est sûr!"
+"J'ai la bouche pleine{{NLINE}}de sable!"
+"Hmmmm."
+"J'en ai assez!"
+"Moi ça va.{{NLINE}}Continuons, Ryu!"
+"Etes-vous sûrs que{{NLINE}}ça en vaut{{NLINE}}la peine?"
+"J'aimerais savoir{{NLINE}}si nous tiendrons{{NLINE}}ce rythme."
+"C'est trop dur.{{NLINE}}Je crois que je{{NLINE}}vais mourir."
+"Schimpi, schampu.{{NPAGE}}{{COLRS,6}}s'est endormi.{{NLINE}}Ça devrait lui faire{{NLINE}}du bien!"{{COLRE}}
+"Désolé, Ryu!{{NLINE}}Je crois que je n'y{{NLINE}}arriverai pas!"
+"Que faire Ryu?{{NLINE}}Nous n'y arriverons{{NLINE}}pas à ce rythme!"
+"Revenons sur nos{{NLINE}}pas et essayons à{{NLINE}}nouveau!"
+"Allez, {{PAUSE}}à la maison".
+"pukiiri!?{{NPAGE}}{{COLRS,6}}Qu'est ce qu'il{{NLINE}}raconte, Ryu doit{{NLINE}}se décider, et vite."{{COLRE}}
+"Je vais bien.{{NLINE}}Tout va bien se{{NLINE}}passer, non?"
+"Espérons que la fin{{NLINE}}du désert arrivera{{NLINE}}avant la nôtre!"
+"Je me demande si{{NLINE}}nous pouvons y{{NLINE}}arriver."
+"Ouah!
+"pufiiririri!{{NPAGE}}{{COLRS,6}}Qu'est-ce qu'il{{NLINE}}dit, il {{NLINE}}encourage Ryu?"{{COLRE}}
+"Je.{{PAUSE}}..ne sais pas{{NLINE}}combien de temps nous{{NLINE}}pourrons marcher."
+"C'est le{{NLINE}}comble, non?"
+"Allons-nous{{NLINE}}finir ainsi?"
+".{{PAUSE}}.{{PAUSE}}.Papa."
+".{{PAUSE}}.{{PAUSE}}.{{PAUSE}}."
+"Allons d'abord vers{{NLINE}}le nord. Cette fois{{NLINE}}nous y arriverons Ryu!"
+"On peut très facilement{{NLINE}}se tromper ici.{{NLINE}}Soyez prudents!"
+"Tout ira bien{{NLINE}}cette fois, non?"
+"Nous allons bien.{{NPAGE}}Tant que nous ne{{NLINE}}nous trompons pas,{{NLINE}}nous pouvons tenir!"
+"Ce désert est si grand!{{NLINE}}Ne vous perdez{{NLINE}}surtout pas!?"
+"Nous avançons bien!{{NLINE}}Cette fois nous y{{NLINE}}arriverons, c'est sûr!"
+"Je vais bien!{{NLINE}}Et vous?"
+"Si ton destin est de{{NLINE}}rencontrer Dieu, nous{{NLINE}}réussirons, Ryu."
+"J'ai recalculé :{{NPAGE}}encore 5-6 jours{{NLINE}}avant de sortir{{NLINE}}du désert!"
+"Comment vont notre{{NLINE}}ingénieur et la{{NLINE}}princesse?{{NPAGE}}Ayez-les bien{{NLINE}}à l'oeil."
+"Le chemin vers la{{NLINE}}vérité est toujours{{NLINE}}long, non Ryu?"
+"Nous devrions bientôt{{NLINE}}apercevoir{{NLINE}}l'oasis au nord.{{NPAGE}}Si vous la voyez{{NLINE}}ailleurs, c'est{{NLINE}}un mirage!"
+"Plus que quelques{{NLINE}}mètres, non? Ryu"
+"Je commence à croire{{NLINE}}que le monde entier{{NLINE}}n'est que sable!"
+"J'y pense, après la{{NLINE}}fin du monde, la{{NPAGE}}terre ressemblera{{NLINE}}exactement à ça!"
+"Je suis déjà arrivé{{NLINE}}jusque-là. Je{{NLINE}}n'abandonnerai pas!"
+"Avez-vous vu{{NLINE}}l'oasis? La vraie,{{NLINE}}pas le mirage?"
+"J'ai faim! Nous{{NLINE}}pourrions manger{{NLINE}}le Rakda! Mais{{NPAGE}}nous ne pourrions{{NLINE}}plus rentrer à la{{NLINE}}maison, non?"
+"Que Dieu nous{{NLINE}}donne nous la force!"
+"Nous devrions peut-{{NLINE}}être renoncer."
+"Bon, de nouveau la{{NLINE}}mauvaise direction?"
+"Bon, de nouveau la{{NLINE}}mauvaise direction?"
+"J'en ai marre{{NLINE}}du sable!"
+"Hmmmmm.
+"Quelque chose ne va{{NLINE}}pas! Ça ne devrait pas{{NLINE}}être si long!"
+"Je crois que ça va{{NLINE}}encore pour moi.{{NPAGE}}Nous allons y arriver{{NLINE}}c'est sûr!"
+"Ne me dites pas que{{NLINE}}vous voulez arrêter{{NLINE}}et recommencer."
+"Je ne crois pas{{NLINE}}que nous tiendrons{{NLINE}}ce rythme!"
+"Je n'y arrive pas!{{NLINE}}Je n'y arrive pas!"
+"Kuopio."
+"Nous n'y arriverons{{NLINE}}pas, n'est-ce pas?"
+"Montons sur le{{NLINE}}Rakda et filons!"
+"Retournons avant{{NLINE}}que tout aille{{NLINE}}de travers!"
+"Je suis fichu.{{NLINE}}Fini."
+"Peut-être que le{{NLINE}}désert n'est pas{{NLINE}}franchissable."
+"Nous pouvons encore{{NLINE}}y arriver, Ryu!"
+"Je ne sais pas si{{NLINE}}nous y arriverons!"
+"Je n'y arrive pas!{{NLINE}}Je ne peux pas{{NLINE}}faire un pas de plus!"
+"Laisse-moi seul."
+"Fffff..."
+Si tu le tues main-{{NLINE}}tenant, tu n'arriveras{{NLINE}}jamais au but.
+Tu peux utiliser le{{NLINE}}Rakda pour retourner{{NLINE}}au camp de base.{{CHOIC,0,0,Retour,Rester}}
+Retour au camp de base{{CHOIC,1,0,Oui,Non}}
+Tu n'as pas le choix.{{NLINE}}Ryu tue le Rakda.{{NPAGE}} {{NLINE}}Vous mangerez du Rakda!
+Que voudrais-tu{{NLINE}}faire?{{CHOIC,2,1,Te reposer,Mémoriser,Changer de partenaires,Voir les compétences,Voir liste principale,Rien de tout ça}}
+"Le secret pour{{NLINE}}arriver à l'oasis.{{CHOIC,3,1,Le lire,Ne pas le lire}}
+"Suivez d'abord{{NLINE}}l'étoile polaire vers{{NLINE}}le {{COLRS,2}}nord{{COLRE}}.{{NPAGE}}Puis quand vous{{NLINE}}verrez Vénus directement{{NPAGE}}à l'ouest{{NLINE}}allez vers l'{{COLRS,2}}est{{COLRE}}.{{NPAGE}}Continuez vers l'ouest{{NLINE}}jusqu'à ce que vous{{NLINE}}ne voyiez plus Vénus{{NPAGE}}puis de nouveau vers{{NLINE}}le {{COLRS,2}}nord{{COLRE}}. Après{{NLINE}}3 nuits de marche{{NPAGE}}vous devriez avoir{{NLINE}}atteint l'oasis!"
+Veux-tu démonter{{NLINE}}les tentes?{{CHOIC,4,1,Me reposer d'abord,Démonter les tentes,Ne pas démonter}}
+Voici un carnet!{{NLINE}}Mais ce n'est pas le{{NLINE}}moment pour ça.
+Voici un carnet!{{NLINE}}Mais ce n'est pas le{{NLINE}}moment pour ça.
+Garr{{NLINE}}"La chaleur a dû être{{NLINE}}trop forte pour elle."
+{{TXTBX,04}}Momo{{NLINE}}"Qui peut{{NLINE}}lui en vouloir?{{NPAGE}}Combattre un{{NLINE}}monstre après des{{NLINE}}jours de marche?"
+{{TXTBX,05}}Nina{{NLINE}}"Désolé, Ryu! Nous{{NLINE}}étions si près!"
+Garr{{NLINE}}"Nous ne pouvons pas{{NLINE}}continuer avec{{NPAGE}}elle dans cet état!"
+Garr{{NLINE}}"Que devons-nous{{NLINE}}faire, Ryu?"
+"Nous ne pouvons{{NLINE}}pas transporter{{NLINE}}Nina comme ça."
+"Comment va Nina?{{NPAGE}}Je ne suis pas non{{NLINE}}plus en grande{{NLINE}}forme mais..."
+"Duschiduschi.{{NPAGE}}{{COLRS,6}}semble soucieux."{{COLRE}}
+"Auwauwau!{{PAUSE}}mmmm{{NPAGE}}Je suis désolée je ne{{NLINE}}voulais pas vous{{NLINE}}retarder."
+"Pas ta faute.{{NLINE}}Peut-être ne devions-{{NLINE}}nous pas réussir."
+{{TXTBX,06}}Rei{{NLINE}}"Va-t-elle vraiment{{NLINE}}mal, la princesse?"
+"C'est vrai...{{NPAGE}}et nous étions{{NLINE}}si près!"
+{{TXTBX,06}}Rei{{NLINE}}"Nous devrions{{NLINE}}utiliser le Rakda{{NPAGE}}et tout recommencer!{{NLINE}}Je pense que nous{{NPAGE}}connaissons le chemin{{NLINE}}maintenant, non?"
+Tu ne peux pas{{NLINE}}continuer si tu{{NLINE}}t'occupes de Nina!
+Rakdas.{{NPAGE}}Forts, robustes et{{NLINE}}capables de vivre{{NLINE}}dans le désert, ils{{NPAGE}}peuvent ramener les{{NLINE}}égarés au camps de{{NPAGE}}base. Mais les Rakdas{{NLINE}}ont encore{{NLINE}}d'autres avantages.
+Le Rakda{{NLINE}}contient de l'eau et{{NLINE}}d'autres nutriments{{NPAGE}}qui peuvent revivifier{{NLINE}}un homme après{{NLINE}}une insolation!
+ {{NLINE}}Voilà du Radka.
+Rei{{NLINE}}"Alors vous avez tué{{NLINE}}le Rakda, non?"
+Rei{{NLINE}}"Nous ne pourrons{{NLINE}}plus revenir! Je suis{{NPAGE}}impressionné, Ryu, je{{NLINE}}ne pensais pas que{{NLINE}}tu pourrais le faire!"
+Rei{{NLINE}}"Dépêchez-vous de{{NLINE}}porter{{NPAGE}}la viande à{{NLINE}}la princesse!"
+Rei{{NLINE}}"Pas de souci, nous{{NLINE}}réussirons! Nous{{NPAGE}}ne mourrons pas dans{{NLINE}}un endroit pareil.{{NPAGE}}Pas tant que tu es{{NLINE}}avec nous!"
+".{{PAUSE}}.{{PAUSE}}.Quand je{{NLINE}}vous ai vu tuer{{NLINE}}le Rakda, je me suis{{NPAGE}}rappelé comment{{NLINE}}nous avons vaincu{{NPAGE}}ensemble Nue.{{NLINE}}C'est drôle{{NPAGE}}n'est-ce pas?"
+{{TXTBX,82}} {{NLINE}} {{NLINE}}   Par le sacrifice{{NLINE}} {{NLINE}}  d'une vie de Rakda{{NLINE}} {{NLINE}}  Ryu peut sauver la{{NLINE}} {{NLINE}}   vie de Nina.  
+"Il nous faudra toutes{{NLINE}}nos forces si nous{{NLINE}}marchons tout le jour.
+"Il nous faudra toutes{{NLINE}}nos forces si nous{{NLINE}}marchons tout le jour.
+"Il nous faudra toutes{{NLINE}}nos forces si nous{{NLINE}}marchons tout le jour.
+"Il nous faudra toutes{{NLINE}}nos forces si nous{{NLINE}}marchons tout le jour.
+"Nous devons nous{{NLINE}}partager l'eau au{{NLINE}}mieux.{{NPAGE}}Boire seulement quand{{NLINE}}nous en{{NLINE}}avons vraiment besoin."
+"J'en ai marre{{NLINE}}du désert!"
+"Je hais la chaleur!"
+"pishuuuu!
+"Où mène ce{{NLINE}}chemin?"
+"Où en est la{{NLINE}}réserve d'eau?"
+"Elle est plus grande{{NLINE}}que je pensais."
+"N'y a-t-il donc que{{NLINE}}du sable ici?"
+"Glouglou."
+"Ah, pardonnez-moi{{NLINE}}mais sommes-nous{{NLINE}}perdus?"
+"......
+"Il n'y a rien.{{NLINE}}Il vaut mieux{{NLINE}}retourner!"
+"Je suis abattu!"
+"Dadadiedadadado!"
+"Je pense qu'il{{NLINE}}faudrait rentrer."
+"Nous ne pouvions{{NLINE}}aller plus loin."
+"Rentrons donc avec{{NLINE}}le Rakda, non?"
+"Je veux rentrer!"
+"pupupuuun"
+"Ooohhhh."
+"Abandonnons et{{NLINE}}rentrons."
+"Nous n'avons plus{{NLINE}}d'eau, non?"
+"Faisons demi-tour!"
+"Jappalapapp."
+Tu peux retourner{{NLINE}}au camp de base avec{{NLINE}}le Rakda.{{CHOIC,5,1,Ne pas retourner,Retour à l'oasis,Retour à l'usine}}
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!
+Pas besoin de repos{{NLINE}}Continuons!

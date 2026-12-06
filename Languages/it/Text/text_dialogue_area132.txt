@@ -1,0 +1,35 @@
+{{TXTBX,06}}Beyd{{NLINE}}"Motori stabili…{{NPAGE}}Impostare rotta per{{NLINE}}Rhapala!
+{{TXTBX,06}}Beyd{{NLINE}}"Motori stabili…{{NPAGE}}Impostare rotta per{{NLINE}}Rhapala!
+{{TXTBX,43}}"Sì, capitano!
+{{TXTBX,06}}Beyd{{NLINE}}"Prima di potervi{{NLINE}}consegnare la nave,{{NPAGE}}dobbiamo fare ritorno a{{NLINE}}Rhapala.
+{{TXTBX,06}}Beyd{{NLINE}}"Fino ad allora… beh,{{NLINE}}mettetevi comodi!
+"Presto avvisteremo il{{NLINE}}faro di Rhapala…{{NPAGE}}Non preoccupatevi, non{{NLINE}}colpiremo nulla!
+"A proposito, a cosa vi{{NLINE}}serve la nave…?{{NPAGE}}Lasciate stare, me lo{{NLINE}}direte una volta giunti{{NLINE}}a Rhapala…
+"Il Capo Gilda è diventato{{NLINE}}un vero marinaio…{{NPAGE}}Messer Beyd era solo un{{NLINE}}contabile, gli ci è voluto{{NLINE}}un po' per ingranare.
+"Non so se riusciremo ad{{NLINE}}attraversare l'oceano{{NLINE}}con questa nave.
+"Che ne dici?{{NLINE}}Ci so fare con le{{NLINE}}riparazioni?
+"Sballottola un po', non è{{NLINE}}vero?
+"pukyuuusuuuuu
+"È bello navigare{{NLINE}}sull'oceano, non è{{NLINE}}vero, Ryu?
+{{TXTBX,05}}Beyd{{NLINE}}"Ora che ci penso…{{NPAGE}}Nessuno mi ha ancora{{NLINE}}spiegato come avete{{NLINE}}fatto a danneggiare la{{NPAGE}}nave questa volta…
+{{TXTBX,06}}Marinaio{{NLINE}}"Uh, ecco, mmm…{{NLINE}}Vede signore…{{NPAGE}}Ha presente la {{COLRS,2}}Nave Nera{{COLRE}},{{NLINE}}signore?
+Nina{{NLINE}}"Forse…{{NPAGE}}Se attraversassimo{{NLINE}}l'intero oceano…{{NPAGE}}Potremmo scoprire{{NLINE}}qualcosa in più sulla{{NLINE}}Stirpe…{{NPAGE}}E su di te, Ryu…
+{{TXTBX,05}}Beyd{{NLINE}}"La Nave Nera…{{NPAGE}}Intendi quella grande nave{{NLINE}}che a volte si vede in{{NLINE}}lontananza?
+{{TXTBX,06}}Marinaio{{NLINE}}"Forse non mi crederete,{{NLINE}}signore…{{NPAGE}}Ma la Nave Nera era qui!{{NLINE}}Nel Mar di Mezzo, signore!
+Nina{{NLINE}}"Eh? Cos'è stato…?
+Nina{{NLINE}}"Sembra che stia venendo{{NLINE}}da questa parte…{{NPAGE}}{{PAUSE}}…{{PAUSE}}…Una nave?
+{{TXTBX,06}}Marinaio{{NLINE}}"È sbucata dal nulla…{{NPAGE}}Dritta davanti a noi…{{NLINE}}Non potevamo evitarla…
+{{TXTBX,05}}Beyd{{NLINE}}"Impossibile…{{NPAGE}}La Nave Nera è stata{{NLINE}}avvistata solo nel{{NLINE}}Mare Esterno…{{NPAGE}}Non può navigare{{NLINE}}nelle acque basse del{{NLINE}}Mar di Mezzo!
+Nina{{NLINE}}"Se n'è andata…{{NPAGE}}Cosa diavolo era…?
+{{TXTBX,06}}Marinaio{{NLINE}}"Sta andando alla deriva,{{NLINE}}signore…{{NPAGE}}Sembra non esserci{{NLINE}}nessuno a bordo…
+{{TXTBX,05}}Beyd{{NLINE}}"Se ciò è vero, dovremmo{{NLINE}}controllare!{{NPAGE}}Potrebbe essere una{{NLINE}}minaccia per le nostre{{NLINE}}rotte commerciali…
+{{TXTBX,03}}Marinaio{{NLINE}}"Signore, siamo a casa, è{{NLINE}}Rhapala!
+Momo{{NLINE}}"La… Nave… Nera?{{DURTN,48}}
+{{TXTBX,05}}Kukuys{{NLINE}}"Già, voi la conoscete{{NLINE}}come la Nave Nera…{{DURTN,80}}
+{{TXTBX,05}}Kukuys{{NLINE}}"È una grossa nave da{{NLINE}}trasporto…{{DURTN,64}}
+{{TXTBX,05}}Kukuys{{NLINE}}"Se poteste salirci a{{NLINE}}bordo in qualche modo…{{DURTN,80}}
+Momo{{NLINE}}"Ho solo detto che{{NLINE}}POTREBBE funzionare!{{DURTN,64}}
+Momo{{NLINE}}"Dubito che funzionerà…{{NPAGE}}Ma ormai siamo qui…
+Momo{{NLINE}}"Visto?{{NPAGE}}Dubito che in questo modo{{NLINE}}riusciremo a fermarla…
+{{TXTBX,05}}Garr{{NLINE}}"Ehi! Qualcosa si sta{{NLINE}}muovendo!
+{{TXTBX,06}}Nina{{NLINE}}"Zig! Portaci via da qui!{{NLINE}}Veloce!

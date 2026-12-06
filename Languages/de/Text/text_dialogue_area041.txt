@@ -1,0 +1,174 @@
+"Hast Du ein Schaf{{NLINE}}gehört?"
+"Hast Du ein Schaf{{NLINE}}gehört?"
+{{TXTBX,04}}Sunder:{{NLINE}}"Klappe! Heul'{{NLINE}}nicht, Du Pfeife!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Alles Deine Schuld!{{NPAGE}}Wärest Du zum Drachen{{NLINE}}geworden! Dann wären{{NLINE}}wir nicht hier unten!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Wir verpassen noch{{NLINE}}den Wettkampf, Mann!"{{DURTN,32}}
+Nina:{{NLINE}}"Hallo,{{NLINE}}ich bin Nina!"
+Nina:{{NLINE}}"Es tat mir leid,{{NPAGE}}daß Ihr so behandelt{{NLINE}}worden seid.{{NPAGE}}Und so dachte ich,{{NLINE}}ich laß' Euch gehen."
+{{TXTBX,04}}Sunder:{{NLINE}}"D...{{EFCTS}}Danke!?{{EFCTX,04}}{{NPAGE}}Hör' Dir das an,{{NLINE}}Mann! Sie will uns{{NLINE}}gehen lassen!"
+Nina:{{NLINE}}"Dich nicht...{{NPAGE}}Wenn ich Dich gehen{{NLINE}}lasse, hackst Du{{NLINE}}wieder auf ihm {{NPAGE}}'rum, oder?"
+{{TXTBX,06}}Balio:{{NLINE}}"Das würden wir nie {{NLINE}}tun, Prinzessin Nina..."
+{{TXTBX,06}}Balio:{{NLINE}}"Ich schwöre, keine{{NLINE}}Belästigung mehr!{{NPAGE}}Also...{{PAUSE}}...{{PAUSE}}..., wenn{{NLINE}}Ihr bitte die Tür{{NLINE}}öffnen würdet."
+Nina:{{NLINE}}"..{{PAUSE}}...{{PAUSE}}...Ehrlich?"
+Nina:{{NLINE}}"Na gut."
+{{TXTBX,05}}Balio:{{NLINE}}"Vielen Dank,{{NLINE}}Prinzessin."
+{{TXTBX,06}}Nina:{{NLINE}}"Und Ihr laßt ihn in{{NLINE}}Ruhe, ja?"
+{{TXTBX,05}}Balio:{{NLINE}}"Natürlich!{{NPAGE}}Wir tun {{EFCTS}}dem Kind{{EFCTE}}{{NLINE}}nichts mehr."
+{{TXTBX,06}}Sunder:{{NLINE}}"Auf geht's, Mann!"
+{{TXTBX,06}}Balio:{{NLINE}}"Außerdem...{{PAUSE}}Wer{{NLINE}}braucht den Freak,{{NPAGE}}wo wir 'ne Prinzessin{{NLINE}}haben? Sie bringt{{NLINE}}mehr Geld, oder?"
+{{TXTBX,04}}Sunder:{{NLINE}}"Zeit zu gehen,{{NLINE}}was?"
+{{TXTBX,06}}Balio:{{NLINE}}"Ja, wir nehmen{{NLINE}}sie mit{{NPAGE}}und kriegen 'n fettes{{NLINE}}Lösegeld für sie."
+Sie sind weg.
+Die Tür ist verriegelt.{{NLINE}}Was tust Du?{{CHOIC,0,1,Die Wache rufen,Die Tür aufbrechen}}
+Wache:{{NLINE}}"Huch, was!?{{NPAGE}}...{{PAUSE}}...{{PAUSE}}...War{{NLINE}}wohl 'n Alptraum?{{NLINE}}Weiterschlafen...{{NPAGE}}{{EFCTS}}Gähn...{{EFCTE}}{{EFCTX,15}}"
+...Pech gehabt!
+...Aua!
+Die Tür bewegt sich{{NLINE}}nicht. Wenn Du{{NLINE}}nichts unternimmst,{{NPAGE}}hauen sie mit der{{NLINE}}Prinzessin ab.{{NPAGE}}Was tust Du?{{CHOIC,1,1,"Hilfe!" schreien,Die Tür eintreten}}
+Wache:{{NLINE}}"Hmmm...{{PAUSE}}...{{PAUSE}}...?{{NPAGE}}'Hilfe...', {{PAUSE}}heh?{{NLINE}}Ja, was soll's..."
+Null Reaktion...{{NLINE}}Er hilft nicht!
+Sie ist offen!
+Nina:{{NLINE}}"Laßt mich gehen!{{NLINE}}Loslassen, sagte ich!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Sorry, Prinzessin...{{NLINE}}Das geht nicht!{{NPAGE}}Erst kriegen wir{{NLINE}}unser Lösegeld!"
+{{TXTBX,05}}Balio:{{NLINE}}"Du schon wieder!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Och nö, nicht der{{NLINE}}schon wieder!"
+Balio:{{NLINE}}"Der steht mir echt{{NLINE}}bis hier!"
+Balio:{{NLINE}}"Genau! Es reicht{{NPAGE}}jetzt! Diesmal legen{{NLINE}}wir ihn um!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Ja, Mann.{{NPAGE}}Aber was, wenn er wie-{{NLINE}}der zum Drachen wird?"
+{{TXTBX,05}}Balio:{{NLINE}}"Wir haben die{{NLINE}}Prinzessin! Er wird{{NPAGE}}nichts Unbedachtes{{NLINE}}anstellen, oder?"
+{{TXTBX,06}}Sunder:{{NLINE}}"Mann! Die{{NLINE}}Prinzessin...!!"
+{{TXTBX,05}}Balio:{{NLINE}}"Laß' sie! Erstmal{{NLINE}}den da loswerden!"
+Das kannst Du nicht{{NLINE}}tun! Die Prinzessin{{NLINE}}könnte verletzt werden!
+{{TXTBX,06}}Sunder:{{NLINE}}"Mann, so{{NPAGE}}sollte das eigentlich{{NLINE}}nicht laufen, oder?"
+{{TXTBX,05}}Balio:{{NLINE}}"Wir haben jetzt{{NLINE}}keine Zeit dafür!{{NPAGE}}Wir müssen uns um{{NLINE}}wichtigere Dinge{{NLINE}}kümmern!{{NPAGE}}Los, wir hauen{{NLINE}}hier ab!"
+{{TXTBX,06}}Sunder:{{NLINE}}"Warte auf mich, Mann!"
+{{TXTBX,06}}Nina:{{NLINE}}"Hast Du sie verjagt?"
+{{TXTBX,06}}Nina:{{NLINE}}"Wirklich! Wow!"
+{{TXTBX,06}}Nina:{{NLINE}}"Das ist gut.{{NPAGE}}Ich dachte, sie{{NLINE}}würden mich{{NLINE}}verschleppen."
+{{TXTBX,06}}Nina:{{NLINE}}"Danke, daß Du mir{{NLINE}}geholfen hast.{{NPAGE}}Ⅰh, wie war Dein Name?"
+{{TXTBX,06}}Nina:{{NLINE}}"...Ryu?{{NLINE}}Danke, Ryu."
+{{TXTBX,06}}Nina:{{NLINE}}"Los, brechen wir{{NLINE}}auf!{{NPAGE}}Diese Richtung{{NLINE}}müßte uns in die{{NLINE}}Stadt bringen."
+Nina gehört zum Trupp.
+Nina:{{NLINE}}"Geht's Dir gut?"
+{{TXTBX,06}}Nina:{{NLINE}}"Das ist schön.{{NLINE}}Die Medizin wirkt."
+{{TXTBX,06}}Nina:{{NLINE}}"Als Du mit ihnen{{NLINE}}gekämpft hast,{{NPAGE}}habe ich ein{{NLINE}}Versteck gefunden."
+{{TXTBX,06}}Nina:{{NLINE}}"Weil Du so tapfer{{NLINE}}warst und gegen sie{{NPAGE}}gekämpft{{NLINE}}hast, konnte ich{{NLINE}}fliehen...{{NPAGE}}Danke. Ah,{{NLINE}}{{PAUSE}}wie heißt Du?"
+Du könntest Dich hier{{NLINE}}ausruhen, aber es{{NLINE}}ist keine Zeit dafür!
+Du könntest Dich hier{{NLINE}}ausruhen, aber es{{NLINE}}ist keine Zeit dafür!
+Du könntest Dich hier{{NLINE}}ausruhen, aber es{{NLINE}}ist keine Zeit dafür!
+Du könntest Dich hier{{NLINE}}ausruhen, aber es{{NLINE}}ist keine Zeit dafür!
+Du könntest Dich hier{{NLINE}}ausruhen, aber es{{NLINE}}ist keine Zeit dafür!
+Das Bett ist hart,{{NLINE}}aber Du müßtest{{NLINE}}Dich hier ausruhen{{NPAGE}}können. Willst Du Dich{{NLINE}}ausruhen?{{CHOIC,2,0,Ja,Nein}}
+"Es ist hart, die{{NLINE}}Burg am Laufen zu{{NLINE}}halten, weißt Du?"
+"Es ist hart, die{{NLINE}}Burg am Laufen zu{{NLINE}}halten, weißt Du?"
+"Es ist hart, die{{NLINE}}Burg am Laufen zu{{NLINE}}halten, weißt Du?"
+"Es ist hart, die{{NLINE}}Burg am Laufen zu{{NLINE}}halten, weißt Du?"
+"Es ist hart, die{{NLINE}}Burg am Laufen zu{{NLINE}}halten, weißt Du?"
+"Angereichertes Getreide{{NLINE}}ist billig. Ich gebe{{NLINE}}ihnen davon."
+"Angereichertes Getreide{{NLINE}}ist billig. Ich gebe{{NLINE}}ihnen davon."
+"Prinzessin Nina,{{NPAGE}}stimmt das, Ihr habt{{NLINE}}die Gauner bezwungen{{NLINE}}und konntet fliehen?{{NPAGE}}Das ist unglaublich!"
+"Was tut Ihr hier,{{NLINE}}Prinzessin Nina?"
+"Wäre ich doch{{NLINE}}bloß achtsamer{{NLINE}}gewesen!{{NPAGE}}Verzeiht mir,{{NLINE}}Prinzessin Nina!"
+"Prinzessin Nina...{{NPAGE}}Hat man Euch zu essen{{NLINE}}gegeben, als Ihr in{{NLINE}}Gefangenschaft ward?{{NPAGE}}Das hat mir ziemliche{{NLINE}}Sorgen bereitet."
+"Dieser Hachio dort{{NLINE}}ist der beste Koch{{NLINE}}im Umkreis.{{NPAGE}}Man sagt, es gibt{{NLINE}}nichts, was er nicht{{NLINE}}kochen kann."
+"Eure Freunde haben{{NLINE}}wirklich viel gegessen,{{NLINE}}Prinzessin Nina..."
+"Es ist harte Arbeit,{{NLINE}}das ganze Essen für{{NLINE}}eine Burg zu kochen.{{NPAGE}}Diese Soldaten essen{{NLINE}}ja so viel!"
+"Das ist sehr gut!"
+"Ich mag Hühner - {{NLINE}}sie sind so süß!{{NPAGE}}Aber irgendwann{{NLINE}}werden sie alle zu{{NLINE}}Brathühnchen."
+"Gacker."
+"Gacker."
+"Gacker?"
+"Gacker, Gacker, Gacker!"
+"Quiek."
+"Hicks.{{NLINE}}Ich bin gestorben{{NPAGE}}und in den Himmel{{NLINE}}gekommen!"
+"Wie kommt der{{NLINE}}hier rein?"
+"Quiek?"{{CHOIC,3,0,Ja,Nein}}
+"Quiek!{{NPAGE}}Die Maus gibt Dir{{NLINE}}{{COLRS,4}}Käse{{COLRE}}!"
+"Hä? Nö, hier kam{{NLINE}}nix lang..."
+"Was? Ein kleiner{{NLINE}}Kerl?{{NPAGE}}Eine Ratte etwa?{{NLINE}}Kann man nicht in{{NPAGE}}die Küche{{NLINE}}lassen!{{NPAGE}}Ich mache die{{NLINE}}alle kalt!"
+"Suchst Du etwas?{{NLINE}}"Was? Mausi!?{{NPAGE}}Was'n das?"
+Nina:{{NLINE}}"Mausi...{{NPAGE}}Tatsächlich, Du bist{{NLINE}}es!"
+Nina:{{NLINE}}"Warte!"{{DURTN,32}}
+Nina:{{NLINE}}"Oh, nein...{{NPAGE}}Wenn die Köche sie{{NLINE}}sehen, denken die,{{NLINE}}sie sei eine Ratte{{NPAGE}}und versuchen, sie{{NLINE}}zu töten!"
+"Das Ding, das eben{{NLINE}}vorbeilief,{{NPAGE}}das war keine Ratte,{{NLINE}}oder?{{NPAGE}}Es war auch kein{{NLINE}}Huhn."
+Da ist ein Tagebuch.{{NLINE}}Willst Du speichern?{{CHOIC,9,0,Ja,Nein}}
+Hachio:{{NLINE}}"Oh! Laßt mich raten...{{NLINE}}Ihr möchtet dies, ja?"{{NPAGE}}"Ihr habt von mir{{NLINE}}gehört und seid ge-{{NPAGE}}kommen,{{NLINE}}um Köche zu werden,{{NPAGE}}ja?"{{CHOIC,4,0,Ja,Nein}}
+Hachio:{{NLINE}}"Oh! Laßt mich raten...{{NLINE}}Ihr möchtet dies, ja?"{{NPAGE}}"Ihr habt von mir{{NLINE}}gehört und seid ge-{{NPAGE}}kommen,{{NLINE}}um Köche zu werden,{{NPAGE}}ja?"{{CHOIC,4,0,Ja,Nein}}
+Hachio:{{NLINE}}"Oh! Laßt mich raten...{{NLINE}}Ihr möchtet dies, ja?"{{NPAGE}}"Ihr habt von mir{{NLINE}}gehört und seid ge-{{NPAGE}}kommen,{{NLINE}}um Köche zu werden,{{NPAGE}}ja?"{{CHOIC,4,0,Ja,Nein}}
+Hachio:{{NLINE}}"Oh! Laßt mich raten...{{NLINE}}Ihr möchtet dies, ja?"{{NPAGE}}"Ihr habt von mir{{NLINE}}gehört und seid ge-{{NPAGE}}kommen,{{NLINE}}um Köche zu werden,{{NPAGE}}ja?"{{CHOIC,4,0,Ja,Nein}}
+"Ihr habt von mir{{NLINE}}gehört und seid ge-{{NPAGE}}kommen,{{NLINE}}um Köche zu werden,{{NPAGE}}ja?"{{CHOIC,4,0,Ja,Nein}}
+"Oh, wunderbar!{{NPAGE}}Ihr habt alle{{NLINE}}Zutaten, nach denen{{NLINE}}ich gefragt habe!{{NPAGE}}Nun denn, ich mache{{NLINE}}Euch zu meinen{{NPAGE}}Schülern, und im Nu{{NLINE}}seid Ihr erstklassige{{NLINE}}Köche!"
+"Hmmmm...{{NLINE}}Aber umsonst mache{{NLINE}}ich das nicht.{{NPAGE}}Ich überlege mir was,{{NLINE}}wenn Ihr mir alle{{NPAGE}}gewünschten Zutaten{{NLINE}}bringt, okay?{{NPAGE}}Bringt {{COLRS,2}}Fleisch{{COLRE}}{{NLINE}}und {{COLRS,2}}Schwalbenaugen{{COLRE}}{{NPAGE}}und auch{{NLINE}}einen {{COLRS,2}}Seewolf{{COLRE}} und{{NLINE}}{{COLRS,2}}Mars-Kalmar{{COLRE}}.{{NPAGE}}Bringt mir diese vier{{NLINE}}Zutaten, ja?"{{NPAGE}}"Kommt wieder!"
+"Kommt wieder!"
+Hachio:{{NLINE}}"Hallöchen!{{NLINE}}Wie geht's denn so?"
+Möchte jemand bei{{NLINE}}mir in die Lehre{{NLINE}}gehen?{{CHOIC,5,0,Ja,Nein}}
+Was? Ihr seid alle{{NLINE}}schon meine Lehrlinge!
+Will jemand seine{{NLINE}}Ausbildung bei mir{{NLINE}}abbrechen?{{CHOIC,6,0,Ja,Nein}}
+Hm? Keiner von Euch{{NLINE}}wird bei mir ausge-{{NLINE}}bildet?
+"Dann wird {{PRMTR,0}}{{NLINE}}halt mein Schüler."
+Noch jemand?{{CHOIC,7,0,Ja,Nein}}
+"Nun gut, {{PRMTR,0}}{{NLINE}}hat versagt.{{NPAGE}}Die Jugend heutzu-{{NLINE}}tage, keine Hingabe{{NLINE}}mehr!"
+Noch jemand, der{{NLINE}}kündigen will?{{CHOIC,8,0,Ja,Nein}}
+{{PRMTR,0}}, ich sehe,{{NLINE}}Du strengst Dich{{NLINE}}sehr an.{{NPAGE}}Das freut mich.{{NLINE}}Deswegen bringe ich{{NPAGE}}Dir auch meine Spe-{{NLINE}}zialtechnik bei.{{NPAGE}}{{PRMTR,0}} hat gelernt:{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!!
+Wer will noch Lehrling werden?
+Wer will die Lehrstelle kündigen?
+Nimmst Du an?             Ja Nein
+Willst Du kündigen?       Ja Nein
+Abgeschlossen.
+Abgeschlossen.
+{{TXTBX,05}}Nina:{{NLINE}}"Das ist das Keller-{{NLINE}}geschoß der Burg.{{NPAGE}}Hier geht's zur{{NLINE}}Küche."
+{{TXTBX,06}}Nina:{{NLINE}}"Zum Kerker geht's{{NLINE}}da lang."
+{{TXTBX,06}}Nina:{{NLINE}}"A propos{{NLINE}}Kerker...{{NPAGE}}Ryu war hier mal{{NLINE}}eingesperrt, als{{NLINE}}er noch klein war."
+Rei:{{NLINE}}"Hey, was ist das?{{NPAGE}}Jemand ist uns{{NLINE}}gefolgt."
+{{TXTBX,06}}Nina:{{NLINE}}"Mausi!?{{NPAGE}}Bist Du uns wieder{{NLINE}}gefolgt?"
+{{TXTBX,06}}Nina:{{NLINE}}"Mausi ist mir schon{{NLINE}}mal hierher gefolgt."
+{{TXTBX,06}}Nina:{{NLINE}}"Sie versuchte, vor{{NLINE}}mir wegzulaufen...{{NPAGE}}Und dabei fielen wir{{NLINE}}beide von einem{{NLINE}}Balkon!"
+Rei:{{NLINE}}"Nun, ich denke,{{NLINE}}selbst sie hat Angst{{NPAGE}}vor einigen Dingen,{{NLINE}}z.B. vor Balkonen!"
+{{TXTBX,06}}Nina:{{NLINE}}"Vielleicht.{{NPAGE}}Ich schnappe sie mir{{NLINE}}diesmal, damit sie{{NPAGE}}nicht wieder irgendwo{{NLINE}}herunterfällt."
+"Sie haben mich{{NLINE}}nur benutzt!{{NPAGE}}Balio...Sunder...{{NLINE}}Mikba - sie sind{{NLINE}}dafür verantwortlich!"
+"Laut unseren Er-{{NLINE}}mittlungen sind sie{{NLINE}}alle tot.{{NPAGE}}Sie sollten froh{{NLINE}}sein, daß wir Sie{{NPAGE}}verhaftet haben,{{NLINE}}Herr McNeil."
+"Wenn ich ihn so sehe,{{NLINE}}tut mir McNeil{{NLINE}}fast leid..."
+"Herr McNeil wird{{NLINE}}gerade von uns{{NLINE}}vernommen."
+"Ich bin echt kein{{NLINE}}mieser Typ, ehrlich!{{NPAGE}}Ich wurde betrogen!{{NLINE}}Verschaukelt!"
+"Ich überlebe, indem{{NLINE}}ich Leute betrüge und{{NLINE}}ihr Geld stehle!"
+"Das Essen stinkt!{{NPAGE}}Aber es ist okay.{{NLINE}}Ich esse es trotzdem.{{NLINE}}Ich esse alles."
+"Also,{{NPAGE}}wir haben einen{{NLINE}}Bürgermeister, der{{NLINE}}schmuggelt,{{NPAGE}}einen kleinen Gauner{{NLINE}}und die Mac-Brüder,{{NPAGE}}niemand besonderen."
+"Wollt Ihr den verhaf-{{NLINE}}teten Bürgermeister{{NLINE}}sehen, Prinzessin?"
+"Habe ich Euch nicht{{NLINE}}mit einem kleinem{{NLINE}}Apparat gesehen?"
+"Klack, klack."
+"Ich muß hier Wache{{NLINE}}schieben, seit die{{NLINE}}Prinzessin Nina{{NPAGE}}damals von hier{{NLINE}}fortgelaufen{{NLINE}}ist."
+"Eßt Ihr auch das{{NLINE}}Richtige?{{NLINE}}Ohne das richtige Essen{{NPAGE}}habt Ihr auch keine{{NLINE}}Energie.
+"Niemand tranchiert{{NLINE}}so gut wie Hachio,{{NLINE}}der Koch...{{NPAGE}}Laßt es Euch von{{NLINE}}ihm beibringen,{{NLINE}}wenn Ihr Zeit habt."
+"Mampf."
+"Wird nicht aufgeges-{{NLINE}}sen und hart gekeult,{{NLINE}}entzieht Prinzessin{{NPAGE}}Nina Dir Deinen Job,{{NLINE}}Soldat!"
+"Wo sind alle{{NLINE}}Vögel hin?{{NPAGE}}Hat sie etwa jemand{{NLINE}}verspeist?"
+"Gacker."
+"Kikeriki!"
+Rei:{{NLINE}}"Was tut sie?{{NPAGE}}Wieder vom Balkon{{NLINE}}springen!?"
+"Wir sind okay - und{{NLINE}}sind jetzt sowieso{{NLINE}}im Untergrund."{{DURTN,48}}
+Nina:{{NLINE}}"Los, folgen{{NLINE}}wir ihr!"
+Nina:{{NLINE}}"Was tut Ihr da?{{NLINE}}Beeilung!{{NPAGE}}Da läuft sie -{{NLINE}}diesen Weg da!"
+"Habt Ihr den kleinen{{NLINE}}Maschinensoldaten{{NLINE}}vorbeirennen sehen?{{NPAGE}}Sah echt cool{{NLINE}}aus!"
+Jetzt ist keine{{NLINE}}Zeit, mit den Hühnern{{NLINE}}zu spielen!
+"Wie, Prinzessin Nina{{NLINE}}ist wieder von{{NLINE}}daheim weggelaufen?{{NPAGE}}Seid vorsichtig, und{{NLINE}}eßt nichts Falsches!"
+"Wenn Ihr von Hachio{{NLINE}}das Kochen lernen{{NPAGE}}wollt, könnt Ihr{{NLINE}}immer zurück-{{NLINE}}kommen, okay?"
+"Mampf. Häh?"
+"Oh, Prinzessin Nina{{NLINE}}Wollt Ihr wieder weg?{{NPAGE}}Keine Sorge, wir sind{{NLINE}}auf Eurer Seite."
+"Ich sah etwas Kleines{{NLINE}}dort entlang{{NLINE}}laufen."
+Rei:{{NLINE}}"Es ist 'ne Sack-{{NLINE}}gasse, oder?"
+Nina:{{NLINE}}"Sieht so aus,{{NLINE}}aber..."{{DURTN,32}}
+{{TXTBX,05}}Nina:{{NLINE}}"Ich hab's im Gefühl,{{NPAGE}}daß wir hier{{NLINE}}heraus finden.
+"Was ist mit meinem{{NLINE}}Dorf und meinem{{NLINE}}Geld passiert?"
+"Was ist mit meinem{{NLINE}}Dorf und meinem{{NLINE}}Geld passiert?"
+"Es ist nicht mehr{{NLINE}}Ihre Stadt,{{NLINE}}Mr. McNeil."
+"Das passiert, wenn{{NLINE}}man sich auf Deals{{NPAGE}}mit solchen{{NLINE}}Leuten einläßt!"
+"Der Bürgermeister,{{NLINE}}der wegen Schmuggelei{{NLINE}}verhaftet wurde..."
+"Hier geht's zum{{NLINE}}Kerker!"
+"Ich wußte nicht, daß{{NLINE}}es so eine Maschine{{NLINE}}unter der Burg gibt!{{NPAGE}}Die Maschinen sind{{NLINE}}doch sehr mysteriös!"
+"Gacker."
+"Eines Tages werde{{NLINE}}ich ein großer Koch{{NLINE}}wie Hachio!{{NPAGE}}Darum muß ich üben,{{NLINE}}üben und nochmals{{NLINE}}üben!"
+"Wir wissen alle, daß{{NLINE}}Prinzessin Nina{{NLINE}}von zu Hause weg-{{NPAGE}}ging und auch, warum{{NLINE}}sie da weg will.{{NPAGE}}Deswegen schauen wir{{NLINE}}nämlich alle {{NLINE}}in die andere Richtung."
+"Hoffentlich ißt die{{NLINE}}Prinzessin ordentlich{{NLINE}}da draußen!"
+"Jeder in der Burg{{NLINE}}ist auf der Seite von{{NLINE}}Prinzessin Nina.{{NPAGE}}Außer der Königin..."
+"Klack, klack."
+"Klack."
+Es könnte einen{{NLINE}}Auflauf geben, wenn{{NLINE}}Ihr dort hoch geht...

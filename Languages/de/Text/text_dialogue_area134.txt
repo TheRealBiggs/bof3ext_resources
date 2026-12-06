@@ -1,0 +1,12 @@
+Etwas hat wohl den{{NLINE}}{{COLRS,2}}Bug{{COLRE}} getroffen...
+Etwas hat wohl den{{NLINE}}{{COLRS,2}}Bug{{COLRE}} getroffen...
+{{TXTBX,06}}Rei:{{NLINE}}"Das ist der Hit!{{NPAGE}}Du meinst, wir müssen{{NLINE}}hier kämpfen? Wir{{NLINE}}können nicht einmal{{NPAGE}}gerade stehen!"
+{{TXTBX,06}}Momo:{{NLINE}}"Boah!{{NPAGE}}Ich glaube nicht, daß{{NLINE}}wir {{EFCTS}}so{{EFCTE}}{{EFCTX,02}}{{NLINE}}kämpfen können!"
+{{TXTBX,06}}Nina:{{NLINE}}"U...{{PAUSE}}und wenn wir{{NLINE}}rutschen und stürzen?{{NPAGE}}Wir werden ertrinken!"
+{{TXTBX,06}}Garr:{{NLINE}}"Hmmm, wir sollten{{NPAGE}}uns zurückhalten,{{NLINE}}bis wir festen Boden{{NLINE}}unter den Füßen haben."
+{{TXTBX,01}}"Laßt uns zurückgehen,{{NLINE}}bis wir die Mitte des{{NLINE}}Decks erreichen.{{NPAGE}}Da dürfte es einfa-{{NLINE}}cher sein zu kämpfen."
+ {{NLINE}}{{COLRS,2}}Rechte Richtungs-{{NLINE}}taste{{COLRE}} zum Rückwärts-{{NPAGE}}gehen. Achte auf die{{NPAGE}}Monster: Bewegen sie{{NLINE}}sich, dann warte auf{{NLINE}}die nächste Ⅱffnung.
+{{INSTS}} {{NLINE}}Da kommen sie!{{INSTE}}
+Das Schiff hat sein{{NLINE}}Selbstverteidigungs-{{NLINE}}programm gestartet!
+{{TXTBX,82}} {{NLINE}} {{NLINE}} Endlich, nach mehreren{{NLINE}} {{NLINE}}  Tagen, beendet das{{NLINE}} {{NLINE}}Schiff die Ⅲberfahrt...{{DURTN,80}}
+{{TXTBX,81}} {{NLINE}}   ...und bringt sie{{NLINE}} {{NLINE}} an einen ihnen völlig{{NLINE}} {{NLINE}}   unbekannten Ort...{{DURTN,64}}

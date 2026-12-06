@@ -1,0 +1,19 @@
+"Ich bin der große{{NLINE}}Zauberer Mygas.{{NPAGE}}Wie Du siehst, nun,{{NLINE}}{{PAUSE}}ich bin auf einer{{NPAGE}}Reise. Und, nun, mein{{NLINE}}Geld ist alle, ich{{NLINE}}finde nichts zu essen.{{NPAGE}}Ich stecke momentan{{NLINE}}etwas in der Klemme."{{NPAGE}}"Also möchte ich Dir{{NLINE}}ein Angebot machen.{{NPAGE}}Im Tausch gegen all'{{NLINE}}Dein Geld, lehre ich{{NPAGE}}Dich meine mächtigste{{NLINE}}Magie.{{NPAGE}}Anders gesagt, ich{{NLINE}}werd' Dein {{COLRS,2}}Meister{{COLRE}}{{NPAGE}}und Du mein{{NLINE}}Schüler sein.{{NPAGE}}Je mehr Du übst, desto{{NLINE}}mehr Zaubersprüche{{NLINE}}kannst Du anwenden.{{NPAGE}}Was meinst Du?"{{CHOIC,0,1,Na sicher!,Ⅰh, nein danke.}}
+"Also möchte ich Dir{{NLINE}}ein Angebot machen.{{NPAGE}}Im Tausch gegen all'{{NLINE}}Dein Geld, lehre ich{{NPAGE}}Dich meine mächtigste{{NLINE}}Magie.{{NPAGE}}Anders gesagt, ich{{NLINE}}werd' Dein {{COLRS,2}}Meister{{COLRE}}{{NPAGE}}und Du mein{{NLINE}}Schüler sein.{{NPAGE}}Je mehr Du übst, desto{{NLINE}}mehr Zaubersprüche{{NLINE}}kannst Du anwenden.{{NPAGE}}Was meinst Du?"{{CHOIC,0,1,Na sicher!,Ⅰh, nein danke.}}
+"Oh! Du scheinst viel{{NLINE}}herumzukommen!{{NPAGE}}Wenn Du mein Lehrling{{NLINE}}wirst, steigen Deine{{NPAGE}}{{COLRS,3}}MP{{COLRE}} und{{NLINE}}{{COLRS,3}}Intelligenz{{COLRE}}{{NLINE}}schneller. Natürlich{{NPAGE}}steigen {{COLRS,2}}Kraft{{COLRE}} und{{NLINE}}{{COLRS,2}}Abwehr{{COLRE}} nicht{{NLINE}}so schnell an.{{NPAGE}}Wer will also mein{{NLINE}}Lehrling werden?"
+"W-w-w-w-was?{{NLINE}}Du willst aufhören?{{NPAGE}}Nun, falls Du es Dir{{NLINE}}anders überlegst, weißt{{NLINE}}Du, wo Du mich findest."{{NPAGE}}"Lebe wohl...{{NPAGE}}Komm' wieder, wenn Du{{NLINE}}stärker geworden bist.{{NPAGE}}Wenn Du bereit bist,{{NLINE}}lehre ich Dich einige{{NLINE}}meiner Zaubersprüche!"
+"Lebe wohl...{{NPAGE}}Komm' wieder, wenn Du{{NLINE}}stärker geworden bist.{{NPAGE}}Wenn Du bereit bist,{{NLINE}}lehre ich Dich einige{{NLINE}}meiner Zaubersprüche!"
+Mygas:{{NLINE}}"Willkommen daheim,{{NLINE}}meine Schüler!"
+"Möchte noch jemand{{NLINE}}bei mir{{NLINE}}lernen?"{{CHOIC,1,0,Ja,Nein}}
+"Oh! Ihr seid schon{{NLINE}}alle meine Schüler,{{NLINE}}nicht wahr?"
+"Ich will es nicht{{NLINE}}glauben, aber...{{NPAGE}}Willst Du aufhören?"{{CHOIC,2,0,Ja,Nein}}
+"Was?{{NLINE}}Keiner von Euch ist{{NLINE}}mein Schüler!"
+"Ich erkenne {{PRMTR,0}} als{{NLINE}}meinen Lehrling an!"
+"Möchte noch jemand{{NLINE}}bei mir{{NLINE}}lernen?"{{CHOIC,3,0,Ja,Nein}}
+"Nun,... ich entlasse{{NLINE}}{{PRMTR,0}} leider aus{{NLINE}}meinen Diensten."
+"Ich kann's noch nicht{{NLINE}}glauben, aber...{{NPAGE}}Möchte noch jemand{{NLINE}}aufhören?"{{CHOIC,4,0,Ja,Nein}}
+"{{PRMTR,0}}, Du verdienst{{NLINE}}eine Belohnung!{{NLINE}}So gebe ich Dir dies!"{{NPAGE}}{{PRMTR,0}} lernte{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Wer möchte ein Lehrling werden?
+Wer will die Lehrstelle kündigen?
+Ist das o.k.?             Ja Nein
+Möchtest Du aufhören?     Ja Nein

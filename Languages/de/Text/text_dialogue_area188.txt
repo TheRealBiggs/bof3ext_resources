@@ -1,0 +1,132 @@
+{{TXTBX,05}}Nina:{{NLINE}}"Was ist das?"
+{{TXTBX,05}}Nina:{{NLINE}}"Was ist das?"
+Garr:{{NLINE}}"Der Weg zu Gott.{{NPAGE}}Zu dem Gott, dem ich,{{NLINE}}dem Ryu begegnen muß!"
+Garr:{{NLINE}}"Es sieht so aus, als{{NPAGE}}wolle uns dieses{{NLINE}}Schiff zu ihm bringen."
+{{TXTBX,06}}Momo:{{NLINE}}"Nun, ich weiß nicht{{NLINE}}viel über Gott, aber...{{NPAGE}}Das Schiff ist unter-{{NLINE}}wegs, und wir{{NPAGE}}können sie jetzt{{NLINE}}nicht stoppen!"
+{{TXTBX,06}}Momo:{{NLINE}}"Da wir nicht wissen,{{NPAGE}}wie lange die Ⅲber-{{NLINE}}fahrt dauern wird,{{NPAGE}}können wir abwarten{{NLINE}}und Tee trinken!"
+Rei:{{NLINE}}".{{PAUSE}}.{{PAUSE}}.Warum ich{{NLINE}}mitkam? Ist eine gute{{NPAGE}}Zeit zu fragen, jetzt,{{NLINE}}da wir nicht mehr{{NLINE}}zurückkehren können!"
+Rei:{{NLINE}}"Genau wie Mikba sagte.{{NPAGE}}Auch wenn meine{{NLINE}}Macht und die der{{NLINE}}Brut nicht auf dem{{NPAGE}}gleichen Level sind,{{NLINE}}gleichen sie sich doch."
+Rei:{{NLINE}}"Wenn wir Gott oder{{NLINE}}irgendwen treffen,{{NPAGE}}find' ich raus, warum{{NLINE}}eine solche{{NLINE}}Macht existiert!"
+{{TXTBX,06}}Garr:{{NLINE}}"Klingt so, als wär'{{NLINE}}was passiert!{{NPAGE}}Laßt es uns{{NLINE}}rausfinden!"
+{{TXTBX,05}}Nina:{{NLINE}}"Ryu!{{NLINE}}Es ist was passiert!{{NPAGE}}Wir sollten besser{{NLINE}}zur Brücke gehen und{{NLINE}}mit Momo reden!"
+Vielleicht solltest{{NLINE}}Du als Erste/r zur{{NLINE}}Brücke gehen.
+"Habsgleichgesagt!"
+Nina:{{NLINE}}"Momo, was ist{{NLINE}}geschehen?"
+{{TXTBX,05}}Momo:{{NLINE}}"Sieht aus, als wäre{{NPAGE}}was mit dem Schiff{{NLINE}}nicht in Ordnung!"
+{{TXTBX,06}}Rei:{{NLINE}}"Jo, und es ist was,{{NPAGE}}was Du vermutlich{{NLINE}}angerichtet hast."
+{{TXTBX,05}}Momo:{{NLINE}}"Neeee!{{NLINE}}Schaut Euch das an!"
+{{TXTBX,05}}Momo:{{NLINE}}"Es gibt ein Problem{{NLINE}}auf dem Oberdeck.{{NPAGE}}Vorn am Schiff haben{{NLINE}}wir vermutlich was{{NLINE}}gestreift."
+{{TXTBX,05}}Nina:{{NLINE}}"Wir sollten viel-{{NLINE}}leicht mal nachsehen!{{NPAGE}}Wie kommen wir dort-{{NLINE}}hin, Momo?"
+Momo:{{NLINE}}"Laßt mal sehen."
+Momo:{{NLINE}}"Auf der anderen Sei-{{NLINE}}te unserer Zimmer{{NPAGE}}scheint ein Flur zu{{NLINE}}sein, der zum Bug{{NLINE}}des Schiffes führt."
+{{TXTBX,05}}Momo:{{NLINE}}"Ich habe die Tür im{{NPAGE}}Flur für Euch{{NLINE}}geöffnet."
+{{TXTBX,06}}Rei:{{NLINE}}"So. Und wer wird{{NLINE}}jetzt gehen?"
+{{TXTBX,01}}Wähle, wer mit{{NLINE}}wem das Schiff{{NLINE}}untersuchen soll.
+Diese Betten sind für{{NLINE}}die {{COLRS,2}}Frauen{{COLRE}}.
+Du kannst das Bett zum{{NLINE}}Ausruhen benutzen.{{NLINE}}Möchtest Du{{NPAGE}}Dich ausruhen?{{CHOIC,2,0,Ja,Nein}}
+Diese Betten sind für{{NLINE}}die {{COLRS,2}}Männer{{COLRE}}.
+Du könntest Dich nun{{NLINE}}ausruhen, aber jetzt{{NLINE}}ist keine Zeit dafür!
+"Es sieht so aus, als{{NLINE}}würden wir nicht{{NLINE}}sinken oder so.{{NPAGE}}Aber, falls wir was{{NLINE}}gestreift haben, sind{{NLINE}}wir besser vorsichtig!{{NPAGE}}Noch mehr Zusammen-{{NLINE}}stöße, und wir kriegen{{NLINE}}ernsthafte Probleme!"
+"Das ist ja unglaub-{{NLINE}}lich! Wer weiß{{NPAGE}}denn, wie's draußen{{NLINE}}im Ozean aussieht?"
+"Wir können von hier{{NLINE}}aus nichts sehen.{{NPAGE}}Wir müssen einfach{{NLINE}}näher ran!"
+"Wasserspritzjuchee."
+"Der Bug zeigt in{{NLINE}}diese Richtung, hm?{{NPAGE}}Hoffentlich ist nichts{{NLINE}}dran, aber..."
+Da ist ein Tagebuch.{{NLINE}}Was möchtest Du{{NLINE}}tun?{{CHOIC,3,2,Speichern.,Mitglieder wechseln.,Fähigkeitsliste sehen.,Meisterliste einsehen.,Nichts dergleichen.}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,0,0,Ja,Nein}}
+Zur Benutzung des{{NLINE}}Liftes ID-Prüfung nötig.{{NPAGE}}ID-Prüfung vornehmen?{{CHOIC,1,0,Ja,Nein}}
+"ID. {{PAUSE}}{{PAUSE}}{{PAUSE}}{{PAUSE}}{{PAUSE}}Okay!"
+"ID-Prüfung. {{PAUSE}}{{PAUSE}}{{PAUSE}}Fehler!"

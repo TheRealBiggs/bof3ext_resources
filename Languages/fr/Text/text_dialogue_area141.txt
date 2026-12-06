@@ -1,0 +1,31 @@
+Tu dois faire demi-tour!{{NPAGE}}Tu ne trouveras rien{{NLINE}}ici.
+Tu sens une force{{NLINE}}qui se libère au fond{{NLINE}}de toi.
+Réponds sincèrement.{{NLINE}}Veux-tu ce qui se{{NLINE}}trouve{{NPAGE}}dans cette boîte?{{CHOIC,0,0,Oui,Non}}
+Agenouille-toi devant{{NLINE}}moi et prie.{{NLINE}}Quand ton coeur{{NPAGE}}et ton esprit seront en{{NLINE}}accord, je te{{NLINE}}montrerai le chemin!
+"Va, mon enfant.{{NLINE}}Laisse-toi guider{{NLINE}}par tes pas."
+"Hmmmmm."
+"Hmmmmm."
+"Fais ce que ton coeur{{NLINE}}te conseille."
+Veux-tu sauvegarder?{{CHOIC,1,0,Oui,Non}}
+{{TXTBX,06}}Teepo{{NLINE}}"Que veux-tu dire,{{NLINE}}Ryu.{{NPAGE}}C'est ton intelligence,{{NLINE}}dirigée par{{NLINE}}ton coeur."
+{{TXTBX,06}}Teepo{{NLINE}}"Que veux-tu dire,{{NLINE}}Ryu.{{NPAGE}}C'est ton intelligence,{{NLINE}}dirigée par{{NLINE}}ton coeur."
+{{TXTBX,06}}Teepo{{NLINE}}"A présent tu ne peux{{NLINE}}pas seulement entrer{{NPAGE}}dans ton propre coeur,{{NLINE}}mais aussi dans les{{NLINE}}coeurs de tes{{NPAGE}}soit-disant amis."
+{{TXTBX,06}}Teepo{{NLINE}}"Tu reconnaîtras alors,{{NPAGE}}que c'est moi,{{NLINE}}Myria la Sainte{{NLINE}}qui ai raison."
+{{TXTBX,06}}Teepo{{NLINE}}"Va t'en à présent,{{NLINE}}Ryu."
+{{TXTBX,03}}Nina{{NLINE}}"Quand je veux faire{{NLINE}}quelque chose,{{NPAGE}}ma mère me pose{{NLINE}}toujours la question:"
+Nina{{NLINE}}"Est-ce bien ce que{{NPAGE}}doit faire la Princesse{{NLINE}}de Vaure?{{NPAGE}}C'est ce qu'elle{{NLINE}}demanderait."
+Nina{{NLINE}}"Et je répondrais{{NLINE}}toujours oui."
+{{TXTBX,02}}Nina{{NLINE}}"Quand j'ai quitté{{NLINE}}le château pour{{NPAGE}}la première fois et{{NLINE}}que nous sommes partis{{NLINE}}avec Ryu et{{NPAGE}}mes amis,{{NLINE}}je n'étais plus la{{NLINE}}fille de ma mère ou{{NPAGE}}la Princesse{{NLINE}}de Vaure. J'étais{{NPAGE}}enfin{{NLINE}}{{PAUSE}}...Nina...{{PAUSE}} ."
+{{TXTBX,06}}Nina{{NLINE}}"Tu n'est qu'une{{NLINE}}égoïste!"
+{{TXTBX,06}}Nina{{NLINE}}"Je pensais qu'il était{{NLINE}}si important d'en{{NPAGE}}apprendre plus sur Ryu{{NLINE}}et sur la race."
+{{TXTBX,06}}Nina{{NLINE}}"Je ne sais plus.{{NLINE}}J'ai peut-être{{NPAGE}}fait cela seulement{{NLINE}}parce que je ne voulais{{NPAGE}}plus faire ce que{{NLINE}}ma mère voulait{{NLINE}}que je fasse."
+{{TXTBX,04}}Rei{{NLINE}}"La puissance{{NLINE}}de la race..."
+{{TXTBX,04}}Rei{{NLINE}}"Regarde,{{NLINE}}j'ai la puissance{{NPAGE}}que j'ai juré de ne{{NLINE}}jamais utiliser...{{NPAGE}}Comparée à la race,{{NLINE}}je ne suis qu'un{{NLINE}}petit enfant..."
+{{TXTBX,04}}Rei{{NLINE}}"C'est étonnant!"
+Rei{{NLINE}}"Comment quelqu'un{{NLINE}}peut-il avoir une telle{{NPAGE}}force?{{NLINE}}Si c'était moi, je{{NLINE}}saurais quoi en faire.
+Rei{{NLINE}}"Non, {{PAUSE}}je le sais{{NLINE}}mieux que toi.{{NPAGE}}Je ne pourrais{{NLINE}}rien faire de bon avec{{NLINE}}la force!{{NPAGE}}Je ne suis{{NLINE}}pas assez douée."
+{{TXTBX,05}}Momo{{NLINE}}"Jadis mon père me{{NLINE}}racontait des histoires{{NPAGE}}sur l'ère{{NLINE}}Technologique."
+{{TXTBX,05}}Momo{{NLINE}}"C'était merveilleux{{NLINE}}d'apprendre tout{{NPAGE}}de cette époque,{{NLINE}}des appareils et des{{NPAGE}}machines qui ont{{NLINE}}été inventés."
+{{TXTBX,05}}Momo{{NLINE}}"Père,{{NPAGE}}j'y suis presque.{{NLINE}}Ça se trouve juste{{NLINE}}devant moi."
+{{TXTBX,06}}Momo{{NLINE}}"La race,{{PAUSE}}Oh,{{NPAGE}}je ne sais presque rien{{NLINE}}de vous.{{NPAGE}}Le destin du Monde?{{NLINE}}C'est trop pour moi."
+{{TXTBX,06}}Momo{{NLINE}}"Je sais seulement{{NLINE}}qu'en me rapprochant{{NPAGE}}de Dieu, je me{{NLINE}}rapproche aussi de{{NLINE}}l'ère des machines."

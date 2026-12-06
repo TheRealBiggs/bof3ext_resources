@@ -1,0 +1,35 @@
+{{TXTBX,06}}Beyd{{NLINE}}"Motores en marcha...{{NPAGE}}¡Destino: Rhapala! 
+{{TXTBX,06}}Beyd{{NLINE}}"Motores en marcha...{{NPAGE}}¡Destino: Rhapala! 
+{{TXTBX,43}}¡Sí señor!
+{{TXTBX,06}}Beyd{{NLINE}}"Antes de prestaros{{NLINE}}el barco,{{NPAGE}}tenemos que regresar{{NLINE}}a Rhapala 
+{{TXTBX,06}}Beyd{{NLINE}}"Mientras...bueno,{{NLINE}}este barco no es {{NPAGE}}muy grande, pero{{NLINE}}podéis poneros cómodos 
+"Pronto podremos ver{{NLINE}}el faro de Rhapala...{{NPAGE}}No te preocupes--no{{NLINE}}vamos a chocar con{{NLINE}}nada 
+"Por cierto, ¿para{{NLINE}}qué necesitáis el{{NLINE}}barco...?{{NPAGE}}Da igual--cuéntamelo{{NLINE}}al llegar al{{NLINE}}Rhapala...
+"El Jefe es ahora {{NLINE}}todo un hombre de {{NLINE}}mar... {{NPAGE}}El Jefe Beyd era un{{NLINE}}bibliotecario, así {{NPAGE}}que le costó un poco{{NLINE}}habituarse a esto 
+"No sé si podremos {{NLINE}}cruzar el océano en{{NLINE}}un barco como éste 
+"¿Qué te parece?{{NLINE}}¿A que soy genial {{NLINE}}haciendo reparaciones?
+"Cómo se balancea{{NLINE}}esto, ¿eh? 
+"pukyuuusuuuuu
+"Qué bien sienta {{NLINE}}la brisa del mar,{{NLINE}}¿verdad, Ryu?  
+{{TXTBX,05}}Beyd{{NLINE}}"Ahora que lo{{NLINE}}pienso... {{NPAGE}}No me habéis dicho{{NLINE}}cómo se ha dañado el{{NLINE}}barco esta vez... 
+{{TXTBX,06}}Marino {{NLINE}}"Ah, pues... {{NLINE}}Verá...  {{NPAGE}}¿Ha oído hablar del{{NLINE}}{{COLRS,2}}Barco Negro{{COLRE}}, señor?
+Nina {{NLINE}}"Quizás si llegamos al{{NLINE}}otro lado del mar... {{NPAGE}}Podremos descubrirlo {{NLINE}}todo sobre el Brood...{{NPAGE}}y sobre ti, Ryu... 
+{{TXTBX,05}}Beyd{{NLINE}}"El Barco Negro... {{NPAGE}}¿Hablas de ese barco{{NLINE}}enorme que se ve a{{NLINE}}veces en la lejanía? 
+{{TXTBX,06}}Marino{{NLINE}}"Tal vez no me crea,{{NLINE}}señor, pero...{{NPAGE}}¡El Barco Negro estaba{{NLINE}}aquí en el Mar Medio,{{NLINE}}señor!
+Nina{{NLINE}}"¿Eh? ¿Qué es eso...?
+Nina{{NLINE}}"Parece que viene{{NLINE}}hacia aquí... {{NPAGE}}{{PAUSE}}...{{PAUSE}}...¿Un barco?
+{{TXTBX,06}}Marino{{NLINE}}"Surgió de la nada,{{NPAGE}}justo enfrente{{NLINE}}de nosotros...No{{NLINE}}pudimos esquivarlo...
+{{TXTBX,05}}Beyd{{NLINE}}"Imposible...{{NPAGE}}El Barco Negro sólo{{NLINE}}ha sido visto en el{{NLINE}}Mar Exterior...{{NPAGE}}¡No podría navegar por{{NLINE}}estas aguas tan poco{{NLINE}}profundas!
+Nina{{NLINE}}"Se ha ido...{{NPAGE}}¿Qué podría ser{{NLINE}}eso...? 
+{{TXTBX,06}}Marino {{NLINE}}"Es como si fuese a{{NLINE}}la deriva, señor... {{NPAGE}}Y parece que tampoco{{NLINE}}va nadie a bordo... 
+{{TXTBX,05}}Beyd{{NLINE}}"Si eso es cierto,{{NLINE}}deberíamos investigar{{NPAGE}}Podría ser un peligro{{NLINE}}para nuestras rutas...
+{{TXTBX,03}}Marino{{NLINE}}"Señor...hemos{{NLINE}}llegado a Rhapala
+Momo{{NLINE}}"..¿El...Barco...{{NLINE}}Negro?{{DURTN,48}}
+{{TXTBX,05}}Kukuys{{NLINE}}"Sí, así lo llamáis  {{NLINE}}vosotros...     {{DURTN,80}}
+{{TXTBX,05}}Kukuys{{NLINE}}"Es un enorme navío {{NLINE}}transoceánico...  {{DURTN,64}}
+{{TXTBX,05}}Kukuys{{NLINE}}"Si consiguiérais  {{NLINE}}subir a bordo...  {{DURTN,80}}
+Momo{{NLINE}}"A ver si esto{{NLINE}}sirve...    {{DURTN,64}}
+Momo{{NLINE}}"Dudo que esto{{NLINE}}funcione... {{NPAGE}}Pero ahí va... 
+Momo{{NLINE}}"¿Veis? {{NPAGE}}No creo que así {{NLINE}}podamos detenerlo...
+{{TXTBX,05}}Garr {{NLINE}}"¡Hey! ¡Algo se {{NLINE}}mueve! 
+{{TXTBX,06}}Nina{{NLINE}}"¡Zig! ¡Sácanos de{{NLINE}}aquí, rápido!

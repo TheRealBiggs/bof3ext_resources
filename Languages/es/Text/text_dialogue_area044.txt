@@ -1,0 +1,2 @@
+{{TXTBX,81}} {{NLINE}}"Rayo Chrysm"{{NPAGE}}Cuando el chrysm{{NLINE}}es sometido a altas{{NLINE}}presiones, emite {{NPAGE}}un rayo de luz{{NLINE}}de gran energía...{{NPAGE}}Esto es conocido{{NLINE}}como 'rayo chrysm',{{NPAGE}}y tiene muchas{{NLINE}}aplicaciones 
+ {{NLINE}}"Rayo Chrysm"{{NPAGE}}Cuando el chrysm{{NLINE}}es sometido a altas{{NLINE}}presiones, emite {{NPAGE}}un rayo de luz{{NLINE}}de gran energía...{{NPAGE}}Esto es conocido{{NLINE}}como 'rayo chrysm',{{NPAGE}}y tiene muchas{{NLINE}}aplicaciones 

@@ -1,0 +1,21 @@
+È chiusa con una{{NLINE}}serratura elettronica!{{NPAGE}}Neanche Rei riuscirebbe{{NLINE}}ad aprirla!
+È chiusa con una{{NLINE}}serratura elettronica!{{NPAGE}}Neanche Rei riuscirebbe{{NLINE}}ad aprirla!
+{{SOUND,09}}{{COLRS,4}}Piattaforma 1{{COLRE}}{{SOUND,07}}{{NLINE}}{{SOUND,09}}Modalità di emergenza{{SOUND,07}}{{NLINE}}{{SOUND,09}}attivata{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Si prega di contattare la{{SOUND,07}}{{NLINE}}{{SOUND,0A}}sala di controllo.{{SOUND,07}}
+{{SOUND,09}}Stazione di controllo{{SOUND,07}}{{NLINE}}{{SOUND,0A}}Modalità di emergenza{{SOUND,07}}{{NLINE}}{{SOUND,09}}attivata{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Disattivare la modalità di{{SOUND,07}}{{NLINE}}{{SOUND,09}}emergenza?{{SOUND,07}}{{CHOIC,0,0,Sì,No}}
+{{SOUND,09}}Per la Stazione{{SOUND,07}}{{NLINE}}{{SOUND,09}}Orbitale {{COLRS,2}}Myria{{COLRE}}{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Attivare Piattaforma 1?{{SOUND,07}}{{CHOIC,1,0,Sì,Aspetta}}
+{{SOUND,09}}Modalità normale{{SOUND,07}}{{NLINE}}{{SOUND,0A}}attivata{{SOUND,07}}{{NPAGE}}{{SOUND,09}}Sblocco stazione di{{SOUND,07}}{{NLINE}}{{SOUND,0A}}controllo…{{SOUND,07}}
+{{SOUND,0A}}Modalità di emergenza{{SOUND,07}}{{NLINE}}{{SOUND,0A}}attivata{{SOUND,07}}
+{{SOUND,0A}}I passeggeri diretti alla{{SOUND,07}}{{NLINE}}{{SOUND,09}}Stazione Orbitale {{COLRS,2}}Myria{{COLRE}}{{SOUND,07}}{{NLINE}}{{SOUND,09}}sono attesi all'ascensore{{SOUND,07}}.
+{{SOUND,09}}Piattaforma 1{{SOUND,07}}{{NLINE}}{{SOUND,0A}}Apertura gate…{{SOUND,07}}
+{{SOUND,09}}Sicurezza attivata{{SOUND,07}}{{NLINE}}{{SOUND,09}}Si prega di selezionare{{SOUND,07}}{{NLINE}}{{SOUND,0A}}una modalità:{{SOUND,07}}{{NPAGE}}{{SOUND,09}}ACCESA Modalità normale{{SOUND,07}}{{NLINE}}{{SOUND,0A}}SPENTA Modalità di test{{SOUND,07}}
+{{TXTBX,03}}"Ascensore per {{COLRS,2}}Myria{{COLRE}} in{{NLINE}}arrivo alla Piattaforma 1!{{DURTN,80}}
+Momo{{NLINE}}"Myria, Myria…{{NPAGE}}Continuo a sentire questo{{NLINE}}nome…{{NPAGE}}Ma non dovrebbe essere il{{NLINE}}nome della Dea?
+Garr{{NLINE}}"Continuo a sentire il nome{{NLINE}}della Dea…{{NPAGE}}Ma che cosa intendono con{{NLINE}}'stazione'?
+Nina{{NLINE}}"Quel nome che continuiamo{{NLINE}}a sentire…{{NPAGE}}Non dovrebbe essere il{{NLINE}}nome della Dea?
+Rei{{NLINE}}"Myria, Myria, Myria…{{NPAGE}}Ma non dovrebbe essere il{{NLINE}}nome della Dea?
+Rei{{NLINE}}"Mi sa che lo scopriremo{{NLINE}}molto presto!
+Nina{{NLINE}}"Credo ciò significhi che ci{{NLINE}}avviciniamo alla Dea…
+Garr{{NLINE}}"Mmmm…{{NPAGE}}Sembra che ci stiamo{{NLINE}}avvicinando, questo è{{NLINE}}certo.
+Momo{{NLINE}}"Va bene allora, andiamo!
+{{TXTBX,84}}Attenzione!{{NLINE}}Ascensore per Myria{{NLINE}}in partenza dalla{{NLINE}}Piattaforma 1…
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}}Nell'antica Caer Xhan,{{NLINE}} {{NLINE}}la casa degli dei{{NLINE}} {{NLINE}}abbandonata da tempo…{{DURTN,64}}

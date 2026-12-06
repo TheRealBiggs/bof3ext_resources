@@ -1,0 +1,161 @@
+{{TXTBX,05}}Sunder{{NLINE}}"Sapevamo che avreste{{NLINE}}percorso questa strada!{{NPAGE}}Siamo sempre un passo{{NLINE}}avanti a voi!
+{{TXTBX,05}}Sunder{{NLINE}}"Adesso siete in mano{{NLINE}}nostra, mocciosi!
+{{TXTBX,05}}Sunder{{NLINE}}"Questa volta non ci{{NLINE}}sfuggirete!
+{{TXTBX,05}}Sunder{{NLINE}}"Stupidi ragazzini!{{NLINE}}Finalmente li ho trovati!
+{{TXTBX,81}}Il Torneo dei Campioni{{DURTN,32}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Genmel{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}Il pub "Fahl's"{{DURTN,48}}
+Balio{{NLINE}}"Ok, Fahl, sono tutti tuoi…
+{{TXTBX,05}}Fahl{{NLINE}}"Devo solo tenerli d'occhio,{{NLINE}}giusto?
+Balio{{NLINE}}"Sì, tieni gli occhi su di{{NLINE}}loro…{{NPAGE}}E le mani lontane dalla{{NLINE}}bottiglia, intesi?{{NPAGE}}Abbiamo di meglio da fare{{NLINE}}che preoccuparci di due{{NLINE}}mocciosi…
+Balio{{NLINE}}"Grazie mille, Fahl!{{NPAGE}}Ok, mocciosi…{{NPAGE}}Faremo i conti non appena{{NLINE}}finirà il Torneo…{{NPAGE}}Per adesso rimanete qui{{NLINE}}e fate i bravi, intesi?
+{{TXTBX,06}}Sunder{{NLINE}}"Faresti meglio ad andarci{{NLINE}}piano, Garr…{{NPAGE}}Sai, il Torneo sta per{{NLINE}}cominciare.
+{{TXTBX,03}}Nina{{NLINE}}"Ryu…{{PAUSE}} stai bene?
+{{TXTBX,03}}Nina{{NLINE}}"Se solo riuscissimo a{{NLINE}}liberarci……{{PAUSE}}{{PAUSE}}
+{{TXTBX,03}}Nina{{NLINE}}"Masticarle? Non credo…{{NLINE}}Sono troppo spesse.
+{{TXTBX,03}}Nina{{NLINE}}"Wow!{{NLINE}}Come ci sei riuscito!?
+{{TXTBX,03}}Nina{{NLINE}}"Le hai fatte a pezzi{{NLINE}}tutte quante!{{NPAGE}}Sei incredibile, Ryu!{{NLINE}}Adesso forse riusciremo a{{NLINE}}svignarcela da qui!
+{{TXTBX,03}}Nina{{NLINE}}"Sembra che se ne siano{{NLINE}}andati…{{NPAGE}}Quel tipo di nome Fahl ci{{NLINE}}sorveglia, ma sembra{{NLINE}}troppo preso dal bere…{{NPAGE}}Se facciamo piano{{NLINE}}potrebbe non notarci.
+{{TXTBX,03}}Nina{{NLINE}}"Non avremo problemi se{{NLINE}}stiamo attenti…{{NPAGE}}Andiamo!
+{{TXTBX,05}}Fahl{{NLINE}}"Ehi!{{NLINE}}Dove credete di andare?
+Nina{{NLINE}}"Uhhh…{{NPAGE}}Da nessuna parte!{{NLINE}}Non andiamo da nessuna{{NLINE}}parte!
+{{TXTBX,05}}Fahl{{NLINE}}"Da nessuna parte… {{PAUSE}}{{PAUSE}}{{EFCTS}}hic!{{EFCTE}}{{EFCTX,17}}
+Nina{{NLINE}}"Proprio così…{{PAUSE}}…{{PAUSE}}{{NLINE}}Ci vediamo.
+{{TXTBX,06}}Nina{{NLINE}}"…{{PAUSE}}…{{PAUSE}}{{NLINE}}Ce l'abbiamo fatta, Ryu!
+{{TXTBX,06}}Nina{{NLINE}}"Sapevo che potevamo{{NLINE}}farcela!
+Nina{{NLINE}}"Ok…{{PAUSE}} meglio andare prima{{NLINE}}che ci scoprano!
+Nina{{NLINE}}"Faremmo meglio a non{{NLINE}}rientrare…
+"Non posso crederci di{{NLINE}}avere perso!{{NLINE}}Adesso cosa farò?
+"Ho subito una lunga serie{{NLINE}}di sconfitte…{{NPAGE}}Ecco come mi sono ridotto{{NLINE}}così…
+"Presto questo posto{{NLINE}}pullulerà di gente per{{NLINE}}assistere al Torneo.
+"Ho risparmiato la paga{{NLINE}}da minatore per poter{{NLINE}}venire qui…{{NPAGE}}Solo per assistere al{{NLINE}}Torneo dei Campioni!{{NPAGE}}Chissà che scontri si{{NLINE}}terranno quest'anno…
+"Genmel è famosa per il{{NLINE}}suo Torneo…{{NPAGE}}Si raduna qui gente da{{NLINE}}ogni dove per combattere!
+"Sono venuto qui sperando{{NLINE}}di misurarmi con Fahl…{{NPAGE}}Ma è ubriaco come al{{NLINE}}solito!
+"C'è gente che viene qui{{NLINE}}sperando che Fahl mostri{{NLINE}}loro qualche mossa…{{NPAGE}}Se fossi in loro, però, mi{{NLINE}}addestrerei con un ladro…{{NPAGE}}Vi chiedete il perché?{{NLINE}}Perché così affinereste{{NLINE}}l'agilità ed il furto!
+"Al momento l'arena è{{NLINE}}chiusa.{{NPAGE}}Il Torneo si terrà presto!
+"Ogni anno qui si tiene{{NLINE}}sempre un Torneo…{{NPAGE}}Una volta all'anno, il più{{NLINE}}grande Torneo del mondo!
+"Sono il gestore di questa{{NLINE}}Arena…{{NPAGE}}Ma il Torneo è gestito da{{NLINE}}'altra gente', non so se{{NLINE}}mi spiego.{{NPAGE}}Ecco perché sono qui a{{NLINE}}vendere i biglietti.
+"Il brivido della lotta!{{NLINE}}Ecco perché sono così{{NLINE}}emozionato!
+"Sì, hai ragione…{{NPAGE}}A chi frega dei dettagli,{{NLINE}}finché c'è da scommettere{{NLINE}}tutto è più eccitante!
+"Uno spettacolo, eh?{{NPAGE}}Chissà se lì dentro ci{{NLINE}}sono dei bei fimminoni…{{NLINE}}Capite cosa intendo?
+"Il Torneo è gestito da{{NLINE}}due tipi di nome Balio e{{NLINE}}Sunder.{{NPAGE}}Ok, sono una coppia di{{NLINE}}criminali… ma fin quando{{NLINE}}portano soldi e la gente{{NPAGE}}è soddisfatta, chi se ne{{NLINE}}frega?
+"Non sto oziando!{{NLINE}}Distribuisco coupon…{{NLINE}}prendete.
+Ricevi Coupon!
+"Mostrate quel coupon{{NLINE}}al negozio è riceverete{{NLINE}}uno sconto!
+"Balio e Sunder?{{NPAGE}}Per un bel po' non si{{NLINE}}faranno vedere da{{NLINE}}queste parti.{{NPAGE}}Si stanno preparando per{{NLINE}}il Torneo…{{NPAGE}}Perché me lo chiedete?{{NLINE}}Dovete chiedergli{{NLINE}}qualcosa?
+"È davvero complicato{{NLINE}}calcolare le quote per il{{NLINE}}Torneo…{{NPAGE}}Sapete, sono tutti ottimi{{NLINE}}combattenti.
+"Chissene… non che le{{NLINE}}tue previsioni siano mai{{NLINE}}state accurate!
+"Voi ragazzini siete qui per{{NLINE}}il Torneo?{{NPAGE}}Non sapevo che ai{{NLINE}}ragazzini piacessero{{NLINE}}questo genere di cose.
+"C'è molta gente poco{{NLINE}}raccomandabile da queste{{NLINE}}parti…{{NPAGE}}Ma immagino siano tutti{{NLINE}}qui per il Torneo.
+"Il vincitore potrà avere{{NLINE}}qualsiasi cosa desideri…{{NPAGE}}Ci proverei, ma non avrei{{NLINE}}alcuna possibilità…
+"Non sono abbastanza{{NLINE}}forte per partecipare{{NLINE}}al Torneo…{{NPAGE}}Quindi mi getto nella{{NLINE}}mischia scommettendo!
+"Cercate delle armi?
+"Ehi! Avete un coupon!{{NLINE}}Avrete uno sconto con{{NLINE}}quello!
+"Se state cercando{{NLINE}}qualcosa, noi lo abbiamo.
+"Avete un coupon?{{NLINE}}Allora otterrete uno{{NLINE}}sconto!
+"Gonfiare i prezzi perché{{NLINE}}inizia il Torneo?{{NPAGE}}Cosa ti fa credere che{{NLINE}}farei una cosa simile?{{NPAGE}}Chi credi che io sia?{{NLINE}}Balio?
+"Non posso dire molto{{NLINE}}sulla clientela, ma questi{{NLINE}}negozi hanno di tutto.
+"Scommetto che stai{{NLINE}}gonfiando i prezzi visto{{NLINE}}l'arrivo di tanta gente!
+"Uff! Mi hanno fregato!{{NPAGE}}Pensavo ci fossero delle{{NLINE}}belle femminone ed invece{{NLINE}}trovo delle ragazzine!
+"Sembra che non abbia{{NLINE}}apprezzato la nostra{{NLINE}}star dello spettacolo…{{NPAGE}}Solitamente è la preferita{{NLINE}}di tutti…
+"Mi hanno detto che sarei{{NLINE}}diventata una star…{{NPAGE}}Ma non canto e non{{NLINE}}ballo…{{NPAGE}}Non faccio altro che{{NLINE}}starmene qui tutto il{{NLINE}}giorno…{{NPAGE}}È in questo modo che{{NLINE}}dovrei diventare una{{NLINE}}star?
+"Accidenti! Il Torneo?{{NLINE}}Chi se ne frega!{{NLINE}}Datemi da bere!
+"Il Torneo è iniziato…{{NLINE}}Ma non mi importa…{{NPAGE}}Sono al verde!
+"Lo sapevo!{{NLINE}}Avrei dovuto prenotare{{NLINE}}un biglietto!{{NPAGE}}Adesso non mi faranno{{NLINE}}mai entrare!
+"Garr, il campione dell'anno{{NLINE}}scorso si riconfermerà!
+"Il vincitore otterrà{{NLINE}}qualsiasi cosa desideri?{{NPAGE}}Forse dovrei provarci{{NLINE}}anch'io…
+"Il proprietario del bar,{{NLINE}}Fahl, è un'abile{{NLINE}}combattente…{{NPAGE}}Ma ha un problema, non so{{NLINE}}se mi spiego…
+"Garr vincerà anche{{NLINE}}quest'anno, poco ma{{NLINE}}sicuro!
+"Non hai immaginazione!{{NLINE}}Questo è da sempre il{{NLINE}}tuo problema.{{NPAGE}}È emozionante tifare per{{NLINE}}uno sfavorito!
+"Lo spettacolo nella tenda{{NLINE}}o il Torneo… Quale vedo?
+"Scommetto che Balio farà{{NLINE}}un mucchio di soldi!
+"Cosa?{{NLINE}}Parteciperete al Torneo!?{{NPAGE}}Cosa gli passa per la{{NLINE}}testa a Balio!?
+"Parteciperete al{{NLINE}}Torneo?{{NPAGE}}Mi prendete in giro, vero?
+"Quella partecipazione{{NLINE}}all'ultimo minuto si{{NLINE}}trattava di voi!?{{NPAGE}}Beh, sarò…
+"Parteciperete al Torneo?{{NLINE}}Wow!{{NPAGE}}Che cosa chiederete se{{NLINE}}vincerete?
+"Potreste essere i più{{NLINE}}giovani partecipanti di{{NLINE}}sempre.
+"Prezzo speciale per il{{NLINE}}Torneo!{{NPAGE}}Sconti del doppio del{{NLINE}}prezzo di listino!
+"Ho sentito che ci sono{{NLINE}}molti negozi anche sotto{{NLINE}}l'Arena.
+"E questo lo chiami{{NLINE}}servizio!?
+"Credo che dovrò cercare{{NLINE}}un'altra star…
+"Il Torneo è finito…{{NLINE}}Ma non è cambiato nulla{{NLINE}}per me…
+"Manca così tanto al{{NLINE}}Torneo dell'anno{{NLINE}}prossimo…
+"Eh? Wyndia?{{NPAGE}}Dovrete dirigervi ad ovest{{NLINE}}finché non attraverserete{{NLINE}}Maekyss.
+"Chissà cosa avrà chiesto{{NLINE}}Garr quest'anno?
+"Visto? Te l'avevo detto!{{NLINE}}Lo dicevo io che Garr{{NLINE}}avrebbe vinto!
+"Piantala!{{NPAGE}}Il tuo blaterare mi ha{{NLINE}}impedito di godermi il{{NLINE}}Torneo!
+"Lo spettacolo nella tenda{{NLINE}}ed il Torneo sono entrambi{{NLINE}}terminati…
+"Per cercare di sfuggire{{NLINE}}a Balio avete deciso di{{NLINE}}partecipare al Torneo?{{NPAGE}}Incredibile per un branco{{NLINE}}di ragazzini…
+"Solo i più forti possono{{NLINE}}partecipare al Torneo…{{NPAGE}}Gente come Garr.
+"Ancora non ci credo che{{NLINE}}vi siete iscritti davvero{{NLINE}}al Torneo!
+"Il Torneo sarà anche{{NLINE}}finito…{{NPAGE}}Ma l'Arena deve essere{{NLINE}}comunque ripulita!
+"Tornerò l'anno prossimo.
+"Forse adesso le cose{{NLINE}}finalmente saranno più{{NLINE}}tranquille…
+"Adesso che ci penso, non{{NLINE}}si otteneva uno sconto se{{NLINE}}si presentava un coupon?
+"Ok, mi sono lasciato{{NLINE}}sfuggire due ragazzini…{{NPAGE}}E allora? Eh? {{EFCTS}}hic!{{EFCTE}}{{EFCTX,17}}
+"Ho sentito che il campione,{{NLINE}}Garr, viene spesso qui…
+"Siamo chiusi…{{NLINE}}All'anno prossimo!
+"È sempre dura pulire{{NLINE}}dopo il Torneo.
+"L'Arena è chiusa al{{NLINE}}momento.
+"Ora che non si tiene più{{NLINE}}il Torneo… e la banda che{{NLINE}}lo gestiva è stata{{NPAGE}}smantellata, non faremo{{NLINE}}più molti affari da queste{{NLINE}}parti…{{NPAGE}}Temo sia ora di chiudere{{NLINE}}l'attività.
+"Mi mancano i bei tempi in{{NLINE}}cui c'era il Torneo…
+"Pensavo che oggi avrei{{NLINE}}finalmente avuto un{{NLINE}}incontro con Fahl…{{NPAGE}}Ma non posso fare a{{NLINE}}meno di farmi un goccio{{NLINE}}quando entro!
+"Avete mai sentito parlare{{NLINE}}dei {{COLRS,2}}Dadi Bianchi{{COLRE}}?{{NPAGE}}Ah, sì?…{{NLINE}}Davvero?{{NPAGE}}Bene allora, e invece{{NLINE}}del Mayumi Nakamura?{{NPAGE}}Oh, quello no?…{{PAUSE}}{{NLINE}}Davvero?
+"Questa città era piena{{NLINE}}di gente…{{NPAGE}}Ma tutti hanno smesso{{NLINE}}di venire quando l'Arena{{NLINE}}è stata chiusa…
+"Ricordo l'ultimo Torneo di{{NLINE}}tanti anni fa…{{NPAGE}}Fatemi pensare…{{NPAGE}}Vinse Garr e chiese dei{{NLINE}}ragazzini come premio.
+"Chissà che fine hanno{{NLINE}}fatto tutte quelle ragazze{{NLINE}}che lavoravano qui…
+"Non importa cosa{{NLINE}}succede ai posti come{{NLINE}}questo…{{NPAGE}}Ce n'è sempre qualcun{{NLINE}}altro che prima o poi lo{{NLINE}}sostituisce!
+"Non abbiamo più i clienti{{NLINE}}di una volta…
+"Per favore, non toccate{{NLINE}}la merc…{{NPAGE}}Le ballerine, volevo dire!
+"Con un po' di fortuna, un{{NLINE}}giorno diventerò una ring{{NLINE}}girl professionista!
+"Quando l'Arena ha chiuso{{NLINE}}i battenti, mi sono dovuta{{NLINE}}cercare un nuovo lavoro…{{NPAGE}}Mi hanno detto che con il{{NLINE}}mio aspetto sarei potuta{{NLINE}}diventare una star!
+"Mmmmmmm!
+"Che conigliette!
+"Non posso fissare le{{NLINE}}ragazze in questo modo…{{NPAGE}}È troppo imbarazzante!
+"Stiamo facendo una{{NLINE}}svendita!{{NPAGE}}Però i prezzi sono sempre{{NLINE}}gli stessi!
+"Forse è giunto il momento{{NLINE}}di chiudere la baracca e{{NLINE}}andare avanti…
+"Mi ricordo del Torneo dei{{NLINE}}Campioni, a quei tempi ero{{NLINE}}una ring girl!
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+"{{EFCTS}}hic!!{{EFCTE}}{{EFCTX,17}}{{NPAGE}}Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+Che c'è?{{NPAGE}}Mi sembra di averti già{{NLINE}}visto da qualche parte…{{PAUSE}}{{NPAGE}}Comunque, che vuoi?{{NPAGE}}Vuoi che ti insegni a{{NLINE}}combattere?{{CHOIC,0,0,Sì,No}}
+…{{PAUSE}}…{{PAUSE}}…{{PAUSE}}{{NLINE}}Sembra che tu ci stia{{NLINE}}dando dentro, eh?{{NPAGE}}Mi piace il tuo stile!{{NPAGE}}Che ne dici se ti{{NLINE}}faccio diventare un{{NLINE}}mio apprendista?{{NPAGE}}Ti rimetteremo in forma{{NLINE}}in men che non si dica!
+…{{PAUSE}}…{{PAUSE}}…Eh?{{NPAGE}}Hmmm… sarò chiaro, chi{{NLINE}}vuol diventare mio allievo,{{NLINE}}deve vincere 30 battaglie{{NPAGE}}di fila senza riposarsi,{{NLINE}}capito?{{NPAGE}}Solo i veri duri possono{{NLINE}}candidarsi, chiaro?{{NPAGE}}Torna quando vuoi!{{NLINE}}Sarò qui!
+Torna quando vuoi!{{NLINE}}Sarò qui!
+"ahhhh {{EFCTS}}hic!{{EFCTE}}{{EFCTX,17}}!{{NPAGE}}Eh? Ancora tu!?{{NLINE}}Che vuoi?
+C'è qualcuno che{{NLINE}}vuole diventare{{NLINE}}mio apprendista?{{CHOIC,1,0,Sì,No}}
+Eh? Non siete già tutti{{NLINE}}miei apprendisti?
+Cioè? Stai dicendo{{NLINE}}che vuoi tagliare{{NLINE}}la corda?{{CHOIC,2,0,Sì,No}}
+Eh? Non è uno dei miei{{NLINE}}apprendisti!
+"Ok, {{PRMTR,0}}, ora sei un{{NLINE}}mio apprendista!
+Qualcun altro vuole{{NLINE}}essere un mio{{NLINE}}apprendista?{{CHOIC,3,0,Sì,No}}
+"Bene allora!{{NPAGE}}{{PRMTR,0}}, non sei più{{NLINE}}un mio apprendista!{{NPAGE}}Non sei nessuno, levati{{NLINE}}dai piedi!
+Qualcun altro vuole{{NLINE}}filarsela?{{CHOIC,4,0,Sì,No}}
+"Oh! Non ti vedo da un{{NLINE}}pezzo e te ne esci ora{{NLINE}}tutto pompato!{{NPAGE}}Va bene allora, dovresti{{NLINE}}essere in grado di{{NLINE}}gestirla ora!{{NPAGE}}{{PRMTR,0}} impara{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+A chi devo insegnare?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.
+"Mi chiedo da dove vengano{{NLINE}}questi frutti e verdure{{NLINE}}giganti.

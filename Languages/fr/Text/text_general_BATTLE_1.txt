@@ -1,0 +1,454 @@
+ 
+Rend 20PV
+Rend 40PV
+Rend  100PV
+Rend tous les PV
+Donne 100PV aux partenaires
+Rend  20PC
+Rend 100PC
+Rétablit santé
+Antidote
+Rend la vue
+Soigne pétrification
+Guérit modifications
+Ressuscite les partenaires
+Rend PV & état
+Utilisé dans le combat
+Augmente PV MAX du joueur
+Augmente PC MAX du joueur
+Augmente force du joueur
+Augmente défense joueur
+Augmente agilité joueur
+Augmente intelligence joueur
+Augmente volonté joueur
+Stop 3 tours sauf joueur
+Effet mystérieux sur adversaires
+Augmente la force
+Augmente défense
+Augmente l'agilité
+Augmente l'intelligence
+Augmente la volonté
+Contre le sommeil
+Contre le trouble
+Contre l'aveuglement
+Contre le gel
+Contre le feu
+Contre électricité
+Contre attaque mortelle
+Contre changement état
+Augmente défense contre poison
+Augmente chance attaque surprise
+Augmente chance de Tir au But
+Augmente chance Ennemis
+Diminue chance Ennemis
+Rend PV en marche
+Augmente défense
+Sauve de la mort
+Consommation PC: 25%
+Consommation PC: 50%
+Pratique dans les magasins
+Semble précieux
+Utilisé pour la pêche
+Force4   Poids1
+Force6   Poids1
+Force8  Poids2
+Force15 Poids3
+Force12 Poids1 Sacré
+Force23 Poids2
+Force32 Poids4
+Force43 Poids8
+Force38 Poids4 Feu
+Force48 Poids1 Vent
+Force54 Poids2
+Force59 Poids3
+Force55 Poids4 explosion?
+Force67 Poids2 gel
+Force70 Poids4 sacré
+Force76 Poids3 feu
+Force82 Poids10 électricité
+Force91 Poids4
+Force99 Poids7 diable tueur
+Force105  Poids4
+Force110 Poids2 force héros
+Force130 Poids4 feu
+Force125 Poids4 force Divine
+Force158 Poids8 électricité
+Force180 Poids4
+Incarne la force d'Ashurai
+For51 Poids1 mort subite?
+Force2  Poids5
+Force1  Poids1
+Force6  Poids1
+Force12 Poids3
+Force20 Poids2 aug. Intelligence
+Force28 Poids4
+Force34 Poids3 vent
+Force43 Poids3 feu
+Force50 Poids3
+Force61 Poids4 augm Intelligence
+Force69 Poids10 électricité
+Force73 Pds3 Resiste mort
+Force80 Poids5 aug. Intelligence
+Force16 Poids2
+Force24 Poids3
+Force33 Poids4
+Force41 Poids4
+Force42 Poids4 feu
+Force50 Poids2
+Force62 Poids4
+Force78 Poids12
+Force68 Poids4 vent
+Force80 Poids6 gel
+Force88 Poids4 diable tueur
+Force99 Poids10, pour frapper{{NLINE}}
+Force110 Poids6 dragon tueur
+Force108 Poids2 sacré
+Force6  Poids1
+Force10 Poids1
+Force18 Poids1
+Force25 Poids1 feu
+Force34 Poids1
+Force46 Poids1
+Force55 Poids1 terre
+Force64 Poids1
+Force73 Poids1 mort subite?
+Force85 Poids1 dragon tueur
+Force36 Poids1 antidote
+Force61 Poids1
+Force85 Poids1, coups %
+Force108 Poids1 mort subite?
+Déf.2  Poids3
+Déf.4  Poids4
+Déf.5  Poids3
+Déf.7  Poids4
+Déf.6  Poids4
+Déf.9  Poids3
+Déf.12 Poids6
+Déf.16 Poids4
+Déf.19 Poids5
+Déf.21 Poids6
+Déf.19 Poids2
+Déf.18 Poids6 contre feu
+Déf.26 Poids6
+Déf.16 Poids1
+Déf.38 Poids8 contre feu
+Déf.32 Poids6
+Déf.41 Poids0 c. élec.,vent,terre
+Déf.45 Poids4
+Déf.45 Poids3 contre zombies
+Déf.51 Poids8 contre gel
+Déf.57 Poids8
+Déf.53 Poids3 augm. intelligence
+Déf.58 Poids6
+Déf.62 Poids3 armure bénie
+Déf. Poids0 augm. agilité
+Déf.72 Poids8
+Déf.65 Poids6 antidote
+Déf.82 Poids12 augm. force
+Déf.72 Poids4 armure bénie
+Déf.73 Poids6 contre feu
+Déf.80 Poids8 ranime PV
+Déf.75 Poids4 armure bénie
+Déf.1  Poids0
+Déf.2  Poids0
+Déf.3  Poids1
+Déf.6  Poids2
+Déf.8  Poids2
+Déf.6  Poids1
+Déf.12 Poids1
+Déf.15 Poids0
+Déf.14 Poids0
+Déf.18 Poids1
+Déf.18 Poids1 c. aveuglement
+Déf.17 Poids1 augm. force
+Déf.22 Poids1 contre feu
+Déf.21 Poids2
+Déf.23 Poids1 armure bénie
+Déf.26 Poids2 contre mort
+Déf.30 Poids2 contre feu
+Déf.1  Poids0
+Déf.3  Poids1
+Déf.5  Poids1
+Déf.8  Poids2
+Déf.12 Poids2
+Déf.17 Poids3
+Déf.21 Poids1
+Déf.25 Poids3 contre feu
+Déf.28 Poids3
+Déf.28 Poids3 contre gel
+Déf.28 Poids1 augm. force
+Déf.33 Poids3
+Déf.16 Poids1 c. modif. état
+Déf.45 Poids5
+Déf.34 Poids3 augm. Intelligence
+Déf.42 Poids3 contre feu
+Déf.44 Poids2 augm. force
+Force58 Poids1
+Force50 Poids1 feu
+Force50 Poids1 gel
+Force78 Poids1
+Force80 Poids1 Provoque sommeil
+Force166 Poids1
+Force96 Pds1 Provoque aveuglement
+Force78 Poids1 trouver %
+Force158 Poids1
+Force118 Poids1 prov. confusion
+Force198 Poids1
+Force155 Poids1 sacré
+Force150 Poids15 diminue vie
+Sent le brûlé
+Guérit tous les PV et...
+poisson
+Pièces de machines
+Important! Ne pas perdre
+Pour écrire not. capacités
+Pour entrer village elfes
+Eau pour traverser désert
+Guérit petite bless 1cible
+Guérit petite bless 1cible
+Guérit petite bless 1cible
+Guérit bless normal 1cible
+Guérit grave bless 1cible
+Guér bless norm toutes cibles
+Guér grave bless toutes cibles
+Antidote
+Guérit toutes modif. état
+Peut ressusc partenaire mort
+Ranime partenaire mort
+Vole PC d'une cible
+Vole PV d'une cible
+Diminue chance de rencontre
+Fuite d'un cachot
+Augm. déf. d'1 cible
+Augm. déf. toutes cibles
+Augm. agilité d'1 cible
+Augm. force d'1 cible
+Augm. déf. magie d'1 cible
+Arrête magie toutes cibles
+Dimin. Agilité 1 cible
+Dimin. force 1 cible
+Dimin. déf. 1 cible
+Attaque feu 1 cible
+Attaque feu ttes cibles
+Attaque feu ttes cibles
+Attaque gel 1 cible
+Attaque gel 1 cible
+Attaque gel ttes cibles
+Attaque élect. ttes cibles
+Attaque élect. ttes cibles
+Attaque élect. 1 cible
+Attaque vent 1 cible
+Attaque vent 1 cible
+Tremblement de terre
+Att. feu & vent 1 cible
+Att. feu & vent ttes cibles
+Exterminer zombies
+Détruire une cible
+Endormir toutes cibles
+Troubler 1 cible
+Dimin. PC toutes cibles
+Comètes (attaque ttes cibles)
+Sablier arrêter temps
+Attaque saut (domm. aléat.)
+Attaque saut (domm. aléat.)
+blessure grave
+Attaque (1 cible) appuyer touche
+Attaque élec.: paralysie
+Attaque feu 1 cible
+Attaque 1 cible avec épée magique
+Attaque: diminue intelligence
+Attaque: rend aveugle
+Attaque: empoisonne cible
+Pas de volonté de combat...
+1-3 Attaque: demi-dommages
+Att. c. tous: moitié PV
+Att. c. 1 cible: diminue déf.
+Modif. domm. suite agilité
+Modif. dommage suite déf.
+Att: sauter 1 coup
+Att. Warp: blessure grave
+Att. diff. cibles
+Att. sacrée 1 cible: force x2
+Att. force: MAX PV suppr.
+Att.: utilis interv spéc.
+Att 1 cible: 0 déf. perdu
+L'ennemi a dégarni son arrière
+L'ennemi t'observe
+Donne invul. c. att. normale
+Contre-attaque si existe
+Trouble 1 cible
+Vole 1 PV d'1 cible
+Att. vent 1 cible
+Dimin. agilité d'1 cible
+Dimin force d'1 cible
+Guérit petite bless. 1 cible
+Guérit petite bless. 1cible
+Augm. force d'1 cible
+Augm. force d'1 cible
+Donne formule magique aléat.
+Donne formule magique aléat.
+Augm. force toutes cibles
+Augm. force: max x2
+Augm. intelligence joueur
+Augm. force 3 coups: mort
+Aug. coup provisoirement
+Aug. déf. & contre-attaque
+Paralyse une cible
+Attaque os: trouble 
+Feu:dommage sur PV
+Gel: dommage sur PV
+Endort toutes cibles
+Attaque gel: endort
+Aveugle toutes cibles
+Empoisonne toutes cibles
+Change 1 cible en 1 oeuf
+Att. flammes toutes cibles
+Attaque: cause trouble
+Attaque: non naturelle
+Cible=bles. fatale, joueur= mort
+Donne aide pour magie
+Bless. grave cible hasardeuse
+Montre faiblesse & Obj. ennemi
+Augm. coup, dommage div. par 2
+Augm. apt.: util. moment fixe
+Mort pour cible quelconque
+Augm. force: rend fou furieux
+Vole objets de l'ennemi
+Div. par 2 PV ttes cibles
+Attaque gel: dimin. agilité
+Deviner issue combat
+Appâter ennemi
+Att. feu. sacré: 0 magie
+Fendre ttes cibles avec feu
+Att. c. ttes cibles
+Rend un peu de PV & PC
+Att. feu c. 1 cible
+Att. double c. 1 cible
+Vent: dommage sur PV
+Vent: dommage sur PV
+Flammes: dommage sur PV
+Gel: dommage sur PV
+Electricité: dommage sur PV
+Sacré: dommage sur PV
+Mort toutes cibles
+Feu: dommage sur PV
+Gel: dommage sur PV
+Electricité: dommage sur PV
+Sacré: dommage sur PV
+Neutre: dommage sur PV
+Neutre: dommage sur PV
+Att. feu 1 cible
+Attaque gel 1 cible
+Att. électrique 1 cible
+Attaque sacrée 1 cible
+Util. 0PC, donne magie
+Att. triple 1 cible
+Vole PV d'une cible
+Att. électrique 1 cible
+Att. feu 1 cible
+La réponse correspond aux dégâts
+La réponse correspond aux dégâts
+Affaiblit 1 cible c. feu
+Affaiblit 1 cible c. feu
+Affaiblit 1 cible c. feu
+Change en dragon
+Attaque: gros dommage Diable
+Augm. poss. trouver objet
+change 1 cible en zombie
+Domm.=PV, joueur grav. bless.
+Aug. Intelligence: max x2
+Essais entraînement
+Att. 1 cible: non mortelle
+Vole tous les EXP
+Aug. force déf. affaib. 0
+Rend PV & état
+Ranime ts part. morts?
+Attaquer av. balle magique 
+Suppr. 1 coup d'1 cible
+Pour 1 coup invulnérable
+Partage PC av. une cible
+Rend 5 PV
+Feu
+Gel
+Tonnerre
+Ombre
+Rayons
+Puissance
+Défenseur
+Eldritch
+Miracle
+Gravité
+Epine
+Inversion
+Mutant
+???
+Transe
+Erreur
+Fusion
+Infini
+Propriétés du feu
+Propriétés du gel
+Propriétés de l'élec.
+Propriétés de l'ombre
+Propriétés des rayons
+Augmente force
+Donne défense spéciale
+Augmente Intelligence
+Augmente taille
+Améliore capacités
+Améliore cert. caractér.
+Inverse cap./propriétés
+Cap. et pro. aléatoires
+Modif. effectuée quand...?
+Modif. effectuée quand...?
+Inconnu
+Partage force av. alliés
+Libère la force de la race
+Sacré: dommage sur PV
+Electricité: dommage sur PV
+Terre: dommage sur PV
+Terre: dommage sur PV
+Att. feu & vent ttes cibles
+Vent: dommage sur PV
+Vent:  dommage sur PV
+Crée trouble: capaci. suppr.
+Comète:  dommage sur PV
+Rend 1 PV
+Rend 1 PV
+Rend 20 PV
+Antidote
+Rend 40 PV
+Rend 5 PV
+Séisme (attaque ttes. cibles)
+Rend 80 PV
+Aveugle 1 cible
+Rend 80 PV à partenaire
+Rend 240 PV à partenaire
+Rend 1 PV
+Rend 20 PV
+Guérit partenaire empoisonné
+Rend 5 PV
+Rend 80 PV
+Rend 20 PC
+Aveugle toutes cibles
+Séisme (attaque ttes. cibles)
+Att. électrique 1 cible
+Rend 240 PV à partenaire
+Donne PV & état ts partenaires
+Tout 20-30% moins cher!!
+Une bourse très ancienne
+Tu ne peux t'en séparer
+Passeport (pour contrôle)
+Permet l'accès au Mont Zublo
+Vers pont bateau noir
+Chat--symbole guilde transport
+Disque: active le portail
+Liste des objets réparés
+Manuel de navigation
+Clé activant le portail
+Accès niveau secret A
+Accès niveau secret B
+Inutilisable
+Augm. profits Poids 10
+Parole d'un amateur
+Util. illimité liste-capacités

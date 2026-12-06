@@ -1,0 +1,3 @@
+{{TXTBX,82}} {{NLINE}} {{NLINE}}  Ryu y sus compañeros {{NLINE}} {{NLINE}}   suben a una enorme  {{NLINE}} {{NLINE}}  máquina, diferente a  {{NLINE}} {{NLINE}}  todas las que habían{{NLINE}} {{NLINE}}     visto antes...  {{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}}  Ryu y sus compañeros {{NLINE}} {{NLINE}}   suben a una enorme  {{NLINE}} {{NLINE}}  máquina, diferente a  {{NLINE}} {{NLINE}}  todas las que habían{{NLINE}} {{NLINE}}     visto antes...  {{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}} La máquina les lleva a{{NLINE}} {{NLINE}}  lo alto del cielo...{{NLINE}} {{NLINE}}  a un lugar que tiene{{NLINE}} {{NLINE}}    el nombre de un   {{NLINE}} {{NLINE}}        dios...  {{DURTN,64}}

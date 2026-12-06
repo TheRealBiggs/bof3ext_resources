@@ -1,0 +1,163 @@
+"Willkommen, Reisende,{{NLINE}}in Tapa, Dorf der{{NLINE}}Urkanier."
+"Willkommen, Reisende,{{NLINE}}in Tapa, Dorf der{{NLINE}}Urkanier."
+"Willkommen daheim,{{NLINE}}großer Wächter."
+"Dies ist die Halle{{NLINE}}des Gebets.{{NPAGE}}Einmal am Tag versam-{{NLINE}}meln wir uns hier, um{{NLINE}}zu Gott zu beten."
+"Habt Ihr Euch schon{{NLINE}}mit dem Patriarchen{{NLINE}}getroffen, Wächter?"
+"Ruht Euch in{{NLINE}}Frieden aus, Reisende."
+"Na, wenn das nicht{{NLINE}}der Wächter ist!{{NPAGE}}Eure Anwesenheit{{NLINE}}ehrt uns."
+"Hä? {{PAUSE}}Engelsturm?{{NPAGE}}Warum, er liegt öst-{{NLINE}}lich des Dorfes. Er ist{{NPAGE}}einer unser heiligsten{{NLINE}}Heiligtümer."
+"Möge Gott mit Euch{{NLINE}}sein, Wächter."
+"Der Turm östlich{{NLINE}}des Dorfes soll eine{{NPAGE}}Ruine sein, aus der{{NLINE}}Zeit, als man vor Jah-{{NLINE}}ren Feinde bekämpfte."
+"Ihr seid einer von{{NLINE}}denen, die den Feind{{NLINE}}bekämpften, richtig?"
+"Wow wow wow!"
+"Sudama, der Patriarch{{NLINE}}unseres Volkes, wohnt{{NLINE}}hier drüber."
+"Der Patriarch erwar-{{NLINE}}tet Euch oben, Wächter{{NLINE}}Garr."
+"Der Patriarch{{NLINE}}meditiert.{{NPAGE}}Niemand darf{{NLINE}}eintreten."
+"Der Patriarch ruht{{NLINE}}in Meditation. Aber{{NPAGE}}ich bin sicher, daß er{{NLINE}}bereit ist, Euch zu{{NLINE}}sehen, Wächter."
+"Der Grund für die{{NLINE}}Bauart dieses Dorfes{{NPAGE}}soll der sein, daß{{NLINE}}Feinde nicht so ein-{{NLINE}}fach angreifen können."
+"Bitte beschütze uns,{{NLINE}}mächtiger Wächter."
+"Ihr kamt durch den{{NLINE}}Vulkan? Man sagt,{{NPAGE}}dort lebe ein{{NLINE}}verrückter, alter{{NLINE}}Mann.{{NPAGE}}Habt Ihr ihn gesehen?"
+"Ihr seid zurück.{{NLINE}}Wie ist die{{NLINE}}Außenwelt?"
+"Vor langer Zeit{{NPAGE}}versuchte eine{{NLINE}}böswillige Macht, die{{NLINE}}Welt zu zerstören.{{NPAGE}}Und ein Engel er-{{NLINE}}schien, um den Urka-{{NPAGE}}niern im Kampf gegen{{NLINE}}das Böse beizustehen."
+"Ich weiß! Ich weiß!{{NLINE}}Dieser Engel war ein{{NLINE}}Wächter, nicht wahr?"
+"Herr Lehrer, was{{NLINE}}bedeutet 'böswillig'?"
+"Wir lernen Geschichte!"
+"Wenn ich hier sitze{{NLINE}}und meditiere, fühle{{NLINE}}ich, wie mein Herz{{NPAGE}}gereinigt wird. Es ist{{NLINE}}ein Weg, Herz und{{NLINE}}Geist zu reinigen."
+"Wenn ich Euch ansehe,{{NLINE}}Wächter, fühle ich{{NPAGE}}die Macht und Herr-{{NLINE}}lichkeit Gottes."
+"Als Kind hörte ich{{NLINE}}die Geschichten von{{NPAGE}}Gott und dem Bösen.{{NLINE}}Ich mochte immer die{{NPAGE}}Stellen, wo es ums{{NLINE}}Kämpfen ging."
+"Warum sagt Ihr{{NLINE}}nicht etwas zu{{NLINE}}den Kindern?{{NPAGE}}Sie lieben es sicher-{{NLINE}}lich, etwas von einem{{NLINE}}echten Engel zu hören."
+"Wir Urkanier sind{{NLINE}}immer kampfbereit,{{NLINE}}falls das Böse das{{NPAGE}}Land erneut{{NLINE}}heimsucht."
+"Habt Ihr Böses{{NLINE}}gefunden, Wächter?"
+"Ist es nicht schön,{{NLINE}}wie der Boden sauber{{NLINE}}wird, wenn man ihn{{NPAGE}}fegt? Es ist klar,{{NLINE}}aber ich liebe es."
+"Wächter! Stimmt etwas{{NLINE}}nicht? Warum seid Ihr{{NLINE}}zurückgekehrt?"
+"An klaren Tagen{{NLINE}}könnt Ihr den Turm{{NLINE}}von hieraus sehen."
+"Oh, Wächter Garr,{{NLINE}}geht Ihr zum{{NLINE}}Turm?{{NPAGE}}Habt Ihr den Patriar-{{NLINE}}chen schon getroffen?"
+"Keine Sorge.{{NPAGE}}Wenn das geschieht,{{NLINE}}werden alle Wächter{{NLINE}}kommen, um zu helfen."
+"Was tun wir, wenn{{NLINE}}das Böse wiederkommt?"
+"Oh, mächtiger Gott.{{NLINE}}Gib uns Kraft, und be-{{NLINE}}freie uns vom Bösen.{{NPAGE}}Ich denke, da die Welt{{NLINE}}in Frieden lebt, müssen{{NPAGE}}wir nicht so intensiv{{NLINE}}beten, nicht wahr?"
+"Der Patriarch wohnt{{NLINE}}hier drüber."
+"Habt Ihr Euch schon{{NLINE}}mit dem Patriarchen{{NLINE}}getroffen, Wächter?"
+"Es ist uns verboten,{{NLINE}}den Namen Gottes und{{NPAGE}}unserer Feinde laut{{NLINE}}auszusprechen."
+"Wir dürfen unsere{{NLINE}}Gebete zu Gott nicht{{NPAGE}}vergessen. Auch jetzt{{NLINE}}nicht, wo die Welt{{NLINE}}frei vom Bösen ist."
+"Nach dem Sieg über{{NLINE}}das Böse fielen fast{{NLINE}}alle Engel in einen{{NPAGE}}tiefen, langen{{NLINE}}Schlaf."
+"Unsere Waffen wurden{{NLINE}}von Gott{{NLINE}}gesegnet."
+"Benötigst Du{{NLINE}}etwas?"
+"Ihr könnt Euch{{NLINE}}hier an der Quelle{{NLINE}}erfrischen.{{NPAGE}}Wie in einem Gasthaus{{NLINE}}der Außenwelt."
+"Willkommen. Wir haben{{NLINE}}nicht die Kraft Gottes,{{NLINE}}aber wir können Euch{{NPAGE}}'ne andre Kraft geben.{{NLINE}}Wollt Ihr 'nen Schuß?"
+"Ich ziehe nicht in{{NLINE}}den Krieg oder so. Ich{{NLINE}}brauche keinen Schuß."
+"Ich bin ein Turm-{{NLINE}}wächter geworden. Also{{NPAGE}}bin ich gekommen, mir{{NLINE}}einen Schuß zu holen."
+"Ich nehme an, wenn{{NLINE}}Du stark wie ein{{NLINE}}Wächter wärest,{{NPAGE}}bräuchtest Du keinen{{NLINE}}Schuß, nicht wahr?"
+"Sieht verdammt nach{{NLINE}}Garr aus."
+Garr:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}..."
+"Dieser Ort ist für jene,{{NLINE}}die Gott dienen, um{{NLINE}}sich zu reinigen."
+Sieht schwer aus, aber{{NLINE}}Garr könnte es wahr-{{NLINE}}scheinlich bewegen.
+{{TXTBX,05}}Sudama:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Bist{{NLINE}}Du es, Garr?"
+{{TXTBX,05}}Sudama:{{NLINE}}"Willkommen daheim.{{NPAGE}}Hast Du Dir überlegt,{{NLINE}}Deinen Kameraden{{NLINE}}beizustehen?"
+Garr:{{NLINE}}"So etwas Ⅰhnliches,{{NLINE}}denke ich."
+{{TXTBX,05}}Sudama:{{NLINE}}"Es stimmt also.{{NPAGE}}Es gibt nichts Böses{{NLINE}}mehr auf der Welt."
+{{TXTBX,05}}Sudama:{{NLINE}}"Ich schätze, Eure{{NLINE}}Intuition war falsch.{{NPAGE}}Das heißt also, daß{{NLINE}}es nun Zeit ist, Euren{{NLINE}}langen Schlaf anzu-{{NPAGE}}treten, Wächter{{NLINE}}Garr."
+{{TXTBX,05}}Sudama:{{NLINE}}"Nun gut, {{PAUSE}}geht{{NLINE}}zum Turm.{{NPAGE}}Ich sage den{{NLINE}}Wachen, daß Ihr{{NLINE}}kommt."
+{{TXTBX,05}}Sudama:{{NLINE}}"Lebt wohl, Garr."
+"Willkommen in Urkan{{NLINE}}Tapa, Heimat des{{NLINE}}Volkes Urkan."
+"Willkommen in Urkan{{NLINE}}Tapa, Heimat des{{NLINE}}Volkes Urkan."
+"Willkommen in Urkan{{NLINE}}Tapa, Heimat des{{NLINE}}Volkes Urkan."
+"Willkommen in Urkan{{NLINE}}Tapa, Heimat des{{NLINE}}Volkes Urkan."
+"Willkommen in Urkan{{NLINE}}Tapa, Heimat des{{NLINE}}Volkes Urkan."
+"Dies ist die Halle{{NLINE}}des Gebets, darüber{{NLINE}}wohnt der Patriarch."
+"Habt Ihr gehört, daß{{NLINE}}der Wächter immer noch{{NLINE}}bei uns ist?"
+"Ihr meint den, der{{NLINE}}vor dem Krieg floh?{{NPAGE}}Oder Wächter Garr?"
+"Der Engelsturm{{NLINE}}schützt uns vor{{NLINE}}dem Bösen."
+"Im Engelsturm ruht{{NLINE}}gefangen etwas Böses,{{NLINE}}gegen das wir kämpf-{{NPAGE}}ten. Welches? Welches{{NLINE}}Böses, fragt Ihr?{{NPAGE}}Davon dürfen wir{{NLINE}}nicht sprechen."
+"Manchmal erscheint{{NLINE}}uns unser Gott am{{NLINE}}Engelsturm.{{NPAGE}}Obwohl in letzter Zeit{{NLINE}}dort niemand etwas{{NLINE}}gesehen hat."
+"Es gibt auch einen{{NLINE}}Wächter, der während{{NLINE}}des großen Krieges{{NPAGE}}verschwand."
+"Ich weiß, ich weiß!{{NPAGE}}Es war Wächter Gaist,{{NLINE}}richtig, Herr Lehrer?"
+"Wir lernen Geschichte."
+"Hmm, ich verstehe.{{NLINE}}Das ist interessant{{NLINE}}zu wissen."
+"Ich meditiere."
+"Ich mache gerade{{NLINE}}ein Seil."
+"Ich faulenze."
+"Ich höre, daß es ein{{NLINE}}Dorf an dem Kliff{{NLINE}}westlich von hier gibt."
+"Offensichtlich kann{{NLINE}}die Straße nur beim{{NPAGE}}richtigen Gezeiten-{{NLINE}}stand benutzt werden."
+"Danke.{{NLINE}}Gott sei mit Euch."
+"Sollte das Böse{{NLINE}}wiederkehren, werde{{NPAGE}}ich ein Wächter{{NLINE}}und beschütze{{NLINE}}Euch!"
+"Wisch-wisch-wisch!"
+"Erstaunlich, wie sie{{NLINE}}alle über ihre Geschich-{{NLINE}}ten von Gott und dem{{NPAGE}}Bösen auf dem{{NLINE}}Laufenden sind.{{NPAGE}}Ich darf das natürlich{{NLINE}}nicht zu laut sagen,{{NLINE}}aber..."
+"Wuuf."
+"Twiet-twiet."
+"Zwitscher."
+"Hier wohnt unser{{NLINE}}Patriarch{{NLINE}}Sudama."
+"Zzz..."
+"Der Patriarch mag{{NLINE}}aussehen, als ob er{{NLINE}}schläft. Aber ich bin{{NPAGE}}sicher, daß er über{{NLINE}}die Welt um ihn{{NLINE}}herum nachsinnt."
+"Hier reinigen sich{{NLINE}}jene, die Gott{{NLINE}}dienen."
+Sieht aus wie Garr.
+"Diese Welt lebt, weil{{NLINE}}die Wächter sie vor{{NLINE}}dem Bösen gerettet{{NPAGE}}haben. Wir müssen{{NLINE}}daran denken, ihnen{{NPAGE}}unsere Dankesgebete{{NLINE}}zu widmen."
+"Suchst Du Waffen?{{NLINE}}Unsere wurden von{{NLINE}}Gott gesegnet!"
+"Braucht Ihr Objekte?"
+"Wir müssen immer{{NLINE}}wachsam sein, daß{{NLINE}}das im Engelsturm{{NPAGE}}gefangene Böse nicht{{NLINE}}wiederauflebt."
+"Böses kümmert mich{{NLINE}}nicht, solange ich{{NLINE}}glücklich bin."
+"Es beten nicht mehr{{NLINE}}so viele Leute wie{{NLINE}}früher. Ich denke, so{{NPAGE}}entwickeln sich die{{NLINE}}Dinge eben."
+"Müde? Wir können{{NLINE}}Dich aufmuntern!"
+"Miau?"
+"Möchtest Du Dich{{NLINE}}erfrischen? Bitte,{{NLINE}}trete ein!"
+"Wächter!{{NLINE}}Ihr seid noch bei uns?"
+"Hallo, Wächter.{{NLINE}}Wollt Ihr den{{NLINE}}Patriarchen sehen?"
+"Ah, Wächter.{{NLINE}}Wir haben gerade über{{NLINE}}Euch gesprochen."
+"Wächter, Ihr kehrt{{NLINE}}dann doch nicht zum{{NLINE}}Engelsturm zurück?"
+"Wächter Garr!{{NPAGE}}Wir sprachen gerade{{NLINE}}über den feigen{{NLINE}}Wächter."
+"Wächter Garr.{{NLINE}}Ich hörte, Ihr lebt in{{NLINE}}den westlichen Felsen?"
+"So lauten die{{NLINE}}Gerüchte."
+"Möge Gott mit Euch{{NLINE}}sein, Wächter."
+"Wenn das Böse wieder{{NLINE}}auftaucht, werde ich{{NLINE}}auch ein Wächter!"
+"Alle reden von{{NLINE}}Gott und dem{{NLINE}}Bösen.{{NPAGE}}Das ist alles nur{{NLINE}}ein Haufen Legenden!{{NPAGE}}Warum geht der Wächter{{NLINE}}nicht einfach zurück{{NLINE}}zum Turm?"
+"Willkommen zu Hause,{{NLINE}}Wächter Garr."
+Garr:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}..."
+{{TXTBX,05}}Sudama:{{NLINE}}"...Garr?"
+{{TXTBX,05}}Sudama:{{NLINE}}"Ihr seid noch hier?{{NPAGE}}Keine Angst Wächter,{{NLINE}}das Böse ist nicht{{NPAGE}}mehr. Es ist nun Zeit,{{NLINE}}für Euch zu ruhen."
+{{TXTBX,05}}Sudama:{{NLINE}}"Was ist? Euer{{NLINE}}Auftrag ist vorbei."
+{{TXTBX,06}}Garr:{{NLINE}}"Ehrwürdiger Patriarch.{{NPAGE}}Gott ist nicht im{{NLINE}}Turm erschienen."
+{{TXTBX,05}}Sudama:{{NLINE}}"Das kommt, weil Ihr{{NLINE}}in Eurem Herzen immer{{NPAGE}}noch zweifelt! Ihr{{NLINE}}müßt Euch von Euren{{NLINE}}Zweifeln befreien!{{NPAGE}}Es sei denn, Ihr wollt{{NLINE}}wie Gaist werden."
+{{TXTBX,06}}Garr:{{NLINE}}"Oh, Ehrwürdiger..{{NPAGE}}Wißt Ihr, wo Gaist{{NLINE}}ist?"
+{{TXTBX,06}}Garr:{{NLINE}}"Bitte, sagt es mir,{{NLINE}}oh Patriarch.{{NPAGE}}Ich muß Gaist treffen,{{NLINE}}bevor ich meine{{NLINE}}Zweifel ablegen kann!"
+{{TXTBX,05}}Sudama:{{NLINE}}"Jenseits der Höhle am{{NLINE}}Meer, Richtung Westen.{{NPAGE}}Ich hörte, dort lebt{{NLINE}}ein Wächter, der dem{{NLINE}}Kampf entsagt hat."
+{{TXTBX,05}}Sudama:{{NLINE}}"Aber Garr...{{NPAGE}}Ihr dürft es nicht{{NLINE}}zulassen, wie Gaist{{NLINE}}zu werden.{{NPAGE}}Bewahrt Euren Glauben!{{NLINE}}Zweifelt nicht an der{{NLINE}}Weisheit Gottes!"
+"Geht nach Westen.{{NLINE}}Dort werdet Ihr{{NLINE}}Gaist finden."
+"Befreit Euch von{{NLINE}}Euren Zweifeln, Garr."
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Unser Gott lehrt uns,{{NLINE}}das Böse zu bekämpfen,{{NPAGE}}wo immer wir es{{NLINE}}finden.{{NPAGE}}Selbst jetzt, wo{{NLINE}}nichts Böses in der{{NLINE}}Welt zu finden ist,{{NPAGE}}müssen wir gewappnet{{NLINE}}und stark bleiben."{{NPAGE}}"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+"Reisender, Du kannst{{NLINE}}mit uns Gottes Lehren{{NLINE}}lernen."{{CHOIC,0,0,Ja,Nein}}
+Hondara:{{NLINE}}"Ich sehe, Ihr seid{{NLINE}}weise und klug. Nun{{NPAGE}}gut, dann macht weiter,{{NLINE}}und übt, so daß{{NLINE}}Ihr an Gottes{{NPAGE}}Weisheit teilhaben{{NLINE}}könnt!"
+Hondara:{{NLINE}}"Dies ist falsch.{{NPAGE}}Ihr seid zu erpicht{{NLINE}}auf den Tod Eurer{{NLINE}}Feinde.{{NPAGE}}Ich habe gehört, daß{{NLINE}}es irgendwo auf der{{NLINE}}Welt einen Kampfstil{{NPAGE}}gibt, der es dem{{NLINE}}Krieger erlaubt zu{{NLINE}}kämpfen, ohne{{NPAGE}}seine Feinde{{NLINE}}zu töten.{{NPAGE}}Selbst wenn Ihr das{{NLINE}}Böse im Namen Gottes{{NLINE}}bekämpft, müßt Ihr das{{NPAGE}}Leben immer respek-{{NLINE}}tieren und bewahren."{{NPAGE}}"Bis wir uns wieder{{NLINE}}begegnen, möge Gott{{NLINE}}mit Euch sein."
+"Bis wir uns wieder{{NLINE}}begegnen, möge Gott{{NLINE}}mit Euch sein."
+"Gott ist immer{{NLINE}}mit uns.{{NPAGE}}Womit kann ich Euch{{NLINE}}heute dienen?"
+"Möchte jemand{{NLINE}}hier{{NLINE}}trainieren?"{{CHOIC,1,0,Ja,Nein}}
+"Aber Ihr folgt alle{{NLINE}}den Lehren{{NLINE}}Gottes!"
+"Du sagst, Du willst{{NLINE}}die Lehren Gottes{{NLINE}}aufgeben?"{{CHOIC,2,0,Ja,Nein}}
+"Aber nicht einer von{{NLINE}}Euch folgt den Lehren{{NLINE}}Gottes."
+"{{PRMTR,0}}, von nun an{{NLINE}}seid Ihr, wie ich,{{NLINE}}ein Jünger Gottes!"
+"Gibt es noch jemanden,{{NLINE}}der Gottes Lehren{{NLINE}}folgen möchte?"{{CHOIC,3,0,Ja,Nein}}
+"Es ist bedauerlich,{{NLINE}}aber {{PRMTR,0}} hat sich{{NLINE}}vom Licht abgewendet."
+"Möchte noch jemand{{NLINE}}die Lehren Gottes{{NLINE}}aufgeben?"{{CHOIC,4,0,Ja,Nein}}
+"In Anerkennung Eures{{NLINE}}ständigen Trainings{{NLINE}}und Glaubens an Gott,{{NPAGE}}belohne ich Euch mit{{NLINE}}diesem Geschenk!"{{NPAGE}}{{PRMTR,0}} lernte{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Wer möchte ein Lehrling werden?
+Wer will die Lehrstelle kündigen?
+Ist das okay?             Ja Nein
+Möchtest Du aufhören?     Ja Nein

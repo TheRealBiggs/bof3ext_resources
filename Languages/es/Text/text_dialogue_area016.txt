@@ -1,0 +1,34 @@
+Oyes una voz  {{NLINE}}poderosa...  
+Por alguna razón,{{NLINE}}no crees oportuno {{NLINE}}subir ahí...  
+{{INSTS}}{{NLINE}}    Bosque Cedar{{INSTE}}
+↙Oeste{{NLINE}}  Mina Dauna
+  Región Yraall
+Un bosque lleno de{{NLINE}}vida...Muy frecuentado{{NLINE}}por los vecinos 
+El camino a Mt. Glaus{{NLINE}}parece seguro.{{NPAGE}}¡Pero cuidado con los{{NLINE}}monstruos!
+Una gran montaña,{{NLINE}}donde antes vivía{{NLINE}}el Nue...{{NPAGE}}La gente evita{{NLINE}}venir aquí  
+En esta aldea viven{{NLINE}}los granjeros del{{NLINE}}Alcalde McNeil
+Las fértiles tierras  {{NLINE}}del Alcalde McNeil  {{NLINE}}  
+Una larga carretera{{NLINE}}que va desde Wyndia{{NLINE}}a las minas {{NPAGE}}Ultimamente es muy {{NLINE}}frecuentada por los{{NLINE}}bandidos...  
+Un camino escarpado de{{NLINE}}montaña que une la{{NLINE}}mina y la carretera 
+Aquí hay una cabaña {{NLINE}}   
+Se dice que un tigre{{NLINE}}devorador de hombres{{NLINE}}vive aquí 
+Aldea que intenta{{NLINE}}subsistir. Su alcalde{{NLINE}}fue arrestado 
+Zona bajo protección{{NLINE}}de Wyndia tras el {{NLINE}}arresto de McNeil 
+¡El árbol gigante{{NLINE}}Yggdrasil ha sido{{NLINE}}talado!
+Esta aldea parece{{NLINE}}un buen lugar para{{NLINE}}detenerse.
+El bosque se ve {{NLINE}}peligroso... {{NPAGE}}Probablemente no sea{{NLINE}}un buen lugar para{{NLINE}}ir en pijama... 
+El puente está roto... {{NPAGE}}McNeil debe ser {{NLINE}}demasiado avaro para{{NLINE}}repararlo... 
+Hay muchos peces {{NLINE}}pequeños nadando por{{NLINE}}la corriente.{{NPAGE}}{{COLRS,4}}Peces:      {{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Hay muchos peces {{NLINE}}pequeños nadando por{{NLINE}}la corriente.{{NPAGE}}{{COLRS,4}}Peces:      {{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Hay muchos peces {{NLINE}}pequeños nadando por{{NLINE}}la corriente.{{NPAGE}}{{COLRS,4}}Peces:      {{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Ves una silueta {{NLINE}}familiar entre los{{NLINE}}peces...{{NPAGE}}{{COLRS,4}}Peces:      {{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}
+Uno de los puntos de {{NLINE}}pesca más famosos,  {{NLINE}}lleno de grandes peces {{NPAGE}}{{COLRS,4}}Peces:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+Ves un tranquilo y{{NLINE}}agradable campo de{{NLINE}}flores 
+El campo de flores {{NLINE}}reacciona ante la {{NLINE}}Diadema Hada...  {{NPAGE}}¿Quieres utilizar {{NLINE}}la {{COLRS,2}}Diadema Hada{{COLRE}}?{{CHOIC,0,0,Sí ,No}}

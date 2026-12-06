@@ -1,0 +1,22 @@
+{{SOUND,0A}}Unità Portale attiva{{SOUND,0C}}{{NLINE}}{{SOUND,0B}}Posizione corrente:{{NLINE}}{{SOUND,0B}}Portale A{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}Selezionare meta:{{SOUND,0C}}{{CHOIC,0,1,Colonia,Dragnier,Cantiere,Portale B,Esci}}
+{{SOUND,0A}}Unità Portale attiva{{SOUND,0C}}{{NLINE}}{{SOUND,0B}}Posizione corrente:{{NLINE}}{{SOUND,0B}}Portale A{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}Selezionare meta:{{SOUND,0C}}{{CHOIC,0,1,Colonia,Dragnier,Cantiere,Portale B,Esci}}
+Ricerca meta in corso{{PAUSE}}…{{PAUSE}}…{{NPAGE}}Impossibile individuare la{{NLINE}}meta{{NPAGE}}Si prega di controllare{{NLINE}}l'antenna
+{{SOUND,0B}}Meta: Colonia{{NLINE}}{{SOUND,0A}}Destinazione bloccata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Dragnier{{NLINE}}{{SOUND,0A}}Destinazione bloccata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Cantiere{{NLINE}}{{SOUND,0A}}Destinazione bloccata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Portale B{{NLINE}}{{SOUND,0A}}Destinazione bloccata{{SOUND,0C}}
+C'è scritto:{{NLINE}}'Manuale di istruzioni delle{{NLINE}}leve'{{NPAGE}}Vuoi leggerlo?{{CHOIC,1,0,Sì,No}}
+C'è scritto:{{NLINE}}'Manuale di istruzioni delle{{NLINE}}leve'{{NPAGE}}Vuoi leggerlo?{{CHOIC,1,0,Sì,No}}
+C'è un piccolo diagramma…{{NPAGE}}Interruttore Ovest{{NLINE}}Est…GiùOvest…Su{{NLINE}}Sud…--Nord…Giù
+C'è un piccolo diagramma…{{NPAGE}}Interruttore Est{{NLINE}}Est…SuOvest…Giù{{NLINE}}Sud…--Nord…Giù
+C'è un piccolo diagramma…{{NPAGE}}Interruttore Sud{{NLINE}}Est…--Ovest…Su{{NLINE}}Sud…SuNord…Giù
+C'è un piccolo diagramma…{{NPAGE}}Interruttore Nord{{NLINE}}Est…--Ovest…--{{NLINE}}Sud…--Nord…Su
+{{SOUND,0A}}{{INSTS}}Portale A{{INSTE}}{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}{{INSTS}}Errore Antenna{{NLINE}}Stazione bloccata in{{NLINE}}modalità ricezione{{INSTE}}{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}{{INSTS}}Verificare Antenna{{NLINE}}prima di inizializzare{{NLINE}}il trasferimento{{INSTE}}{{SOUND,0C}}
+{{TXTBX,05}}Momo{{NLINE}}"Oh, Honey…{{NPAGE}}Dove stai andando{{NLINE}}adesso…!?
+{{TXTBX,05}}Nina{{NLINE}}"Ehi! Cosa succede ad{{NLINE}}Honey?
+{{TXTBX,05}}Rei{{NLINE}}"Cosa sta succedendo?
+{{TXTBX,05}}Garr{{NLINE}}"Mmmm… cosa c'è che non{{NLINE}}va…?
+Sarebbe meglio andare a{{NLINE}}cercare Honey prima…
+Ciascuna delle quattro{{NLINE}}leve può essere tirata{{NLINE}}una sola volta.{{NPAGE}}È possibile che una leva{{NLINE}}sia collegata a più di un{{NLINE}}interruttore.{{NPAGE}}Premere questo tasto{{NLINE}}per reimpostare tutte{{NLINE}}le posizioni delle leve.{{NPAGE}}Vuoi reimpostare le leve?{{CHOIC,2,0,Sì,No}}
+Vuoi reimpostare le leve?{{CHOIC,2,0,Sì,No}}
+Attenzione:{{NLINE}}Rilevata presenza sulla{{NLINE}}passerella!{{NPAGE}}Per motivi di sicurezza si{{NLINE}}prega di non attivare la{{NLINE}}passerella mentre è in uso.

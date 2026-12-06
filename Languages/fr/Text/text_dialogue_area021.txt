@@ -1,0 +1,97 @@
+"Ce lieu s'appelle{{NLINE}}Synville.{{NPAGE}}Ici, celui qui a de{{NLINE}}l'argent trouve tout{{NLINE}}ce qu'il veut!"
+"Ce lieu s'appelle{{NLINE}}Synville.{{NPAGE}}Ici, celui qui a de{{NLINE}}l'argent trouve tout{{NLINE}}ce qu'il veut!"
+"Ici, la plupart{{NLINE}}des gens n'ont pas le{{NLINE}}droit de faire de la{{NPAGE}}publicité sur leurs{{NLINE}}services, si vous voyez{{NPAGE}}ce que je veux dire...{{NLINE}}Alors ne prenez pas de{{NPAGE}}risques et tenez-vous{{NLINE}}à carreaux, compris?"
+"Comme on fait du{{NLINE}}commerce illégal,{{NLINE}}on est sans arrêt{{NPAGE}}observés par les{{NLINE}}gardiens du roi{{NPAGE}}et il faut se{{NLINE}}méfier d'eux.{{NLINE}}Tu n'en fais{{NPAGE}}pas partie,{{NLINE}}quand même?"
+"J'observe...{{NPAGE}}Qu'est-ce que{{NLINE}}j'observe? Ben, des{{NLINE}}choses et d'autres..."
+"Ici, tout le monde a{{NLINE}}quelque chose à vendre.{{NPAGE}}Moi? Je vends ce{{NLINE}}qui n'est pas sur le{{NPAGE}}menu, si vous{{NLINE}}saisissez,{{NLINE}}mes mignons?"
+"Eh bien,{{NLINE}}l'organisation est{{NLINE}}très puissante et elle{{NPAGE}}contrôle tout ici!{{NLINE}}Elle s'occupe même{{NLINE}}de la concurrence,{{NPAGE}}de l'autre{{NLINE}}côté, à Genmel."
+"Je ne possède rien{{NLINE}}du tout!{{NPAGE}}Mais, si vous me donnez{{NLINE}}un peu d'argent,{{NPAGE}}je pourrais vous{{NLINE}}raconter des choses et{{NLINE}}d'autres!{{NPAGE}}Qu'en dites-vous...,{{NLINE}}seulement 20 Zenny!"{{CHOIC,1,0,Payer,Partir}}
+"C'est Kenichi. Il se{{NLINE}}bat encore avec{{NLINE}}un client.{{NPAGE}}Un jour, son père va{{NLINE}}vraiment lui passer{{NLINE}}un savon!"
+"Ouah, Ouah!"
+Tu oses me vendre{{NLINE}}cette camelote!{{NLINE}}Je vais{{NPAGE}}t'apprendre, moi!{{NLINE}}Je vais le dire{{NLINE}}à ton boss!
+"Scrogneugneu...
+"Ne le dis à personne{{NLINE}}mais j'ai du{{NPAGE}}Chrys à vendre. Je{{NLINE}}dois faire attention,{{NLINE}}car la vente de Chrys{{NPAGE}}est considérée comme{{NLINE}}un grave délit.{{NPAGE}}Et si jamais{{NLINE}}on m'attrape..."
+"Eh! Vous me donnerez{{NLINE}}1000 Zenny, si{{NLINE}}je vous laisse passer?{{NPAGE}}Hmmm, je ne sais pas.{{NPAGE}}Quoi, vous n'avez pas{{NLINE}}dit ça du tout...!?{{NLINE}}Bon, ça va..."
+"Seuls le boss et{{NLINE}}ses hommes en ont le{{NLINE}}droit!"
+"Eh, j'ai tout,{{NLINE}}des couches aux{{NLINE}}pierres tombales!{{NPAGE}}Que vous faut-il?
+"Armes, armures...{{NLINE}}Vous me dites{{NLINE}}et je m'en occupe!"
+"Eh, eh, merci{{NLINE}}beaucoup messieurs,{{NPAGE}}sur quoi voulez-vous{{NLINE}}des informations?"{{CHOIC,2,2,Synville,L'organisation,monstre de la R. des Os,Ce que la femme vend,Aucune information}}
+"Bon comme son nom{{NLINE}}l'indique, tout va à{{NLINE}}Synville...{{NPAGE}}Elle est connue dans{{NLINE}}les environs pour{{NLINE}}son grand{{NPAGE}}marché noir.{{NLINE}}Et les années de{{NLINE}}mauvaise récolte,{{NPAGE}}on vient y{{NLINE}}acheter à manger.{{NLINE}}Les prix sont élevés{{NPAGE}}parce que c'est de la{{NLINE}}contrebande.{{NPAGE}}Il y a quelques{{NLINE}}années, la récolte{{NLINE}}avait été mauvaise{{NPAGE}}et il y avait eu {{NLINE}}un trafic avec le{{NLINE}}village de Dubois."
+"Je ne sais{{NLINE}}absolument rien!{{NPAGE}}Bon ne soyez pas{{NLINE}}si hargneux!{{NPAGE}}Si j'étais à{{NLINE}}votre place,{{NLINE}}je ne poserais{{NPAGE}}pas trop de questions!{{NLINE}}Ce ne serait pas{{NLINE}}bon pour vous de{{NPAGE}}savoir ce que je sais.{{NLINE}}Rien qu'une petite{{NLINE}}allusion: il y a des{{NPAGE}}voleurs et des tueurs{{NLINE}}ici. Et encore, ce{{NLINE}}n'est rien!!!"
+"Ainsi, vous en avez{{NLINE}}déjà entendu parler?{{NPAGE}}Je ne sais pas{{NLINE}}grand-chose, mais{{NLINE}}j'ai entendu dire que{{NPAGE}}des-gens ont été{{NLINE}}attaqués par un{{NLINE}}monstre dans la rue{{NPAGE}}des Os au sud d'ici.{{NPAGE}}On dit que c'est un{{NLINE}}tigre ou quelque chose{{NLINE}}comme ça..."
+"Ha, ha, ha, ha...{{NPAGE}}Vous n'avez donc{{NLINE}}pas remarqué? Elle fait{{NLINE}}le plus vieux métier{{NPAGE}}du monde...{{NLINE}}si vous voyez{{NLINE}}ce que je veux dire!"
+"Eh, eh, je ne le{{NLINE}}rends pas!"
+"Quoi? Vous n'avez même{{NLINE}}pas 20 Zenny{{NLINE}}pour un vieil homme?"
+"Vous allez le{{NLINE}}regretter,{{NLINE}}si vous n'écoutez pas!"
+"Désolé, mais{{NLINE}}il n'y a pas d'autres{{NLINE}}magasins ici!"
+Garr{{NLINE}}"Qu'est-ce que...?"
+Vendeur{{NLINE}}"Excusez-moi?"
+Vendeur{{NLINE}}"C'est la première fois{{NLINE}}que vous venez ici,{{NPAGE}}n'est-ce pas? Vous{{NLINE}}n'êtes pas encore{{NLINE}}membre du{{NPAGE}}cercle, pas vrai?"
+"Vous voyez, on{{NLINE}}pourrait avoir des{{NLINE}}ennuis si les officiels{{NPAGE}}trouvaient quelque{{NLINE}}chose sur nous. C'est{{NLINE}}pourquoi on ne vend la{{NPAGE}}bonne marchandise{{NLINE}}qu'aux membres du{{NLINE}}cercle. Vous n'avez{{NPAGE}}rien à payer pour y{{NLINE}}adhérer. Prends en une.{{NPAGE}}Maintenant tu as une{{NLINE}}"carte de membre"!"
+Vendeur{{NLINE}}"Bon...{{PAUSE}}si vous voulez{{NLINE}}de la marchandise...{{NPAGE}}venez me voir et je{{NLINE}}vous fournirai ce dont{{NLINE}}vous avez besoin..."
+{{TXTBX,06}}Garr{{NLINE}}"Oublie!{{NPAGE}}Ces gens sont{{NLINE}}comme Balio{{NLINE}}et Sunder...{{NPAGE}}Si j'étais vous,{{NLINE}}je me{{NLINE}}méfierais d'eux!"
+Vendeur{{NLINE}}"Oh,...ouais...{{NPAGE}}Si c'est le cas...{{NLINE}}A bientôt.{{NPAGE}}On se retrouve!"
+"Ces armes ont la{{NLINE}}force d'Ashura,{{NLINE}}le puissant dieu{{NPAGE}}de la guerre. Elles{{NLINE}}sont faites à la main{{NLINE}}par l'unique Sekine!{{NPAGE}}Elles n'appartiennent{{NLINE}}qu'à vous!{{NPAGE}}Mais seulement{{NLINE}}pour un temps limité!"
+Nina{{NLINE}}"Il y a quelque-chose{{NLINE}}qui cloche!"
+{{TXTBX,05}}Garr{{NLINE}}"Cette odeur...{{NLINE}}C'est du sang."
+"Ohh...{{PAUSE}}..Le..tigre!"
+"Ça fait mal!"
+"{{EFCTS}}Un tigre mangeur{{NLINE}}d'hommes{{EFCTE}}{{EFCTX,02}}{{NPAGE}}Il n'était pourtant pas{{NLINE}}sur le menu!"
+"Un tigre est entré{{NLINE}}et nous a surpris!{{NLINE}}Ohhhhh..."
+"Scrogneugneu..."
+"Oui! J'abandonne!{{NLINE}}Je ne ferai plus{{NLINE}}de trafic de Chrys!{{NPAGE}}Promis!{{NLINE}}Ça ne fait rien!"
+"Ouah! Ouah!"
+"Le tigre est entré,{{NLINE}}nous a attaqués{{NPAGE}}en grognant{{NLINE}}et nous a demandé{{NLINE}}où était le boss."
+"Ohhh...hmmm..."
+Pas de réponse...{{NLINE}}Il est mort..."
+"Je leur ai dit{{NLINE}}oui, ils auront{{NLINE}}des problèmes{{NPAGE}}s'ils n'arrêtent{{NLINE}}pas..."
+"Aïe, je suis blessé!{{NPAGE}}Vous aurez tout mon{{NLINE}}argent, si vous me{{NLINE}}donnez quelques{{NPAGE}}plantes...{{CHOIC,3,0,Ok,Non}}
+"Merci beaucoup!{{NPAGE}}{{CHRTR}} J'ai vendu une{{NLINE}}plante{{NLINE}}pour {{PRMTR,1}} Zenny!"
+"S'il vous plaît,...{{NLINE}}je vous en supplie...{{NPAGE}}J'ai besoin{{NLINE}}d'aide!{{CHOIC,4,0,Oui,Non}}
+"Quoi? Tu n'as pas du{{NLINE}}tout de{{NLINE}}plantes?"
+"Merci beaucoup."
+"Bon, ok! je vois,{{NPAGE}}Vous vous souciez peu{{NLINE}}de ce qui peut{{NLINE}}arriver aux autres!"
+"Le tigre est venu{{NLINE}}et nous a attaqués.{{NPAGE}}Il a dit qu'il voulait{{NLINE}}voir le boss..."
+"Le boss est parti{{NLINE}}depuis un moment.{{NPAGE}}Il est sûrement{{NLINE}}allé au point{{NLINE}}de contrôle tout{{NPAGE}}là haut au Nord."
+"C'était... horrible!{{NLINE}}Un monstre!!!"
+Nina{{NLINE}}"Un tigre...{{NPAGE}}Rei a sans doute{{NLINE}}laissé tomber Dubois et{{NLINE}}il est venu jusqu'ici."
+{{TXTBX,05}}Garr{{NLINE}}"Il veut régler ça{{NLINE}}tout seul! A cause de{{NPAGE}}l'autre fois, où il{{NLINE}}n'avait pas pu{{NLINE}}défendre Ryu!"
+Nina{{NLINE}}"Est-ce que c'est utile{{NLINE}}de le faire maintenant?{{NPAGE}}En plus, s'il veut tuer{{NLINE}}le boss, comment{{NPAGE}}peut-on lui{{NLINE}}poser la question?"
+"Ce boulot est plus{{NLINE}}sûr que de chasser{{NPAGE}}un 'tigre-garou'{{NLINE}}tous les jours!"
+"Avez-vous déjà{{NLINE}}entendu parler du{{NLINE}}coupon du{{NPAGE}}commerçant? Il permet{{NLINE}}d'acheter moins cher{{NPAGE}}tout ce qu'on veut{{NLINE}}dans le monde!"
+"Moi? Je ne vends que{{NLINE}}ce que{{NLINE}}tu me demandes,{{NPAGE}}mon grand!"
+"La bande qui est{{NLINE}}entrée ici{{NPAGE}}a pris une bonne{{NLINE}}correction{{NLINE}}du 'tigre-garou'...{{NPAGE}}On dirait qu'ils{{NLINE}}se sont calmer un peu{{NLINE}}maintenant!"
+"Je pense qu'avec la{{NLINE}}mauvaise marchandise{{NLINE}}qu'on a livrée{{NPAGE}}jusqu'ici, on{{NLINE}}s'est fait un{{NLINE}}un ennemi ou deux."
+"Qu'est-ce que{{NLINE}}ça signifie?{{NPAGE}}Tu oses me vendre{{NLINE}}cette camelote?{{NPAGE}}Dois-je le{{NLINE}}prendre pour{{NLINE}}moi!?"
+"J'ai été attrapé{{NLINE}}alors que je vendais{{NPAGE}}du Chrys! Mince,{{NLINE}}c'est la fin!"
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!
+Il y a là toute une{{NLINE}}batterie de{{NPAGE}}machines qui{{NLINE}}semblent compliquées!

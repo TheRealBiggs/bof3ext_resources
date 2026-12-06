@@ -1,0 +1,132 @@
+Dice...{{NPAGE}}{{INSTS}}  {{NLINE}}  Contador de Energía{{INSTE}}
+Dice...{{NPAGE}}{{INSTS}}  {{NLINE}}  Contador de Energía{{INSTE}}
+Parece un mecanismo{{NLINE}}de control del{{NLINE}}barco...  {{NPAGE}}Pero es demasiado{{NLINE}}complicado de {{NLINE}}entender para {{CHRTR}}...
+Momo {{NLINE}}"Hmmmm...Parece...  {{NPAGE}}que esto se usa para{{NLINE}}dirigir al barco  
+Momo{{NLINE}}"Si reiniciamos esto,{{NPAGE}}el barco hará lo que{{NLINE}}dijo Kukuys... {{NPAGE}}Parece que está{{NLINE}}configurado para{{NLINE}}cruzar el mar 
+Momo{{NLINE}}"Para hacerlo{{NLINE}}funcionar...{{NPAGE}}Debemos averiguar qué{{NLINE}}es ese {{COLRS,2}}Contador de{{NLINE}}Energía{{COLRE}}...
+Momo {{NLINE}}"Creo haber visto {{NPAGE}}algo así en la planta{{NLINE}}de abajo...  
+{{TXTBX,05}}Momo{{NLINE}}"Necesito que vayáis{{NLINE}}a leer el número{{NPAGE}}del Contador y{{NLINE}}volváis a decirme{{NLINE}}cuál es, ¿vale?
+{{TXTBX,05}}Momo{{NLINE}}"Yo iniciaré la{{NLINE}}carga desde aquí{{NPAGE}}Necesito que bajéis a{{NLINE}}la sala del monitor{{NPAGE}}y me aviséis cuando{{NLINE}}el contador llegue a{{NLINE}}{{COLRS,2}}100{{COLRE}}, ¿vale? 
+{{TXTBX,05}}Momo{{NLINE}}"Creo que ya lo{{NLINE}}sabéis, pero...{{NPAGE}}El contador sigue{{NLINE}}avanzando mientras{{NLINE}}vais a la sala de{{NPAGE}}monitores y volvéis{{NLINE}}de ella{{NPAGE}}No esperéis a que{{NLINE}}llegue a 100--debéis{{NLINE}}llegar aquí a tiempo{{NPAGE}}para avisarme--recordad{{NLINE}}{{COLRS,2}}llevar la cuenta{{COLRE}}{{NLINE}}del tiempo...¿vale?
+{{TXTBX,05}}Momo{{NLINE}}"¡Allá vamos!{{NLINE}}¿Listos?{{CHOIC,2,0,Sí,¡Espera!}}
+{{TXTBX,05}}Momo{{NLINE}}"...{{PAUSE}}...Cuando diga{{NLINE}}{{COLRS,2}}ya{{COLRE}},{{NPAGE}}id a la sala del{{NLINE}}monitor...{{NPAGE}}y mirad el número del{{NLINE}}{{COLRS,2}}Contador de Energía{{COLRE}}{{NPAGE}}Necesito saber cuándo{{NLINE}}llega a {{COLRS,2}}100{{COLRE}}...{{NPAGE}}Pero como el contador{{NLINE}}seguirá avanzando{{NLINE}}mientras regresáis,{{NPAGE}}tendréis que llevar la{{NLINE}}cuenta al ritmo del{{NLINE}}contador.    {{NPAGE}}¿Entendido?{{NLINE}}Venga, vamos allá{{CHOIC,3,0,Vale,Espera}}
+{{TXTBX,05}}Momo{{NLINE}}"¡Iniciando! 
+{{INSTS}}{{NLINE}}Contador de Energía{{INSTE}}
+Momo{{NLINE}}"Activando sistema...{{NLINE}}¡ya!
+No funcionó... {{NLINE}}El contador se apagó 
+{{TXTBX,05}}Momo{{NLINE}}"Uuups... 
+{{TXTBX,05}}Momo{{NLINE}}"¡No pasa nada!{{NPAGE}}Lo intentaremos de{{NLINE}}nuevo, ¿eh?
+{{TXTBX,05}}Momo{{NLINE}}"¡Hecho!   
+Debes mirar antes el{{NLINE}}Contador de Energía
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+   ¡Contador{{NLINE}}  detenido!{{NPAGE}}Falló la activación
+El ascensor requiere{{NLINE}}identificación {{NPAGE}}¿Comprobar ID?{{CHOIC,0,0,Sí ,No}}
+El ascensor requiere{{NLINE}}identificación{{NPAGE}}¿Comprobar ID? {{CHOIC,1,0,Sí ,No}}
+"ID..{{PAUSE}}..{{PAUSE}}244..12..56..{{NLINE}}33..85..664...{{PAUSE}}{{PAUSE}}¡OK!
+"Leyendo ID{{PAUSE}}..{{PAUSE}}..{{PAUSE}}{{PAUSE}}¡ERROR! 

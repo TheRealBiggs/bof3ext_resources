@@ -1,0 +1,5 @@
+¡Las olas son{{NLINE}}demasiado fuertes{{NLINE}}para avanzar! {{NPAGE}}Tal vez podrías pasar{{NLINE}}si conocieses las{{NPAGE}}direcciones de las{{NLINE}}corrientes
+¡Las olas son{{NLINE}}demasiado fuertes{{NLINE}}para avanzar! {{NPAGE}}Tal vez podrías pasar{{NLINE}}si conocieses las{{NPAGE}}direcciones de las{{NLINE}}corrientes
+Según las cartas,{{NLINE}}la marea sólo permite{{NLINE}}el paso por las{{NPAGE}}aguas claras durante{{NLINE}}un tiempo limitado {{NPAGE}}¡Debes ir rápido para{{NLINE}}vencer las olas! 
+¡Debes ir rápido para{{NLINE}}vencer las olas! 
+Hay una pequeña  {{NLINE}}cabaña sobre el  {{NLINE}}agua...    

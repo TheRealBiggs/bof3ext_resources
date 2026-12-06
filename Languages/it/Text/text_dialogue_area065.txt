@@ -1,0 +1,34 @@
+Pericolo!{{NLINE}}Vietato entrare!
+Sunder sorveglia la{{NLINE}}strada… difficilmente{{NLINE}}non vi noterebbe…
+Wyndia Orientale
+Qui c'è un'alta scogliera
+Una grande abitazione a{{NLINE}}forma di torre
+Prendetevi una pausa,{{NLINE}}provate le nostre{{NLINE}}specialità al curry!
+Questi raccolti vengono{{NLINE}}coltivati con energia{{NLINE}}chrysm
+Area di Smaltimento{{NLINE}}Vietato l'accesso
+Confine orientale di{{NLINE}}Wyndia, sorvegliato dalle{{NLINE}}guardie del Re
+Dove è 'atterrato' il{{NLINE}}razzo di Momo
+C'è una strada stretta{{NLINE}}che costeggia la base{{NLINE}}delle montagne
+Una foresta dall'aspetto{{NLINE}}misterioso
+C'è un grande ponte che{{NLINE}}collega l'est all'ovest
+ {{NLINE}}↙ Ovest - Wyndia Centrale
+Il leggendario Yggdrasil{{NLINE}}si erge silenzioso…
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Un posto famoso{{NLINE}}dove tutti pescano{{NLINE}}i 'pesci grossi'.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Ci sono molte{{NLINE}}varietà di pesce{{NLINE}}riunite qui.{{NPAGE}}{{COLRS,4}}Pescabili:{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}{{NLINE}}{{PRMTR,3}}{{NLINE}}{{PRMTR,4}}
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Il campo fiorito reagisce{{NLINE}}alla Tiara Fatata…{{NPAGE}}Vuoi utilizzare la{{NLINE}}{{COLRS,2}}Tiara Fatata{{COLRE}}?{{CHOIC,0,0,Sì,No}}

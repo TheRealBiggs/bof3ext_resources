@@ -1,0 +1,6 @@
+{{TXTBX,05}}Nina{{NLINE}}"Nous avons réussi!"
+{{TXTBX,05}}Nina{{NLINE}}"Nous avons réussi!"
+{{TXTBX,06}}Momo{{NLINE}}"cela ne semble guère{{NPAGE}}différent de chez nous,{{NLINE}}non?"
+Rei{{NLINE}}"Qui sait? Peut-être{{NPAGE}}y a-t-il des monstres{{NLINE}}de la taille du{{NLINE}}bateau noir?"
+{{TXTBX,06}}Garr{{NLINE}}"En tout cas,{{NLINE}}nous sommes à présent{{NPAGE}}dans un nouveau monde.{{NLINE}}Nous devons{{NLINE}}être vigilants!"
+{{TXTBX,01}}Choisis{{NLINE}}3 adversaires,{{NLINE}}s'il te plait!"

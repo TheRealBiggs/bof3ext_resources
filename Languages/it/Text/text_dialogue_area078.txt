@@ -1,0 +1,224 @@
+{{TXTBX,05}}Balio{{NLINE}}"Dunque… ragazzini…{{NPAGE}}Spero che ciò vi abbia{{NLINE}}fatto capire come gira il{{NLINE}}mondo.
+{{TXTBX,06}}Sunder{{NLINE}}"Alla fine…{{NPAGE}}Noi otteniamo sempre ciò{{NLINE}}che vogliamo, dico bene{{NLINE}}fratello?
+{{TXTBX,05}}Balio{{NLINE}}"I più forti si prendono{{NLINE}}sempre ciò che vogliono…{{NPAGE}}Ed i deboli non possono{{NLINE}}farci nulla…{{NPAGE}}Proprio come nel Torneo{{NLINE}}dei Campioni!
+Nina{{NLINE}}"Quindi… se partecipassimo{{NLINE}}al Torneo…{{NPAGE}}E lo vincessimo…{{NPAGE}}Anche noi, essendo i più{{NLINE}}forti, potremmo ottenere{{NLINE}}ciò che vogliamo…{{NPAGE}}Essere liberi!
+{{TXTBX,06}}Sunder{{NLINE}}"Cosa!?{{PAUSE}} Vorreste{{NLINE}}partecipare al Torneo!?
+{{TXTBX,06}}Sunder{{NLINE}}"Finora siamo stati{{NLINE}}clementi con voi perché{{NPAGE}}valete un sacco di soldi,{{NLINE}}ma c'è un limite a tutto!
+{{TXTBX,06}}Sunder{{NLINE}}"Piantatela di resisterci…{{NPAGE}}Ci occuperemo degli altri{{NLINE}}tre, ma non temete,{{NLINE}}Principessa…{{NPAGE}}A voi non torceremo un{{NLINE}}solo capello!
+Nina{{NLINE}}"Scordatevelo!{{NPAGE}}Lasciateci andare!{{NLINE}}Non vi permetterò di fargli{{NLINE}}del male!{{NPAGE}}Lasciateci partecipare al{{NLINE}}Torneo!
+{{TXTBX,06}}Sunder{{NLINE}}"Oh-oh… fanno la voce{{NLINE}}grossa, fratello.{{NPAGE}}Dovremmo sbarazzarcene{{NLINE}}subito.
+{{TXTBX,05}}Balio{{NLINE}}"…{{PAUSE}}…{{PAUSE}}Aspetta un momento,{{NLINE}}Sunder…{{NPAGE}}Dopo tutto, potrebbe non{{NLINE}}essere una cattiva idea…
+{{TXTBX,06}}Sunder{{NLINE}}"Ma, se partecipassero,{{NLINE}}nessuno penserebbe mai{{NPAGE}}che abbiano una chance{{NLINE}}di vittoria…{{NPAGE}}Eh?{{PAUSE}} Un momento…
+{{TXTBX,05}}Balio{{NLINE}}"Esatto, fratello…{{NPAGE}}Nessuno scommetterebbe{{NLINE}}su di loro… il che significa{{NLINE}}che vincendo, faremo una{{NPAGE}}barcata di soldi!
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo, avete vinto,{{NLINE}}Principessa.{{NPAGE}}Data la vostra insistenza,{{NLINE}}abbiamo deciso di lasciarvi{{NLINE}}partecipare.{{NPAGE}}Sarete persino libera di{{NLINE}}girare in città finché non{{NLINE}}avrà inizio il Torneo.{{NPAGE}}Potrete allenarvi,{{NLINE}}comprare armi o fare{{NLINE}}quel che volete.
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo, avete vinto,{{NLINE}}Principessa.{{NPAGE}}Data la vostra insistenza,{{NLINE}}abbiamo deciso di lasciarvi{{NLINE}}partecipare.{{NPAGE}}Sarete persino libera di{{NLINE}}girare in città finché non{{NLINE}}avrà inizio il Torneo.{{NPAGE}}Potrete allenarvi,{{NLINE}}comprare armi o fare{{NLINE}}quel che volete.
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo, avete vinto,{{NLINE}}Principessa.{{NPAGE}}Data la vostra insistenza,{{NLINE}}abbiamo deciso di lasciarvi{{NLINE}}partecipare.{{NPAGE}}Sarete persino libera di{{NLINE}}girare in città finché non{{NLINE}}avrà inizio il Torneo.{{NPAGE}}Potrete allenarvi,{{NLINE}}comprare armi o fare{{NLINE}}quel che volete.
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo, avete vinto,{{NLINE}}Principessa.{{NPAGE}}Data la vostra insistenza,{{NLINE}}abbiamo deciso di lasciarvi{{NLINE}}partecipare.{{NPAGE}}Sarete persino libera di{{NLINE}}girare in città finché non{{NLINE}}avrà inizio il Torneo.{{NPAGE}}Potrete allenarvi,{{NLINE}}comprare armi o fare{{NLINE}}quel che volete.
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo, avete vinto,{{NLINE}}Principessa.{{NPAGE}}Data la vostra insistenza,{{NLINE}}abbiamo deciso di lasciarvi{{NLINE}}partecipare.{{NPAGE}}Sarete persino libera di{{NLINE}}girare in città finché non{{NLINE}}avrà inizio il Torneo.{{NPAGE}}Potrete allenarvi,{{NLINE}}comprare armi o fare{{NLINE}}quel che volete.
+{{TXTBX,05}}Balio{{NLINE}}"Ma non pensate neanche{{NLINE}}per sogno di fuggire…{{NPAGE}}Sorveglieremo tutte le{{NLINE}}strade…{{NPAGE}}E terremo uno di voi qui,{{NLINE}}in ostaggio.
+{{TXTBX,06}}Sunder{{NLINE}}"Diamine, sei davvero{{NLINE}}astuto, fratello…{{NPAGE}}Non mi sarebbe mai venuto{{NLINE}}in mente…{{NPAGE}}Bene quindi, se al Torneo{{NLINE}}parteciperanno Ryu e{{NLINE}}la Principessa…{{NPAGE}}Chi rimarrà con noi in{{NLINE}}ostaggio?{{CHOIC,0,1,Momo,Peco}}
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo allora, è{{NLINE}}deciso…
+{{TXTBX,05}}Balio{{NLINE}}"D'accordo allora, è{{NLINE}}deciso…
+{{TXTBX,06}}Balio{{NLINE}}"Bene, Ryu.{{NPAGE}}Contiamo su di te per{{NLINE}}dare un bello spettacolo.{{NPAGE}}Dopo tutto ci hai creato{{NLINE}}parecchi problemi.
+{{TXTBX,06}}Balio{{NLINE}}"Se perderete, sarà la{{NLINE}}fine per voi…{{NPAGE}}E non riuscirete più a{{NLINE}}sfuggirci, intesi?
+Sunder{{NLINE}}"Vuoi cambiare l'ostaggio?
+Sunder{{NLINE}}"Ok, chi rimarrà?{{CHOIC,1,1,Momo,Peco}}
+"Sei pronto?{{CHOIC,5,0,Sì,Non ancora}}
+"Cosa? Vuoi cambiare di{{NLINE}}nuovo ostaggio?{{NPAGE}}Non riesci proprio a{{NLINE}}deciderti?
+Momo{{NLINE}}"Non preoccupatevi per{{NLINE}}me…{{NPAGE}}Andate tranquilli…{{NPAGE}}Anche se hanno detto{{NLINE}}che mi faranno {{SYM81}}{{SYM81}} e{{NLINE}}dopo anche {{SYM81}}{{SYM81}}{{SYM81}}…{{NPAGE}}Non credo intendano{{NLINE}}uccidermi.{{NPAGE}}Ma a proposito, che{{NLINE}}significano {{SYM81}}{{SYM81}} e {{SYM81}}{{SYM81}}{{SYM81}}?
+Momo{{NLINE}}"Non preoccupatevi per{{NLINE}}me…{{NPAGE}}Andate tranquilli…{{NPAGE}}Anche se hanno detto{{NLINE}}che mi faranno {{SYM81}}{{SYM81}} e{{NLINE}}dopo anche {{SYM81}}{{SYM81}}{{SYM81}}…{{NPAGE}}Non credo intendano{{NLINE}}uccidermi.{{NPAGE}}Ma a proposito, che{{NLINE}}significano {{SYM81}}{{SYM81}} e {{SYM81}}{{SYM81}}{{SYM81}}?
+Peco{{NLINE}}"pukyu?{{NPAGE}}{{COLRS,6}}Fa strano pensare ad{{COLRE}}{{NLINE}}{{COLRS,6}}una cipolla tenuta in{{COLRE}}{{NLINE}}{{COLRS,6}}ostaggio…{{COLRE}}
+"Chi vuoi lasciare in{{NLINE}}ostaggio?{{CHOIC,3,1,Nina,Momo}}
+"Chi vuoi lasciare in{{NLINE}}ostaggio?{{CHOIC,3,1,Nina,Momo}}
+"Allora, chi rimarrà in{{NLINE}}ostaggio?{{CHOIC,4,1,Nina,Peco}}
+Sunder{{NLINE}}"Soddisfatti adesso!?
+Balio{{NLINE}}"Sbrigatevi…{{NPAGE}}Non si può mai sapere{{NLINE}}quando potremmo{{NLINE}}cambiare idea.
+Balio{{NLINE}}"D'accordo, allora…{{NPAGE}}Ryu, Nina e Momo{{NLINE}}combatteranno, giusto?{{CHOIC,5,0,Giusto,Sbagliato}}
+Balio{{NLINE}}"D'accordo, allora…{{NPAGE}}Ryu, Nina e Peco{{NLINE}}combatteranno, giusto?{{CHOIC,6,0,Giusto,Sbagliato}}
+Balio{{NLINE}}"Ok, dite a Sunder che{{NLINE}}cambiate ostaggio…{{NPAGE}}Ricordate solo che{{NLINE}}Ryu e Nina devono{{NLINE}}partecipare, intesi?
+Balio{{NLINE}}"Non va bene!{{NPAGE}}La Principessa deve{{NLINE}}prendere parte al Torneo!{{NPAGE}}Dite a Sunder di voler{{NLINE}}cambiare ostaggio.
+"Fatemi sapere quando{{NLINE}}siete pronti…{{NPAGE}}Vi farò accedere al{{NLINE}}primo incontro.{{CHOIC,7,1,Pronti,Grazie}}
+"Mostraci di cosa sei{{NLINE}}capace…{{PAUSE}} draghetto.
+"Nessun altro credeva che{{NLINE}}dei ragazzini potessero{{NLINE}}vincere, quindi grazie a{{NPAGE}}voi ho fatto bei soldi…{{NLINE}}Eh eh eh eh!{{NPAGE}}Continuate così, intesi?
+{{TXTBX,05}}Balio{{NLINE}}"Siete stata voi a dire{{NLINE}}di voler partecipare al{{NPAGE}}Torneo, dico bene,{{NLINE}}Principessa?{{NPAGE}}Siete pronta ad aprire le{{NLINE}}danze?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,06}}Sunder{{NLINE}}"Che c'è, fratello?
+{{TXTBX,05}}Balio{{NLINE}}"Sarà stato l'incontro con{{NLINE}}Emitai…{{NPAGE}}Ma stanno diventando{{NLINE}}molto popolari…
+{{TXTBX,06}}Sunder{{NLINE}}"Forse, ma quando ho{{NLINE}}fatto loro visita…{{NPAGE}}Sembravano parecchio{{NLINE}}giù…
+{{TXTBX,06}}Sunder{{NLINE}}"Credo sappiano di non{{NLINE}}poter vincere il prossimo{{NPAGE}}incontro, eh?
+{{TXTBX,05}}Balio{{NLINE}}"Proprio così…{{NPAGE}}Come potrebbero,{{NLINE}}sapendo che dovranno{{NLINE}}affrontare Garr?{{NPAGE}}Mi spiace un po' per chi{{NLINE}}scommetterà su di loro,{{NLINE}}ma ricaveremo un mucchio{{NPAGE}}di soldi da quell'incontro.
+{{TXTBX,06}}Sunder{{NLINE}}"Inoltre, una volta{{NLINE}}concluso il Torneo…{{NPAGE}}Potremo fare di loro ciò{{NLINE}}che vogliamo, giusto{{NLINE}}fratello?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"È finalmente finita?{{NLINE}}Allora se ne sono andati{{NLINE}}tutti?
+"Arggggggggggggg!{{NLINE}}Non ce la faccio ad{{NLINE}}aspettare un anno!
+"Il Torneo dei Campioni{{NLINE}}è terminato!{{NLINE}}All'anno prossimo!
+"Garr ha vinto!{{NLINE}}Non avevo dubbi!{{NPAGE}}Ovviamente adesso è{{NLINE}}davvero finita.
+"Da questa parte per{{NLINE}}l'uscita.
+"Grazie…{{NLINE}}Arrivederci ed a presto.
+"È ora di ritornare al mio{{NLINE}}vero lavoro…{{NPAGE}}Naturalmente, prima ci{{NLINE}}sarà da pulire tutto{{NLINE}}quanto…
+"Siete stati davvero bravi,{{NLINE}}sapete?{{NPAGE}}Buona fortuna per l'anno{{NLINE}}prossimo!
+"Avrete anche perso, ma{{NLINE}}avete combattuto bene!
+"L'arena sarà chiusa per{{NLINE}}un po'
+"È vero che Garr vi ha{{NLINE}}scelti come premio?{{NPAGE}}Cosa se ne fa di un{{NLINE}}gruppo di ragazzini?
+"Se vincessi io, chiederei{{NLINE}}un mucchio di soldi…{{NPAGE}}Voglio dire, è molto più{{NLINE}}difficile fare soldi che{{NLINE}}figli, no?
+Probabilmente non ne{{NLINE}}vale la pena entrare lì{{NLINE}}dentro…
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+Non è la strada giusta!
+{{TXTBX,06}}Garr{{NLINE}}"Questi ragazzi sono miei{{NLINE}}adesso, giusto?{{NPAGE}}Li porto con me.
+Garr{{NLINE}}"Con ciò che è mio faccio{{NLINE}}quel che voglio, giusto?{{NPAGE}}Perfetto, ragazzi…{{NLINE}}{{PAUSE}}Adesso andiamo.
+Nina{{NLINE}}"Voglio andare a casa…
+Nina{{NLINE}}"Davvero?{{NLINE}}Possiamo andare!?
+Garr{{NLINE}}"Allora è deciso.
+{{TXTBX,06}}Sunder{{NLINE}}"Ehi, fratellone…{{NLINE}}Che sta succedendo?
+Balio{{NLINE}}"Che mi prenda un colpo!{{NPAGE}}Non ho idea di cosa abbia{{NLINE}}in mente Garr…
+{{TXTBX,06}}Sunder{{NLINE}}"Credi che Garr ci si sia{{NLINE}}rivoltato contro?
+Balio{{NLINE}}"Se così fosse le cose si{{NLINE}}complicherebbero…
+Balio{{NLINE}}"Non possiamo lasciarli{{NLINE}}andare…{{NPAGE}}Non dopo tutto quello che{{NLINE}}abbiamo passato…
+Balio{{NLINE}}"Fah! Fuori da qui!{{NLINE}}Sparisci!
+Sunder{{NLINE}}"Vai via! Ragazzo, mi stai{{NLINE}}disturbando!
+{{TXTBX,05}}Nina{{NLINE}}"Signor Garr, perché ha{{NLINE}}voluto aiutarci?
+{{TXTBX,06}}Garr{{NLINE}}"Uff…{{PAUSE}} perché…{{NPAGE}}Esiste un'antica razza{{NLINE}}dal potere incredibile,{{NLINE}}chiamata la Stirpe…{{NPAGE}}Vi ho aiutati perché{{NLINE}}Ryu…
+{{TXTBX,06}}Garr{{NLINE}}"Ryu… discende dalla{{NLINE}}Stirpe…
+{{TXTBX,05}}Garr{{NLINE}}"Ryu…{{NPAGE}}Non ti chiederò nulla in{{NLINE}}cambio…{{NPAGE}}Ma se vuoi sapere di{{NLINE}}più sulla tua razza, la{{NLINE}}Stirpe…
+{{TXTBX,05}}Garr{{NLINE}}"Ad est di qui troverai la{{NLINE}}Torre Angelica…{{NPAGE}}Vai lì, mi troverai ad{{NLINE}}attenderti.
+"Io ho scommesso su{{NLINE}}Muchi…{{NLINE}}Chissà se vincerò…?
+"Io ho scommesso su{{NLINE}}Muchi…{{NLINE}}Chissà se vincerò…?
+"Mmmm… io ho scommesso{{NLINE}}su Emitai…{{NPAGE}}A volte si vince, altre{{NLINE}}si perde, eh?{{NLINE}}Fa parte del gioco!
+"Questa è l'Arena dei Re…{{NPAGE}}Dove i caposquadra si{{NLINE}}affrontano in una lotta{{NLINE}}uno-contro-uno!{{NPAGE}}Nessun trucco, nessun{{NLINE}}inganno, nessun aiuto dai{{NLINE}}compagni, solo azione!
+"Se vinci qui…{{NPAGE}}Diventi il Campione dei{{NLINE}}Campioni!
+"Avete visto i Dodai che{{NLINE}}lavorano qui?{{NPAGE}}Io non riuscirei ad entrare{{NLINE}}nella lava come loro!
+"Mi domando quante{{NLINE}}persone si bruceranno{{NLINE}}quest'anno…{{NPAGE}}Eh eh eh!
+"I combattenti della Sala{{NLINE}}del Fuoco possono{{NLINE}}attaccare la piattaforma{{NPAGE}}dei propri avversari…{{NPAGE}}Se la piattaforma cede,{{NLINE}}il combattente cade nella{{NLINE}}lava e perde l'incontro!
+"Questa è la Sala del{{NLINE}}Fuoco!{{NPAGE}}Qui i combattenti di ogni{{NLINE}}squadra si sfidano in una{{NLINE}}battaglia uno-contro-uno{{NPAGE}}a eliminazione diretta!
+"Vedete, in questo posto,{{NLINE}}si combatte su queste{{NLINE}}piattaforme sostenute{{NPAGE}}dai {{COLRS,2}}Dodai{{COLRE}}…{{NPAGE}}Così anche i piccoletti{{NLINE}}come voi possono avere{{NLINE}}un vantaggio…
+"Garr è il favorito anche{{NLINE}}quest'anno… è scontato!
+"Quest'anno si dice che dei{{NLINE}}ragazzi prenderanno parte{{NLINE}}al Torneo.{{NPAGE}}Incredibile!{{NLINE}}Il Torneo dovrebbe essere{{NLINE}}solo per veri uomini!{{NPAGE}}Uomo contro uomo, abilità{{NLINE}}contro abilità, ecco di che{{NLINE}}si tratta!
+"Hai intenzione di{{NLINE}}combattere qui?{{NPAGE}}Allora assicurati di avere{{NLINE}}un buon Dodai!
+"La Sala del Fuoco ha i{{NLINE}}migliori combattimenti e le{{NLINE}}migliori conclusioni!{{NPAGE}}Voglio dire… se si cade{{NLINE}}giù, si finisce nella lava!
+"A differenza delle altre{{NLINE}}arene, qui non ci sono{{NLINE}}regole speciali!{{NPAGE}}I leader di ogni squadra{{NLINE}}si affrontano faccia a{{NLINE}}faccia, una sfida vera!
+"I partecipanti non possono{{NLINE}}scegliere l'arena in cui{{NLINE}}combatteranno…{{NPAGE}}Così, a volte, persino i{{NLINE}}maghi devono combattere{{NLINE}}nella Sala Antimagia…
+"Questo è uno degli{{NLINE}}spogliatoi della Sala{{NLINE}}Antimagia.{{NPAGE}}Naturalmente sono{{NLINE}}collegati con la sala{{NLINE}}centrale.
+"Forse azzarderò{{NLINE}}scommettendo su Ryu{{NLINE}}e compagni…
+"Deathmask contro{{NLINE}}Kenichi? Non saprei…{{NPAGE}}Forse scommetterò su un{{NLINE}}altro incontro…
+"Scommetterò tutti i miei{{NLINE}}soldi sul Team Patrio!!{{NPAGE}}Foooorza Patrioooooo!{{NLINE}}Vaiiiiii!!
+"È impossibile che dei{{NLINE}}ragazzini vincano!{{NPAGE}}Scommetto 1000 zenny su{{NLINE}}Patrio!
+"Non ammetterebbero mai{{NLINE}}dei comuni ragazzini!{{NPAGE}}Dev'esserci qualcosa{{NLINE}}sotto!
+"{{CHRTR}}, il vostro primo{{NLINE}}incontro si terrà nella{{NLINE}}Sala del Fuoco!{{NPAGE}}Contro il Team Patrio!{{NLINE}}Buona fortuna!
+"Ho-ho vinto! Ho sbancato!
+"Il Team Kenichi sembra{{NLINE}}molto forte.{{NPAGE}}Ma non riuscirà a{{NLINE}}sconfiggere Garr.
+"Ho perso!{{NLINE}}Arggggggghhhhh!
+"Fortuna!{{NLINE}}Sono stati fortunati!{{NLINE}}Non ricapiterà!{{NPAGE}}Scommetterò su Emitai!
+"Avrei dovuto scommettere{{NLINE}}sui ragazzini!{{NPAGE}}Ma dopo affronteranno{{NLINE}}Emitai…{{NPAGE}}Mmmm… sarà uno scontro{{NLINE}}impegnativo.
+"Ah, Ryu!{{NPAGE}}Il vostro secondo incontro{{NLINE}}sarà con il Teami Emitai,{{NLINE}}nella Sala Antimagia.
+"Scommetterò di nuovo{{NLINE}}su Ryu!
+"Anche se Emitai non{{NLINE}}poteva usare le magie,{{NLINE}}è incredibile che sia{{NPAGE}}stato sconfitto!{{NPAGE}}Che questi ragazzini{{NLINE}}abbiano del talento…?
+"Come può un ragazzino{{NLINE}}raggiungere le finali!?{{NPAGE}}Fattelo dire, è tutto{{NLINE}}combinato!{{NLINE}}Com-bi-na-to!
+"Piantala d'urlare!!{{NLINE}}Perché alla prossima non{{NLINE}}punti su Ryu?
+"La Finale avrà luogo nella{{NLINE}}Sala dei Re!
+"Avete visto l'incontro{{NLINE}}di Garr?{{NPAGE}}È stato incredibile!
+"Incredibile quanto sia{{NLINE}}forte Garr!{{NPAGE}}Stenderne tre in quel{{NLINE}}modo!
+"Sono contento d'aver{{NLINE}}scommesso su Garr!
+"Avete visto cos'è{{NLINE}}successo a Kenichi e{{NLINE}}alla sua squadra?
+"Kenichi non ha avuto{{NLINE}}nemmeno il tempo di{{NLINE}}mettere piede sulla{{NPAGE}}piattaforma con Garr.
+"Da questa parte si{{NLINE}}accede agli spogliatoi{{NLINE}}della Sala dei Re…{{NPAGE}}L'accesso è autorizzato{{NLINE}}ai soli partecipanti.
+"Da questa parte si{{NLINE}}accede agli spogliatoi{{NLINE}}della Sala dei Re…{{NPAGE}}L'accesso è autorizzato{{NLINE}}ai soli partecipanti.
+"Da questa parte si{{NLINE}}accede agli spogliatoi{{NLINE}}della Sala dei Re…{{NPAGE}}L'accesso è autorizzato{{NLINE}}ai soli partecipanti.
+"Da questa parte si{{NLINE}}accede agli spogliatoi{{NLINE}}della Sala dei Re…{{NPAGE}}L'accesso è autorizzato{{NLINE}}ai soli partecipanti.
+"Da questa parte si{{NLINE}}accede agli spogliatoi{{NLINE}}della Sala dei Re…{{NPAGE}}L'accesso è autorizzato{{NLINE}}ai soli partecipanti.
+"I partecipanti per la{{NLINE}}Sala del Fuoco da{{NLINE}}questa parte…{{NPAGE}}Cosa, combattete?
+"Deathmask contro{{NLINE}}Kenichi…?{{NPAGE}}Nessuno di loro potrà{{NLINE}}sconfiggere Garr…
+"Emitai è uno stregone,{{NLINE}}giusto?{{NPAGE}}Cosa potrà mai fare nella{{NLINE}}Sala Antimagia?
+"Avete avuto una fortuna{{NLINE}}sfacciata, eh?{{NPAGE}}Affrontare un mago nella{{NLINE}}Sala Antimagia!
+"Garr si è iscritto da solo,{{NLINE}}anche se il torneo è a{{NLINE}}squadre!{{NPAGE}}Lui sì che è un vero{{NLINE}}Campione!
+"Peccato…{{NPAGE}}Persino in tre battere{{NLINE}}Garr è un'impresa quasi{{NLINE}}insormontabile…
+"Il vostro incontro si{{NLINE}}terrà nella Sala dei Re.{{NPAGE}}Beh, siete andati bene{{NLINE}}fino ad ora…
+"Questa è la Sala{{NLINE}}Antimagia!{{NPAGE}}Dove si lotta da veri{{NLINE}}uomini! È proibito l'uso{{NLINE}}delle magie!
+"È scontato che vincerà{{NLINE}}Deathmask!{{NPAGE}}Come potrebbe perdere{{NLINE}}contro qualcuno come{{NLINE}}Kenichi!?
+"Uff!{{NLINE}}Chi è mai questo{{NLINE}}Deathmask?{{NPAGE}}Kenichi ha Chomoi e{{NLINE}}Galypaw a coprirgli le{{NLINE}}spalle!
+"Non c'è molta gente{{NLINE}}adesso, ma una volta{{NLINE}}iniziati gli incontri,{{NPAGE}}ci sarà il pienone!
+"Vediamo…{{NLINE}}I vincitori del primo{{NLINE}}incontro saranno…{{NPAGE}}Il Team Patrio, il Team{{NLINE}}Emitai e il Team Kenichi!
+"Coloro in possesso dei{{NLINE}}biglietti da questa parte…
+"Sono spiacente, ma oggi{{NLINE}}non abbiamo biglietti in{{NLINE}}vendita.{{NPAGE}}Solo posti riservati.
+"In realtà sarei il{{NLINE}}direttore dell'arena…{{NPAGE}}Ma da quando Balio e{{NLINE}}Sunder hanno preso in{{NLINE}}mano tutto, sono stato{{NPAGE}}relegato alla biglietteria…{{NPAGE}}Volete un volantino?
+"Ah ah ah!{{NLINE}}Emitai vince…{{NPAGE}}Ah ah ah ah!{{NLINE}}Troppo divertente!
+"Ho perso…{{NLINE}}Ho perso tutto il mio{{NLINE}}denaro…
+"Kenichi non vale niente!{{NPAGE}}Come potrebbe mai vincere{{NLINE}}contro Garr!?
+"Decisamente troppo per{{NLINE}}Deathmask! 
+"Vediamo…{{NLINE}}I prossimi incontri{{NLINE}}saranno vinti da…{{NPAGE}}Garr, ed Emitai!{{NPAGE}}Senza dubbio!
+"Siete parecchio forti,{{NLINE}}non è così?{{NPAGE}}Non credo però che{{NLINE}}riuscirete a vincere.
+"Garr è il prossimo, eh?{{NPAGE}}Scommetto getterà il{{NLINE}}suo avversario dritto{{NLINE}}nella lava!
+"Scommetto che è stato{{NLINE}}facile per il Dodai reggere{{NLINE}}dei ragazzini come voi.
+"Scommetto che Garr non{{NLINE}}avrà alcun problema con{{NLINE}}Kenichi!
+"Mi dispiace per i Dodai…{{NPAGE}}Come riescono a reggere{{NLINE}}in quel modo qualcuno{{NLINE}}grosso come Garr?
+"Ho sentito che vi{{NLINE}}scontrerete con Garr{{NLINE}}nelle Finali…{{NPAGE}}Beh, buona fortuna!
+"Sto scommettendo su{{NLINE}}di voi per il prossimo{{NLINE}}incontro!{{NPAGE}}Quindi per favore, vincete!{{NLINE}}Vi prego!
+"Mi stai dicendo che anche{{NLINE}}in tre non sono riusciti a{{NLINE}}sconfiggere Garr!!?{{NPAGE}}Allora era la squadra{{NLINE}}di Kenichi, sicuro!
+"Non c'è niente da fare,{{NLINE}}guardate contro chi{{NLINE}}stavano combattendo!
+"Il vincitore della{{NLINE}}Finale sarà… Ryu!{{NPAGE}}Sicuro!{{NLINE}}Non ho alcun dubbio!

@@ -1,0 +1,43 @@
+Norte...Aldea McNeil {{NLINE}}Este....A Wyndia{{NLINE}}Oeste...A Mina Dauna
+"¿Cómo voy a vender{{NLINE}}mi mercancía{{NPAGE}}si no se puede{{NLINE}}cruzar el puente?
+{{TXTBX,03}}"¡Espera, ESPERA! {{DURTN,32}}
+{{TXTBX,03}}"¡Espera, ESPERA! {{DURTN,32}}
+{{TXTBX,03}}"¿Quién te dio{{NLINE}}permiso para pasar{{NLINE}}por ahí? {{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}Teepo{{NLINE}}"Hey, Rei...{{NPAGE}}Deberíamos dejarlo{{NLINE}}por hoy...   
+{{TXTBX,05}}Teepo{{NLINE}}"Hey, Rei...{{NPAGE}}Deberíamos dejarlo{{NLINE}}por hoy...   
+{{TXTBX,05}}Teepo{{NLINE}}"Hey, Rei...{{NPAGE}}Deberíamos dejarlo{{NLINE}}por hoy...   
+{{TXTBX,05}}Teepo{{NLINE}}"Hey, Rei...{{NPAGE}}Deberíamos dejarlo{{NLINE}}por hoy...   
+{{TXTBX,05}}Teepo{{NLINE}}"Vamos, Ryu..{{NLINE}}Vayamos a casa..
+{{TXTBX,05}}Teepo{{NLINE}}"Vamos, Ryu..{{NLINE}}Vayamos a casa..
+{{TXTBX,06}}Rei{{NLINE}}"¡Espera, espera!{{NLINE}}¿Su nombre es Ryu?{{NPAGE}}¿Cómo sabías tú eso,{{NLINE}}Teepo?
+{{TXTBX,05}}Teepo{{NLINE}}"¡N...ni idea!{{NPAGE}}Simplemente sentí{{NLINE}}que ése era su{{NLINE}}nombre... 
+{{TXTBX,06}}Rei{{NLINE}}"¿De verdad tu nombre{{NLINE}}es Ryu? 
+{{TXTBX,06}}Rei{{NLINE}}"Hmmm...{{NPAGE}}Bueno, he visto{{NLINE}}cosas más raras..{{NLINE}}supongo.
+"¿Qué estás planeando?{{NLINE}}¿Un atraco? ¡Olvídalo!{{NPAGE}}¡Nunca pasa nadie {{NLINE}}por esta carretera {{NLINE}}con dinero encima! 
+"¿Qué estás planeando?{{NLINE}}¿Un atraco? ¡Olvídalo!{{NPAGE}}¡Nunca pasa nadie {{NLINE}}por esta carretera {{NLINE}}con dinero encima! 
+Teepo{{NLINE}}"Aquí trabajamos, la{{NLINE}}carretera Yraall. 
+{{TXTBX,01}}Teepo{{NLINE}}"Esta carretera llega{{NLINE}}hasta Wyndia...   {{DURTN,48}}
+{{TXTBX,06}}Teepo{{NLINE}}"Algún día, dejaremos{{NLINE}}este lugar y nos{{NPAGE}}iremos a una gran{{NLINE}}ciudad, como Wyndia.{{NLINE}}¿Verdad, Rei?
+Rei{{NLINE}}"Bueno...{{PAUSE}}en vez de{{NLINE}}pensar en eso,{{NPAGE}}tratemos de conseguir{{NLINE}}algo para comer hoy,{{NLINE}}¿de acuerdo?    
+Rei{{NLINE}}"Deberíamos escondernos{{NPAGE}}y esperar a que{{NLINE}}pase alguien..{{NPAGE}}Detrás de ese árbol{{NLINE}}me parece un buen{{NLINE}}sitio.
+Rei{{NLINE}}"De acuerdo, esperemos{{NLINE}}aquí...
+{{TXTBX,03}}Rei{{NLINE}}"Cuando alguien pase,{{NLINE}}le asaltaremos..
+Teepo{{NLINE}}"¡Así!     
+{{TXTBX,06}}Teepo{{NLINE}}"¿Qué pasa, Ryu?{{NPAGE}}No te pongas blando{{NLINE}}ahora...   
+Rei{{NLINE}}"Tranquilo..{{NPAGE}}Sólo somos unos chicos{{NLINE}}pobres buscando algo de{{NLINE}}comida...{{NPAGE}}Sea quien sea nos{{NLINE}}perdonará..¿verdad?
+{{TXTBX,06}}Teepo{{NLINE}}"¡Hey!{{NLINE}}¡Ahí viene alguien!
+Rei{{NLINE}}"Está solo...{{NPAGE}}Ryu, muéstranos de qué{{NLINE}}estás hecho... ¡A por{{NLINE}}él!   
+{{TXTBX,05}}Teepo{{NLINE}}"¡Salta sobre él tal{{NLINE}}que así! 
+{{TXTBX,06}}Bunyan{{NLINE}}"¿Qué intentas hacer,{{NLINE}}pequeño? {{NPAGE}}¿Atracarme? Hmmm... 
+{{TXTBX,04}}Bunyan{{NLINE}}"Ya tenemos bastantes{{NLINE}}problemas por aqui{{NPAGE}}con esos gamberros{{NLINE}}de Teepo y Rei...    
+{{TXTBX,04}}Bunyan{{NLINE}}"Escúchame...{{NPAGE}}Si te encuentras con{{NLINE}}ellos, diles que si{{NLINE}}les atrapo...{{PAUSE}}{{PAUSE}}{{NPAGE}}¡lo van a lamentar! 
+Rei{{NLINE}}"Ooops...{{NPAGE}}Qué mala suerte... era{{NLINE}}Bunyan.
+{{TXTBX,06}}Teepo{{NLINE}}"¿Pero quién se cree{{NLINE}}que es?     
+Rei{{NLINE}}"...¡Un momento!{{NPAGE}}Si el viejo Bunyan{{NLINE}}está aquí...{{NPAGE}}eso quiere decir que{{NLINE}}su casa está vacía,{{NLINE}}¿verdad?
+{{TXTBX,06}}Teepo{{NLINE}}"¡Tienes razón!{{NPAGE}}¡Vayamos y llevémonos{{NLINE}}su comida! {{NPAGE}}¡Eso le enseñará! 
+Teepo {{NLINE}}"¿A dónde vas, Ryu? {{NPAGE}}No podemos ir a Wyndia{{NLINE}}aún... Esperemos a que{{NLINE}}nos hayamos ganado {{NPAGE}}una buena reputación,{{NLINE}}¿vale? 
+Teepo {{NLINE}}"¿A dónde vas, Ryu? {{NPAGE}}No podemos ir a Wyndia{{NLINE}}aún... Esperemos a que{{NLINE}}nos hayamos ganado {{NPAGE}}una buena reputación,{{NLINE}}¿vale? 

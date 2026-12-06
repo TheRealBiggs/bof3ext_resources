@@ -1,0 +1,19 @@
+"Soy el gran mago{{NLINE}}Mygas...{{NPAGE}}Bien...{{PAUSE}}como puedes ver,{{NLINE}}estoy de viaje...{{NPAGE}}Y...bueno...me he{{NLINE}}quedado sin dinero y{{NLINE}}no encuentro comida...{{NPAGE}}No me encuentro en{{NLINE}}una situación muy buena{{NLINE}}que digamos...{{NPAGE}}Por eso, me gustaría{{NLINE}}hacerte una oferta...{{NPAGE}}A cambio de todo tu{{NLINE}}dinero,{{NPAGE}}yo te enseñaré mis{{NLINE}}magias más poderosas...{{NPAGE}}En otras palabras, yo{{NLINE}}seré tu {{COLRS,2}}Maestro{{COLRE}},{{NPAGE}}y tú serás mi{{NLINE}}aprendiz...{{NPAGE}}Mientras más entrenes,{{NLINE}}más hechizos serás{{NLINE}}capaz de usar...{{NPAGE}}¿Te parece bien?  {{NLINE}}   {{CHOIC,0,1,Sí ,No}}
+os...{{NPAGE}}Por eso, me gustaría{{NLINE}}hacerte una oferta...{{NPAGE}}A cambio de todo tu{{NLINE}}dinero,{{NPAGE}}yo te enseñaré mis{{NLINE}}magias más poderosas...{{NPAGE}}En otras palabras, yo{{NLINE}}seré tu {{COLRS,2}}Maestro{{COLRE}},{{NPAGE}}y tú serás mi{{NLINE}}aprendiz...{{NPAGE}}Mientras más entrenes,{{NLINE}}más hechizos serás{{NLINE}}capaz de usar...{{NPAGE}}¿Te parece bien?  {{NLINE}}   {{CHOIC,0,1,Sí ,No}}
+¡Oh! ¡Veo que estás{{NLINE}}determinado! {{NPAGE}}Si te conviertes en{{NLINE}}mi alumno, {{NPAGE}}tu {{COLRS,3}}PM{{COLRE}} y tu{{NLINE}}{{COLRS,3}}Inteligencia{{COLRE}} subirán{{NLINE}}más rápido...{{NPAGE}}Por supuesto, tu {{COLRS,2}}Poder{{COLRE}}{{NLINE}}y {{COLRS,2}}Defensa{{COLRE}} no{{NLINE}}aumentarán tanto... {{NPAGE}}Así que...¿quién desea{{NLINE}}ser mi aprendiz? 
+¿Q-q-q-q-q-qué? {{NLINE}}¿No te interesa? {{NPAGE}}Bueno, si cambias de{{NLINE}}opinión, ya sabes{{NLINE}}dónde encontrarme 
+Hasta pronto...{{NPAGE}}Vuelve cuando seas{{NLINE}}más poderoso{{NPAGE}}¡Si estás listo, te{{NLINE}}enseñaré algunos de{{NLINE}}mis hechizos!
+Mygas{{NLINE}}"¡Bienvenidos, mis{{NLINE}}alumnos!
+¿Hay alguien más que {{NLINE}}desee estudiar  {{NLINE}}conmigo?  {{CHOIC,1,0,Sí ,No}}
+Oh, ya sois todos {{NLINE}}alumnos míos, ¿no es {{NLINE}}así?  
+No pensé que pasara{{NLINE}}esto, pero...{{NPAGE}}¿Quieres dejar de ser{{NLINE}}mi alumno?{{CHOIC,2,0,Sí ,No}}
+¿Eh? {{NLINE}}¡Ninguno de vosotros{{NLINE}}es alumno mio! 
+"¡Te nombro a ti, {{NLINE}}{{PRMTR,0}}, mi aprendiz!{{NLINE}}    
+¿Hay alguien más que {{NLINE}}quiera estudiar {{NLINE}}conmigo? {{CHOIC,3,0,Sí ,No}}
+"Bien, entonces...muy{{NLINE}}a mi pesar, {{PRMTR,0}} deja{{NLINE}}de ser mi alumno. 
+Aún no puedo creerlo,{{NLINE}}pero...  {{NPAGE}}¿Hay alguien más que {{NLINE}}quiera dejarlo?   {{CHOIC,4,0,Sí ,No}}
+¡{{PRMTR,0}}, mereces un{{NLINE}}premio! ¡Te enseñaré{{NLINE}}esta técnica!{{NPAGE}}¡{{PRMTR,0}} aprende {{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+¿Quién aprenderá?    
+¿Quién abandonará?
+¿Estás seguro?             Sí  No
+¿Deseas abandonar?         Sí  No

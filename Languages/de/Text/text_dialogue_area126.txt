@@ -1,0 +1,6 @@
+{{TXTBX,05}}Nina:{{NLINE}}"Wir haben's geschafft!"
+{{TXTBX,05}}Nina:{{NLINE}}"Wir haben's geschafft!"
+{{TXTBX,06}}Momo:{{NLINE}}"Von unserer Seite{{NPAGE}}sieht es nicht viel{{NLINE}}anders aus, oder?"
+Rei:{{NLINE}}"Wer weiß? Vielleicht{{NPAGE}}gibt es Monster{{NLINE}}von der Größe des{{NLINE}}Schwarzen Schiffes?"
+{{TXTBX,06}}Garr:{{NLINE}}"Auf jeden Fall sind{{NLINE}}wir jetzt in einer{{NPAGE}}neuen Welt. Wir soll-{{NLINE}}ten wachsam sein!"
+{{TXTBX,01}}Wähle bitte{{NLINE}}3 Mitstreiter!

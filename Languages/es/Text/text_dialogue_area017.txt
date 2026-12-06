@@ -1,0 +1,24 @@
+"Esta es la mansión {{NLINE}}de Lord McNeil. 
+"Esta es la mansión {{NLINE}}de Lord McNeil. 
+"Estamos vigilando{{NLINE}}la mansión
+"Esta pared se ha{{NLINE}}desplomado..estoy{{NLINE}}arreglándola
+"El Sr. McNeil teme{{NLINE}}a los ladrones, por{{NLINE}}eso está siempre{{NPAGE}}metiéndonos prisa...{{NLINE}}Ya te digo... {{NPAGE}}La gente rica no{{NLINE}}entiende nada.
+"Que quede sólo entre{{NLINE}}nosotros... McNeil es {{NLINE}}un avaro... {{NPAGE}}Se lleva todo lo{{NLINE}}nuestro y no nos {{NLINE}}devuelve nada.
+"¡Es mi deber proteger{{NLINE}}al Señor McNeil de{{NLINE}}patanes como tú!
+"Para ser sincero, {{NLINE}}el Sr. McNeil es {{NLINE}}un negrero... {{NPAGE}}No es justo para {{NLINE}}lo que nos paga... 
+"Este nuevo muro{{NLINE}}es como un batallón.{{NLINE}}¡Es irrompible!{{NPAGE}}De todas formas,{{NLINE}}{{COLRS,2}}¿qué es un{{COLRE}} batallón?
+"¡Es inconcebible que{{NLINE}}alguien pudiese{{NLINE}}pasar por este nuevo{{NPAGE}}muro! ¿Por qué?{{NLINE}}¡Porque somos {{NLINE}}PRO-FE-SIO-NALES!{{NPAGE}}¡Y lo hicimos{{NLINE}}perfecto!
+"Tú nos robas, {{NLINE}}McNeil nos quita el {{NLINE}}resto con impuestos...{{NPAGE}}¡No hay salida! 
+"¡Si no fuera por mi {{NLINE}}trabajo, yo mismo iría{{NLINE}}a Mt. Glaus, y cazaría{{NPAGE}}a ese monstruo!  {{NPAGE}}Sólo bromeaba... ¡No{{NLINE}}soy tan valiente!
+"Apuesto a que si{{NLINE}}nos cargáramos al{{NLINE}}monstruo{{NPAGE}}no tendríamos que{{NLINE}}preocuparnos por la{{NLINE}}comida.
+"¡No importa la{{NLINE}}dificultad si se{{NLINE}}hace con tranquilidad!{{NPAGE}}Me pregunto a quién{{NLINE}}se le ocurriría esa{{NLINE}}expresión...¿tú no?
+"Si alguna vez {{NLINE}}necesitas reparar tu {{NLINE}}muro, llámanos, ¿eh? 
+"Sabes, si McNeil tiene{{NLINE}}tantos soldados, ¿por{{NLINE}}qué no manda algunos{{NPAGE}}allá arriba a por{{NLINE}}el monstruo? ¿Eh?
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 
+¡No roben las vacas! 

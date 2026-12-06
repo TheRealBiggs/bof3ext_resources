@@ -1,0 +1,5 @@
+Elle est verrouillée{{NLINE}}à l'aide d'une serrure{{NLINE}}électronique.{{NPAGE}}Même Rei{{NLINE}}ne pourrait{{NLINE}}pas la forcer!
+Elle est verrouillée{{NLINE}}à l'aide d'une serrure{{NLINE}}électronique.{{NPAGE}}Même Rei{{NLINE}}ne pourrait{{NLINE}}pas la forcer!
+C'est un lit!{{NLINE}}Tu peux t'y{{NLINE}}reposer.{{CHOIC,0,0,Oui,Non}}
+Que veux-tu{{NLINE}}faire?{{CHOIC,1,2,Changer de partenaire,Voir liste des capacités,Voir liste principale,Sauvegarder,Rien de tout cela}}
+Que veux-tu{{NLINE}}faire?{{CHOIC,1,2,Changer de partenaire,Voir liste des capacités,Voir liste principale,Sauvegarder,Rien de tout cela}}

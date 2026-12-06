@@ -1,0 +1,34 @@
+Deserto
+Un piccolo villaggio{{NLINE}}costruito intorno a{{NLINE}}una piccola sorgente
+Ci sono molti container{{NLINE}}accatastati…
+Una città vuota,{{NLINE}}abitata solo dalle{{NLINE}}macchine…
+Myria{{NLINE}}"Ma la gente combattè{{NLINE}}aspramente…{{NPAGE}}E la città venne ricoperta{{NLINE}}dal deserto…
+Myria{{NLINE}}"Ma la gente combattè{{NLINE}}aspramente…{{NPAGE}}E la città venne ricoperta{{NLINE}}dal deserto…
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Il campo fiorito reagisce{{NLINE}}alla Tiara Fatata…{{NPAGE}}Vuoi utilizzare la{{NLINE}}{{COLRS,2}}Tiara Fatata{{COLRE}}?{{CHOIC,0,0,Sì,No}}

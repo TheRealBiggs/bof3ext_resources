@@ -1,0 +1,10 @@
+Normal
+Normal
+Ataque
+Defensa
+Normal
+Ataque
+Defensa
+Cadena
+Magia
+Refugio

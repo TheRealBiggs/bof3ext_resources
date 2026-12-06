@@ -1,0 +1,22 @@
+"C'era una volta…{{NLINE}}Il Torneo dei Campioni…{{NPAGE}}Lì ero noto come il{{NLINE}}{{COLRS,2}}Magnifico{{COLRE}} Emitai…{{NPAGE}}Ma la sfortuna mi si{{NLINE}}accanì contro…{{NPAGE}}Quando {{COLRS,2}}persi{{COLRE}} un incontro{{NLINE}}contro dei ragazzini che{{NLINE}}avevano un amico tenuto{{NPAGE}}in ostaggio…{{NPAGE}}Adesso non ho più neanche{{NLINE}}i soldi per l'ipoteca di{{NLINE}}questa casa, i creditori{{NPAGE}}ci sono con il fiato sul{{NLINE}}collo…{{NPAGE}}Vi propongo un affare!{{NLINE}}Se mi darete 10000 zenny,{{NLINE}}vi insegnerò le mie arti{{NPAGE}}magiche…{{NPAGE}}Cosa ne pensate?{{CHOIC,0,1,Paga i 10000 zenny,Uhm, no grazie}}
+Adesso non ho più neanche{{NLINE}}i soldi per l'ipoteca di{{NLINE}}questa casa, i creditori{{NPAGE}}ci sono con il fiato sul{{NLINE}}collo…{{NPAGE}}Vi propongo un affare!{{NLINE}}Se mi darete 10000 zenny,{{NLINE}}vi insegnerò le mie arti{{NPAGE}}magiche…{{NPAGE}}Cosa ne pensate?{{CHOIC,0,1,Paga i 10000 zenny,Uhm, no grazie}}
+Wow!{{NLINE}}Sono davvero{{NLINE}}10000 zenny…!{{NPAGE}}Non pensavo di{{NLINE}}scucirveli… ahem!{{NPAGE}}D'accordo allora:{{NLINE}}un affare è un affare!{{NPAGE}}Vi insegnerò tutto ciò che{{NLINE}}so!
+Spiacente,{{PAUSE}} ma sembra{{NLINE}}siate al corto…{{NPAGE}}Allora, forse un'altra{{NLINE}}volta?
+Allora, forse un'altra{{NLINE}}volta?
+"Non ci si vede da tanto!
+C'è qualcun altro che{{NLINE}}vuole apprendere la mia{{NLINE}}magia?{{CHOIC,1,0,Sì,No}}
+Mmmm?{{NLINE}}Sembra che tutti voi siate{{NLINE}}siate già miei studenti!
+Mi state dicendo…{{NLINE}}Che volete interrompere il{{NLINE}}vostro apprendistato?{{CHOIC,2,0,Sì,No}}
+Sembra che nessuno sia{{NLINE}}un mio studente…
+"D'accordo, allora,{{NLINE}}nomino {{PRMTR,0}} mio{{NLINE}}studente!
+C'è qualcun altro che{{NLINE}}vuole apprende sotto la{{NLINE}}mia ala?{{CHOIC,3,0,Sì,No}}
+"Bene allora, credo che{{NLINE}}{{PRMTR,0}} ora dovrà{{NLINE}}imparare per conto suo…
+C'è qualcun altro{{NLINE}}che vuole lasciare{{NLINE}}l'apprendistato?{{CHOIC,4,0,Sì,No}}
+"Pare che {{PRMTR,0}} abbia{{NLINE}}acquisito un'innata{{NLINE}}comprensione della mia{{NPAGE}}arte…{{NPAGE}}Come premio, ti insegnerò:{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Chi diventerà mio apprendista?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo
+"Caro, non puoi far{{NLINE}}qualcosa per quell'enorme{{NLINE}}golem?{{NPAGE}}Hai idea di quanto spenda{{NLINE}}in cibo ogni mese?
+"Papà non guadagna più{{NLINE}}molto ora che il Torneo{{NLINE}}ha chiuso i battenti.
+"Forza Emitai!!{{NLINE}}F o r z a E m i t a i !{{NLINE}}Em{{PAUSE}}i{{PAUSE}}t{{PAUSE}}ai, Em{{PAUSE}}i{{PAUSE}}t{{PAUSE}}ai…{{PAUSE}}…{{NPAGE}}Sembra abbia finito tutte{{NLINE}}le energie…

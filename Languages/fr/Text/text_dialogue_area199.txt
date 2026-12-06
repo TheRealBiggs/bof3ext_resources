@@ -1,0 +1,2 @@
+{{TXTBX,01}}   "Breath of Fire 3"{{NLINE}}      est terminé.{{NPAGE}}Tu peux sauvegarder{{NLINE}}ton jeu maintenant et{{NPAGE}}provoquer à nouveau{{NLINE}}la déesse au combat.{{NLINE}}Veux-tu sauvegarder?"{{CHOIC,0,0,Oui,Non}}
+{{TXTBX,01}}   "Breath of Fire 3"{{NLINE}}      est terminé.{{NPAGE}}Tu peux sauvegarder{{NLINE}}ton jeu maintenant et{{NPAGE}}provoquer à nouveau{{NLINE}}la déesse au combat.{{NLINE}}Veux-tu sauvegarder?"{{CHOIC,0,0,Oui,Non}}

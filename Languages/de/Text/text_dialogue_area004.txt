@@ -1,0 +1,33 @@
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ein Drache? Darüber{{NLINE}}weiß ich nichts!"{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Gary{{INSTE}}:{{NLINE}}"Eh, komm', das ist{{NLINE}}hochwertiges Zeug."{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Die Drachen wollten{{NLINE}}die Welt zerstören!"{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Die Drachen wollten{{NLINE}}die Welt zerstören!"{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Die Drachen wollten{{NLINE}}die Welt zerstören!"{{DURTN,80}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Die Drachen wollten{{NLINE}}die Welt zerstören!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Gary{{INSTE}}:{{NLINE}}"Ja, sie führten{{NLINE}}Krieg... DEN Krieg!"{{DURTN,64}}
+{{TXTBX,05}}{{INSTS}}Mogu{{INSTE}}:{{NLINE}}"Ich will echt keinem{{NLINE}}Drachen begegnen!"{{DURTN,80}}
+{{TXTBX,06}}{{INSTS}}Gary{{INSTE}}:{{NLINE}}"Jaaa, aber die sind{{NLINE}}doch ausgestorben!"{{DURTN,80}}
+Daunamine.
+ Wenn magische Lebe-{{NLINE}}wesen sterben, verwan-{{NLINE}}deln sich ihre Körper{{NLINE}}in ein Erz, das{{NLINE}}bekannt ist als Krys!
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}
+  Hier ist B1.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B2,Gehe nach B3,Beenden}}

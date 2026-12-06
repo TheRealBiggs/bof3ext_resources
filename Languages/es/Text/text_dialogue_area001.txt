@@ -1,0 +1,45 @@
+Fuera de la mina
+Capataz{{NLINE}}"Bien, entonces, señor{{NLINE}}Garr...  {{NPAGE}}¿Ha sido capaz de{{NLINE}}librarnos de aquel{{NLINE}}dragón...{{PAUSE}}eh?  
+Capataz{{NLINE}}"¿Y quién es este{{NLINE}}muchacho?  
+{{TXTBX,05}}Garr{{NLINE}}"No se preocupe por{{NLINE}}eso... {{NPAGE}}Sí, me he encargado{{NLINE}}del dragón...ya no{{NLINE}}está  
+Capataz{{NLINE}}"¿De veras?{{NLINE}}¡Estupendo! 
+Capataz{{NLINE}}"Ese dragón...{{NPAGE}}Iba por ahí corriendo{{NLINE}}y escupiendo fuego a{{NLINE}}la gente...{{NPAGE}}mató a algunos{{NLINE}}hombres...{{NPAGE}}Rompió las máquinas{{NLINE}}y armó una buena ahí{{NLINE}}dentro...
+Capataz{{NLINE}}"¿Ocurre algo? 
+{{TXTBX,05}}Garr{{NLINE}}"No...es que está {{NLINE}}cansado   
+Capataz{{NLINE}}"¿...?{{NPAGE}}En cualquier caso,{{NLINE}}muchas gracias{{NPAGE}}Vaya a la oficina y{{NLINE}}pida al jefe que le{{NLINE}}pague
+Garr{{NLINE}}"Tal vez esto no te{{NLINE}}consuele... {{NPAGE}}pero no seas tan{{NLINE}}duro contigo mismo{{NPAGE}}No tienes mucho{{NLINE}}control sobre tu{{NLINE}}forma de dragón{{NPAGE}}Intenta no pensar{{NLINE}}en ello... 
+"¡Ahora podemos volver{{NLINE}}al trabajo! ¡Gracias,{{NLINE}}muchas gracias!  
+"Dicen que el chrysm{{NLINE}}de esta mina se vende{{NLINE}}por todo el mundo {{NPAGE}}No sé los detalles...{{NLINE}}Yo sólo sé arreglar {{NLINE}}cosas 
+"¿Pillaste al dragón? {{NPAGE}}Eso significa que {{NLINE}}podremos empezar a {{NLINE}}trabajar pronto... 
+"No podíamos hacer{{NLINE}}nuestro trabajo por{{NLINE}}culpa de ese dragón
+"¡Se me ha olvidado {{NLINE}}ya cómo se hacía mi {{NLINE}}trabajo! 
+"Ahora que lo {{NLINE}}mencionas, recuerdo {{NLINE}}que...  {{NPAGE}}Hace ya mucho tiempo,{{NLINE}}apareció aquí otro {{NLINE}}dragón...  {{NPAGE}}Pero ya no recuerdo {{NLINE}}qué sucedió con él  
+"Lamento no haber{{NLINE}}podido ayudar con{{NLINE}}ese dragón...{{NPAGE}}Yo ayudé a capturar{{NLINE}}uno que apareció aquí{{NLINE}}hace mucho tiempo...{{NPAGE}}¡Pero esta vez era{{NLINE}}demasiado para{{NLINE}}nosotros!
+"Si estás buscando al {{NLINE}}jefe, creo que está {{NLINE}}en la oficina...  
+"¡No tenía nada que{{NLINE}}hacer y me puse a{{NLINE}}cavar!{{NPAGE}}¡Volveré al trabajo{{NLINE}}cuando se vaya el{{NLINE}}dragón!
+"Sé que aquí nunca{{NLINE}}encontraré nada... {{NPAGE}}Aún así sigo{{NLINE}}trabajando en ello 
+"Tal vez si nos{{NLINE}}deshacemos de todo{{NLINE}}ese chrysm de dragón,{{NPAGE}}no tendremos que{{NLINE}}preocuparnos por otros{{NLINE}}dragones
+"Estos dragones son{{NLINE}}duros de verdad, ¿eh?{{NPAGE}}Es decir, se suponía{{NLINE}}que se habían {{NLINE}}extingido, ¿no? 
+"Uno de mis colegas me{{NLINE}}dijo que una vez vió{{NLINE}}un dragón en una {{NPAGE}}competición, en alguna{{NLINE}}ciudad...¿Será que aún{{NLINE}}sigue por aquí? 
+"Hace tanto que no{{NLINE}}se usa que se ha{{NLINE}}oxidado 
+"¿Qué hace un dragón{{NLINE}}correteando por la{{NLINE}}mina? {{NPAGE}}¿Por qué no se{{NLINE}}convierte en chrysm,{{NLINE}}como todos los demás?
+"No había forma de{{NLINE}}trabajar aquí desde{{NLINE}}hace tiempo, {{NPAGE}}por culpa de ese {{NLINE}}pequeño dragón... {{NPAGE}}¿Por qué tendría que {{NLINE}}aparecer en esta mina?
+"Aquí no hay ningún{{NLINE}}minero que tenga dinero{{NLINE}}para comprar nada... {{NPAGE}}¿Y tú? ¿Quieres {{NLINE}}comprar algo?  
+"Sois los que habéis{{NLINE}}venido a encargaros{{NLINE}}del dragón, ¿no? {{NPAGE}}Debe ser un trabajo{{NLINE}}duro, con todos esos{{NLINE}}monstruos ahí 
+"¡guau guau guau! 
+"Gracias a ti podemos{{NLINE}}volver al trabajo{{NPAGE}}Si hay algo que pueda{{NLINE}}hacer por ti, házmelo{{NLINE}}saber...{{NPAGE}}Si quieres descansar,{{NLINE}}puedes usar esta{{NLINE}}habitación 
+"Ser atacado por un{{NLINE}}dragón debe ser como{{NLINE}}cualquier otro{{NPAGE}}accidente...¡Aún así,{{NLINE}}espero no volver{{NLINE}}a toparme con uno! 
+"Las máquinas funcionan{{NLINE}}con chrysm...{{NPAGE}}¡Y los hombres de aquí{{NLINE}}funcionan con lo que{{NLINE}}cocino!
+"...{{PAUSE}}...{{PAUSE}}...{{PAUSE}}...mmmm
+"Hace unos cuantos{{NLINE}}años apareció otro{{NLINE}}dragón... {{NPAGE}}Ese hombre fue{{NLINE}}atacado por él  
+"Como mucho...y{{NLINE}}también trabajo{{NLINE}}mucho 
+ {{NLINE}}¿Quieres salvar?    {{CHOIC,0,0,Sí ,No}}
+Garr{{NLINE}}"Espera...vamos a{{NLINE}}por la recompensa...{{NPAGE}}Tenemos un largo viaje{{NLINE}}por delante {{NPAGE}}No nos vendría mal{{NLINE}}un dinero extra...
+{{TXTBX,05}}Foreman{{NLINE}}"¡Muchas gracias! {{NPAGE}}¿Qué me dice, señor{{NLINE}}Garr? ¿Por qué {{NLINE}}no se queda... {{NPAGE}}por si volviese a {{NLINE}}aparecer otro dragón? 
+{{TXTBX,06}}Garr{{NLINE}}"No, gracias...{{NPAGE}}Además, dudo mucho{{NLINE}}que vayan a volver{{NLINE}}a ver otro dragón
+{{TXTBX,05}}Foreman{{NLINE}}"Si usted lo dice...{{NPAGE}}Aunque me sentiría {{NLINE}}más seguro si usted{{NLINE}}se quedara  
+{{TXTBX,06}}Garr{{NLINE}}"Debemos marcharnos...{{NPAGE}}Gracias por el dinero 
+{{TXTBX,05}}Foreman{{NLINE}}"¡Ah! ¡Señor Garr!{{NPAGE}}¡Si va a bajar la{{NLINE}}montaña, tenga cuidado{{NPAGE}}en el Camino del{{NLINE}}Ogro! 
+{{TXTBX,05}}Foreman{{NLINE}}"Hemos oído historias{{NPAGE}}sobre un monstruo{{NLINE}}feroz que ataca a{{NLINE}}quien pasa por{{NPAGE}}ese camino...{{NLINE}}Si quiere saber más,{{NLINE}}debería ir al oeste,{{NPAGE}}a {{COLRS,2}}Syn City{{COLRE}}.  
+{{TXTBX,05}}Foreman{{NLINE}}"Parece que no{{NLINE}}tiene miedo...{{NPAGE}}Al fin y al cabo,{{NLINE}}él ha matado a un{{NLINE}}dragón
+¿Quieres descansar? {{CHOIC,1,0,Sí ,No}}

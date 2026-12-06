@@ -1,0 +1,177 @@
+"Benvenuti a Rhapala!{{NPAGE}}La sede della Gilda dei{{NLINE}}Trasportatori!
+"Benvenuti a Rhapala!{{NPAGE}}La sede della Gilda dei{{NLINE}}Trasportatori!
+"Miao!
+"Volevo imbarcarmi su una{{NLINE}}nave per l'oriente, perciò{{NLINE}}sono venuto qui…{{NPAGE}}Ma mi hanno detto di{{NLINE}}usare la strada attorno{{NLINE}}al vulcano!
+"Che posto è questo?
+"Credo sia la piazza della{{NLINE}}città… o almeno credo.{{NPAGE}}Se non lo è sarà una{{NLINE}}fontana prosciugata…
+"Ho sentito che per un{{NLINE}}po' non attraccheranno{{NLINE}}navi…{{NPAGE}}Va bene, tanto non ho{{NLINE}}fretta.
+"Se vi serve la Gilda, si{{NLINE}}trova laggiù.
+"zzz…
+"Vi ho già visti da qualche{{NLINE}}parte…{{NPAGE}}Ora ricordo!{{NLINE}}Non vi ho incontrati al{{NLINE}}Torneo dei Campioni?
+"Non ho niente da fare…{{NPAGE}}Forse proverò anch'io a{{NLINE}}pescare…
+"Prendo le sardine per{{NLINE}}darle ai miei gatti…{{NPAGE}}Può non sembrare, ma{{NLINE}}amo i gatti!
+"prrrrr
+"Mai preso un pesce palla?{{NPAGE}}Nome strano per un{{NLINE}}pesce, vero?{{NPAGE}}Chissà chi gliel'ha dato…
+"Attraversiamo il mare{{NLINE}}da qui per raggiungere{{NLINE}}Rottamia…{{NPAGE}}Portiamo qui le macchine{{NLINE}}che recuperiamo laggiù.{{NPAGE}}Ultimamente però la nave{{NLINE}}non ha fatto ritorno…
+"Posso sentire il richiamo{{NLINE}}del mare.
+{{EFCTS}}scrat scrat{{EFCTE}}{{EFCTX,02}}
+"La nave non ha fatto{{NLINE}}ritorno…{{NPAGE}}Gira voce che sia tutta{{NLINE}}colpa del guasto al faro…
+"Il molo d'attracco è da{{NLINE}}questa parte…{{NPAGE}}Però al momento non ci{{NLINE}}sono navi…
+"Cosa?{{NPAGE}}Non mi importa ciò che{{NLINE}}dite, non intendo farlo.
+"Di solito trovo un{{NLINE}}passaggio per l'est su{{NLINE}}una nave, ma ora…
+"Forse dovrei provare a{{NLINE}}fare il giro del vulcano a{{NLINE}}sud…
+"Al ritorno della nave ero{{NLINE}}convinto di poter trovare{{NLINE}}lavoro, quindi sono venuto{{NPAGE}}ad incontrare il Capo{{NLINE}}Gilda, Sinkar.
+"Tutti questi vagabondi{{NLINE}}vengono a cercar lavoro{{NLINE}}e vegetano qui…{{NPAGE}}Non hanno niente di meglio{{NLINE}}da fare?
+"Cercate il Capo della{{NLINE}}Gilda?{{NPAGE}}Sinkar è qui che sta{{NLINE}}pranzando.
+"Il rum è il solo liquore{{NLINE}}adatto ad un marinaio…{{NPAGE}}Cielo, adoro il suo aroma!
+"Il tipo nell'angolo…{{NPAGE}}Non ha soldi, quindi{{NLINE}}continua ad ordinare{{NLINE}}acqua.
+"Un pub fatiscente di una{{NLINE}}città portuale…{{NPAGE}}Un uomo che si siede solo{{NLINE}}in un angolo sorseggiando{{NLINE}}un drink…{{NPAGE}}Sono un figo o cosa?
+"Ho fatto tanta strada{{NLINE}}pensando di comprare{{NLINE}}delle macchine…{{NPAGE}}È una vera sfortuna che{{NLINE}}la nave non abbia fatto{{NLINE}}ritorno!
+"Volete parlare con il Capo{{NLINE}}Gilda Sinkar?{{NPAGE}}Certo, ma ultimamente ha{{NLINE}}lasciato la maggior parte{{NLINE}}del lavoro a sua figlia.
+"Eh?{{NLINE}}Vorreste un passaggio in{{NLINE}}nave?{{NPAGE}}Mmmm… se ne occupa mia{{NLINE}}figlia, dovrete parlarne{{NLINE}}con lei.
+"Il Capo Gilda Sinkar{{NLINE}}gestisce tutto il traffico{{NLINE}}in entrata ed in uscita{{NPAGE}}di questa zona.
+"squit?
+"Fantastico…{{NPAGE}}Credo di essere bloccato{{NLINE}}qui fino al ritorno della{{NLINE}}nave…
+"Benvenuti all'Hotel Sinkar!
+"{{EFCTS}}purrrrr{{EFCTE}}{{EFCTX,16}}
+"Una vaccinazione prima di{{NLINE}}imbarcarvi?
+"Qui accettiamo gli ordini{{NLINE}}di carico…{{NPAGE}}Se volete imbarcarvi,{{NLINE}}dovrete parlare prima col{{NLINE}}Capo della Gilda, Sinkar.
+"Il perché di tanti gatti?{{NPAGE}}Si dice sia perché il gatto{{NLINE}}è il simbolo della Gilda,{{NLINE}}sapete?
+"miao?
+"Probabilmente troverete{{NLINE}}mia figlia Shadis al molo{{NLINE}}d'attracco…{{NPAGE}}Se volete sapere della{{NLINE}}nave, parlatene con lei.
+"Cosa? Vorreste usare{{NLINE}}la via di terra al posto{{NLINE}}della nave?{{NPAGE}}Mmmm… purtroppo anche{{NLINE}}quella via presenta degli{{NLINE}}inconvenienti…
+Sinkar{{NLINE}}"Sapete del vulcano,{{NLINE}}il Monte Zublo?{{NPAGE}}Ha eruttato un po' di{{NLINE}}tempo fa e la lava ha{{NLINE}}bloccato la strada.
+Sinkar{{NLINE}}"Quindi se volete andare{{NLINE}}ad est, non avete altra{{NPAGE}}scelta se non attendere{{NLINE}}l'arrivo della nave.{{NPAGE}}Non vi fermerò se vorrete{{NLINE}}andare a controllare, ma{{NLINE}}è tutto bloccato.
+"Eh?{{NLINE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Capisco, credo che{{NLINE}}dovrete aspettare per{{NLINE}}andare ad oriente…
+"Lei è mia figlia e la amo,{{NLINE}}ma…{{NPAGE}}Il lavoro alla Gilda è duro,{{NLINE}}capite?{{NPAGE}}Vorrei si sistemasse con{{NLINE}}un uomo decente che{{NLINE}}segua le mie orme…{{NPAGE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Beyd? Il contabile?{{NLINE}}È un gran lavoratore…{{NPAGE}}Se solo avesse un po' più{{NLINE}}di fegato…{{NPAGE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Zig è il migliore marinaio{{NLINE}}che abbia mai visto.{{NPAGE}}È forte ed affidabile{{NLINE}}quando serve.{{NPAGE}}Scommetto che la Gilda lo{{NLINE}}seguirebbe ad occhi chiusi.{{NPAGE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Se volete andare ad{{NLINE}}oriente, potete arrivarci{{NLINE}}via nave o usando la{{NPAGE}}strada costruita dalla{{NLINE}}Gilda.{{NPAGE}}Sfortunatamente, nessuna{{NLINE}}delle due è percorribile{{NLINE}}al momento…{{NPAGE}}Mi spiace, abbiamo le mani{{NLINE}}legate…{{NPAGE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Il Monte Zublo è il vulcano{{NLINE}}a sudest di qui…{{NPAGE}}Ci abbiamo impiegato anni{{NLINE}}per realizzare una strada{{NLINE}}che lo aggirasse, ma il{{NPAGE}}vulcano ha eruttato{{NLINE}}mandandola in frantumi.{{NPAGE}}Cos'altro volete sapere?{{NPAGE}}Ci parli di…{{CHOIC,0,2,Lasci stare,Di Shadis,Di Beyd,Chi è Zig?,Della via di terra,Del Monte Zublo}}
+"Ho sentito Zig affermare{{NLINE}}di voler andare al faro…{{NPAGE}}Tutti sanno che è{{NLINE}}infestato dai mostri, ma{{NLINE}}scommetto che Zig li{{NPAGE}}sistemerà!
+"Zig andrà a riparare il{{NLINE}}faro?{{NPAGE}}Se riuscirà nell'impresa il{{NLINE}}posto di nuovo Capo Gilda{{NLINE}}sarà suo senza dubbio!
+"Una volta che il faro{{NLINE}}sarà riparato e le navi{{NLINE}}faranno ritorno…{{NPAGE}}Chissà se Sinkar darà in{{NLINE}}sposa sua figlia a Zig?
+"Zig si è offerto di{{NLINE}}riparare il faro…{{NPAGE}}Se riuscirà a farcela,{{NLINE}}immagino non sarà una{{NLINE}}cattiva idea fargli{{NPAGE}}sposare Shadis.
+"Riparare un faro{{NLINE}}infestato dai mostri…{{NPAGE}}Quello Zig ha fegato,{{NLINE}}vero?{{NPAGE}}Chissà se un tipo come{{NLINE}}me può trovare lavoro…
+"Ultimamente c'è molto{{NLINE}}baccano di notte da{{NLINE}}queste parti…
+"Si tratterà di qualche{{NLINE}}randagio che fa casino.
+"È vero che la nave{{NLINE}}tornerà quando il faro{{NLINE}}sarà riparato?
+"Ehi, voi…{{NPAGE}}Siete voi che fate tutto{{NLINE}}quel baccano la notte?
+"Non ho preso un bel{{NLINE}}niente… Il mio gatto avrà{{NLINE}}una fame…
+"zzzzz
+"Anche 'pesce palla' è{{NLINE}}un nome piuttosto strano{{NLINE}}per un pesce.
+"I porti sono per le donne,{{NLINE}}le navi sono per gli uomini!
+"Ho sentito che quel Beyd{{NLINE}}ha battuto Zig…{{NPAGE}}Non si può giudicare un{{NLINE}}libro dalla copertina, eh?
+"Scommetto che la{{NLINE}}sconfitta di Zig farà sì{{NLINE}}che tutti nella gilda{{NPAGE}}guardino Beyd con occhi{{NLINE}}nuovi.{{NPAGE}}Sapete, prima non godeva{{NLINE}}di molto rispetto…
+"Ho sentito che Beyd,{{NLINE}}il contabile, ha battuto{{NLINE}}Zig ed ora è andato a{{NPAGE}}riparare il faro!{{NPAGE}}Immagino che non troverò{{NLINE}}lavoro se non diventerò{{NLINE}}forte come lui…
+"Se quella nave non torna{{NLINE}}presto…{{NPAGE}}Finiremo il cibo!
+"Dicono che il Capo Gilda{{NLINE}}stia facendo riparare il{{NLINE}}faro a Beyd!
+"Come mai riescono a{{NLINE}}riparare tutto tranne{{NLINE}}che la nave?
+"Dal momento che Beyd{{NLINE}}riparerà il faro…{{NPAGE}}È presumibile che diverrà{{NLINE}}il prossimo Capo Gilda…
+"Per gestire la Gilda non{{NLINE}}basta avere una buona{{NLINE}}testa…{{NPAGE}}Ma Beyd ha dimostrato{{NLINE}}di che pasta è fatto{{NLINE}}battendo Zig.
+"Abbiamo solo le armi{{NLINE}}migliori.
+"Vi servono oggetti?
+"Il faro è stato riparato?{{NPAGE}}Allora la nave potrà fare{{NLINE}}ritorno in un baleno!
+"Eh?{{NLINE}}Avete riparato il faro?{{NPAGE}}Cavolo, non è una cosa{{NLINE}}da tutti!
+"È finita…{{NLINE}}Il mio gatto non mi ama{{NLINE}}più!
+"(sbadiglio)
+"Ylikov?{{NPAGE}}No, non conosco nessun{{NLINE}}pesce con questo nome…
+"Beh, c'è una strada che{{NLINE}}gira attorno al vulcano…{{NPAGE}}Ma per trasportare le{{NLINE}}macchine, abbiamo bisogno{{NLINE}}della nave…
+"Accettate i sentiti{{NLINE}}ringraziamenti di questo{{NLINE}}vecchio viaggiatore.
+"Siete andati a riparare il{{NLINE}}faro?{{NPAGE}}Wow…{{NPAGE}}Però, scordatevi che vi{{NLINE}}dia la mia carne!
+"Beh, se il faro è stato{{NLINE}}riparato…{{NPAGE}}Tanto vale aspettare la{{NLINE}}nave!
+"Credo abbiate ragione…{{NPAGE}}Girare attorno al vulcano{{NLINE}}è pericoloso…
+"Siete andati al faro?{{NPAGE}}Se siete così forti,{{NLINE}}allora sarete in grado{{NLINE}}di fare qualsiasi cosa!
+"Scommetto che il Capo{{NLINE}}Gilda sarà contento di{{NLINE}}veder tornare la nave.
+"L'acqua mi ha stufato…{{NPAGE}}Devo cercarmi un lavoro{{NLINE}}e fare soldi per bere{{NLINE}}come si deve.
+"Vorrei che tutti{{NLINE}}tornassero al lavoro…{{NPAGE}}Non voglio continuare così{{NLINE}}per sempre…
+"Grazie infinite!{{NPAGE}}Ora che il faro è stato{{NLINE}}riparato, si torna agli{{NLINE}}affari!{{NPAGE}}Dovreste chiedere una{{NLINE}}ricompensa al Capo Gilda…
+Sinkar{{NLINE}}"Avete riparato il faro?
+Sinkar{{NLINE}}"Grazie infinite…{{NPAGE}}Naturalmente vi{{NLINE}}ricompenseremo per il{{NLINE}}disturbo…{{NPAGE}}"Al ritorno della nave,{{NLINE}}vi porteremo ovunque{{NLINE}}vogliate andare…{{NPAGE}}E se ci fosse altro che{{NLINE}}la Gilda può fare per voi,{{NLINE}}ditecelo, intesi?
+"Al ritorno della nave,{{NLINE}}vi porteremo ovunque{{NLINE}}vogliate andare…{{NPAGE}}E se ci fosse altro che{{NLINE}}la Gilda può fare per voi,{{NLINE}}ditecelo, intesi?
+"Con l'aiuto della Gilda,{{NLINE}}per voi viaggiare sarà{{NLINE}}più semplice.
+"Ora la nave potrà{{NLINE}}finalmente fare ritorno…{{NPAGE}}Grazie!
+È un po' imbarazzante{{NLINE}}per la Gilda ricevere{{NLINE}}aiuto esterno, ma se{{NPAGE}}Beyd si fida di voi, allora{{NLINE}}non c'è problema.
+"Spero che la nave torni{{NLINE}}presto…{{NPAGE}}Se non lavoro, mi sento{{NLINE}}fuori forma!
+"La nave non torna{{NLINE}}ancora, eppure il faro{{NLINE}}è stato riparato…
+"Oh, fratello…{{NLINE}}Forse è affondata…
+"Immagino che saremo{{NLINE}}bloccati qui ancora a{{NLINE}}lungo…
+"Anche la Gilda se la{{NLINE}}starà passando male…{{NPAGE}}Voglio dire, se hanno{{NLINE}}perso la loro nave, gliene{{NLINE}}servirà una nuova, no?
+"Figuriamoci! Anche con il{{NLINE}}faro riparato la nave non{{NLINE}}è ancora tornata!
+"Sapete, quando non{{NLINE}}abboccano, mi vien voglia{{NLINE}}di colpirli in testa con{{NPAGE}}l'esca e catturarli così.
+"Per voi sarebbe facile{{NLINE}}raggiungere l'est se la{{NLINE}}nave tornasse!
+"Non sarà facile aggirare{{NLINE}}il vulcano…{{NPAGE}}Non che lo sia mai stato,{{NLINE}}dico bene?{{NLINE}}Ma ora… con la frana…
+"Cosa?{{NLINE}}Siete diretti ad est?{{NPAGE}}Pensavo vi sareste uniti{{NLINE}}alla Gilda!
+"Pensavo di potere avere{{NLINE}}un po' di tempo libero con{{NLINE}}il ritorno della nave…
+"È se la nave fosse{{NLINE}}affondata…?{{NLINE}}Non è da escludere…
+"La nave non tornerà,{{NLINE}}vero?{{NPAGE}}Forse dovrei andarmene…
+"Mostri nel faro…{{NPAGE}}Navi scomparse…{{NPAGE}}Il Capo Gilda se la passa{{NLINE}}piuttosto male…
+"Forse dovrei andarci a{{NLINE}}piedi da solo…
+Sinkar{{NLINE}}"Mmmm… la nave deve aver{{NLINE}}avuto un'avaria in mare e{{NPAGE}}non riesce a far ritorno…
+Sinkar{{NLINE}}"In questo caso, l'unica{{NLINE}}via verso l'oriente è{{NPAGE}}aggirare il Monte Zublo,{{NLINE}}ma…{{NPAGE}}Come saprete, la strada{{NLINE}}è interrotta.
+Sinkar{{NLINE}}"Ma vi siamo debitori per{{NLINE}}l'aiuto al faro…{{NPAGE}}Quindi vi permetterò l'uso{{NLINE}}del passaggio segreto!{{NPAGE}}Sì, abbiamo un passaggio{{NLINE}}segreto!{{NPAGE}}Passa attraverso il{{NLINE}}vulcano!{{NPAGE}}Siamo la Gilda dei{{NLINE}}Trasportatori, dopotutto!
+Sinkar{{NLINE}}"Ecco, prendete questa{{NLINE}}lettera…{{NPAGE}}Vi permetterà di usare il{{NLINE}}passaggio segreto della{{NLINE}}Gilda!
+Ricevi {{COLRS,2}}Permesso{{COLRE}} dal{{NLINE}}Capo Gilda!
+Sinkar{{NLINE}}"Molto tempo fa…{{NPAGE}}Prima che ci fosse una{{NLINE}}strada, percorrevamo{{NLINE}}un sentiero che{{NPAGE}}attraversava la{{NLINE}}montagna.{{NPAGE}}Non sarà facile, ma vi{{NLINE}}condurrà ad oriente!
+Sinkar{{NLINE}}"Grazie ancora e buona{{NLINE}}fortuna!{{NPAGE}}"La montagna si trova ad{{NLINE}}est della città…{{NPAGE}}Tornate a trovarci{{NLINE}}qualche volta!
+"La montagna si trova ad{{NLINE}}est della città…{{NPAGE}}Tornate a trovarci{{NLINE}}qualche volta!
+"Benvenuti a Rhapala!{{NPAGE}}La sede della Gilda dei{{NLINE}}Trasportatori!
+"Solo perché siamo la Gilda{{NLINE}}dei Trasportatori non è{{NLINE}}che ci limitiamo a quello…{{NPAGE}}Una consistente fetta di{{NLINE}}profitti deriva da opere{{NLINE}}infrastrutturali come vie{{NPAGE}}e strade oltre che dai{{NLINE}}collegamenti marittimi!
+"Qui c'è l'ufficio della Gilda.{{NPAGE}}Hanno informazioni sui{{NLINE}}programmi di spedizione e{{NLINE}}altre cose.
+"rawr?
+"Si racconta che il Capo{{NLINE}}Gilda si allenasse proprio{{NLINE}}in questo spiazzale,{{NPAGE}}diventato abbastanza{{NLINE}}forte chiese alla moglie{{NLINE}}di sposarlo!
+"Vuoi allenarti anche tu?
+"Mi chiedo se sia sicuro{{NLINE}}salire su quella nave…{{NPAGE}}È sempre guasta!
+{{EFCTS}}scrat scrat{{EFCTE}}{{EFCTX,02}}
+"Vuoi pescare anche tu?
+"miao?
+"Mi sono domandato a{{NLINE}}lungo…{{NPAGE}}Che cos'è esattamente?
+"Detto tra noi…{{NPAGE}}Ho sentito che la nava{{NLINE}}della Gilda è di nuovo{{NLINE}}scomparsa…
+"Viaggiamo in tutto il{{NLINE}}mondo!
+"Diciamo tutto il mondo,{{NLINE}}ma la nave circumnaviga{{NLINE}}solo il Mar di Mezzo…
+"Non intendo aggirare la{{NLINE}}montagna, quindi prenderò{{NLINE}}la nave!
+"Anche la gru si è{{NLINE}}guastata!{{NPAGE}}Perché le macchine si{{NLINE}}guastano sempre!?
+"Io?{{NLINE}}Il Gourmet Viaggiatore?{{NPAGE}}Avete sbagliato persona.
+"Ah… questo è un buon tè.
+"Viaggiando ho capito che{{NLINE}}il mondo è molto più piccolo{{NLINE}}di quanto pensiamo.
+"Ho sempre voluto essere{{NLINE}}un marinaio!{{NPAGE}}Forse mi unirò alla Gilda!
+"Sono arrivato da Rottamia{{NLINE}}con la nave…{{NPAGE}}Le navi sono fantastiche,{{NLINE}}non trovate?
+"Benvenuti!{{NPAGE}}Volete provare la{{NLINE}}nostra Omelette ai{{NLINE}}Frutti di Mare?
+"Gli affari della Gilda{{NLINE}}sono andati molto{{NLINE}}bene ultimamente…{{NPAGE}}Il flusso di clienti è{{NLINE}}continuo.
+"Sarà anche possibile{{NLINE}}recarsi ad est aggirando{{NLINE}}il Monte Zublo, tuttavia{{NPAGE}}sono in molti a volerci{{NLINE}}andare in nave. Immagino{{NLINE}}sia più divertente.
+"Stiamo facendo un sacco{{NLINE}}di soldi da quando Beyd è{{NLINE}}diventato Capo Gilda…{{NPAGE}}Presto avremo altre navi{{NLINE}}e amplieremo le nostre{{NLINE}}operazioni…
+"Ciao!{{NLINE}}Se cercate Beyd, è al{{NLINE}}cantiere navale.
+"Anch'io ero là fuori a{{NLINE}}fare affari…
+"Donna delle pulizie!?{{NPAGE}}Io sono la GOVERNANTE!
+"Giuro, lavorerò all'arrivo{{NLINE}}della prossima nave!
+"rawr?
+"Se state cercando un{{NLINE}}posto a bordo della{{NLINE}}nave…{{NPAGE}}Pregate in una{{NLINE}}cancellazione!
+"squit!
+"bau! bau!
+"Dicono che la nave sia{{NLINE}}in avaria, bloccata{{NLINE}}nuovamente a Rottamia…
+"La nave è tornata?{{NLINE}}L'avete riparata voi?{{NPAGE}}Wow…
+"Ho sentito che Beyd è{{NLINE}}andato a Rottamia per{{NLINE}}riprendere la nave.
+"Ho sentito che avete{{NLINE}}riparato la nave…{{NPAGE}}Beyd è fortunato ad{{NLINE}}avere amici come voi!
+"Cosa!? La nave è di{{NLINE}}nuovo in avaria?{{NLINE}}Davvero!?
+"La nave è tornata!?{{NLINE}}Bene, ora possiamo{{NLINE}}tornare al lavoro!{{NPAGE}}Cosa?{{NLINE}}La prenderete voi?{{NLINE}}State scherzando?
+"Come avrete già sentito…{{NPAGE}}Il motore della nave è {{NLINE}}in avaria, perciò siamo{{NLINE}}chiusi.
+"Non ci sono affari{{NLINE}}urgenti finché la nuova{{NLINE}}nave non sarà pronta,{{NPAGE}}perciò la Gilda è in{{NLINE}}vacanza.
+"Vi prestano la nave…?{{NPAGE}}Visto che la Gilda ne ha{{NLINE}}ordinata una nuova, non{{NLINE}}credo ci siano problemi…
+"Chissà se avrei avuto un{{NLINE}}trattamento di favore se{{NLINE}}avessi riparato qualcosa.
+"Nemmeno… ci proverai a{{NLINE}}riparare qualcosa?
+"State prendendo la nave!?{{NPAGE}}Lavorate sodo anche{{NLINE}}voi, eh?
+"Ho sentito di un villaggio{{NLINE}}a nord raggiungibile solo{{NLINE}}via mare, chiamato{{NPAGE}}Parch…{{NPAGE}}Chissà che pesci si{{NLINE}}possono pescare lì…?
+"C'è qualcosa che mi{{NLINE}}preoccupa…{{NPAGE}}Ma probabilmente non vi{{NLINE}}interessa.
+"Un giorno mi piacerebbe{{NLINE}}risalire su una nave…
+"Quando sarà pronta,{{NLINE}}salirò su quella nuova{{NLINE}}nave!
+"Fate attenzione!{{NLINE}}Non affondate la nave!
+"Alla prossima, proverò la{{NLINE}}Pasta ai Frutti di Mare!
+"Mmmm, che bontà!
+"Scommetto che il mondo{{NLINE}}è molto più grande visto{{NLINE}}dal Mare Esterno!
+"Chissà dove andrei con{{NLINE}}una nave tutta mia…{{NPAGE}}Dato che il Mare Esterno{{NLINE}}è piuttosto spaventoso…{{NPAGE}}Magari mi limiterei al Mar{{NLINE}}di Mezzo.
+"La Gilda dei Trasportatori{{NLINE}}pare farà costruire la{{NLINE}}prima di una serie di navi…{{NPAGE}}Quindi, anche la Gilda{{NLINE}}delle Macchine avrà il{{NLINE}}suo bel da fare!
+"Volete una Omelette ai{{NLINE}}Frutti di Mare? È una{{NLINE}}specialità di Rhapala!
+"Usando voi la nave,{{NLINE}}i marinai saranno a{{NLINE}}spasso…{{NPAGE}}Mentre noi non avremo{{NLINE}}un attimo di tregua!
+"Quindi userete la nostra{{NLINE}}nave…{{NPAGE}}La farete manovrare a{{NLINE}}Zig?{{NPAGE}}Allora siete in buone mani!
+"Finalmente avremo altre{{NLINE}}navi, così prenderemo più{{NLINE}}commesse!

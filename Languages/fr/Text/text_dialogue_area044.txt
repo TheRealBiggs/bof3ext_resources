@@ -1,0 +1,2 @@
+{{TXTBX,81}} {{NLINE}}"Rayon de Chrys"{{NPAGE}}Le minerai de Chrys{{NLINE}}exposé à{{NLINE}}haute pression,{{NPAGE}}émet un rayon lumineux{{NLINE}}énergétique.{{NPAGE}}Ce 'Rayon de Chrys'{{NLINE}}est utilisé dans de{{NLINE}}nombreux domaines..."
+ {{NLINE}}"Rayon de Chrys"{{NPAGE}}Le minerai de Chrys{{NLINE}}exposé à{{NLINE}}haute pression,{{NPAGE}}émet un rayon lumineux{{NLINE}}énergétique.{{NPAGE}}Ce 'Rayon de Chrys'{{NLINE}}est utilisé dans de{{NLINE}}nombreux domaines..."

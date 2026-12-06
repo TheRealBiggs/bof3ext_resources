@@ -1,0 +1,151 @@
+¡Una excelente victoria!
+¡Derrotaste al enemigo! 
+¡Ganas la batalla! 
+¡Venciste a tu enemigo! 
+¡Venciste a un enemigo fuerte!
+Obtienes {{PRMTR,0}} EXP.
+Consigues {{PRMTR,0}} zennys
+{{PRMTR,0}} alcanza nivel {{PRMTR,1}}
+Poder   sube {{PRMTR,4}} pts.  
+Defensa sube {{PRMTR,5}} pts.  
+Agilidad sube {{PRMTR,6}} pts. 
+Inteligencia sube {{PRMTR,7}} pts.  
+PV sube {{PRMTR,2}} pts.  
+PM sube {{PRMTR,3}} pts.  
+¡Recibes objeto!
+No puedes escapar
+Conseguiste escapar...  
+El grupo fue derrotado  
+{{PRMTR,0}} aprende {{COLRS,2}}{{PRMTR,8}}{{COLRE}}.
+{{PRMTR,0}} aprende {{COLRS,2}}{{PRMTR,9}}{{COLRE}}.
+¡Magia auxiliar fue cancelada!
+EXP para nuevo NV: 
+¡Tienes la iniciativa!   
+¡El enemigo ataca primero!   
+Daño veneno  
+{{PRMTR,0}} se recupera con valor  
+{{PRMTR,0}}: ¡Aún no he terminado!  
+{{PRMTR,0}}: ¿Se supone que eso duele? 
+{{PRMTR,0}}: ¡Me has enfadado! 
+{{PRMTR,0}}: Je, parece que resbalé.
+{{PRMTR,0}}: ¡Eh, eso duele!
+{{PRMTR,0}}: ¡Wheeeeeeeep!
+{{PRMTR,0}} se recupera con valor  
+{{PRMTR,0}}: ¡Aún no he terminado!  
+{{PRMTR,0}}: ¡skqueee!
+No puedes aprender la habilidad
+{{PRMTR,0}} aprende {{PRMTR,1}}.
+{{PRMTR,0}} despr.
+Todos despiertan 
+Monstruo despierta 
+{{PRMTR,0}} recup. cordura 
+¡Todos recuperan cordura!
+¡Monstruo recupera cordura!
+{{PRMTR,0}}: PV y estado restaurado
+PV y estado del grupo curado  
+¡Pagarás por volverte salvaje!  
+¡La Ropa de Hombre se rasga!  
+Usa objeto equipado 
+Elige objeto a equipar  
+Cambia el equipo     
+Elige objeto a cambiar   
+No puedes llevar más.
+No items!
+Used by another player
+¡Falta PM!    
+No puedes usar magia
+¡Has robado {{COLRS,2}}{{PRMTR,0}}{{COLRE}}!
+¡No consigues robar nada!   
+No hay nada que robar.
+La Gema Alma se rompió.
+¡Gran suerte!  Color suer: 
+¡Buena suerte! Color suer: 
+Suerte normal  Color suer: 
+Mala suerte    Color suer: 
+Suerte horrible  Color s.: 
+ alcanzó MAX. nivel  
+Elige combinaciones anteriores
+Comienza combinación
+Elige combinación favorita
+Propiedades de Fuego 
+Propiedades de Hielo 
+Propiedades Eléctricas  
+Propiedades de Sombra 
+Propiedades Sagradas    
+Concede forma poderosa
+Concede forma defensiva
+Concede forma mágica 
+Forma gigantesca   
+Mejora habilidades
+Mejora caracteristica especial  
+Invierte habilidad y propiedad   
+Causa cambio al azar
+Efecto misterioso...
+Efecto misterioso...
+???    
+Combina poder con aliados  
+Libera todo el poder del Brood   
+Aceptar combinación 
+Debes elegir un gen   
+{{COLRS,1}}{{SYM81}}{{COLRE}}: Acepta {{COLRS,5}}{{SYM83}}{{COLRE}}: Hacer favorito  
+Elige dato a guardar
+Elige dato a guardar
+Elige dato a guardar
+Elige dato a guardar
+Elige dato a guardar
+Elige dato a guardar
+Elige dato a guardar
+¿Dónde deseas guardarlo?   
+¿Sobreescribir?         Sí  No
+Combina los genes
+Kaiser
+Trygon
+Wildfire
+Cría
+Tiamat
+Mirmidon
+Mamut
+Pigmeo
+Híbrido
+Dragón
+Guerrero
+Behemoth
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Poder   sube {{PRMTR,4}} pts. 
+Defensa sube {{PRMTR,5}} pts. 
+Agilidad sube {{PRMTR,6}} pts.
+Inteligencia sube {{PRMTR,7}} pts. 
+PV sube {{PRMTR,2}} pts. 
+PM sube {{PRMTR,3}} pts. 
+{{PRMTR,0}} defiende..
+{{PRMTR,0}} defiende..
+{{PRMTR,0}} se enfada  
+{{PRMTR,0}} aulla furioso   
+{{PRMTR,0}} aumenta su poder     
+{{PRMTR,0}} paralizado
+¡{{PRMTR,0}} se mueve!     
+{{PRMTR,0}} deja de regenerarse
+{{PRMTR,0}}: ¡Ya es suficiente!
+{{PRMTR,0}} se retuerce
+{{PRMTR,0}} pierde capa protectora  
+{{PRMTR,0}} pierde su armadura.
+INSTRUSOS. PREPARANDO ARMAS.   
+¡Barrera de Fuego anulada! 
+¡Barrera de Hielo anulada! 
+¡Barrera de Rayo anulada!      
+Barrera de Viento anulada 
+¡Escude de {{PRMTR,0}} reparado! 
+¡{{PRMTR,0}} se enfada!  
+¡{{PRMTR,0}} pierde un pedazo!     
+{{PRMTR,0}} tiembla
+{{PRMTR,0}} paralizado por el calor 
+¡{{PRMTR,0}} quiere su objeto!  
+{{PRMTR,0}}: Pierdo fuer...
+¡{{PRMTR,0}} absorbe la llama!

@@ -1,0 +1,34 @@
+Des bandits bloquent{{NLINE}}la route. Tu ne{{NLINE}}peux pas passer.
+ 1 point!
+  Vaure Central
+Un jour, nous{{NLINE}}franchirons ces{{NLINE}}montagnes et{{NPAGE}}irons à Vaure.
+Route de{{NLINE}}Vaure.
+Route principale -{{NLINE}}traverse Vaure{{NLINE}}d'est en ouest.
+Capitale du{{NLINE}}royaume connu pour{{NLINE}}ses moulins à vent.
+Un pont au-dessus{{NLINE}}d'une large rivière.
+Ville connue pour{{NLINE}}ses combats annuels{{NLINE}}dans une grande arène.
+Montagne avec{{NLINE}}carrière. Deux câbles{{NLINE}}tendus vers l'est.
+Yggdrasil se dresse{{NLINE}}solennellement,{{NPAGE}}inspirant à tous{{NLINE}}le respect.
+Cette zone se trouve{{NLINE}}directement sous la{{NLINE}}chambre de Nina.
+Que peut-on faire ici?
+Une cabane isolée{{NLINE}}en dehors de la ville,{{NLINE}}qui a l'air louche.
+Il vaut mieux{{NLINE}}s'éloigner quelque{{NLINE}}temps de Vaure.
+Myria{{NLINE}}"Pour un peu, toute{{NLINE}}vie était détruite.
+Myria{{NLINE}}"Pour un peu, toute{{NLINE}}vie était détruite.
+Myria{{NLINE}}"Je garde le{{NLINE}}peu qui reste.
+Cachette de la{{NLINE}}bande fluviale{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Cachette de la{{NLINE}}bande fluviale{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Cachette de la{{NLINE}}bande fluviale{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Cachette de la{{NLINE}}bande fluviale{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Cachette de la{{NLINE}}bande fluviale{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Une chose bizarre{{NLINE}}nage à côté du{{NLINE}}poisson.{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Les meilleurs{{NLINE}}ingrédients pour{{NLINE}}la recette qui vient du{{NPAGE}}Ravin d'Ore, le Shisu,{{NLINE}}Spécialité qu'on{{NLINE}}trouve ici!{{NPAGE}}{{COLRS,4}}Poisson visé{{COLRE}}{{NLINE}}{{PRMTR,0}}{{NLINE}}{{PRMTR,1}}{{NPAGE}}{{PRMTR,2}}
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Tu vois un{{NLINE}}champ de fleurs{{NLINE}}odorant.
+Le champ de fleurs{{NLINE}}réagit au{{NLINE}}diadème des fées.{{NPAGE}}Veux-tu utiliser le{{NLINE}}{{COLRS,2}}diadème des fées{{COLRE}}?{{CHOIC,0,0,Oui,Non}}

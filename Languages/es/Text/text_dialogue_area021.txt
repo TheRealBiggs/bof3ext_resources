@@ -1,0 +1,97 @@
+"A este lugar lo{{NLINE}}llaman Syn City... {{NPAGE}}Aquí encontrarás todo{{NLINE}}lo que busques... {{NLINE}}por un precio  
+"A este lugar lo{{NLINE}}llaman Syn City... {{NPAGE}}Aquí encontrarás todo{{NLINE}}lo que busques... {{NLINE}}por un precio  
+"La gente de aquí{{NLINE}}no puede publicitarse{{NLINE}}demasiado...{{NPAGE}}si sabes a lo que{{NLINE}}me refiero...{{NPAGE}}Así que no digas{{NLINE}}nada por ahí, ¿eh?
+"Como estamos tratando{{NLINE}}con cosas ilegales,{{NLINE}}tenemos que estar{{NPAGE}}siempre alerta por{{NLINE}}si vienen guardias{{NLINE}}del rey... {{NPAGE}}Hey, no serás uno{{NLINE}}de ellos, ¿verdad?
+"Estoy vigilando...{{NPAGE}}¿Que qué vigilo?{{NLINE}}Oh, eso y aquello...
+"Aquí todos tenemos{{NLINE}}algo que ofertar.{{NPAGE}}¿Yo? Vendo lo que no{{NLINE}}figura en la carta...{{NPAGE}}si sabes de lo que{{NLINE}}hablo, guapo
+"La...organización{{NLINE}}que controla este{{NLINE}}lugar es enorme...{{NPAGE}}He oído que incluso{{NLINE}}estaba envuelta en{{NLINE}}aquel torneo que{{NPAGE}}se solía celebrar{{NLINE}}en Genmel 
+"No tengo nada{{NPAGE}}Pero si me sueltas{{NLINE}}un par de monedas,{{NPAGE}}podría contarte una{{NLINE}}o dos cosas...{{NPAGE}}¿Qué me dices, sólo{{NLINE}}por 20 zennys? {{CHOIC,1,0,Sí,No}}
+"Ahí está Kenichi,{{NLINE}}discutiendo otra {{NLINE}}vez con un cliente... {{NPAGE}}Su papá tendrá que {{NLINE}}darle una lección un{{NLINE}}día de estos  
+"guau guau
+"¡Te enseñaré a no {{NLINE}}venderme semejantes{{NLINE}}porquerías! {{NPAGE}}¡¡Voy a contárselo{{NLINE}}a tu jefe!! 
+"murmullo-murmullo... 
+"No se lo digas a{{NLINE}}nadie, pero...{{NPAGE}}Estoy vendiendo{{NLINE}}chrysm...pero tengo{{NLINE}}que estar alerta--{{NPAGE}}el contrabando de{{NLINE}}chrysm es un crimen{{NLINE}}muy serio,{{NPAGE}}y si me pillaran...
+"¡Eh! ¿¡Dices que me{{NLINE}}darás 1000 zennys si{{NLINE}}te dejo pasar!? {{NPAGE}}Hmmm...no lo sé...{{NPAGE}}¿Qué? ¿¡Que tú no has{{NLINE}}dicho eso...!?{{NLINE}}Oh, bueno... 
+"¡Sólo el jefe y{{NLINE}}sus hombres pueden{{NLINE}}pasar por aquí! 
+"¡Hey, tengo de todo,{{NLINE}}desde pañales a  {{NLINE}}lápidas!  {{NPAGE}}¿Qué necesitas?  
+"Armas, armadura...{{NLINE}}¡Todo lo que buscas!
+"Je je, muchas{{NLINE}}gracias, señor...{{NPAGE}}¿Qué estás interesado{{NLINE}}en saber?      {{CHOIC,2,2,Syn City,La organización,Monstruo del Camino Ogro,Lo que vende la mujer,Nada }}
+"Bueno, como habrás{{NLINE}}deducido del nombre,{{NLINE}}en Syn City ocurre{{NPAGE}}de todo...es famosa{{NLINE}}por este mercado{{NLINE}}negro...{{NPAGE}}Por ejemplo, en épocas{{NLINE}}de mala cosecha puedes{{NLINE}}venir aquí y conseguir{{NPAGE}}comida...por un precio,{{NLINE}}naturalmente...{{NLINE}}porque alguien la{{NPAGE}}trae de contrabando...{{NLINE}}Como hace algunos años,{{NLINE}}cuando hubo aquella{{NPAGE}}mala cosecha...trajimos{{NLINE}}alimentos ilegalmente{{NLINE}}desde la aldea McNeil
+"No sé nada sobre{{NLINE}}eso... {{NPAGE}}Espera, no te enfades{{NLINE}}tan pronto... {{NPAGE}}Yo en tu lugar no{{NLINE}}haría demasiadas{{NLINE}}preguntas sobre eso...{{NPAGE}}No es bueno para{{NLINE}}la salud, ¿sabes a{{NLINE}}lo que me refiero? {{NPAGE}}Sólo diré que{{NLINE}}tienen ladrones y{{NLINE}}asesinos... {{NPAGE}}¡Y eso es sólo{{NLINE}}el comienzo! 
+"Así que has oído {{NLINE}}eso, ¿eh? {{NPAGE}}No estoy muy enterado,{{NLINE}}pero escuché que{{NLINE}}la gente que pasa {{NPAGE}}por el Camino Ogro,{{NLINE}}al sur de aquí, es {{NLINE}}atacada por un monstruo{{NPAGE}}Dicen que es una {{NLINE}}especie de tigre... 
+"Je je je jee{{NPAGE}}¿No ves cómo va{{NLINE}}vestida? Su profesión{{NLINE}}es la más vieja del{{NPAGE}}mundo, si sabes{{NLINE}}a qué me refiero 
+"¡Je je, yo no hago{{NLINE}}devoluciones!
+"¿Cómo? ¿No tienes ni{{NLINE}}20 zennys que darle{{NLINE}}a un pobre viejo? 
+"Lo vas a sentir si {{NLINE}}no me escuchas 
+"Lo siento, no hay   {{NLINE}}tiendas más adelante...{{NLINE}}  
+Garr{{NLINE}}"¿Qué pasa...? 
+Mercader {{NLINE}}"¡Discúlpenme!  
+Mercader {{NLINE}}"Es la primera vez {{NLINE}}que vienen, ¿cierto? {{NPAGE}}Aún no son miembros  {{NLINE}}del Círculo, ¿verdad? 
+Mercader{{NLINE}}"Verán, nos meteremos{{NLINE}}en líos si algún{{NPAGE}}oficial nos descubre,{{NLINE}}así que sólo vendemos{{NLINE}}las cosas buenas a los{{NPAGE}}miembros del Círculo...{{NLINE}}¡La membresía es{{NLINE}}gratis, así que{{NPAGE}}tengan esto!{{NPAGE}}¡Obtienes "Carnet de{{NLINE}}Miembro"!
+Mercader{{NLINE}}"Así que...{{PAUSE}}si buscan{{NLINE}}algún...material...{{NPAGE}}Vengan a verme y{{NLINE}}les conseguiré{{NLINE}}lo que quieran...
+{{TXTBX,06}}Garr{{NLINE}}"Olvídalo {{NPAGE}}Esta gente son iguales{{NLINE}}que Balio y Sunder... {{NPAGE}}Yo en tu lugar me{{NLINE}}mantendría alejado{{NLINE}}de ellos... 
+Mercader{{NLINE}}"Oh...bueno... {{NPAGE}}Si es así...hasta{{NLINE}}luego, nos vemos 
+"¡Señores, estas armas{{NLINE}}contienen el poder{{NLINE}}del mítico dios {{NPAGE}}guerrero Ashura, y{{NLINE}}están hechas a mano{{NLINE}}por un servidor, el{{NPAGE}}gran Sekine! ¡Ahora{{NLINE}}pueden ser suyas--por{{NLINE}}un tiempo limitado! 
+Nina{{NLINE}}"Algo...anda mal{{NLINE}}por aquí
+{{TXTBX,05}}Garr{{NLINE}}"Este olor... {{NLINE}}es sangre 
+"aahhh...{{PAUSE}}t...tigre...
+"¡Duele, me duele! 
+"{{EFCTS}}¡Un tigre devorador!{{EFCTE}}{{EFCTX,02}}{{NPAGE}}¡Algo así no figuraba {{NLINE}}en los planes! 
+"Vino un tigre... {{NLINE}}y nos sorprendió...{{NLINE}}aauuh... 
+"murmullo...       
+"¡No lo haré más!{{NLINE}}¡Dejaré de traficar{{NLINE}}con chrysm! ¡Lo juro!{{NPAGE}}¡No me mates! 
+"¡¡guau!!   
+"Llegó un tigre y{{NLINE}}nos atacó... {{NPAGE}}No dejaba de rugir{{NLINE}}y preguntar dónde {{NLINE}}estaba el jefe..{{EFCTE}}
+"ahhhh...mmmm....
+No dice nada...{{NLINE}}ha muerto
+"Les dije que nos{{NLINE}}meteríamos en líos{{NLINE}}si no lo dejábamos..
+"Ahhhh, me duele{{NLINE}}mucho... {{NPAGE}}Te daré todo mi{{NLINE}}dinero... {{NPAGE}}si me das algunas{{NLINE}}hierbas curativas...{{CHOIC,3,0,Vale,No}}
+"¡Gracias!{{NPAGE}}¡{{CHRTR}} vendió las{{NLINE}}hierbas por {{PRMTR,1}}{{NLINE}}zennys!
+"Por favor...te lo  {{NLINE}}suplico...ayúdame... {{CHOIC,4,0,Sí,NO }}
+"¿Qué? ¿No tienes ni  {{NLINE}}una hierba curativa?  
+"Gracias...  
+"Bien, ya veo... {{NPAGE}}¡No te importa lo{{NLINE}}que les ocurra a{{NLINE}}los demás!  
+"Ah...un tigre vino y{{NLINE}}nos atacó...{{NPAGE}}Dijo que iba tras el{{NLINE}}jefe... 
+"El jefe se largó{{NLINE}}hace ya un tiempo...{{NPAGE}}Seguramente huyó{{NLINE}}hacia la aduana de{{NLINE}}al norte... 
+"¡Era...horrible! {{NLINE}}¡Un monstruo! 
+Nina{{NLINE}}"Un tigre...¡debe{{NLINE}}de ser Rei!{{NPAGE}}Dejó de perseguir{{NLINE}}a McNeil y vino{{NLINE}}hacia aquí...
+{{TXTBX,05}}Garr{{NLINE}}"Aún está intentando{{NLINE}}redimir su conciencia, {{NPAGE}}de cuando no pudo{{NLINE}}proteger a Ryu hace{{NLINE}}algunos años
+Nina{{NLINE}}"Pero...{{NPAGE}}¿Qué conseguirá ahora{{NLINE}}con esto?{{NPAGE}}Además, si acaba con{{NLINE}}el jefe, ¿cómo vamos{{NPAGE}}a ser capaces de{{NLINE}}interrogarle? 
+"Esta clase de trabajo{{NLINE}}es mucho más seguro {{NPAGE}}que ir persiguiendo{{NLINE}}tigres...  
+"¿Has oído hablar de{{NLINE}}los Cupones?{{NPAGE}}Con ese objeto,{{NLINE}}obtienes descuentos{{NPAGE}}en todas las tiendas{{NLINE}}del mundo
+"¿Yo? Sigo vendiendo {{NLINE}}lo que tú quieras, {{NLINE}}muchachote   
+"La gente que dirigía{{NLINE}}este lugar... {{NPAGE}}recibió una brutal{{NLINE}}paliza por parte de{{NLINE}}un hombre-tigre...{{NPAGE}}Parece que procurarán{{NLINE}}portarse bien por{{NLINE}}un tiempo 
+"Bueno, supongo que{{NLINE}}con todo lo que {{NLINE}}hemos hecho... {{NPAGE}}Alguna vez nos{{NLINE}}crearíamos algún{{NLINE}}enemigo...  
+"¿¡Qué crees que estás{{NLINE}}haciendo, vendiendo{{NLINE}}basura como ésta!?{{NPAGE}}¡Esto va a convertirse{{NLINE}}en algo personal! 
+"Me han pillado{{NLINE}}vendiendo chrysm...{{NPAGE}}Oh, tío, estoy {{NLINE}}en un buen lío... 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 
+¡Aquí hay un montón{{NLINE}}de controles{{NLINE}}complicados! 

@@ -1,0 +1,51 @@
+{{TXTBX,81}} {{NLINE}}"Yggdrasil"{{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}}Un albero leggendario{{NLINE}}di cui si dice essere{{NLINE}}l'incarnazione di{{NLINE}}un antico saggio{{NLINE}}che insegnò al mondo{{NLINE}}il significato della{{NLINE}}vera saggezza{{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}} {{NLINE}} {{NLINE}}Avvolto nel verde,{{NLINE}}incanta con la{{NLINE}}sua maestosità…{{DURTN,80}}
+{{TXTBX,82}} {{NLINE}} {{NLINE}}È stato un{{NLINE}}simbolo di fede{{NLINE}}per tutti come{{NLINE}}sacro guardiano{{NLINE}}della foresta per{{NLINE}}innumerevoli ere…
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Momo{{NLINE}}"È questo il posto.{{NPAGE}}Qui è dove a Peco piace{{NLINE}}passare il tempo.
+Nina{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…Peco?{{NPAGE}}Che strano… mi è{{NLINE}}sembrato di sentire{{NLINE}}qualcuno parlare…
+{{TXTBX,03}}Peco{{NLINE}}"pukyu
+{{TXTBX,03}}Peco{{NLINE}}"pukyu
+{{TXTBX,03}}Peco{{NLINE}}"pukyu
+{{TXTBX,03}}Peco{{NLINE}}"pukyu
+{{TXTBX,04}}Momo{{NLINE}}"Hai appena detto{{NLINE}}qualcosa?
+{{TXTBX,03}}Peco{{NLINE}}"pukyu?
+{{TXTBX,06}}Momo{{NLINE}}"Riesco a capirlo tanto{{NLINE}}quanto riesco a capire{{NPAGE}}un fiore o un albero…{{NLINE}}E loro non parlano!
+{{TXTBX,06}}Momo{{NLINE}}"Comunque… andiamo,{{NLINE}}Peco!{{NPAGE}}Dobbiamo andare a{{NLINE}}controllare il vivaio{{NLINE}}in cui sei nato!
+{{TXTBX,00}}Peco si unisce al gruppo.
+Mentre osservi lo{{NLINE}}Yggdrasil, così pieno{{NLINE}}di vita ed energia,{{NPAGE}}ti assale un'ondata{{NLINE}}di stupore per tanta{{NLINE}}magnificenza…
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+Senti riecheggiare una{{NLINE}}voce…{{NPAGE}}Che sia lo Yggdrasil?{{NPAGE}}"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+"Puoi sentirmi?{{NPAGE}}Comprendi le mie parole?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…Uhhhh…{{NLINE}}Mi sento intontito…{{NLINE}}Non penso con lucidità.{{NPAGE}}Hai qualcosa…{{NLINE}}che possa… aiutarmi?{{CHOIC,0,0,Sì,No}}
+"Hai con te un… {{NLINE}}{{COLRS,2}}Frutto Zen{{COLRE}}!?{{NPAGE}}Grazie…{{PAUSE}}…{{PAUSE}}…{{NLINE}}Finalmente…{{NLINE}}Vedo tutto con chiarezza!{{NPAGE}}Ora potrò condividere{{NLINE}}con voi parte della mia{{NLINE}}saggezza!
+"Uhhhh…{{PAUSE}}…{{PAUSE}}…{{NLINE}}Non… ne avete…{{NPAGE}}"Molto bene…{{NLINE}}Allora… arrivederci…
+"Molto bene…{{NLINE}}Allora… arrivederci…
+"Avete fatto ritorno…
+È giunto quindi il momento{{NLINE}}di condividere la mia{{NLINE}}saggezza?{{CHOIC,1,0,Sì,No}}
+Ma ho già condiviso tutta{{NLINE}}la mia saggezza!
+Mi state dicendo che{{NLINE}}non avete più bisogno{{NLINE}}della mia saggezza?{{CHOIC,2,0,Sì,No}}
+Non credo che vi{{NLINE}}concederò altra mia{{NLINE}}saggezza!{{NPAGE}}Potrò sembrare vecchio{{NLINE}}e smemorato, ma non mi{{NLINE}}farò ingannare!
+"Concederò a {{PRMTR,0}}{{NLINE}}la mia saggezza!
+C'è qualcun altro che{{NLINE}}vuole apprendere la mia{{NLINE}}saggezza?{{CHOIC,3,0,Sì,No}}
+"Molto bene, allora…{{NPAGE}}Da ora in avanti, potrai{{NLINE}}contare solo sulle tue{{NLINE}}forze, {{PRMTR,0}}…
+C'è qualcun altro che{{NLINE}}sente di non aver bisogno{{NLINE}}della mia saggezza?{{CHOIC,4,0,Sì,No}}
+"Sembra che tu abbia{{NLINE}}messo a frutto la mia{{NLINE}}saggezza!{{NPAGE}}Molto bene!{{NLINE}}Lascia che ti insegni{{NLINE}}qualcosa di utile!{{NPAGE}}{{PRMTR,0}} impara{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Chi diventerà mio apprendista?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo

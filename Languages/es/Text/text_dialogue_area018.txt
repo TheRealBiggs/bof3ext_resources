@@ -1,0 +1,43 @@
+Norte...Aldea McNeil {{NLINE}}Este....A Wyndia{{NLINE}}Oeste...A Mina Dauna
+El puente está roto.{{NLINE}}No conseguirás  {{NLINE}}cruzarlo...    
+Otoño 
+{{TXTBX,03}}"Wait, wait, WAIT!{{DURTN,32}}
+{{TXTBX,03}}"Who gave you{{NLINE}}permission to use this{{NLINE}}road!?{{DURTN,32}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,05}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"Hey Rei...{{NPAGE}}Maybe we should call{{NLINE}}it a day...?
+{{TXTBX,06}}
+{{TXTBX,05}}Teepo{{NLINE}}"C'mon Ryu...{{NLINE}}Let's go home...
+{{TXTBX,06}}Rei{{NLINE}}"Hold it! Hold it!{{NLINE}}His name's Ryu?{{NPAGE}}How did you know{{NLINE}}that, Teepo?
+{{TXTBX,05}}"I...I dunno!{{NPAGE}}I just felt like{{NLINE}}that's what his name{{NLINE}}was...
+{{TXTBX,06}}Rei{{NLINE}}"Say, is your name{{NLINE}}really Ryu?
+{{TXTBX,06}}Rei{{NLINE}}"Hmmmm...{{NPAGE}}Stranger things have{{NLINE}}happened, I guess...
+"What do you think{{NLINE}}you're doing? Robbery?{{NLINE}}Forget it! No one{{NPAGE}}with money's ever{{NLINE}}gonna come down this{{NLINE}}road!
+"What do you think{{NLINE}}you're doing? Robbery?{{NLINE}}Forget it! No one{{NPAGE}}with money's ever{{NLINE}}gonna come down this{{NLINE}}road!
+Teepo{{NLINE}}"This is where we work{{NLINE}}The Yraall Road...
+{{TXTBX,01}}Teepo{{NLINE}}"This road goes all{{NLINE}}the way to Wyndia...{{DURTN,48}}
+{{TXTBX,06}}Teepo{{NLINE}}"Someday, we're gonna{{NLINE}}blow this place{{NPAGE}}and head out to a big{{NLINE}}city like Wyndia...{{NLINE}}right, Rei?
+Rei{{NLINE}}"Well...{{PAUSE}}instead of{{NLINE}}worrying about that,{{NPAGE}}let's think about{{NLINE}}getting something to{{NLINE}}eat today, OK?
+Rei{{NLINE}}"We should go hide{{NPAGE}}and wait for someone{{NLINE}}to come by...{{NPAGE}}Behind that tree up{{NLINE}}there looks good to{{NLINE}}me...
+"Lo siento, pero{{NLINE}}tienes que esperar{{NLINE}}aquí...
+"Nos han enviado {{NLINE}}desde el Castillo {{NLINE}}de Wyndia... {{NPAGE}}El Rey nos ha ordenado{{NLINE}}cercar esta zona  
+No podrás pasar  {{NLINE}}por aquí...    
+"Lo siento, señores...{{NPAGE}}Tenemos que pedirles{{NLINE}}que esperen aquí{{NLINE}}por el momento...
+"Estamos investigando{{NLINE}}unos rumores de que {{NLINE}}alguien de la  {{NPAGE}}Aldea McNeil vendía{{NLINE}}alimentos en el {{NLINE}}mercado negro...   
+"Nadie podrá entrar{{NLINE}}ni salir de aquí{{NLINE}}hasta que la{{NPAGE}}investigación haya{{NLINE}}concluido..
+Garr{{NLINE}}"Parece que estamos{{NLINE}}atascados aquí...{{NPAGE}}Vayamos a ver qué{{NLINE}}está ocurriendo en la{{NLINE}}aldea, ¿eh? 
+"No se permitirá el {{NLINE}}paso hasta que McNeil{{NLINE}}llegue al castillo 
+"Paciencia, por favor...
+"Tenemos órdenes del {{NLINE}}Rey de continuar  {{NLINE}}vigilando la aldea   
+"¡Tenemos los ojos{{NLINE}}abiertos, Princesa! 
+"¿Está planeando{{NLINE}}continuar la{{NPAGE}}investigación, su{{NLINE}}Majestad? Por favor,{{NLINE}}tenga cuidado. 
+"¿Va a ir a investigar{{NLINE}}en Syn City?{{NPAGE}}¡Buena suerte!
+Teepo{{NLINE}}"Where are you going?{{NPAGE}}We can't go to Wyndia{{NLINE}}yet...Let's wait until{{NLINE}}we've really made a{{NPAGE}}name for ourselves{{NLINE}}first...right?
+Teepo{{NLINE}}"Where are you going?{{NPAGE}}We can't go to Wyndia{{NLINE}}yet...Let's wait until{{NLINE}}we've really made a{{NPAGE}}name for ourselves{{NLINE}}first...right?
+Teepo{{NLINE}}"Where are you going?{{NPAGE}}We can't go to Wyndia{{NLINE}}yet...Let's wait until{{NLINE}}we've really made a{{NPAGE}}name for ourselves{{NLINE}}first...right?
+Teepo{{NLINE}}"Where are you going?{{NPAGE}}We can't go to Wyndia{{NLINE}}yet...Let's wait until{{NLINE}}we've really made a{{NPAGE}}name for ourselves{{NLINE}}first...right?

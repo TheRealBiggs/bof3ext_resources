@@ -1,0 +1,37 @@
+"¡Oh! ¿Y de dónde has{{NLINE}}venido, mi pequeño  {{NLINE}}amigo?  
+"¡Oh! ¿Y de dónde has{{NLINE}}venido, mi pequeño  {{NLINE}}amigo?  
+"Ha sido una mala{{NLINE}}temporada para la{{NLINE}}cosecha... {{NPAGE}}No tengo muchas ganas{{NLINE}}de trabajar, así que{{NLINE}}me quedare aquí sentado{{NPAGE}}Hey, ¿sabes una cosa?{{NPAGE}}Puedes ver las esquinas{{NLINE}}y los lugares como {{NLINE}}éste dejando pulsado{{NPAGE}}el botón de Vista y{{NLINE}}usando los controles{{NLINE}}de Dirección
+"¿Sabías que el señor{{NLINE}}de esta aldea se{{NLINE}}llama McNeil?{{NPAGE}}Por eso la llaman{{NLINE}}la Aldea McNeil..{{NLINE}}simple, ¿verdad?
+"Bienve..¿eh?{{NLINE}}Oh, es sólo un niño..{{NPAGE}}¡Si no vas a comprar{{NLINE}}nada, sal de aquí!{{NPAGE}}¡Vamos, fuera!{{NLINE}}¡Shoo!
+"¡Aaah!... ¡Oh, qué{{NLINE}}susto me has dado!{{NPAGE}}Creí que Teepo{{NLINE}}venía a robarnos{{NLINE}}de nuevo...
+"A veces esos mocosos {{NLINE}}del Bosque Cedar {{NLINE}}vienen aquí y me {{NPAGE}}roban...No puedo ni {{NLINE}}echar una siesta... 
+"{{EFCTS}}Grrrrr{{EFCTE}}{{EFCTX,00}}{{NPAGE}}Pequeños gamberros...{{NLINE}}¿Buscáis problemas{{NLINE}}otra vez?
+"Aunque me paso el{{NLINE}}día aquí sentado como{{NLINE}}un vago...{{NPAGE}}Yo no voy por ahí{{NLINE}}robando cosas como{{NLINE}}vosotros...
+"Lo siento--no tengo{{NLINE}}nada para vosotros. {{NPAGE}}¡Ya no me queda nada!
+"¿Vosotros otra vez?{{NLINE}}Aquí no tenemos nada,{{NLINE}}¿me habéis oído?{{NPAGE}}¡Nada para vosotros,{{NLINE}}pequeños ladrones!{{NLINE}}¡Iros de aquí! 
+"¿Qué queréis? Aquí no{{NLINE}}hay nada que vosotros{{NLINE}}podáis robar..
+"¿Qué decís? ¿Queréis{{NLINE}}pasar la noche en{{NLINE}}la posada?
+"¿Hmm...? ¿Mt. Glaus?{{NPAGE}}¿Por qué queréis saber{{NLINE}}donde está? ¿Qué {{NLINE}}planeáis?  
+"Qué hambre tengo... {{NPAGE}}Quizás debería ir a {{NLINE}}trabajar un poco... 
+"¿Mt. Glaus? {{NPAGE}}Está al norte, justo{{NLINE}}tras el bosque... {{NPAGE}}¿Que dónde está el{{NLINE}}norte?{{PAUSE}} Creo que arriba{{NLINE}}a la izquierda
+"¡Hey!{{NPAGE}}En vez de andar{{NLINE}}por ahí todo el día{{NLINE}}buscando problemas..{{NPAGE}}¿Por qué no echáis{{NLINE}}una mano a la gente?
+"{{EFCTS}}¡Aaaaaaagh!{{EFCTE}}{{EFCTX,03}}{{NLINE}}¡Habéis vuelto!{{NPAGE}}¡Uf!{{NLINE}}¡No me deis esos{{NLINE}}sustos!
+"Así que queréis{{NLINE}}quedaros en la{{NLINE}}posada... {{NPAGE}}¿Quiénes os creéis que{{NLINE}}sois, gamberros...?
+{{TXTBX,05}}"¡Largo de aquí, {{NLINE}}ladrones! 
+{{TXTBX,05}}"¡Largo de aquí, {{NLINE}}ladrones! 
+{{TXTBX,05}}"¡Largo de aquí, {{NLINE}}ladrones! 
+{{TXTBX,03}}Teepo{{NLINE}}"¡Ja ja ja! ¡¡Nunca me{{NLINE}}cogerás!!  {{DURTN,48}}
+{{TXTBX,05}}Teepo{{NLINE}}"No hay manera, Rei.{{NPAGE}}Todos nos están {{NLINE}}esperando...  
+{{TXTBX,06}}Rei{{NLINE}}"Casi nadie tiene{{NLINE}}comida,{{NPAGE}}con la mala cosecha{{NLINE}}y todo eso...   {{NPAGE}}Hey, Teepo, mira{{NLINE}}esto...   
+{{TXTBX,05}}Teepo{{NLINE}}"¡Hey! ¡Ya te has{{NLINE}}despertado!  
+{{TXTBX,06}}Rei{{NLINE}}"¿No es esto el colmo?{{NPAGE}}Ahora tenemos otra{{NLINE}}boca que alimentar..
+{{TXTBX,05}}Teepo{{NLINE}}"¿Y si hacemos que nos{{NLINE}}ayude, Rei?  
+{{TXTBX,06}}Rei{{NLINE}}"Buena idea..{{NPAGE}}Pero antes tenemos que{{NLINE}}quitarle ese pijama{{NLINE}}y vestirle. 
+{{TXTBX,05}}Teepo{{NLINE}}"¡Vamos!{{NPAGE}}¡Te conseguiremos el{{NLINE}}material necesario!  
+"Quizás no hayamos{{NLINE}}podido robar nada{{NLINE}}de comida...{{NPAGE}}Pero creo que podré{{NLINE}}conseguirte armadura{{NLINE}}y armas.  
+...cerrado
+{{TXTBX,01}}Teepo{{NLINE}}"¡Eh, espera! ¿A dónde{{NLINE}}vas?{{NPAGE}}¡Vamos! ¡Vuelve aquí!{{NLINE}} 
+"Espera aquí, Ryu{{NPAGE}}¡Rei te conseguirá{{NLINE}}lo que necesitas en{{NLINE}}un momento!
+Rei{{NLINE}}"¡Agh! ¡Corred!
+Teepo{{NLINE}}"¿¿Eh??... ¿He dicho{{NLINE}}Ryu?   {{NPAGE}}{{PAUSE}}...{{PAUSE}}...¿Es ese{{NLINE}}tu nombre?
+Teepo{{NLINE}}"Caramba... ¿Cómo lo{{NLINE}}sabía?{{NPAGE}}¿Quizás lo he{{NLINE}}soñado...?

@@ -1,0 +1,62 @@
+Vous ne pouvez pas{{NLINE}}déchiffrer le sens des{{NLINE}}signes, mais vous avez{{NPAGE}}un sentiment bizarre{{NLINE}}à les regarder, vous{{NLINE}}les avez déjà vus..."
+Vous ne pouvez pas{{NLINE}}déchiffrer le sens des{{NLINE}}signes, mais vous avez{{NPAGE}}un sentiment bizarre{{NLINE}}à les regarder, vous{{NLINE}}les avez déjà vus..."
+Pour {{CHRTR}}, les signes{{NLINE}}sont trop difficiles{{NLINE}}à comprendre.
+{{TXTBX,05}}Garr{{NLINE}}"Dis, c'est l'endroit{{NLINE}}dont Deis parlait..."
+{{TXTBX,05}}Nina{{NLINE}}"Celui où nous{{NLINE}}devions venir?"
+{{TXTBX,05}}Rei{{NLINE}}"Mais il n'y{{NLINE}}a personne, non?"
+{{TXTBX,05}}Momo{{NLINE}}"C'est la grotte{{NLINE}}du volcan, pas vrai?"
+{{TXTBX,05}}Peco{{NLINE}}"...{{NPAGE}}Tu as vraiment cru{{NLINE}}que Peco dirait{{NLINE}}quelque chose?
+{{TXTBX,04}}"Te voilà, mon{{NLINE}}petit dragon!"
+{{TXTBX,06}}Deis{{NLINE}}"Pas d'inquiétude!{{NPAGE}}Voilà à quoi je{{NLINE}}ressemble, en fait.{{NPAGE}}Vous pensiez que{{NLINE}}je réapparaîtrais{{NLINE}}encore nue?"
+{{TXTBX,06}}Deis{{NLINE}}"La forme sous{{NPAGE}}laquelle je{{NLINE}}suis prisonnière{{NPAGE}}m'empêche d'utiliser{{NLINE}}pleinement mon{{NLINE}}pouvoir.{{CHOIC,0,1,C'est très dommage,Je t'aime bien, ainsi"}}
+{{TXTBX,06}}Deis{{NLINE}}"Bon, ça ne sert{{NLINE}}à rien.{{NPAGE}}Pour faire ce qui est{{NLINE}}à faire, il me faut{{NLINE}}mon pouvoir, non?"
+{{TXTBX,06}}Deis{{NLINE}}"Merci!{{NPAGE}}Tu sais vraiment{{NLINE}}parler à une{{NLINE}}dame."
+{{TXTBX,06}}Deis{{NLINE}}"Bon, puisque{{NLINE}}vous êtes tous là..."
+{{TXTBX,05}}Garr{{NLINE}}"Nous verrons Dieu{{NLINE}}ici?"
+{{TXTBX,06}}Deis{{NLINE}}"Mais non, idiot!{{NPAGE}}Je vais vous dire{{NLINE}}comment aller là-bas!"
+{{TXTBX,06}}Deis{{NLINE}}"Avant d'être {{NLINE}}emprisonnée, j'aurais{{NPAGE}}été capable de{{NLINE}}vous conduire là-bas{{NLINE}}moi-même.{{NPAGE}}Mais là je n'en ai{{NLINE}}plus la force."
+{{TXTBX,06}}Deis{{NLINE}}"D'accord, mon petit{{NLINE}}Ryu,{{NPAGE}}je vais ouvrir ton{{NLINE}}"Oeil",{{NPAGE}}afin que tu voies le{{NLINE}}chemin par toi-même."
+{{TXTBX,06}}Deis{{NLINE}}"Ça pourrait faire un{{NLINE}}peu mal.{{NPAGE}}Tu dois juste serrer{{NLINE}}les dents à{{NLINE}}cet instant-là."
+{{TXTBX,81}} {{NLINE}}   Mon ...Ryu...{{DURTN,48}}
+{{TXTBX,06}}Deis{{NLINE}}"Ça, Ryu,{{NLINE}}ça s'appelle Prana,{{NPAGE}}l'Oeil de Dieu.{{NLINE}}Si tu suis la lumière,{{NLINE}}tu trouveras le dieu{{NPAGE}}qui a engagé les{{NLINE}}gardiens pour anéantir{{NLINE}}ton peuple."
+{{TXTBX,05}}Garr{{NLINE}}"Au nord?"
+{{TXTBX,06}}Deis{{NLINE}}"Très, très loin{{NLINE}}vers le nord,{{NPAGE}}au-delà de l'océan."
+{{TXTBX,06}}Deis{{NLINE}}"A vous de voir comment{{NLINE}}y parvenir. Je ne peux{{NPAGE}}pas le faire pour vous.{{NLINE}}C'est tout ce que{{NLINE}}je peux faire."
+{{TXTBX,06}}Deis{{NLINE}}"Alors c'est à toi,{{NLINE}}Ryu.{{NPAGE}}Bonne chance!"
+{{TXTBX,06}}Deis{{NLINE}}"Garr, veille{{NLINE}}bien sur lui, tu veux.{{NPAGE}}Veille à ce qu'il ne{{NLINE}}lui arrive rien,{{NLINE}}d'accord?"
+Garr{{NLINE}}"Je jure sur la vie de{{NLINE}}la race que j'ai{{NPAGE}}prise qu'il ne{{NLINE}}lui arrivera{{NLINE}}rien."
+{{TXTBX,06}}Deis{{NLINE}}"Peuh!{{NPAGE}}On dirait que je{{NLINE}}vieillis quand{{NPAGE}}quelque chose me{{NLINE}}paralyse comme ça!"
+{{TXTBX,06}}Deis{{NLINE}}"Tu dois sentir{{NLINE}}ton âge, toi aussi,{{NPAGE}}ma soeur."
+{{TXTBX,05}}Nina{{NLINE}}"Ryu! Garr!"
+{{TXTBX,05}}Nina{{NLINE}}"D'abord Ryu,{{NPAGE}}puis toi, Garr! Vous{{NLINE}}avez tout simplement{{NLINE}}disparu! J'ai eu peur!{{NPAGE}}Que s'est-il passé?{{NLINE}}Vous avez vu Deis? Vous{{NLINE}}avez rencontré Dieu?"
+{{TXTBX,06}}Garr{{NLINE}}"Dieu est très loin,{{NLINE}}au-delà de l'océan."
+{{TXTBX,06}}Garr{{NLINE}}"Nous aurons bien{{NLINE}}besoin d'un navire."
+Vous pouvez utiliser{{NLINE}}celui-là pour vous{{NLINE}}rendre chez Deis.{{NPAGE}}Vous voulez aller{{NLINE}}trouver Deis?{{CHOIC,5,0,Oui,Non}}
+Vous pouvez utiliser{{NLINE}}celui-là pour vous{{NLINE}}rendre chez Deis. Mais{{NPAGE}}elle doit avoir{{NLINE}}besoin de calme.
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Tu vas bien finir{{NLINE}}par rencontrer Dieu.{{NPAGE}}Il faut décider ce que{{NLINE}}tu feras, quand tu le{{NLINE}}rencontreras, Ryu!"
+"Juste encore un{{NLINE}}peu! Tiens bon!"
+"Ryu, mon gars,{{NLINE}}Tu es devenu un VRAI{{NLINE}}homme, n'est-ce pas?{{NPAGE}}Tu ne devrais pas{{NLINE}}avoir de problèmes{{NLINE}}avec le désert, non?"
+"Tu as réussi à{{NLINE}}traverser l'océan, hm?{{NPAGE}}Quel esprit combattif!{{NLINE}}Continue ainsi!"
+"Regarde comme{{NLINE}}je suis lasse!{{NPAGE}}Tu ne t'en vas pas{{NLINE}}non plus, dis?"
+Revenez{{NLINE}}me rendre visite!{{NLINE}}Bonne chance!
+"Voyons, que faites-{{NLINE}}vous ici? Je vous ai{{NLINE}}donc tant manqué?"
+Vous voulez dire{{NLINE}}qu'on me veut comme{{NLINE}}professeur?{{NPAGE}}D'accord, mais à une{{NLINE}}seule condition: vous{{NLINE}}m'appellerez Madame.{{CHOIC,1,1,Oui, Madame,Oui, noble dame!}}
+Un moment!{{NLINE}}Vous êtes déjà{{NLINE}}tous mes élèves!
+Vous plaisantez?{{NPAGE}}Vous pensez que vous{{NLINE}}n'avez rien à apprendre{{NLINE}}de moi?{{CHOIC,2,0,Oui,Non}}
+Alors, où est mon{{NLINE}}élève, hm?
+"Ho, ho, ho, ho, ho!{{NPAGE}}Bien, {{PRMTR,0}},{{NLINE}}tu peux devenir mon{{NLINE}}élève!{{NPAGE}}Mais tu dois savoir que{{NLINE}}je suis une noble dame{{NLINE}}puissante! Hohohoho!"
+"Quelqu'un d'autre{{NLINE}}veut-il devenir mon{{NLINE}}élève?{{CHOIC,3,0,Oui,Non}}
+"Bon, {{PRMTR,0}},{{NLINE}}tu peux partir. Tu{{NLINE}}dois vraiment être{{NPAGE}}particulier, pour{{NLINE}}ne plus vouloir{{NLINE}}être mon élève!"
+"Je n'imagine pas que{{NLINE}}quelqu'un d'autre{{NLINE}}puisse vouloir{{NPAGE}}arrêter,{{NLINE}}non?{{CHOIC,4,1,Si,Non, jamais!}}
+Hmmmm,{{NLINE}}tu t'es{{NLINE}}appliqué.{{NPAGE}}Je crois que je{{NLINE}}devrais te donner{{NLINE}}une récompense.{{NPAGE}}Bon, je te{{NLINE}}donne ça!{{NPAGE}}{{PRMTR,0}} a appris le{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}} dicton!
+Qui veut devenir apprenti?
+Qui ne veut plus être apprenti?
+Ça va     ?               Oui Non
+Tu veux arrêter?          Oui Non

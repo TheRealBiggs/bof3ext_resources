@@ -1,0 +1,53 @@
+ {{NLINE}}Werde üben werde{{NLINE}}üben.{{NLINE}}Ich werde üben!
+{{TXTBX,81}} {{NLINE}}      Diese Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die zweite Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die dritte Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die vierte Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}    Die fünfte Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die sechste Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die siebte Nacht.{{DURTN,48}}
+{{TXTBX,81}} {{NLINE}}   Die letzte Nacht.{{DURTN,48}}
+{{TXTBX,05}}Beyd:{{NLINE}}"Danke für's Warten.{{NPAGE}}Es müßte uns hier{{NLINE}}niemand stören."
+{{TXTBX,05}}Beyd:{{NLINE}}"Laßt uns anfangen!{{NPAGE}}Könntest Du mir bitte{{NLINE}}die Ausrüstung geben,{{NLINE}}die Du für mich hast?"
+{{TXTBX,05}}Beyd:{{NLINE}}"Okay, es sieht alles{{NLINE}}in Ordnung aus.{{NPAGE}}Laß es mich wissen,{{NLINE}}wenn Du bereit bist{{NLINE}}anzufangen."
+"Bist Du bereit?"{{CHOIC,0,2,Noch nicht.,Wie geht das?,{{COLRS,2}}Los geht's!{{COLRE}},Beyds Ausrüst. ändern.,Das Team ändern.,Das Training abbrechen.}}
+"Okay, ich warte,{{NLINE}}bis Du bereit bist."
+"Okay, dann erkläre ich,{{NLINE}}wie es geht."{{CHOIC,1,0,Okay,Später}}
+"Komm' und fang' mich!"
+"Du willst mir eine neue{{NLINE}}Ausrüstung geben?"
+"Ich soll einen{{NLINE}}anderen Trainings-{{NLINE}}partner kriegen?"
+"Das Training beenden?{{NPAGE}}W-w-{{PAUSE}}warum? Wir haben{{NLINE}}nicht mal angefangen!{{NPAGE}}Willst Du das Training{{NLINE}}wirklich beenden?"{{CHOIC,2,0,Ja,Nein}}
+"Oh, {{PAUSE}}gut,{{NPAGE}}das war's dann für{{NLINE}}heute nacht.{{NPAGE}}Ich sehe Dich morgen{{NLINE}}nacht wieder."
+{{TXTBX,06}}Beyd:{{NLINE}}"Hm, {{PAUSE}}ohne Ausrüstung{{NLINE}}kann ich nicht üben.{{NPAGE}}Ich kann mit allem um-{{NLINE}}gehen, was Ryu kann.{{NPAGE}}Laß es mich wissen,{{NLINE}}sobald Du eine Ausrü-{{NLINE}}stung für mich hast."
+"Ich hätte gern eine{{NLINE}}Ausrüstung. Beim{{NPAGE}}Training können wir sie{{NLINE}}verändern. Doch brauche{{NPAGE}}ich zum Anfangen erst{{NLINE}}Schwert und Rüstung."{{CHOIC,3,1, Beyd ausrüsten., Keine Ausrüstung da!}}
+Beyd:{{NLINE}}"Wie? Habe ich Dir{{NLINE}}nicht 1000 Zenny ge-{{NPAGE}}geben? Oh, {{PAUSE}}okay,{{NLINE}}hier sind nochmals{{NLINE}}1000 Zenny.{{NPAGE}}Bitte besorg' mir{{NLINE}}bis morgen abend{{NLINE}}eine Rüstung, ja?"
+Du hast 1000 Zenny!
+Beyd:{{NLINE}}"W-w-w-w-{{PAUSE}}was!{{NPAGE}}Ich habe kein Geld{{NLINE}}mehr! Kannst Du{{NPAGE}}mir nicht etwas mit{{NLINE}}den 2000 Zennies, die{{NLINE}}ich Dir gab, besorgen?"
+{{TXTBX,06}}Beyd:{{NLINE}}"Und so geht es!{{NPAGE}}Zunächst zur Verbesse-{{NLINE}}rung meiner {{COLRS,2}}Abwehr{{COLRE}}."
+{{TXTBX,06}}Beyd:{{NLINE}}"Greif' mich während der{{NLINE}}Verteidigung an! So!"
+{{TXTBX,06}}Beyd:{{NLINE}}"Meine Verteidigung{{NLINE}}steigt mit der {{COLRS,2}}Anzahl{{COLRE}}{{NPAGE}}der Angriffe{{NLINE}}auf mich. Weil ich{{NPAGE}}anfangs nicht sehr{{NLINE}}viele SP habe, werde{{NLINE}}ich mich stärker{{NPAGE}}verteidigen. Sieh' also{{NLINE}}zu, daß Du an mir{{NLINE}}dran bleibst, okay?"
+{{TXTBX,06}}Beyd:{{NLINE}}"Wenn ich angreife und{{NLINE}}treffe, steigt meine{{NPAGE}}{{COLRS,2}}Kraft{{COLRE}}. Wie stark{{NLINE}}sie steigt, bestimmt der{{NLINE}}{{COLRS,2}}Schaden{{COLRE}}, den ich{{NPAGE}}anrichte. Ich kämpfe im-{{NLINE}}mer mit der Person mit{{NLINE}}der {{COLRS,2}}wenigsten Kraft{{COLRE}}."
+{{TXTBX,06}}Beyd:{{NLINE}}"Je nach dem Ausmaß{{NLINE}}des Schadens, den ich{{NPAGE}}anrichte, steigen{{NLINE}}meine {{COLRS,2}}Maximum SP{{COLRE}}."
+{{TXTBX,06}}Beyd:{{NLINE}}"Ich kann während des{{NLINE}}Kampfs gesunden. Also{{NPAGE}}versuche, den Kampf{{NLINE}}möglichst in die{{NLINE}}Länge zu ziehen.{{NPAGE}}Das ist der schnellste{{NLINE}}und beste Weg für mich,{{NLINE}}an Stärke zu gewinnen."
+{{TXTBX,06}}Beyd:{{NLINE}}"Die Trainingsphase ist{{NLINE}}vorbei, wenn die Skala{{NPAGE}}{{COLRS,2}}Restrunden{{COLRE}} auf dem{{NLINE}}Bildschirm '0'{{NLINE}}anzeigt oder..."
+{{TXTBX,06}}Beyd:{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Ihr alle{{NLINE}}oder ich k.o. sind."
+{{TXTBX,06}}Beyd:{{NLINE}}"Und, hast Du{{NLINE}}alles begriffen?{{NPAGE}}Sag' bescheid, wenn{{NLINE}}Du bereit bist{{NLINE}}anzufangen."
+Beyd:{{NLINE}}"Das wär's dann{{NLINE}}für heute abend.{{NPAGE}}Die Resultate von{{NLINE}}heute abend..."
+Beyd:{{NLINE}}"Ich muß stärker{{NLINE}}werden, damit{{NPAGE}}ich vor Zig zum{{NLINE}}Leuchtturm gehen und{{NLINE}}ihn instand setzen{{NPAGE}}kann. Bis morgen{{NLINE}}abend!"
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"Wir sind hier, um zu{{NPAGE}}entscheiden, wer den{{NLINE}}Leuchtturm repariert:{{NLINE}}Beyd oder der Chef."
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"Hör' zu! {{PAUSE}}Das ist ein{{NLINE}}Duell, klar?{{NPAGE}}Bleib' ganz ruhig, okay?{{NLINE}}Einfach da stehenblei-{{NLINE}}ben und zuschauen!"
+{{COLRS,4}}Wir könnten damit{{COLRE}}{{NLINE}}{{COLRS,4}}durchkommen,{{COLRE}} {{COLRS,4}}Beyd{{COLRE}}{{NLINE}}{{COLRS,2}}heimlich{{COLRE}} {{COLRS,4}}zu helfen,{{COLRE}} {{COLRS,4}}ja?{{COLRE}}
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"Auf die Plätze,{{NLINE}}fertig, los!{{NPAGE}}Kämpft!"
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"He! Was habe ich{{NLINE}}Dir denn gesagt!?{{NPAGE}}Einmischen ist nicht!{{NLINE}}Jetzt müssen wir von{{NLINE}}vorne anfangen. Mist!"
+{{COLRS,4}}Huups! Das war etwas{{COLRE}}{{NLINE}}{{COLRS,4}}zu auffällig...{{COLRE}}{{NPAGE}}{{COLRS,4}}Wir müssen warten,{{COLRE}}{{NLINE}}{{COLRS,4}}bis Zig{{COLRE}}{{NLINE}}{{COLRS,2}}woanders{{COLRE}} {{COLRS,2}}hinschaut.{{COLRE}}
+Tsunekichi:{{NLINE}}"Halt!{{NLINE}}Der Sieger ist...Zig!{{NPAGE}}Ich wußte, Du würdest{{NLINE}}gewinnen, Chef!"
+{{COLRS,4}}Beyd hat verloren.{{COLRE}}{{NPAGE}}{{COLRS,4}}Wir müssen mehr{{COLRE}}{{NLINE}}{{COLRS,4}}trainieren und es{{COLRE}}{{NLINE}}{{COLRS,4}}erneut versuchen.{{COLRE}}
+{{TXTBX,06}}Beyd:{{NLINE}}"Ich...{{PAUSE}}{{PAUSE}}bin Sieger!"
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"Oh nein, Chef! Das{{NPAGE}}kann nicht sein! Wie{{NLINE}}kann der große Zig{{NLINE}}gegen Beyd verlieren?"
+{{TXTBX,06}}Shadis:{{NLINE}}"Beyd,{{NPAGE}}bist Du okay? Schau'{{NLINE}}Dich mal an! Du bist{{NLINE}}ganz zerschunden."
+{{TXTBX,06}}Beyd:{{NLINE}}"Hättest Du mir{{NLINE}}nicht...{{PAUSE}}geholfen,{{NPAGE}}hätte ich Zig nicht{{NLINE}}besiegen können!"
+{{TXTBX,06}}Beyd:{{NLINE}}"Oh, klar! Weil Du{{NPAGE}}mir geholfen hast,{{NLINE}}konnte ich Zig be-{{NPAGE}}zwingen,{{NLINE}}{{CHRTR}}. Doch..."
+{{TXTBX,06}}Beyd:{{NLINE}}"Wenn ich nichts{{NLINE}}unternommen hätte,{{NPAGE}}wäre nichts{{NLINE}}passiert."
+{{TXTBX,06}}Beyd:{{NLINE}}"Shadis, ich möchte{{NLINE}}Dir behilflich sein.{{NPAGE}}Wir sollten uns beide{{NLINE}}um die Gilde kümmern."
+{{TXTBX,05}}Tsunekichi:{{NLINE}}"Chef! Chef!{{NPAGE}}Hast Du das gehört!?{{NLINE}}Chef! Chef! Wach{{NLINE}}auf, Chef!"
+{{TXTBX,06}}Beyd:{{NLINE}}"Danke. Vielen,{{NLINE}}vielen Dank.{{NPAGE}}Ich weiß nicht, was{{NLINE}}als nächstes kommt,{{NPAGE}}aber Shadis und ich{{NLINE}}werden schon alles{{NLINE}}zusammen regeln!"

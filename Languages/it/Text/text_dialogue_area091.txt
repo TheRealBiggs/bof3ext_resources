@@ -1,0 +1,23 @@
+Meryleep{{NLINE}}"Ragazzi, che paura!{{NPAGE}}Pensavo di morire!{{NPAGE}}Dovrete fare ammenda{{NLINE}}per questo!{{NPAGE}}Vorrei…{{PAUSE}} vorrei… che{{NLINE}}recuperaste la mia{{NLINE}}{{COLRS,2}}Fiorgemma{{COLRE}}!{{NPAGE}}Mi è stata rubata da un{{NLINE}}brutto corvaccio!{{NPAGE}}Se lo farete vi darò una{{NLINE}}ricompensa, ok?
+"Cosa? Avete già trovato{{NLINE}}la {{COLRS,2}}Fiorgemma{{COLRE}}?{{NLINE}}Allora datemela!{{CHOIC,0,0,Ok,No}}
+Meryleep{{NLINE}}"Vi stavo aspettando!{{NPAGE}}Ero così annoiata che{{NLINE}}pensavo di morire!{{NPAGE}}Ragazzi, avete trovato{{NLINE}}la {{COLRS,2}}Fiorgemma{{COLRE}}?{{CHOIC,0,0,Sì,No}}
+Meryleep{{NLINE}}"Vi stavo aspettando!{{NPAGE}}Ero così annoiata che{{NLINE}}pensavo di morire!{{NPAGE}}Ragazzi, avete trovato{{NLINE}}la {{COLRS,2}}Fiorgemma{{COLRE}}?{{CHOIC,0,0,Sì,No}}
+Ragazzi, avete trovato{{NLINE}}la {{COLRS,2}}Fiorgemma{{COLRE}}?{{CHOIC,0,0,Sì,No}}
+Evvivaaaa!{{NLINE}}Grazie mille!{{NPAGE}}Adesso vi svelerò un{{NLINE}}segreto…{{NLINE}}{{NPAGE}}Se diventerete nostri{{NLINE}}apprendisti, la vostra{{NLINE}}{{COLRS,3}}Agilità{{COLRE}} aumenterà!
+Uff!{{NLINE}}Non è vero…{{NLINE}}Non ce l'avete!{{NPAGE}}Ciao ciao!
+Ciao ciao!
+Meryleep{{NLINE}}"Stavamo aspettando che{{NLINE}}arrivaste!
+Ci sono così tante cose{{NLINE}}che possiamo mostrarvi!{{CHOIC,1,0,Mostracele,Non ora}}
+Eh? Sembra che già tutti{{NLINE}}voi stiate imparando i{{NLINE}}nostri segreti…!
+Eh? Stai dicendo che non{{NLINE}}ti interessano più i nostri{{NLINE}}segreti?{{CHOIC,2,0,Non più,Sì}}
+Vuoi dire che non sei più{{NLINE}}interessato ai nostri{{NLINE}}segreti!?{{NPAGE}}Che maleducato!
+"Va bene, mostreremo a{{NLINE}}{{PRMTR,0}} i nostri segreti!
+Qualcun altro vuole{{NLINE}}conoscere i nostri{{NLINE}}segreti?{{CHOIC,3,0,Sì,No}}
+"Mi spiace! {{PRMTR,0}} non{{NLINE}}ha bisogno di conoscere{{NLINE}}altri segreti! Peccato!
+Qualcun altro pensa di{{NLINE}}non aver più bisogno dei{{NLINE}}nostri segreti?{{CHOIC,4,0,Sì,No}}
+Sembra che {{PRMTR,0}} abbia{{NLINE}}imparato già molti{{NLINE}}segreti…{{NPAGE}}Ma eccone un altro!{{NPAGE}}{{PRMTR,0}} impara{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Chi diventerà mio apprendista?
+Chi vuole smettere?
+Va bene?SìNo
+Vuoi smettere?SìNo
+Una sorgente luccicante{{NLINE}}che si dice essere la{{NLINE}}casa delle fate.

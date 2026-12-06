@@ -1,0 +1,97 @@
+{{TXTBX,04}}Rei:{{NLINE}}"Teepo! Ryu!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Rei{{NLINE}}!"
+{{TXTBX,06}}Rei:{{NLINE}}"Scheint alles nach{{NLINE}}Plan gelaufen zu sein.{{NPAGE}}Wie war es drinnen?{{NLINE}}Irgendwelchen Ⅰrger?"
+{{TXTBX,06}}Rei:{{NLINE}}"Nun,...ich wäre rein-{{NLINE}}gekommen, um Dir zu{{NPAGE}}helfen, aber ich mußte{{NLINE}}erst etwas finden."
+{{TXTBX,05}}Teepo:{{NLINE}}"Es war ziemlich gru-{{NPAGE}}selig, da gab es viele{{NLINE}}Geister und so.{{NPAGE}}Aber ich denke, für{{NLINE}}einen Deiner Pläne{{NLINE}}lief es recht gut."
+{{TXTBX,06}}Rei:{{NLINE}}"Danke, ich denke...{{NPAGE}}Nun müssen wir{{NLINE}}dorthin kommen,{{NPAGE}}aber erst mußt Du{{NLINE}}mir helfen, etwas{{NLINE}}zu finden."
+{{TXTBX,05}}Teepo:{{NLINE}}"Du meinst das hier?"
+{{TXTBX,05}}Rei:{{NLINE}}"Hey! Das ist{{NLINE}}mein Seil!"
+{{TXTBX,03}}Teepo:{{NLINE}}"Wir haben es auf dem{{NLINE}}Dach gefunden. Ob{{NPAGE}}Rei wohl unbeschadet{{NLINE}}entkommen konnte?"
+{{TXTBX,03}}Teepo:{{NLINE}}"Schau'! Da, auf{{NLINE}}dem anderen Dach!"
+{{TXTBX,04}}Teepo:{{NLINE}}"Da steigt Rauch{{NLINE}}aus dem Kamin!{{NPAGE}}Dort muß McNeil{{NLINE}}sein!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Wie kommen wir{{NLINE}}dorthin?{{NPAGE}}Die Türen sind alle{{NLINE}}verschlossen.{{NPAGE}}Sehen wir uns um,{{NLINE}}es muß einen Weg{{NLINE}}geben."
+{{TXTBX,06}}Teepo:{{NLINE}}"Das dachte ich{{NLINE}}mir.{{NPAGE}}Beinahe witzig, so auf{{NLINE}}dem Dach gestrandet{{NLINE}}zu sein."
+{{TXTBX,05}}Teepo:{{NLINE}}"Rei!?"{{DURTN,32}}
+{{TXTBX,03}}Teepo:{{NLINE}}"Woah! Hast Du das{{NLINE}}gesehen? Echt cool!{{NPAGE}}Ob er das wohl mit{{NLINE}}Absicht getan hat?"
+{{TXTBX,05}}Rei:{{NLINE}}"Das war knapp.{{NLINE}}Ich werde einfach so{{NPAGE}}tun, als ob ich es{{NLINE}}mit Absicht gemacht{{NLINE}}hätte. Das ist's!"
+{{TXTBX,06}}Teepo:{{NLINE}}"Das war echt cool,{{NLINE}}Rei.{{NPAGE}}Und ich dachte schon,{{NLINE}}Du würdest uns die{{NLINE}}ganze harte Arbeit{{NPAGE}}machen lassen.{{NLINE}}{{COLRS,2}}Geister bekämpfen{{COLRE}}.{{NPAGE}}Während Du auf dem Dach{{NLINE}}{{COLRS,2}}es Dir gutgehen läßt{{COLRE}}{{NPAGE}}und {{COLRS,2}}Dir eine schöne{{COLRE}}{{NLINE}}{{COLRS,2}}Zeit machst{{COLRE}}."
+{{TXTBX,05}}Rei:{{NLINE}}"Hey, wenn es hart{{NLINE}}auf hart kommt...{{NPAGE}}Ich bin da, ja?"
+{{TXTBX,06}}Teepo:{{NLINE}}"Und dann einen{{NPAGE}}{{COLRS,2}}Salto{{COLRE}} wie diesen{{NLINE}}bringen!{{NPAGE}}Sei vorsichtig, daß{{NLINE}}Du Dich jetzt nicht{{NPAGE}}durch zu harte Arbeit{{NLINE}}verletzt, Rei!"
+{{TXTBX,05}}Rei:{{NLINE}}"Ok, ok, tut mir leid,{{NLINE}}Teepo.{{NPAGE}}Ich wußte nicht, daß{{NLINE}}Du alleine Geister{{NLINE}}bekämpfen mußtest.{{NPAGE}}Da, ich sagte, es{{NLINE}}tut mir leid, machst{{NLINE}}Du Dich jetzt locker?"
+{{TXTBX,04}}Ein Frauenschrei!?
+{{TXTBX,06}}"Oh, Mann!{{NLINE}}Was tun Sie,{{NLINE}}Herr McNeil?"{{DURTN,48}}
+{{TXTBX,05}}"Komm' zurück,{{NLINE}}Du Zimmzicke.{{NLINE}}Hi hi hi hi."{{DURTN,32}}
+{{TXTBX,06}}"Tee hi."{{DURTN,32}}
+{{TXTBX,06}}Rei:{{NLINE}}"Oh, Bruder...{{PAUSE}}{{NPAGE}}Schlägt das nicht{{NLINE}}alles?"
+{{TXTBX,05}}McNeil:{{NLINE}}"{{EFCTS}}W..w..wer seid Ihr?{{EFCTE}}"{{EFCTX,02}}
+Teepo:{{NLINE}}"Wen kümmert es,{{NLINE}}wer wir sind?{{NPAGE}}Wir wollen alles{{NLINE}}Geld zurück, das{{NLINE}}Du geklaut hast!"
+{{TXTBX,05}}Frau:{{NLINE}}"{{EFCTS}}Iiiih!{{EFCTE}}{{EFCTX,03}}{{NPAGE}}Ich habe damit{{NLINE}}nichts zu tun! Haltet{{NLINE}}mich da raus!"
+{{TXTBX,05}}McNeil:{{NLINE}}"Z-zurückfordern?{{NPAGE}}W-was meint Ihr?{{NLINE}}Ich habe bloß..."
+Rei:{{NLINE}}"Nun kommen Sie{{NLINE}}schon, Herr McNeil.{{NPAGE}}Sie haben die Dörfler{{NLINE}}um ihr Geld geprellt,{{NLINE}}damit Sie Ihren Spaß{{NPAGE}}haben konnten.{{NLINE}}Oder etwa nicht?!"
+{{TXTBX,81}}         Genug.{{NLINE}} Sie sind eine Schande{{NLINE}}    für die McNeils.
+Teepo:{{NLINE}}"Das sind sie, Rei!{{NPAGE}}Dies sind die Geister,{{NLINE}}die ich tötete, die{{NLINE}}der alten McNeils!"
+{{TXTBX,81}}  Hmpf!{{PAUSE}} Du hast uns{{NLINE}} {{NLINE}}   einmal überrascht.{{NPAGE}}  Aber das war damals.{{NLINE}} {{NLINE}}    Nun mußt Du Dich{{NPAGE}}    uns stellen und{{NLINE}}  nicht dieser Ausrede{{NLINE}}   von einem McNeil!
+{{TXTBX,81}} {{NLINE}}   Spüre unseren Zorn!
+{{TXTBX,05}}McNeil:{{NLINE}}"{{EFCTS}}Waaaaaaaaah!{{EFCTE}}{{EFCTX,02}}{{NPAGE}}W-w-w-was ist los!?{{NLINE}}I-i-ich habe bloß...{{NLINE}}Ich habe nie...{{EFCTS}}yikes{{EFCTE}}."{{EFCTX,02}}
+Rei:{{NLINE}}"Nimm es locker,{{NLINE}}alter Mann.{{NPAGE}}Das waren Deine{{NLINE}}Ahnen.{{NPAGE}}Wir wollen nur{{NLINE}}Dein Geld, ok?"
+{{TXTBX,06}}Teepo:{{NLINE}}"Du bist etwas{{NLINE}}taub, oder?{{NPAGE}}Mach' hinne, und zeig'{{NLINE}}uns, wo das Geld{{NLINE}}ist!"
+{{TXTBX,05}}McNeil:{{NLINE}}"D-das Geld ist{{NLINE}}da drüben.{{NPAGE}}B-b-bitte tötet{{NLINE}}mich nicht.{{NLINE}}Oh, b-b-bitte..."
+{{TXTBX,03}}Teepo:{{NLINE}}"Hey, Ryu!{{NPAGE}}Komm' und sieh' Dir{{NLINE}}all' diese Kohle an!"
+{{TXTBX,05}}Frau:{{NLINE}}"Du Schwächling! Was{{NPAGE}}für ein Trottel. Die{{NLINE}}Räuber sind wesentlich{{NLINE}}männlicher als Du!"
+{{TXTBX,05}}McNeil:{{NLINE}}"Ha, ha, ha,{{NPAGE}}ha, ha, ha, ha.{{NPAGE}}Wartet nur...{{NLINE}}Mal sehen, wer{{NLINE}}als Letzter lacht.{{NPAGE}}Ihr kleinen Gören."
+{{TXTBX,81}}McNeil:{{NLINE}}"Ich zeige Euch, wer{{NLINE}}hier die Macht hat."{{DURTN,48}}
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Es ist ein {{NLINE}}{{COLRS,2}}Enterhaken{{COLRE}}.{{NPAGE}}Du könntest ihn be-{{NLINE}}nutzen, um auf das{{NLINE}}andere Dach zu kommen.
+Teepo:{{NLINE}}"Ryu...{{NPAGE}}Du weißt, daß wir dort{{NLINE}}von alleine nicht{{NLINE}}hinkommen können."
+Teepo:{{NLINE}}"Was macht der{{NPAGE}}Enterhaken hier{{NLINE}}an so einem Ort?"
+Rei:{{NLINE}}"Keine Sorge.{{NPAGE}}Hiermit sind wir{{NLINE}}im Nu dort{{NLINE}}drüben!"
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.
+Es gibt keinen Weg,{{NLINE}}dies zu öffnen.

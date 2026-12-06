@@ -1,0 +1,107 @@
+{{TXTBX,06}}"Hé toi, {{PAUSE}}tu sors{{NLINE}}juste d'ici?"
+{{TXTBX,06}}"Hé toi, {{PAUSE}}tu sors{{NLINE}}juste d'ici?"
+{{TXTBX,06}}"C'est quoi?"
+"Entrez! Il{{NLINE}}faut fêter ça!"
+{{TXTBX,05}}"Faites comme{{NLINE}}chez vous.{{NPAGE}}Je m'appelle Griol,{{NLINE}}l'ancien du village."
+{{TXTBX,05}}Griol{{NLINE}}"Nous sommes tous{{NPAGE}}comme toi.{{NLINE}}Nous sommes tous de la{{NLINE}}race, Maître Ryu."
+{{TXTBX,05}}Griol{{NLINE}}"Pas de panique,{{NLINE}}Gardien, nous avons{{NPAGE}}perdu nos forces et{{NLINE}}fui pendant la{{NLINE}}Grande Guerre."
+Garr{{NLINE}}"Afin que nous autres,{{NLINE}}gardiens, nous ne vous{{NPAGE}}retrouvions pas"
+{{TXTBX,06}}Vieille femme{{NLINE}}"Hihihi, exact!!!{{NPAGE}}Tout a été prévu{{NLINE}}pour ce moment!"
+{{TXTBX,06}}"Ce moment?{{NLINE}}Que veux-tu dire?"
+Griol{{NLINE}}"Vous le{{NLINE}}verrez bien assez tôt!"
+{{TXTBX,05}}Griol{{NLINE}}"En attendant,{{NLINE}}reposez-vous{{NPAGE}}et mettez-vous à{{NLINE}}l'aise avec vos amis,{{NLINE}}Prince des dragons!"
+{{TXTBX,06}}Vieille femme{{NLINE}}"Mangez cette viande!{{NLINE}}Elle vous redonnera{{NPAGE}}la force que la{{NLINE}}chaleur du désert{{NLINE}}a épuisée!"
+"Nous attendions votre{{NLINE}}venue, Ryu,{{NLINE}}Prince des dragons.{{NPAGE}}Elle nous avait été{{NLINE}}prédite depuis{{NLINE}}des générations."
+{{TXTBX,04}}"Après notre défaite{{NLINE}}nos ennemis,{{NLINE}}ont voulu nous effacer{{NPAGE}}de la surface de la{{NLINE}}terre. Pour survivre,{{NLINE}}nous avons dû aban-{{NPAGE}}donner notre force,{{NLINE}}nous l'avons fait, sinon{{NPAGE}}il fallait vivre dans{{NLINE}}la clandestinité!"
+{{TXTBX,06}}"Nos frères sont{{NLINE}}cachés dans la{{NLINE}}cachette souterraine.{{NPAGE}}Beaucoup ont plongé{{NLINE}}dans un profond sommeil{{NLINE}}en concevant un enfant.{{NPAGE}}Ils ont dormi en{{NLINE}}attendant le jour de{{NLINE}}la résurrection de la{{NPAGE}}race."
+"Et maintenant le{{NLINE}}jour est venu!{{NPAGE}}Le Prince est{{NLINE}}réveillé!"
+{{TXTBX,05}}"Ryu, Vous êtes allés{{NLINE}}à Dragnier, la ville{{NLINE}}oubliée de la race!"
+{{TXTBX,05}}"Appelez ça le destin{{NLINE}}si vous le voulez.{{NPAGE}}Nous pourrons vous{{NLINE}}montrer où se trouve{{NLINE}}ce que vous cherchez!{{NPAGE}}Où se trouve votre{{NLINE}}ennemie, la déesse{{NLINE}}Myria."
+{{TXTBX,05}}"Ryu, Vous devez{{NLINE}}recouvrer votre{{NLINE}}vraie force! Vous{{NPAGE}}devez rencontrer...{{PAUSE}}{{NLINE}}la déesse.{{PAUSE}}..."
+"Ryu,{{NLINE}}Etes-vous réveillés?"
+{{TXTBX,05}}Vieille femme{{NLINE}}"Ryu,{{NPAGE}}Vous vous êtes endormis{{NLINE}}après le festin.{{NPAGE}}Si vous cherchez vos{{NLINE}}camarades, ils sont{{NLINE}}tous dehors."
+"Le voyage jusqu'ici{{NLINE}}a dû être{{NLINE}}fatigant!"
+{{TXTBX,05}}Rei{{NLINE}}"Voyez qui se réveille!"
+{{TXTBX,05}}Rei{{NLINE}}"La race est vraiment{{NLINE}}étonnante! Qui aurait{{NPAGE}}cru qu'elle aurait{{NLINE}}survécu dans ce{{NLINE}}lieu abandonné{{NPAGE}}des dieux"
+{{TXTBX,05}}Rei{{NLINE}}"Je me demande{{NLINE}}comment Garr{{NPAGE}}se sent maintenant?"
+{{TXTBX,05}}Rei{{NLINE}}"...dans une{{NLINE}}ville, remplie de{{NPAGE}}gens qui étaient{{NLINE}}ses ennemis."
+{{TXTBX,05}}Rei{{NLINE}}"Il est là-bas.{{NLINE}}Il a l'air déprimé.{{NPAGE}}Essayons de le{{NLINE}}dérider!"
+"Il y a longtemps que{{NLINE}}nous n'avons plus vos{{NLINE}}forces, oh Prince. Nous{{NPAGE}}y avons renoncé{{NLINE}}pour que vous trouviez{{NLINE}}un jour le chemin d'ici{{NPAGE}}et accomplissiez votre{{NLINE}}destinée!"
+"On nous a dit que les{{NLINE}}gardiens étaient nos{{NLINE}}ennemis héréditaires.{{NPAGE}}Et voilà que vous dites{{NLINE}}que l'un d'eux est{{NLINE}}notre ami. Etes-vous{{NPAGE}}sûr qu'on peut{{NLINE}}lui faire confiance?"
+"Regarde, Ryu!{{NLINE}}Mignonne, non?{{NPAGE}}On l'appelle Rakda!"
+"D'après les anciennes{{NLINE}}légendes, nos sauveurs{{NLINE}}viendront à notre{{NPAGE}}rencontre sur un chemin{{NLINE}}de lumière.{{NPAGE}}Et voilà que vous{{NLINE}}arrivez!"
+"Mou-aou."
+"Mou-aou mou-aou."
+"Mouu-aouu."
+"Pui pui.{{NPAGE}}{{COLRS,2}}On dirait qu'on{{NLINE}}{{COLRS,2}}peut se reposer{{NLINE}}{{COLRS,2}}dans les lits.{{COLRE}}{{NPAGE}}{{COLRS,2}}Mais maintenant, on{{COLRE}}{{NLINE}}{{COLRS,2}}n'a plus le temps.{{COLRE}}"
+"Prince des dragons,{{NPAGE}}ils ont dû attendre{{NLINE}}que vous rétablissiez{{NLINE}}la puissance de la{{NPAGE}}race, telle qu'elle{{NLINE}}existait jadis.{{NPAGE}}Ils ont beaucoup de{{NLINE}}patience, hein?"
+"Besoin de{{NLINE}}quelque chose?"
+"Il faudrait d'abord{{NLINE}}contrôler Garr avant{{NLINE}}de filer."
+Garr{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...{{NPAGE}}Même s'ils disent{{NLINE}}qu'ils ont oublié la{{NLINE}}guerre, je suis{{NPAGE}}toujours l'ennemi{{NLINE}}juré de tous les gens{{NLINE}}de ce village!
+Garr{{NLINE}}"Tous les gens d'ici{{NLINE}}se méfient de moi{{NPAGE}}parce que toi,{{NLINE}}Ryu, tu m'as amené{{NLINE}}ici."
+Garr{{NLINE}}"J'ai fait le voyage{{NLINE}}avec toi parce{{NPAGE}}que j'ai perdu ma{{NLINE}}foi et que je{{NLINE}}doute des actes que{{NPAGE}}j'ai accomplis il y a{{NLINE}}longtemps!"
+Garr{{NLINE}}"Mais je sais que ce{{NLINE}}ne sont pas{{NPAGE}}vraiment les raisons{{NLINE}}que les villageois{{NLINE}}attendent de moi."
+Garr{{NLINE}}"La guerre n'est pas{{NLINE}}terminée dans l'esprit{{NPAGE}}et dans le coeur de{{NLINE}}ces gens."
+{{TXTBX,06}}Rei{{NLINE}}"Bon, ça se passe{{NLINE}}peut-être comme ça Garr.{{NPAGE}}Mais ce n'est pas une{{NLINE}}raison pour voir la vie{{NLINE}}en noir!"
+{{TXTBX,06}}Rei{{NLINE}}"Les gens veulent{{NPAGE}}peut-être que Ryu{{NLINE}}retrouve sa force{{NLINE}}pour donner une ou deux{{NPAGE}}bonnes leçons à{{NLINE}}votre Dieu."
+{{TXTBX,06}}Rei{{NLINE}}"Peut-être qu'il est un{{NLINE}}peu trop tard pour{{NPAGE}}demander à Dieu{{NLINE}}ce qui s'est vraiment{{NLINE}}passé."
+{{TXTBX,06}}Rei{{NLINE}}"Mais c'est toi qui{{NPAGE}}nous a dit de{{NLINE}}venir pour apprendre{{NLINE}}la vérité!"
+{{TXTBX,06}}Rei{{NLINE}}"Vous savez quoi?{{NPAGE}}Vous pensez trop,{{NLINE}}pas vrai?"
+{{TXTBX,06}}Rei{{NLINE}}"Peu importe{{NLINE}}ce que pensent les{{NPAGE}}autres, non?{{NLINE}}L'essentiel, c'est ce{{NLINE}}que Ryu en pense!{{NPAGE}}Je n'ai pas raison?"
+{{TXTBX,03}}Griol{{NLINE}}"Ryu...{{NPAGE}}Le Patriarche voudrait{{NLINE}}te voir."
+{{TXTBX,03}}"Il est le plus vieux{{NLINE}}de nous tous et le{{NPAGE}}seul de la race{{NLINE}}qui se rappelle encore{{NLINE}}la Grande Guerre."
+{{TXTBX,03}}Griol{{NLINE}}"Va au puits au centre{{NLINE}}du village. Le{{NPAGE}}Patriarche t'attend en{{NLINE}}bas."
+"Le Patriarche,{{NLINE}}l'histoire{{NLINE}}vivante de notre{{NPAGE}}race, attendez!"
+"Le Patriarche t'attend{{NLINE}}en bas. Descends{{NPAGE}}quand tu seras{{NLINE}}prêt!"
+"Le gardien a choisi{{NLINE}}le mauvais{{NLINE}}dieu."
+{{TXTBX,06}}Griol{{NLINE}}"On dirait que tu{{NLINE}}a découvert la{{NPAGE}}puissance de l'Infini!"
+{{TXTBX,06}}Griol{{NLINE}}"Jusque-là{{NLINE}}tout va bien,{{NPAGE}}je vais te dire où{{NLINE}}tu trouveras la{{NLINE}}déesse!"
+{{TXTBX,06}}Griol{{NLINE}}"D'ici, tu dois partir{{NPAGE}}vers le nord, en{{NLINE}}direction du{{NLINE}}{{COLRS,2}}Désert de la Mort{{COLRE}}!"
+{{TXTBX,03}}Griol{{NLINE}}"Horis vous en dira{{NLINE}}plus à ce sujet."
+{{TXTBX,05}}Nina{{NLINE}}"Avant de partir,{{NPAGE}}nous devons dire un{{NLINE}}mot à ce fameux Horis."
+{{TXTBX,05}}Garr{{NLINE}}"Merci.{{NPAGE}}Avant de partir,{{NLINE}}nous devons dire un mot{{NLINE}}à M. Horis, exact?"
+{{TXTBX,05}}Rei{{NLINE}}"Nous devons donc lui{{NLINE}}parler avant de{{NPAGE}}partir? Pigé!"
+{{TXTBX,05}}Momo{{NLINE}}"Nous devons lui{{NLINE}}parler, exact?"
+{{TXTBX,06}}Griol{{NLINE}}"Exactement, Horis{{NLINE}}vous guidera."
+{{TXTBX,06}}Griol{{NLINE}}"Nous avons tous{{NLINE}}attendu ce jour!{{NPAGE}}Le jour où notre{{NLINE}}sauveur arrivera{{NLINE}}et nous vengera!{{NPAGE}}...{{PAUSE}}...{{PAUSE}}...Bonne{{NLINE}}chance, Ryu! Nous avons{{NLINE}}confiance en vous!"
+"Les Rakdas sont{{NLINE}}vraiment utiles{{NLINE}}pour traverser{{NPAGE}}le désert!{{NLINE}}Ils porteront tout{{NPAGE}}ce que vous{{NLINE}}trimballez."
+"Le Patriarche{{NLINE}}vous a-t-il{{NLINE}}raconté notre{{NPAGE}}histoire tragique?{{CHOIC,5,0,Oui,Non}}
+"Etes-vous prêts à{{NLINE}}partir?{{NPAGE}}Je vais avec vous{{NLINE}}jusqu'à la limite du{{NLINE}}désert.{{CHOIC,6,1,En avant!,Stop, attendez!"}}
+"Mou-aou!"
+" Mou-aou, mou-aou!"
+"Muuu-aouu!"
+"Le Désert de la Mort{{NPAGE}}se trouve au nord de{{NLINE}}l'endroit qu'on{{NLINE}}appelle {{COLRS,2}}l'Usine{{COLRE}}.{{NPAGE}}Horis vous dira le{{NLINE}}reste."
+"Je crois que c'est{{NPAGE}}la mission des{{NLINE}}guerriers de la race de{{NLINE}}combattre la déesse."
+"Quoi!?{{NPAGE}}Il a dit qu'on ne{{NLINE}}devait pas combattre{{NLINE}}la déesse!?{{NPAGE}}Tu veux rire?"
+"Vraiment,{{NLINE}}s'il en est ainsi,{{NLINE}}alors..."
+"Vraiment?{{NLINE}}Dis-moi quand tu{{NLINE}}seras prêt!"
+Horis{{NLINE}}"Emmenez cette{{NLINE}}Radka."
+Horis{{NLINE}}"Etes-vous prêts à{{NLINE}}partir?{{NPAGE}}J'irai avec vous{{NLINE}}jusqu'à la limite du{{NLINE}}désert.{{CHOIC,6,1,En avant!,Stop, attendez!}}
+Tu devrais te{{NLINE}}reposer ici.{{NPAGE}}Veux-tu{{NLINE}}dormir?{{CHOIC,7,0,Oui,Non}}
+Ladon{{NLINE}}"Hmmm...{{PAUSE}}...{{PAUSE}}?{{NPAGE}}Qui vient me tirer{{NLINE}}de mon sommeil?{{NPAGE}}Toi,{{PAUSE}}{{PAUSE}}Tu es Ryu!{{NPAGE}}Le jour est donc{{NLINE}}vraiment arrivé.{{NPAGE}}Je suis l'ancien Dieu{{NLINE}}des dragons Ladon."
+Je sais ce que tu{{NLINE}}dois faire.{{NPAGE}}As-tu besoin de mon{{NLINE}}aide?{{CHOIC,0,0,Oui,Non}}
+...{{PAUSE}}...{{PAUSE}}Très bien,{{NPAGE}}je vois se ranimer{{NLINE}}les forces qui{{NLINE}}sommeillent en vous.{{NPAGE}}Vous êtes prêts à{{NLINE}}recevoir ce que je{{NLINE}}peux vous donner.
+...{{PAUSE}}...{{PAUSE}}Vous n'êtes{{NLINE}}pas encore prêts,{{NPAGE}}n'avez-vous pas senti{{NLINE}}votre véritable force!{{NPAGE}}Mais vous la remar-{{NLINE}}querez! Revenez donc{{NLINE}}ici!{{NPAGE}}"Adieu!"
+"Adieu!"
+Ladon{{NLINE}}"A bientôt, Ryu, mon{{NLINE}}enfant, notre espoir!"
+Quelqu'un d'autre{{NLINE}}désire mon aide?{{CHOIC,1,0,Oui,Non}}
+Ils semblent tous{{NLINE}}profiter de ma{{NLINE}}puissance.
+Crois-tu ne plus{{NLINE}}avoir besoin de ma{{NLINE}}force?{{CHOIC,2,0,Oui,Non}}
+Il s'avère que plus{{NLINE}}personne n'a besoin de{{NLINE}}ma force.
+"J'abandonne donc{{NLINE}}à {{PRMTR,0}} un peu{{NLINE}}de ma force!"
+"Quelqu'un d'autre désire{{NLINE}}mon aide?"{{CHOIC,3,0,Oui,Non}}
+"Bien, alors{{NLINE}}je reprends ma force{{NLINE}}à {{PRMTR,0}}!"
+Quelqu'un d'autre a{{NLINE}}besoin de mon aide?{{CHOIC,4,0,Oui,Non}}
+Tu es venu de si loin,{{NLINE}}{{PRMTR,0}}, et as montré{{NLINE}}tes aptitudes.C'est{{NPAGE}}pourquoi je t'accorde{{NLINE}}d'autres forces que{{NLINE}}j'ai déjà enseignées{{NPAGE}}à {{PRMTR,0}}.{{NLINE}}{{PRMTR,0}} a appris {{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+Qui veut devenir apprenti?
+Qui ne veut plus être apprenti?
+D'accord?                 Oui Non
+Veux-tu abandonner?       Oui Non
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}
+Ladon était jadis{{NLINE}}vénéré comme le Dieu{{NLINE}}des dragons.{{NPAGE}}Aujourd'hui, il l'est{{NLINE}}comme le dieu des{{NLINE}}voyageurs.{{NPAGE}}Veux-tu sauvegarder?{{CHOIC,8,0,Oui,Non}}

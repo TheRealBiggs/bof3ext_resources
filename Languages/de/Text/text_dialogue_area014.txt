@@ -1,0 +1,41 @@
+"Muuuh!"{{SOUND,00}}
+"Muuuh!"{{SOUND,00}}
+"Nach der schlechten{{NLINE}}Ernte wurden nun auch{{NLINE}}noch unsere Kühe ge-{{NPAGE}}stohlen! Mr. McNeil{{NLINE}}hat miese Laune, das{{NLINE}}kann man wohl sagen!"
+"Da lebt ein Monster{{NLINE}}auf dem Glausberg. Es{{NPAGE}}kommt runter und{{NLINE}}stiehlt unser Vieh.{{NLINE}}Deswegen, und wegen{{NPAGE}}der miesen Ernte,{{NLINE}}werden wir kaum über{{NLINE}}den Winter kommen."
+"Mein Lieber! Wenn{{NLINE}}ich all' das hätte...{{NPAGE}}Fast alles von dem{{NLINE}}gehört Bürgermeister{{NLINE}}McNeil."
+"Wir leben von dem,{{NLINE}}was wir pflanzen und{{NLINE}}im Wald fangen.{{NPAGE}}In diesem Jahr sieht{{NLINE}}es aber echt schlecht{{NLINE}}für uns aus!"
+"Boah, bin ich fertig!{{NLINE}}Das sag' ich Dir!"
+"Sehr gründlich. Du{{NLINE}}redest sogar mit einer{{NLINE}}Vogelscheuche.{{NPAGE}}Mach' weiter so. Man{{NLINE}}weiß nie, was man{{NLINE}}alles durch Konver-{{NPAGE}}sation mit Leuten und{{NLINE}}Objekten lernen kann!{{NPAGE}}Wenigstens scheint{{NLINE}}dies der Sinn der{{NLINE}}Aussage zu sein..."
+Keine Antwort. Ist ja{{NLINE}}nur 'ne Vogelscheuche.
+"Wau wau!"{{SOUND,02}}
+"Muh!"{{SOUND,00}}
+"Heh, Ihr Pack! Ihr{{NLINE}}denkt doch wohl nicht{{NLINE}}darüber nach,{{NPAGE}}McNeils Vieh zu{{NLINE}}stehlen, oder?{{NPAGE}}{{PAUSE}}...{{PAUSE}}...Ich glaube{{NLINE}}nicht. Ihr seid nicht{{NLINE}}so, wie das Monster{{NPAGE}}vom Glausberg;, soweit{{NLINE}}würdet Ihr nicht{{NLINE}}gehen."
+"Ihr wollt Essen...?{{NLINE}}Zu jeder Zeit würde{{NLINE}}ich Euch was geben,{{NPAGE}}aber wir haben dieses{{NLINE}}Jahr nicht genug für{{NLINE}}uns selbst."
+"Was? Wem dies ge-{{NLINE}}hört, willst Du{{NPAGE}}wissen? Es gehört dem{{NLINE}}Bürgermeister, Herrn{{NLINE}}McNeil. Alles seins!"
+"Mr. McNeil...{{NLINE}}Selbst in mageren{{NLINE}}Jahren wie diesem{{NPAGE}}fordert er dieselben{{NLINE}}Steuergelder. Was{{NPAGE}}bedeutet weniger{{NLINE}}für uns..."
+"Du hast es einfach.{{NLINE}}Nicht arbeiten, nur{{NLINE}}von anderen leben."
+"Es ist hart genug für{{NLINE}}jedermann, wenn die{{NLINE}}Ernte schlecht ist.{{NPAGE}}Aber Vogelscheuchen{{NLINE}}brauchen nix zu essen.{{NPAGE}}Ja, Vogelscheuchen{{NLINE}}essen nichts!{{NPAGE}}Wenigstens scheint{{NLINE}}dies der Sinn der{{NLINE}}Aussage zu sein..."
+"Wau wau!"{{SOUND,01}}
+"Muuuuuh!"{{SOUND,00}}
+"Ihr sagt, Ihr werdet{{NLINE}}das Monster vom{{NLINE}}Glausberg loswerden?{{NPAGE}}Ich finde, dies wäre{{NLINE}}wunderbar, aber werdet{{NLINE}}Ihr es auch schaffen?"
+"Hätten wir nur eine{{NLINE}}gute Ernte dieses Jahr.{{NPAGE}}Ich meine, das Monster{{NLINE}}hat alle Tiere des{{NLINE}}Waldes gefressen."
+"Bunyan war lange nicht{{NLINE}}mehr unten, um seine{{NLINE}}Beute zu verkaufen."
+"Wenn Ihr nichts zu{{NLINE}}tun habt, warum helft{{NLINE}}Ihr uns dann nicht?"
+"Wenn ich sehe, daß{{NLINE}}Ihr klaut, wo kaum zu{{NLINE}}Essen da ist, werde{{NPAGE}}ich echt sauer, klar?{{NPAGE}}Das meine ich ernst!!!"
+"In Zeiten wie diesen,{{NLINE}}sind die Leute nicht{{NLINE}}nett zu Dieben.{{NPAGE}}Wenigstens scheint{{NLINE}}dies der Sinn der{{NLINE}}Aussage zu sein..."
+"Schnuff, schnuff!"{{SOUND,02}}
+{{TXTBX,05}}Teepo:{{NLINE}}"Das war knapp,{{NLINE}}nicht wahr, Rei?"{{DURTN,48}}
+{{TXTBX,06}}Rei:{{NLINE}}"Ja, das war es,{{NPAGE}}aber wir konnten ihm{{NLINE}}was zum Anziehen{{NLINE}}besorgen!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Beeil' Dich, Ryu!{{NLINE}}Sei kein Lahmarsch!"
+{{TXTBX,06}}Rei:{{NLINE}}"Nicht gewohnt, 'ne{{NLINE}}Rüstung zu tragen?{{NPAGE}}Nun, besser, als ein{{NLINE}}Schlafanzug, eh?"
+{{TXTBX,05}}Teepo:{{NLINE}}"Was sollen wir nun{{NLINE}}unternehmen, Rei?"
+{{TXTBX,06}}Rei:{{NLINE}}"Nun...{{NPAGE}}Jeder in der Stadt ist{{NLINE}}arm dran wegen der{{NLINE}}miesen Ernte. Ich hab's!{{NPAGE}}Laßt uns zur Straße{{NLINE}}gehen! Wir werden{{NLINE}}dort Arbeit finden!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Weiter vorne gibt es{{NLINE}}eine Staße, die{{NPAGE}}man Yrall Weg{{NLINE}}nennt. Wir gehen{{NPAGE}}oft hin und{{NLINE}}rauben Leute aus!"
+{{TXTBX,06}}Rei:{{NLINE}}"Es ist nicht unsere{{NLINE}}Art, Leute zu verletzen!{{NPAGE}}Sie beklauen, ja,{{NLINE}}aber ich werde nie-{{NLINE}}mandem etwas antun!"
+{{TXTBX,05}}Teepo:{{NLINE}}"Das ist richtig!{{NPAGE}}Selbst ein Anfänger{{NLINE}}wie Du kann das!{{NPAGE}}Na, nicht aufregen,{{NLINE}}laß uns gehen!"
+"Ich schufte hart, und{{NLINE}}McNeil nimmt alles.{{NPAGE}}Gibt es keinen Weg, es{{NLINE}}leicht zu nehmen, und{{NLINE}}doch das zu kriegen,{{NPAGE}}was ich will?"
+Hier entlang geht es{{NLINE}}zum Yrall Weg.
+Hier entlang geht es{{NLINE}}zum Yrall Weg.
+Hier entlang geht es{{NLINE}}zum Yrall Weg.
+Hier entlang geht es{{NLINE}}zum Yrall Weg.
+Hier entlang geht es{{NLINE}}zum Yrall Weg.

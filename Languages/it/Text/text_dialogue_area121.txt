@@ -1,0 +1,34 @@
+Il Mar di Mezzo
+Quartier Generale della{{NLINE}}Gilda dei Trasportatori{{NPAGE}}Porto principale
+Un piccolo villaggio{{NLINE}}sull'oceano{{NPAGE}}Può essere raggiunto{{NLINE}}solo via mare
+Molo marittimo{{NPAGE}}Le Gilde dei Trasportatori{{NLINE}}e delle Macchine svolgono{{NLINE}}qui le loro attività
+C'è una piccola capanna{{NLINE}}qui
+{{TXTBX,01}} {{NLINE}}{{COLRS,2}}Sperona{{COLRE}} la Nave Nera!{{NPAGE}}Aumenta la velocità{{NLINE}}premendo il Tasto {{COLRS,2}}{{SYM80}}{{COLRE}} e{{NLINE}}colpiscila da dietro.{{NPAGE}}Fai attenzione a non{{NLINE}}fare surriscaldare il{{NLINE}}motore!
+Il mare è molto mosso!{{NLINE}}Ti copovolgerai se non{{NLINE}}vai dritto!
+Il mare è molto mosso!{{NPAGE}}Probabilmente non ce la{{NLINE}}farai con questa nave!
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Senti il piacevole profumo{{NLINE}}di un campo fiorito.
+Il campo fiorito reagisce{{NLINE}}alla Tiara Fatata…{{NPAGE}}Vuoi utilizzare la{{NLINE}}{{COLRS,2}}Tiara Fatata{{COLRE}}?{{CHOIC,0,0,Sì,No}}

@@ -1,0 +1,24 @@
+"Das ist das Anwesen{{NLINE}}des Herrn McNeil."
+"Das ist das Anwesen{{NLINE}}des Herrn McNeil."
+"Wir bewachen das{{NLINE}}Anwesen, jawohl!"
+"Dieser Teil der Mauer{{NLINE}}brach zusammen. Ich{{NLINE}}werde ihn richten!"
+"Mr. McNeil hat{{NLINE}}Angst vor Dieben,{{NLINE}}deshalb schreit er,{{NPAGE}}ich soll mich beeilen.{{NLINE}}Ich sag' Dir...{{NPAGE}}Die Reichen verstehen{{NLINE}}halt gar nichts!"
+"Unter uns gesagt,{{NLINE}}McNeil ist ein{{NLINE}}gieriger Geizkragen!{{NPAGE}}Er nimmt, was er{{NLINE}}kriegen kann und gibt{{NLINE}}nichts zurück."
+"Es ist mein Job,{{NLINE}}McNeils Haus{{NPAGE}}vor solchem Pack {{NLINE}}wie Euch zu schützen!"
+"Aber um die Wahr-{{NLINE}}heit zu sagen, McNeil{{NLINE}}ist echt geizig.{{NPAGE}}Für das, was wir {{NLINE}}kriegen,lohnt es{{NLINE}}sich nicht."
+"Die neue Mauer ist{{NLINE}}wie eine Festung,{{NLINE}}unzerstörbar!{{NPAGE}}Heh...was genau{{NLINE}}ist denn 'ne{{NLINE}}{{COLRS,2}}Festung{{COLRE}}?"
+"Es ist undenkbar,{{NLINE}}daß jemand durch die{{NLINE}}neue Mauer brechen{{NPAGE}}kann! Warum?{{NLINE}}Nun, weil...wir{{NLINE}}Prooofiiiiss sind!!!"
+"Ihr beklaut uns, und{{NLINE}}McNeil nimmt uns den{{NLINE}}Rest durch Steuern.{{NPAGE}}Man kann nicht gewinnen."
+"Hätte ich meinen Job{{NLINE}}nicht, würde ich zum{{NLINE}}Glausberg gehen und{{NPAGE}}das Monster töten!{{NLINE}}War nur Spaß! So{{NLINE}}tapfer bin ich nicht!"
+"Ich wette, wenn wir{{NLINE}}das Monster loswerden{{NLINE}}könnten, hätten wir{{NPAGE}}der Verpflegung wegen{{NLINE}}keine Sorgen mehr."
+"Egal, wie hart die{{NLINE}}Reparatur ist, es sind{{NLINE}}alles nur 'Peanuts'!{{NPAGE}}Möcht' wissen, wer{{NLINE}}auf diesen Aus-{{NLINE}}druck kam, Du nicht?"
+"Heh, falls Du mal{{NLINE}}Deine Wand richten{{NLINE}}mußt, ruf' uns an!"
+"Wenn McNeil so{{NLINE}}viele Soldaten hat,{{NLINE}}warum schickt er sie{{NPAGE}}nicht hoch, um das{{NLINE}}Monster zu töten?"
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!
+Nicht die Kühe klauen!

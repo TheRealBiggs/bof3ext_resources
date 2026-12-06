@@ -1,0 +1,74 @@
+"Este es el muelle{{NLINE}}del Gremio{{NLINE}}Maquinario.{{NPAGE}}Desde aquí enviamos{{NLINE}}las máquinas en{{NLINE}}barcos
+"Este es el muelle{{NLINE}}del Gremio{{NLINE}}Maquinario.{{NPAGE}}Desde aquí enviamos{{NLINE}}las máquinas en{{NLINE}}barcos
+"Veamos...piezas de{{NLINE}}barco, piezas de {{NLINE}}barco... {{NPAGE}}Vas a tener que {{NLINE}}ir a la Playa de{{NLINE}}Acero a por ellas 
+"¿Cómo cargan estas{{NLINE}}máquinas tan grandes{{NLINE}}en el barco?{{NPAGE}}No sé...yo sólo sé{{NLINE}}repararlas...
+"Ese barco de{{NLINE}}Rhapala siempre{{NLINE}}está averiándose...
+"Estabas buscando{{NLINE}}piezas para reparar{{NLINE}}el barco...¿no? {{NPAGE}}¿Encontraste alguna?
+"¿Era ese el Jefe del{{NLINE}}Gremio de Rhapala?{{NPAGE}}Si hubiéramos sabido{{NLINE}}que iba a venir un{{NLINE}}pez gordo,{{NPAGE}}habríamos trabajado{{NLINE}}más rápido... 
+"Romeo...
+"Julieta..
+{{EFCTS}}cric cric cric{{EFCTE}}{{EFCTX,02}} 
+{{TXTBX,06}}Beyd{{NLINE}}"¿¡Dices que aún no{{NLINE}}terminó la reparación!?
+{{TXTBX,05}}Mecánico{{NLINE}}"Bueno, verá, señor...{{NPAGE}}No sabíamos que vendría{{NLINE}}tan pronto, ¿sabe?{{NPAGE}}Aún no encontramos las{{NLINE}}piezas que necesitamos,{{NLINE}}¿sabe? 
+{{TXTBX,06}}Beyd{{NLINE}}"Hmmm, ya veo...{{NPAGE}}¿Pero qué haré{{NLINE}}ahora...? Les{{NLINE}}dije a todos que{{NPAGE}}volvería pronto...
+{{TXTBX,05}}Mecánico{{NLINE}}"L...{{PAUSE}}lo siento, señor {{NPAGE}}No creí que tardaríamos{{NLINE}}tanto en encontrar las{{NLINE}}piezas... 
+{{TXTBX,06}}Marinero {{NLINE}}"Disculpe, Jefe...{{NLINE}}Señor... {{NPAGE}}No estará planeando{{NLINE}}que busquemos {{NPAGE}}nosotros las piezas,{{NLINE}}¿verdad? {{NPAGE}}Nosotros somos{{NLINE}}marineros, no{{NLINE}}mecánicos... 
+Beyd{{NLINE}}"¡Un momento...! {{NPAGE}}Tú eres...eres Ryu,{{NLINE}}¿¡verdad!? 
+{{TXTBX,06}}Nina {{NLINE}}"Cuánto tiempo,{{NLINE}}Beyd...  
+{{TXTBX,06}}Momo  {{NLINE}}"Cuánto tiempo, {{NLINE}}¿verdad?   
+{{TXTBX,06}}Garr{{NLINE}}"Hmmm...{{PAUSE}}Beyd, ¿cierto?
+Beyd{{NLINE}}"¡Cómo me alegro de{{NLINE}}volver a veros! {{NPAGE}}Nunca olvidaré lo{{NLINE}}que hicísteis por mí{{NLINE}}hace unos años... {{NPAGE}}Pero, ¿qué estáis{{NLINE}}haciendo aquí...? 
+Beyd{{NLINE}}"¿¡Necesitáis un{{NLINE}}barco!?{{NPAGE}}Bueno, me gustaría{{NLINE}}mucho poder ayudaros,{{NLINE}}{{PAUSE}}pero... 
+Beyd{{NLINE}}"Parece que las{{NLINE}}reparaciones van a{{NPAGE}}tardar más de lo que{{NLINE}}pensábamos...vais a{{NLINE}}tener que esperar{{NPAGE}}de nuevo, como{{NLINE}}la última vez...{{NLINE}}Lo siento...
+"Ahora que lo pienso,{{NLINE}}tú estuviste antes {{NLINE}}en Rhapala, ¿verdad? 
+"¿No sois los que nos{{NLINE}}ayudaron a reparar el{{NLINE}}faro hace años?  
+"Tendréis que {{NLINE}}disculparnos, chicos...{{NPAGE}}Aún no conseguimos  {{NLINE}}encontrar las piezas...
+"Lo siento, pero no{{NLINE}}sé nada sobre{{NLINE}}reparaciones... {{NPAGE}}Tendrás que preguntarle{{NLINE}}a alguien que sepa de{{NLINE}}máquinas... 
+Momo {{NLINE}}"¿Puedo ayudar en {{NLINE}}algo?  
+Beyd {{NLINE}}"¡Es cierto! {{NPAGE}}Tú eres ingeniera,{{NLINE}}¿no es así, Momo? 
+{{TXTBX,05}}Ingeniero{{NLINE}}"Si eso es verdad, {{NPAGE}}¿podrías echarnos una{{NLINE}}mano? {{NPAGE}}Sígueme, por favor... 
+{{TXTBX,05}}Ingeniero{{NLINE}}"Aquí están los {{NLINE}}motores {{DURTN,48}}
+{{TXTBX,06}}Momo{{NLINE}}"¿Es esto lo que {{NLINE}}hay que reparar?  
+{{TXTBX,06}}Momo{{NLINE}}"¡Vale! ¡Puedo {{NLINE}}encargarme de esto! 
+{{TXTBX,06}}Momo{{NLINE}}"Ryu, ¿podrías{{NLINE}}buscarme estas piezas?{{NPAGE}} {{NLINE}}{{INSTS}}¡Recoges "Croquis"!{{INSTE}}
+{{TXTBX,06}}Momo{{NLINE}}"No creo que puedas{{NLINE}}encontrar todas estas {{NPAGE}}piezas en el mismo{{NLINE}}lugar...Mira en muchos{{NLINE}}sitios, ¿vale? 
+{{TXTBX,05}}Beyd {{NLINE}}"Si conseguísteis{{NLINE}}reparar el faro... {{NPAGE}}¡Estoy seguro de que{{NLINE}}repararéis el barco {{NPAGE}}más rápido de lo que{{NLINE}}lo haría nadie! 
+{{TXTBX,05}}Ingeniero{{NLINE}}"Si nos traes todas{{NLINE}}esas piezas,{{NPAGE}}¡el barco estará{{NLINE}}funcionando muy{{NLINE}}pronto! {{NPAGE}}"Pregúntale a la gente{{NLINE}}del Gremio para saber{{NLINE}}dónde buscarlas 
+"Pregúntale a la gente{{NLINE}}del Gremio para saber{{NLINE}}dónde buscarlas 
+"Con vuestra ayuda,{{NLINE}}parece que el barco{{NLINE}}estará reparado{{NPAGE}}antes de lo que{{NLINE}}pensábamos...{{NLINE}}¡Muchas gracias!
+{{TXTBX,06}}Momo{{NLINE}}"¿Cómo va eso?{{NPAGE}}Si tenéis problemas{{NLINE}}para encontrar las{{NLINE}}piezas,{{NPAGE}}preguntadle a los del{{NLINE}}Gremio
+{{TXTBX,06}}Momo{{NLINE}}"¡Buena suerte con{{NLINE}}la búsqueda!  
+{{TXTBX,06}}Momo{{NLINE}}"¡Bievenidos!{{NPAGE}}¿Habéis encontrado{{NLINE}}algo? 
+{{TXTBX,06}}Momo{{NLINE}}"Hmmm...todavía nos{{NLINE}}faltan algunas... {{NPAGE}}¿Tienes más piezas{{NLINE}}ahí? {{CHOIC,0,0,Sí ,No}}
+{{TXTBX,06}}Momo{{NLINE}}"Vale, entonces{{NLINE}}sigue buscando... {{NPAGE}}Iré limpiando las{{NLINE}}piezas que has{{NLINE}}traido... 
+{{TXTBX,06}}Momo{{NLINE}}"¡Genial!{{NLINE}}¡Las has traido todas!
+{{TXTBX,06}}Momo{{NLINE}}"¡Bien, ahí voy!
+{{TXTBX,05}}Beyd{{NLINE}}"Bueno, {{CHRTR}}, {{NPAGE}}¿Por qué no vamos al{{NLINE}}puente de mando? 
+"¿Qué? {{PAUSE}}¿Vais a{{NLINE}}buscar las piezas{{NLINE}}para nosotros?{{NPAGE}}Primero el faro, y{{NLINE}}ahora esto...¿Cómo{{NLINE}}podremos agradecéroslo?
+"Este es el puente{{NLINE}}de mando...   {{NPAGE}}Nosotros dirigiremos{{NLINE}}el barco cuando {{NLINE}}vuelva a funcionar 
+Vigilante{{NLINE}}"¿Qué?{{NPAGE}}¿Dices que vas a ir{{NLINE}}a buscar las piezas?
+Vigilante{{NLINE}}"N...{{PAUSE}}no sé si eso{{NLINE}}estaría bien...{{NPAGE}}Es decir, se supone{{NLINE}}que ese es nuestro{{NLINE}}trabajo...{{NPAGE}}...{{PAUSE}}...{{PAUSE}}...Deberías{{NLINE}}volver a la ciudad{{NLINE}}y hablarlo con el{{NPAGE}}capataz de nuestro{{NLINE}}Gremio...
+"Si tienes el permiso{{NLINE}}del lider,{{NPAGE}}puedes buscar las{{NLINE}}piezas en la Playa{{NLINE}}de Acero  
+Beyd {{NLINE}}"Espera sólo un{{NLINE}}poco más, Ryu  
+{{TXTBX,06}}{{COLRS,7}}Momo{{NLINE}}"Aquí sala de{{NLINE}}máquinas... {{NPAGE}}¡Pueden arrancar! {{COLRE}}
+{{TXTBX,06}}"¡Eeeeenn marcha!
+Beyd{{NLINE}}"¡Id acelerando! {{NLINE}}¡Hacia la izquierda! 
+{{TXTBX,43}}"¡Sí, señor!  
+"Dicen que el barco{{NLINE}}no va a regresar{{NPAGE}}Seguramente fue{{NLINE}}al Mar Exterior...{{NPAGE}}El oleaje de allí es{{NLINE}}muy fuerte, ¿sabes? 
+"¿También vienes a {{NLINE}}por máquinas?  
+"Esto pertenece al{{NLINE}}Gremio Maquinario...{{NPAGE}}¡Si no tenéis asuntos{{NLINE}}aquí, largo!
+"Este muelle es de{{NLINE}}nuestro gremio...
+"Este muelle es de{{NLINE}}nuestro gremio...
+"Este muelle es de{{NLINE}}nuestro gremio...
+"Este muelle es de{{NLINE}}nuestro gremio...
+"Este muelle es de{{NLINE}}nuestro gremio...
+"Este muelle es de{{NLINE}}nuestro gremio...
+"¡Creo que este{{NLINE}}tornillo servirá!
+"Para construir un{{NLINE}}barco..{{NPAGE}}Apuesto a que se{{NLINE}}necesitan un montón{{NLINE}}de piezas, ¿eh?
+"¿Tienes un barco?{{NLINE}}Ojalá yo tuviese {{NLINE}}uno... {{NPAGE}}Me gustaría pescar{{NLINE}}en el océano alguna{{NLINE}}vez... 
+"¿¡Levar un barco{{NLINE}}al Mar Exterior!?{{NPAGE}}Hmmm....{{NLINE}}Si averiguas de{{NLINE}}dónde proceden las{{NPAGE}}máquinas, ven y{{NLINE}}cuéntanoslo, ¿eh? 
+"¿No es muy fuerte {{NLINE}}el oleaje en el {{NLINE}}Mar Exterior?  {{NPAGE}}No creo que haya {{NLINE}}barco capaz de {{NLINE}}soportarlo  
+Zig{{NLINE}}"¡Oh, has vuelto!{{NPAGE}}Pero...¿¡cómo{{NLINE}}llegaste aquí!? 
+Zig{{NLINE}}"No soy capaz de{{NLINE}}entenderlo... {{NPAGE}}¿Qué más da? {{NPAGE}}¡La reparación está{{NLINE}}terminada! ¡Usa el{{NLINE}}barco cuando quieras!
+"¿Quieres subir  {{NLINE}}al barco?    {{CHOIC,1,0,Sí ,No}}
+"¡Vamos allá!   

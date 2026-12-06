@@ -1,0 +1,14 @@
+Gebiet 009.{{NLINE}}Ryu liegt dort nackt{{NLINE}}und bewußtlos.{{NPAGE}}Ein Jahr zuvor...
+{{TXTBX,81}}{{INSTS}} {{NLINE}}    Zedernwälder{{INSTE}}{{DURTN,80}}
+{{TXTBX,05}}"Verflucht! Ich werde{{NLINE}}nicht mehr viele Chan-{{NLINE}}cen wie diese erhalten!"{{DURTN,32}}
+{{TXTBX,06}}"Oh, Bruder... {{PAUSE}}das{{NLINE}}ist genau das,{{NLINE}}was ich brauchte."
+{{TXTBX,06}}"Das soll Dir eine{{NLINE}}Lehre dafür sein,{{NPAGE}}daß Du mein Abend-{{NLINE}}essen gestört hast!"
+{{TXTBX,06}}"Dir auch!"
+"Wer magst Du sein?{{NLINE}}Eine Waise?"
+"Du kannnst glücklich{{NLINE}}sein, daß diese Flüche{{NPAGE}}Dich nicht in Stücke{{NLINE}}gerissen haben..."
+"Ich hätte sowieso{{NLINE}}nicht genug zu Essen{{NLINE}}für Dich..."
+"...selbst, wenn ich{{NLINE}}Dich mitnehmen würde..."
+{{TXTBX,05}}"...M...Mami...?"{{DURTN,32}}
+{{TXTBX,06}}"Alles klar, klar...{{NLINE}}schon gut...{{PAUSE}}Ok. Ok."
+Onkel Rei bringt Dich{{NLINE}}nach Hause...{{NPAGE}}Du hast ihm das hoch{{NLINE}}anzurechnen...
+{{TXTBX,05}}"Nee! Ich hab's fast!{{NLINE}}Oh, eh? Wo kommt{{NLINE}}der Lärm her?"{{DURTN,32}}

@@ -1,0 +1,82 @@
+"Questo posto si chiama{{NLINE}}Parch… è solo un piccolo{{NLINE}}villaggio…{{NPAGE}}Qui siamo tutti pescatori{{NLINE}}e non mangiamo altro che{{NLINE}}pesce.
+"Questo posto si chiama{{NLINE}}Parch… è solo un piccolo{{NLINE}}villaggio…{{NPAGE}}Qui siamo tutti pescatori{{NLINE}}e non mangiamo altro che{{NLINE}}pesce.
+"Siete della Gilda dei{{NLINE}}Trasportatori?{{NLINE}}Siete nuovi, non è vero?
+"Abbiamo instaurato un{{NLINE}}commercio con i tipi della{{NLINE}}Gilda…{{NPAGE}}Noi gli vendiamo il pesce{{NLINE}}e loro ci portano pane ed{{NLINE}}altre cose utili.
+"La nave! La nave!
+"Un giorno, salperò per il{{NLINE}}Mare Esterno…{{NPAGE}}Proprio come il{{NLINE}}Marinaio Leggendario!
+"Ma esiste una nave{{NLINE}}che può salpare per{{NLINE}}il Mare Esterno?
+"Cosa c'è dall'altra parte{{NLINE}}del Mare Esterno?{{NPAGE}}E chi lo sa! A noi{{NLINE}}interessa solo dove{{NLINE}}possiamo pescare!
+"zzz zzz
+"bau!
+"bau!
+"miao
+{{EFCTS}}squit squit squit{{EFCTE}}{{EFCTX,02}}
+{{EFCTS}}sgrat sgrat{{EFCTE}}{{EFCTX,02}}
+"Se rimanessero qui nel{{NLINE}}Mare Interno, non ci{{NLINE}}sarebbero problemi…{{NPAGE}}Perché gli uomini vogliono{{NLINE}}sempre salpare per il{{NLINE}}Mare Esterno?
+"Papà è andato in mare…
+"Ultimamente il sindaco{{NLINE}}non vuole più mangiare{{NLINE}}il pesce.{{NPAGE}}Sono preoccupata, sta{{NLINE}}diventando sempre più{{NLINE}}debole…
+"Che schifo!{{NLINE}}I pesci sono cibo per i{{NLINE}}gatti!{{NPAGE}}Non sono cibo per le{{NLINE}}persone!
+"squit squit
+"Sono felice di come vanno{{NLINE}}le cose, ma…
+"Se avessi la possibilità di{{NLINE}}andare in una grande{{NLINE}}città…{{NPAGE}}E trovassi lavoro…{{NLINE}}renderei la vita di mia{{NLINE}}madre più facile…
+"squit!
+"Anche in un posto come{{NLINE}}questo abbiamo una{{NLINE}}locanda!
+"Benvenuti!{{NLINE}}Vi serve attrezzatura{{NLINE}}per la pesca?{{NPAGE}}Noi ce l'abbiamo!
+"Saremo anche in riva al{{NLINE}}mare, ma queste armi non{{NLINE}}arruginiscono, garantito!
+"Il proprietario della{{NLINE}}locanda sembra avere un{{NLINE}}po' del nostro sangue…{{NPAGE}}Oppure ha mangiato{{NLINE}}troppo pesce e si è{{NLINE}}ridotto così!
+"Il Marinaio Leggendario?{{NPAGE}}È l'unico uomo che{{NLINE}}abbia mai esplorato il{{NLINE}}Mare Esterno e che sia{{NPAGE}}sopravvissuto per{{NLINE}}raccontarlo!{{NPAGE}}Il nostro sindaco conosce{{NLINE}}un sacco di storie su di{{NLINE}}lui…
+"Questo qui si è fatto{{NLINE}}irretire dalla storia del{{NLINE}}Marinaio Leggendario…{{NPAGE}}E si è messo in testa{{NLINE}}di partire per il Mare{{NLINE}}Esterno…{{NPAGE}}Ma è risaputo che le navi{{NLINE}}del Mare Interno sono{{NLINE}}inadatte al Mare Esterno…
+"Mmm?{{NLINE}}Il Marinaio Leggendario?{{NPAGE}}Non c'è un solo marinaio{{NLINE}}al mondo che non conosca{{NLINE}}la sua storia.{{NPAGE}}Ricordo che il sindaco{{NLINE}}sembrava saperne molto{{NLINE}}su di lui…
+"Volete attraversare il{{NLINE}}Mare Esterno?{{NPAGE}}Perché volete fare una{{NLINE}}pazzia del genere?
+"Il sindaco è originario{{NLINE}}della {{COLRS,2}}Wyndia{{COLRE}} {{COLRS,2}}Centrale{{COLRE}}…{{NPAGE}}Che abbia nostalgia della{{NLINE}}cucina Wyndiana?
+Sindaco{{NLINE}}"Eh?{{NLINE}}Il {{COLRS,2}}Marinaio Leggendario{{COLRE}}?{{NPAGE}}In cambio della storia mi{{NLINE}}ripagherete con del pesce{{NLINE}}schifoso, non è così!?
+"Suppongo sia meglio{{NLINE}}andare in una grande{{NLINE}}città piuttosto che{{NPAGE}}verso il Mare Esterno…
+"Capisco benissimo il{{NLINE}}sindaco…{{NPAGE}}Non è facile starsene qui{{NLINE}}e dover mangiare pesce{{NLINE}}ogni santo giorno…{{NPAGE}}Io?{{NLINE}}Andrò in città e prenderò{{NLINE}}tutto il pane che posso!
+"La nostra alimentazione{{NLINE}}si basa principalmente sul{{NLINE}}pesce.{{NPAGE}}Il sindaco non lo gradisce{{NLINE}}ed a maggior ragione ora{{NLINE}}che si è ammalato…{{NPAGE}}Si rifiuta di parlare con{{NLINE}}chiunque!
+Sindaco{{NLINE}}"Se l'unica cosa che mi{{NLINE}}rifilano è il pesce…{{NPAGE}}Beh, preferisco piuttosto{{NLINE}}starmene seduto a morir{{NLINE}}di fame!{{NPAGE}}"Quando sarò morto,{{NLINE}}spargete le mie ceneri{{NLINE}}nel {{COLRS,2}}Fiume Maekyss{{COLRE}}!
+"Quando sarò morto,{{NLINE}}spargete le mie ceneri{{NLINE}}nel {{COLRS,2}}Fiume Maekyss{{COLRE}}!
+Non c'è nulla che si{{NLINE}}possa fare per tirarlo{{NLINE}}su di morale?
+"Il sindaco è così{{NLINE}}testardo!{{NPAGE}}Non c'è un modo per{{NLINE}}convincerlo…?
+"Uh-huh, uh-huh…
+"Che!?{{NLINE}}Dargli del pesce!?{{NPAGE}}…{{PAUSE}}…{{PAUSE}}…al sindaco!?
+"Shisu? Mmmm…{{NLINE}}Ma gli piacerà?{{NPAGE}}Beh, non lo sapremo mai{{NLINE}}se non ci proviamo…{{NPAGE}}Forza, al lavoro!
+Seleziona gli ingredienti
+Prepara lo shisu
+Servi lo shisu preparato
+Non hai bisogno di quello!
+Non hai gli ingredienti!
+Servono i semi di shaly prima!
+Serve lo sgombro prima!
+Metti sgombro e shaly insieme!
+"Mmmm…{{NLINE}}Non è andata bene come{{NLINE}}pensavamo, eh?{{NPAGE}}Non arrendetevi!{{NLINE}}Continuate a riprovarci!
+{{TXTBX,80}}Hai fallito!{{NPAGE}}Il tuo tentativo di entrare{{NLINE}}nelle grazie del sindaco non{{NLINE}}ha funzionato!
+"Vuoi riprovarci?{{CHOIC,0,0,Sì,No}}
+"Buona fortuna allora!
+"Davvero…?{{NPAGE}}Ho la sensazione che se{{NLINE}}riusciste a fargli mangiare{{NLINE}}il pesce, potreste entrare{{NPAGE}}nelle sue grazie…
+{{TXTBX,06}}Sindaco{{NLINE}}"…{{PAUSE}}…{{PAUSE}}…{{PAUSE}}Bleah!
+Il sindaco non sembra{{NLINE}}molto soddisfatto…{{NPAGE}}Ryu decide di provare lo{{NLINE}}shisu che ha preparato…
+Ugh… è terribile!{{NLINE}}Non c'è da stupirsi che{{NLINE}}non abbia funzionato!
+{{TXTBX,05}}"Sembra che non abbia{{NLINE}}funzionato…{{NPAGE}}Dovremo continuare e{{NLINE}}riprovarci!
+{{TXTBX,06}}Sindaco{{NLINE}}"…{{PAUSE}}Che cos'è questo!?
+{{TXTBX,06}}Sindaco{{NLINE}}"Questo… questo è lo{{NLINE}}{{COLRS,2}}shisu{{COLRE}}!
+{{TXTBX,06}}Sindaco{{NLINE}}"…{{PAUSE}}…{{PAUSE}}Accidenti!{{NPAGE}}…{{PAUSE}}Il rafano gli ha dato un{{NLINE}}vero tocco di classe!
+{{TXTBX,06}}Sindaco{{NLINE}}"Beh…{{NPAGE}}Dato che vi siete presi{{NLINE}}la briga di prepararmi{{NLINE}}uno shisu così buono…{{NPAGE}}Credo che dovrò{{NLINE}}ricambiarvi il favore,{{NLINE}}vero? Ah ah ah!
+{{TXTBX,80}}Il piano di Ryu ha{{NLINE}}funzionato!{{NPAGE}}Il sindaco è di buon umore!
+{{TXTBX,06}}Sindaco{{NLINE}}"Mmm… il Mare Esterno, eh?
+{{TXTBX,06}}Sindaco{{NLINE}}"E volete che vi racconti{{NLINE}}del Leggendario Marinaio?
+{{TXTBX,06}}Sindaco{{NLINE}}"Normalmente vi direi di{{NLINE}}togliervi dalla testa{{NPAGE}}queste sciocchezze, ma…
+{{TXTBX,06}}Sindaco{{NLINE}}"Sono in debito con voi per{{NLINE}}l'ottimo shisu, no?
+Sindaco{{NLINE}}"Ecco… prendete…{{NPAGE}} {{NLINE}}{{INSTS}}Ricevi "Oceanografia"!{{INSTE}}
+{{TXTBX,06}}Sindaco{{NLINE}}"La mappa mostra tutte le{{NLINE}}correnti marine dell'area…{{NPAGE}}Seguendola, sarete in{{NLINE}}grado di superare gli{{NLINE}}scogli ad est di qui.
+{{TXTBX,06}}Sindaco{{NLINE}}"È lì che lo troverete…{{NPAGE}}Il Marinaio Leggendario!
+{{TXTBX,06}}Sindaco{{NLINE}}"Ad est del villaggio…{{NPAGE}}Dovrete fare qualche{{NLINE}}ricerca!
+"Gli scogli sono ad est del{{NLINE}}villaggio…{{NPAGE}}Li avete trovati?{{NPAGE}}Oh, a proposito…{{NLINE}}Grazie per lo shisu!
+"Grazie a voi, il sindaco ha{{NLINE}}ritrovato il suo vigore…{{NPAGE}}Grazie infinite…{{NPAGE}}Vi prego di accettare{{NLINE}}questo dono come segno{{NLINE}}della nostra gratitudine…{{NPAGE}}{{INSTS}}Ricevi {{PRMTR,0}}!{{INSTE}}
+"Ma lo shisu è davvero{{NLINE}}così buono?
+"Il sindaco vi ha parlato{{NLINE}}del Marinaio Leggendario?{{NLINE}}Bene, bene…
+"Volete dire che il{{NLINE}}Marinaio Leggendario{{NLINE}}esiste davvero!?{{NPAGE}}Non mi dispiacerebbe{{NLINE}}conoscerlo!
+"È incredibile che il sindaco{{NLINE}}stia mangiando pesce!{{NPAGE}}Diceva sempre di odiarlo!{{NPAGE}}Che cosa c'è dentro{{NLINE}}quello shisu?
+"Sono felice che il sindaco{{NLINE}}si sia ripreso…
+Lee{{NLINE}}"Sei in ritardo!{{NPAGE}}Mi ero stufata di{{NLINE}}aspettare…{{NPAGE}}Comunque, sapevo che{{NLINE}}alla fine mi avresti{{NLINE}}trovata…{{NPAGE}}Ci vediamo a Wyndia!
+Lee{{NLINE}}"Sei in ritardo!{{NPAGE}}Mi ero stufata di{{NLINE}}aspettare…{{NPAGE}}Comunque, sapevo che{{NLINE}}alla fine mi avresti{{NLINE}}trovata…{{NPAGE}}Ci vediamo a Wyndia!
+Lee{{NLINE}}"Sei in ritardo!{{NPAGE}}Mi ero stufata di{{NLINE}}aspettare…{{NPAGE}}Comunque, sapevo che{{NLINE}}alla fine mi avresti{{NLINE}}trovata…{{NPAGE}}Ci vediamo a Wyndia!

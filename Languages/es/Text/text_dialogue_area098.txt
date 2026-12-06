@@ -1,0 +1,62 @@
+No puedes descifrar{{NLINE}}estos caracteres...{{NPAGE}}Pero tienes la{{NLINE}}extraña sensación de{{NPAGE}}haberlos visto antes{{NLINE}}en alguna parte... 
+No puedes descifrar{{NLINE}}estos caracteres...{{NPAGE}}Pero tienes la{{NLINE}}extraña sensación de{{NPAGE}}haberlos visto antes{{NLINE}}en alguna parte... 
+Los caracteres son {{NLINE}}imposibles de entender{{NLINE}}para {{CHRTR}}   
+{{TXTBX,05}}Garr{{NLINE}}"Este debe ser el{{NLINE}}lugar que dijo Deis...
+{{TXTBX,05}}Nina {{NLINE}}"¿Dijo que viniéramos {{NLINE}}aquí?   
+{{TXTBX,05}}Rei {{NLINE}}"Pero no hay nadie{{NLINE}}aquí, ¿verdad? 
+{{TXTBX,05}}Momo{{NLINE}}"Pero esta es la {{NLINE}}cueva del volcán, ¿no?
+{{TXTBX,05}}Peco{{NLINE}}"......{{NPAGE}}¿De veras pensaste que{{NLINE}}Peco iba a decir{{NLINE}}algo? 
+{{TXTBX,04}}"Ahí estás, mi {{NLINE}}pequeño dragón...  
+{{TXTBX,06}}Deis{{NLINE}}"No te asustes{{NPAGE}}Esta es mi verdadera{{NLINE}}apariencia... {{NPAGE}}¿Acaso esperabas que{{NLINE}}apareciese desnuda{{NLINE}}otra vez? 
+{{TXTBX,06}}Deis{{NLINE}}"En la forma que{{NLINE}}tenía cuando estaba {{NPAGE}}prisionera... {{NPAGE}}No puedo utilizar{{NLINE}}todo mi poder,{{NLINE}}sabes... {{CHOIC,0,1,Qué lástima   ,Me gustas más así  }}
+{{TXTBX,06}}Deis{{NLINE}}"Bueno, es lo que{{NLINE}}hay...{{NPAGE}}Para lo que voy a{{NLINE}}hacer, necesito mis{{NLINE}}poderes, ¿no crees?
+{{TXTBX,06}}Deis {{NLINE}}"¡Vaya! ¡Gracias! {{NPAGE}}¡Tú sí que sabes {{NLINE}}hablarle a una {{NLINE}}dama! ¿Eh?   
+{{TXTBX,06}}Deis{{NLINE}}"Bien...y ahora que{{NLINE}}estás aquí...
+{{TXTBX,05}}Garr {{NLINE}}"¿Aquí...vamos a ver {{NLINE}}a Dios?  
+{{TXTBX,06}}Deis{{NLINE}}"No, tonto... {{NPAGE}}¡Lo que haré es{{NLINE}}deciros cómo llegar{{NLINE}}hasta allí! 
+{{TXTBX,06}}Deis{{NLINE}}"Antes de ser{{NLINE}}aprisionada...{{NPAGE}}Podría haberte llevado{{NLINE}}hasta allí yo misma,{{NLINE}}pero ya no me quedan{{NPAGE}}fuerzas suficientes{{NLINE}}para hacerlo 
+{{TXTBX,06}}Deis {{NLINE}}"Muy bien, mi pequeño{{NLINE}}Ryu... {{NPAGE}}Voy a abrir tus "ojos" {{NPAGE}}para que puedas ver {{NLINE}}el camino por ti mismo 
+{{TXTBX,06}}Deis{{NLINE}}"Quizás te duela{{NLINE}}un poco...{{NPAGE}}Tendrás que cerrar{{NLINE}}los puños y aguantar
+{{TXTBX,81}} {{NLINE}}   Mi... Ryu...{{DURTN,48}}
+{{TXTBX,06}}Deis{{NLINE}}"Eso se llama prana,{{NLINE}}Ryu{{NPAGE}}Es el Ojo de Dios...{{NLINE}}Si sigues esa luz...{{NLINE}}encontrarás al dios {{NPAGE}}que usó a los {{NLINE}}Guardianes para{{NLINE}}destruir a tu gente...
+{{TXTBX,05}}Garr{{NLINE}}"..¿norte?
+{{TXTBX,06}}Deis{{NLINE}}"Muy lejos, al{{NLINE}}norte...{{NPAGE}}Al otro lado del{{NLINE}}mar... 
+{{TXTBX,06}}Deis {{NLINE}}"Cómo llegar ahí, {{NLINE}}depende de vosotros...{{NPAGE}}Por ahora...es todo {{NLINE}}lo que puedo hacer... 
+{{TXTBX,06}}Deis{{NLINE}}"Todo depende de ti,{{NLINE}}Ryu...{{NPAGE}}¡Suerte! 
+{{TXTBX,06}}Deis{{NLINE}}"Garr, quiero que{{NLINE}}cuides de él...{{NPAGE}}Asegúrate de que{{NLINE}}no le ocurra nada{{NLINE}}malo, ¿entendido?
+Garr{{NLINE}}"Juro por las vidas{{NLINE}}que arrebaté al {{NPAGE}}Brood...que él no {{NLINE}}sufrirá daños {{NLINE}}mientras yo siga vivo 
+{{TXTBX,06}}Deis{{NLINE}}"¡Fiú! {{NPAGE}}¡Debo estar haciéndome{{NLINE}}vieja si algo como esto{{NLINE}}es capaz de tumbarme! 
+{{TXTBX,06}}Deis {{NLINE}}"Tu también debes{{NLINE}}sentir tu edad... {{NPAGE}}Hermana...  
+{{TXTBX,05}}Nina{{NLINE}}¡Ryu, Garr!
+{{TXTBX,05}}Nina{{NLINE}}"Primero Ryu...{{NPAGE}}y luego tú, Garr,{{NLINE}}¡habíais desaparecido!{{NLINE}}¡Qué miedo he pasado!{{NPAGE}}¿Qué pasó? ¿Vísteis a{{NLINE}}Deis? ¿Encontrásteis{{NLINE}}a Dios?
+{{TXTBX,06}}Garr{{NLINE}}"Dios...está lejos..{{NPAGE}}al otro lado del{{NLINE}}mar...
+{{TXTBX,06}}Garr{{NLINE}}"Parece que {{NLINE}}necesitaremos un barco
+Puedes usar esto para{{NLINE}}viajar a donde reside{{NLINE}}Deis...{{NPAGE}}¿Quieres visitar a{{NLINE}}Deis?{{CHOIC,5,0,Sí ,No}}
+Puedes usar esto para{{NLINE}}viajar a donde reside{{NLINE}}Deis... {{NPAGE}}Pero ahora mismo {{NLINE}}necesita un descanso 
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"You're finally going{{NLINE}}to meet God...{{NPAGE}}You'll have to decide{{NLINE}}what to do when you{{NLINE}}meet God, Ryu...
+"Just a little more...{{NLINE}}Don't give up now!
+"My, my, Ryu...{{NLINE}}You've become quite{{NLINE}}the man, haven't you?{{NPAGE}}You should have no{{NLINE}}problem with the{{NLINE}}desert, eh?
+"You made it across{{NLINE}}the ocean, eh?{{NPAGE}}That's the spirit!{{NLINE}}Keep it up!
+"Look at how beat{{NLINE}}I am!{{NPAGE}}Don't you be slacking{{NLINE}}off now, hear?
+Come back and see{{NLINE}}me again sometime...{{NPAGE}}Good luck!
+"Well, well...What are{{NLINE}}you doing here? Did{{NLINE}}you miss me that much?
+You mean there's some-{{NLINE}}one who wants to learn{{NLINE}}from me?{{NPAGE}}OK, but only on one{{NLINE}}condition: you have to{{NLINE}}call me Ma'am{{CHOIC,1,1,Yes, ma'am,Yes, mighty mistress!}}
+...Wait a minute!{{NLINE}}You're all already my{{NLINE}}disciples!
+Are you making a joke?{{NPAGE}}Are you saying you've{{NLINE}}nothing to learn from{{NLINE}}me?{{CHOIC,2,0,Yes,No}}
+So, where's my{{NLINE}}disciple, eh?
+"Ho ho ho ho ho!{{NPAGE}}All right then, {{PRMTR,0}},{{NLINE}}I'll let you be my{{NLINE}}disciple!{{NPAGE}}You should know,{{NLINE}}though--I'm a harsh{{NLINE}}mistress! Hohohohoho!
+"Is there anyone else{{NLINE}}who wants to be my{{NLINE}}disciple?{{CHOIC,3,0,Yes,No}}
+"Fine! Quit! You must{{NLINE}}think you're really{{NLINE}}special, huh?
+"I don't suppose{{NLINE}}there's anyone else{{NLINE}}who thinks they{{NPAGE}}want to quit, is{{NLINE}}there?{{CHOIC,4,1,Yes,No}}
+Hmmmm...{{NLINE}}You've been making{{NLINE}}progress...{{NPAGE}}I suppose I should{{NLINE}}give you some kind{{NLINE}}of reward{{NPAGE}}Very well, I give{{NLINE}}you this!{{NPAGE}}{{PRMTR,0}} learned the{{NLINE}}spell {{COLRS,2}}{{PRMTR,1}}{{COLRE}}!!
+Who shall apprentice?
+Who wants to quit?
+Is this OK?                Yes No
+Do you want to quit?       Yes No

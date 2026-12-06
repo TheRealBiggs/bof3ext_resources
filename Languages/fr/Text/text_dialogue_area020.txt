@@ -1,0 +1,6 @@
+     On est en B3  {{NLINE}}   Veux-tu utiliser  {{NLINE}}     l'ascenseur? {{CHOIC,0,1,Va en B1,Va en B2,Quitter}}
+     On est en B3  {{NLINE}}   Veux-tu utiliser  {{NLINE}}     l'ascenseur? {{CHOIC,0,1,Va en B1,Va en B2,Quitter}}
+{{TXTBX,05}}Garr{{NLINE}}"Bon,...{{NPAGE}}tu dois être{{NLINE}}né ici..."
+{{TXTBX,05}}Garr{{NLINE}}"La puissante aura de{{NLINE}}la race s'est emparée{{NPAGE}}de toi, Ryu."
+{{TXTBX,81}}       Exact... {{DURTN,48}}
+{{TXTBX,81}}C'est moi qui l'ai{{NLINE}}appelée...{{DURTN,48}}

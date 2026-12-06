@@ -1,0 +1,33 @@
+Drache in der Mine.{{DURTN,32}}
+{{TXTBX,06}}Mogu:{{NLINE}}"Okay. Der Sprengstoff{{NLINE}}ist installiert!"{{DURTN,32}}
+Gary:{{NLINE}}"Was ist denn das da?{{NLINE}}Ein Ei oder was?"{{DURTN,32}}
+{{TXTBX,06}}Mogu:{{NLINE}}"Man sieht diese Art{{NLINE}}von Dingern sehr oft."{{DURTN,32}}
+Gary:{{NLINE}}"Nun, sei's drum..."{{DURTN,32}}
+{{TXTBX,06}}Mogu:{{NLINE}}"Komm' schon, laß'{{NLINE}}uns weiterarbeiten!"{{DURTN,32}}
+{{TXTBX,06}}Gary:{{NLINE}}"..{{PAUSE}}...{{PAUSE}}Was zum...?{{NLINE}}Es lebt ja noch!"{{DURTN,32}}
+{{TXTBX,06}}Mogu:{{NLINE}}"Wa...{{PAUSE}}{{PAUSE}}{{EFCTS}}W o w !"{{EFCTE}}{{EFCTX,00}}{{DURTN,1}}
+Er bewegt sich nicht...
+Er bewegt sich nicht...
+Er bewegt sich nicht...
+Keine Antwort.
+{{TXTBX,06}}"Schluck!"{{DURTN,16}}
+{{TXTBX,06}}"Ein Dra... Drache!?{{NPAGE}}Le...Lebendig!?{{NPAGE}}Bist Du wirklich ein{{NLINE}}Drache?"{{CHOIC,0,0,Ja,Nein}}
+"Der..Dra..Drache!"{{DURTN,32}}
+{{TXTBX,04}}"Was war das?{{NLINE}}Der Drache!?"{{DURTN,16}}
+{{TXTBX,05}}"Wir machen uns{{NLINE}}lieber aus dem Staub!"{{DURTN,16}}
+"Ha! ich habe keine{{NLINE}}Angst! Schnappen{{NLINE}}wir ihn uns!"{{DURTN,32}}
+Es riecht verbrannt.
+Es scheint, er ist tot.
+{{TXTBX,06}}"Wow! {{PAUSE}}Was seid Ihr?{{NLINE}}So 'ne Art Geist?"{{CHOIC,1,0,Ja,Nein}}
+"Es ist ein Monster!"{{DURTN,16}}
+"Er bewegt sich nicht!"
+Er ist tot...
+"Es ist hier!!"{{DURTN,16}}
+"T...{{PAUSE}}{{PAUSE}}{{PAUSE}} tu' mir nichts!"
+"Wir sind verflucht{{NLINE}}und verloren! Ich{{NLINE}}wußte es doch, daß{{NPAGE}}wir keine Toten{{NLINE}}ausgraben dürfen!{{NPAGE}}Wir sind verflucht{{NLINE}}und verloren!"
+"Fr..fress' mich nicht!{{NLINE}}Sp...spei' kein Feuer{{NLINE}}nach mir!"
+"Oh, nein! Er hat mich{{NLINE}}entdeckt! Es ist{{NLINE}}vorbei! Das war's!"
+"Mami!"
+"{{EFCTS}}I....ich glaub',{{EFCTE}}{{EFCTX,02}}{{NLINE}}ich mach' in die{{NLINE}}Hose!"
+"Du wirst mich doch{{NLINE}}nicht fressen wollen?!{{NLINE}}Ich schmecke wider-{{NLINE}}lich!"
+"Mann, ist das ein{{NLINE}}Krach! Frage mich,{{NLINE}}was dort wohl abgeht?"

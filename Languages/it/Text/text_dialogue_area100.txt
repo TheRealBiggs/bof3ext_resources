@@ -1,0 +1,25 @@
+Sembra una specie di{{NLINE}}macchinario…
+Sistema disattivo{{NLINE}}Inserire un disco di{{NLINE}}sistema.
+Installazione…{{NLINE}}Copia dei dati.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{NLINE}}Installazione completata!
+{{SOUND,0A}}Unità Portale attiva{{NLINE}}{{SOUND,0B}}Posizione corrente:{{NLINE}}{{SOUND,0B}}Portale B{{SOUND,0C}}{{NPAGE}}{{SOUND,0B}}Selezionare meta:{{SOUND,0C}}{{CHOIC,0,1,Region Dauna,Regione Yraall,Wyndia,Portale A,Esci}}
+{{SOUND,0B}}Meta: Regione Dauna{{NLINE}}{{SOUND,0A}}Destinazione impostata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Regione Yraall{{NLINE}}{{SOUND,0A}}Destinazione impostata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Wyndia{{NLINE}}{{SOUND,0A}}Destinazione impostata{{SOUND,0C}}
+{{SOUND,0B}}Meta: Portale A{{NLINE}}{{SOUND,0A}}Destinazione impostata{{SOUND,0C}}
+{{SOUND,0A}}Controllo{{SOUND,0C}}{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}. OK{{NLINE}}{{SOUND,0B}}Codice Portale A{{SOUND,0C}}
+{{SOUND,0A}}Controllo{{SOUND,0C}}{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{PAUSE}}.{{COLRS,2}} ERRORE{{COLRE}}
+È chiusa…
+"Questa stanza è sempre{{NLINE}}stata qui…{{NPAGE}}Ma nessuno sa a cosa{{NLINE}}serva…
+"Sembra che ci sia{{NLINE}}una specie di {{COLRS,2}}altare{{COLRE}}{{NLINE}}all'interno…{{NPAGE}}Mi domando a cosa possa{{NLINE}}servire…
+{{TXTBX,06}}Soldato{{NLINE}}"Aa{{PAUSE}}aaah!{{NPAGE}}Che diavolo è questo{{NLINE}}affare!?
+Nina{{NLINE}}"Non…{{PAUSE}} non è niente di{{NLINE}}pericoloso…{{NPAGE}}Non spaventarti…
+Nina{{NLINE}}"Rei, veloce!{{NLINE}}Apri questa porta!
+Honey{{NLINE}}"{{SOUND,0A}}1001{{SOUND,0B}}0101{{SOUND,0A}}01110{{NLINE}}{{SOUND,0B}}10{{SOUND,0A}}00001{{SOUND,0B}}011…{{SOUND,0C}}
+{{TXTBX,06}}{{SOUND,0A}}Codice Navigatore{{NLINE}}{{SOUND,0B}}accettato{{SOUND,0C}}{{NPAGE}}{{SOUND,0A}}Attivazione Unità{{NLINE}}Portale{{SOUND,0C}}
+Rei{{NLINE}}"…{{PAUSE}}…{{PAUSE}}È scomparsa!{{NPAGE}}Forse potremmo usare{{NLINE}}anche noi questo affare?
+{{TXTBX,06}}Rei{{NLINE}}"Nina! Credo di sapere{{NLINE}}come andarcene!{{NPAGE}}Oh-oh!
+Nina{{NLINE}}"Madre, mi dispiace…{{NPAGE}}Ma devo farlo…
+{{TXTBX,06}}Sheila{{NLINE}}"Non parlarmi in quel modo,{{NLINE}}signorina!{{NPAGE}}Tu sei la principessa e{{NLINE}}l'erede al trono!{{NPAGE}}Pensi di poter disobbedire{{NLINE}}ai tuoi doveri ed alla tua{{NLINE}}famiglia in questo modo?
+Nina{{NLINE}}"Mamma, ti voglio bene…{{NPAGE}}E comprendo l'importanza{{NLINE}}mia e del mio ruolo per il{{NLINE}}regno come principessa…
+Nina{{NLINE}}"Ma non sono solo quello!{{NPAGE}}Sono anche Nina!{{NPAGE}}E devo fare ciò che{{NLINE}}penso sia giusto!
+{{TXTBX,04}}Soldato{{NLINE}}"Eeeeeh?

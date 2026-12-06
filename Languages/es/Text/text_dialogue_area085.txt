@@ -1,0 +1,21 @@
+Garr{{NLINE}}"Disculpa... {{NPAGE}}Por favor, deja que{{NLINE}}vayamos Ryu y yo{{NLINE}}solos 
+Garr{{NLINE}}"Disculpa... {{NPAGE}}Por favor, deja que{{NLINE}}vayamos Ryu y yo{{NLINE}}solos 
+Garr{{NLINE}}"Tenemos todavía{{NLINE}}asuntos muy{{NPAGE}}importantes que{{NLINE}}discutir... 
+ {{NLINE}}     Guardián Gaist{{NLINE}}        234
+ {{NLINE}}     Guardián Gaw{{NLINE}}        198
+ {{NLINE}}     Guardián Gatz{{NLINE}}        201
+ {{NLINE}}     Guardián Garr{{NLINE}}        299
+Garr{{NLINE}}"En estas losas están{{NLINE}}grabados{{NPAGE}}los nombres de los{{NLINE}}Guardianes...{{NPAGE}}¡También llamados{{NLINE}}los Mata-Dragones!
+{{TXTBX,05}}Garr{{NLINE}}"El número bajo mi{{NLINE}}nombre indica los {{NPAGE}}dragones que maté{{NLINE}}en la guerra...  
+{{TXTBX,05}}Garr{{NLINE}}"...Ryu{{NPAGE}}Déjame contarte qué le{{NLINE}}sucedió a tu gente {{NPAGE}}Lo qué ocurrió con el{{NLINE}}Brood... 
+{{TXTBX,05}}Garr{{NLINE}}"Hace 400 años,{{NPAGE}}los salvajes y{{NLINE}}malévolos Brood{{NPAGE}}intentaron conquistar{{NLINE}}el mundo, iniciándose{{NLINE}}una cruel guerra... 
+{{TXTBX,05}}Garr{{NLINE}}"El Brood era increíble{{NLINE}}y poderoso...{{NPAGE}}La gente de Urkan{{NLINE}}suplicamos a Dios{{NLINE}}para obtener protección{{NPAGE}}frente a su maldad 
+{{TXTBX,05}}Garr{{NLINE}}"Dios nos envió a{{NLINE}}nosotros, los {{NPAGE}}Guardianes, sus fuerzas{{NLINE}}divinas para combatir{{NLINE}}al Brood...{{NPAGE}}Tras una cruenta{{NLINE}}batalla, el Brood{{NPAGE}}fue vencido y sus{{NLINE}}restos depositados{{NLINE}}aquí... 
+{{TXTBX,05}}Garr{{NLINE}}"Ryu... {{NPAGE}}Tú eres el último{{NLINE}}Brood vivo
+{{TXTBX,05}}Garr{{NLINE}}"Cuando haya acabado{{NLINE}}contigo... {{NPAGE}}mi misión habrá{{NLINE}}terminado... {{NPAGE}}¡¡Prepárate, Ryu!! 
+{{TXTBX,05}}Garr{{NLINE}}"Agh...{{PAUSE}}...{{PAUSE}}... {{NPAGE}}Como sospechaba...{{NPAGE}}No somos rivales para{{NLINE}}el verdadero poder del{{NLINE}}Brood...¿Por{{PAUSE}} qué{{PAUSE}}...?
+{{TXTBX,05}}Garr{{NLINE}}"¿Qué...?{{NPAGE}}¿Por qué no{{PAUSE}} acabas{{NLINE}}conmigo...? 
+{{TXTBX,81}}{{INSTS}} {{NLINE}}         N O  {{INSTE}}{{DURTN,48}}
+{{TXTBX,81}}{{INSTS}} {{NLINE}} El no es tu enemigo {{INSTE}}{{DURTN,64}}
+{{TXTBX,05}}Garr{{NLINE}}"¿Dragón...{{PAUSE}}Kaiser...?
+{{TXTBX,81}} {{NLINE}}Tu propia sangre...

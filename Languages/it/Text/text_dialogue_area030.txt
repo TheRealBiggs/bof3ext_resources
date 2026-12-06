@@ -1,0 +1,255 @@
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Caccia ferocemente{{NLINE}}in branchi{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 30CM
+Un pesce palla,{{NLINE}}ma senza veleno{{NLINE}}{{COLRS,2}}Uso: In battaglia{{COLRE}}{{NLINE}}Lung. media: 35CM
+Pesce di fiume, ama{{NLINE}}vermi e pesciolini{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 50CM
+Pesce di fiume, ama{{NLINE}}stare nei fondali{{NLINE}}{{COLRS,2}}Uso: Ripristina PA{{COLRE}}{{NLINE}}Lung. media: 50CM
+Pescegatto dalle{{NLINE}}pinne rosse, adora{{NLINE}}mangiare le rane{{NLINE}}Lung. media: 60CM
+Pesce forte, adora{{NLINE}}qualsiasi esca{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 30CM
+Vive in acque pure,{{NLINE}}ama i vermi{{NLINE}}{{COLRS,2}}Uso: In battaglia{{COLRE}}{{NLINE}}Lung. media: 60CM
+Raro branzino con{{NLINE}}la bocca larga{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 65CM
+Pesce leggendario{{NLINE}}col nome di un re{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 150CM
+Grande medusa non{{NLINE}}facile da pescare{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 20CM
+Piccolo pesce che{{NLINE}}vive nelle secche{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 15CM
+Pesce aggressivo,{{NLINE}}ama qualsiasi esca{{NLINE}}{{COLRS,2}}Uso: Cura veleno{{COLRE}}{{NLINE}}Lung. media: 15CM
+Pesce degli abissi,{{NLINE}}ama i pesciolini{{NLINE}}{{COLRS,2}}Uso: Ripristina PA{{COLRE}}{{NLINE}}Lung. media: 30CM
+Gran pesce marino,{{NLINE}}ama qualsiasi esca{{NLINE}}{{COLRS,2}}Uso: Ripristina PV{{COLRE}}{{NLINE}}Lung. media: 45CM
+Pesce degli abissi,{{NLINE}}duro da catturare{{NLINE}}{{COLRS,2}}Uso: Ripristina PA{{COLRE}}{{NLINE}}Lung. media: 45CM
+Pesce degli abissi,{{NLINE}}perfetto grigliato{{NLINE}}{{COLRS,2}}Uso: In battaglia{{COLRE}}{{NLINE}}Lung. media: 50CM
+Pesce degli abissi,{{NLINE}}caccia i pesciolini{{NLINE}}{{COLRS,2}}Uso: In battaglia{{COLRE}}{{NLINE}}Lung. media: 75CM
+Piovra con attacco{{NLINE}}elettrico{{NLINE}}{{COLRS,2}}Uso: In battaglia{{COLRE}}{{NLINE}}Lung. media: 90CM
+Il re dei mari,{{NLINE}}potente pesce che{{NLINE}}ama i pesciolini{{NLINE}}Lung. media: 120CM
+Mammifero enorme,{{NLINE}}padrone dei mari{{NLINE}}{{COLRS,2}}Uso: Tutti PV{{COLRE}}{{NLINE}}Lung. media: 180CM
+Pesce di fiume,{{NLINE}}della zona di Wyndia{{NLINE}}Lung. media: 50CM
+Mercante che{{NLINE}}gira per i mari{{NLINE}}del mondo{{NLINE}}Lung. media: 150CM
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca verme,{{NLINE}}per i pesci che{{NLINE}}amano le acque{{NLINE}}profonde{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca alla cui{{NLINE}}estremità c'è{{NLINE}}un galleggiante{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 2{{COLRE}}
+Galleggiante di{{NLINE}}piombo sottile{{NLINE}}legato al verme{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 3{{COLRE}}
+Esca larga e{{NLINE}}pesante{{NLINE}}{{NLINE}}{{NLINE}}{{COLRS,2}}Livello Top{{COLRE}}
+Esca a forma{{NLINE}}di una rana che{{NLINE}}nuota{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca a forma{{NLINE}}di rana con un{{NLINE}}galleggiante{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 2{{COLRE}}
+Esca a forma di{{NLINE}}rana dal buon{{NLINE}}bilanciamento{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 3{{COLRE}}
+Esca a rana di{{NLINE}}superficie che{{NLINE}}affonda quando{{NLINE}}vien mossa{{NLINE}}{{COLRS,2}}Livello Top{{COLRE}}
+Esca a pesce,{{NLINE}}tende ad{{NLINE}}affondare{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca a pesce,{{NLINE}}che rimane in{{NLINE}}superficie,{{NLINE}}raggio corto{{NLINE}}{{COLRS,2}}Livello 2{{COLRE}}
+Esca a pesce,{{NLINE}}che affonda{{NLINE}}quando mossa{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 3{{COLRE}}
+Esca a pesce,{{NLINE}}limitata nel{{NLINE}}raggio{{NLINE}}{{NLINE}}{{COLRS,2}}Livello Top{{COLRE}}
+Esca a pesce,{{NLINE}}affonda e{{NLINE}}galleggia{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 1{{COLRE}}
+Esca a pesce,{{NLINE}}affonda quando{{NLINE}}mossa{{NLINE}}{{NLINE}}{{COLRS,2}}Livello 2{{COLRE}}
+Esca a pesce,{{NLINE}}possiede un{{NLINE}}ottimo{{NLINE}}bilanciamento{{NLINE}}{{COLRS,2}}Livello 3{{COLRE}}
+Esca a pesce,{{NLINE}}ottima per{{NLINE}}le prede dei{{NLINE}}fondali{{NLINE}}{{COLRS,2}}Livello Top{{COLRE}}
+Spessa moneta{{NLINE}}lucente,{{NLINE}}affonda veloce,{{NLINE}}è la preferita{{NLINE}}dai manillo
+Realizzata{{NLINE}}per tentare{{NLINE}}ogni tipo{{NLINE}}di pesce{{NLINE}}{{COLRS,2}}Livello Top{{COLRE}}
+Canna da{{NLINE}}principianti{{NLINE}}Si spezza{{NLINE}}facilmente,{{NLINE}}raggio basso
+Lungo raggio{{NLINE}}ma il filo si{{NLINE}}spezza molto{{NLINE}}facilmente
+Canna ben{{NLINE}}bilanciata a{{NLINE}}lungo raggio{{NLINE}}ed estremamente{{NLINE}}potente
+Canna con un{{NLINE}}raggio ampio e{{NLINE}}forte tiraggio.{{NLINE}}Difficile da{{NLINE}}tenere in mano
+Potente canna,{{NLINE}}può tirar su{{NLINE}}qualsiasi tipo{{NLINE}}di preda
+Canna suprema,{{NLINE}}ampio raggio{{NLINE}}e con elevata{{NLINE}}resistenza{{NLINE}}
+ATTENZIONE
+ATTENZIONE
+ATTENZIONE
+ATTENZIONE
+ATTENZIONE
+Pesca
+RIPROVA
+ESCI
+Vuoi uscire?
+Troppi oggetti!{{NLINE}}Dovrai lasciarlo{{NLINE}}andare…
+Troppi oggetti!{{NLINE}}Libero il pesce…
+Benvenuto al{{NLINE}}Negozio dei baratti{{NLINE}}di Manillo!
+Desideri comprare{{NLINE}}qualcosa?{{NLINE}}  Sì{{NLINE}}  No
+Questo è tutto?SìNo
+Va bene {{PRMTR,0}}?
+SCAMBIA
+SERVE
+POSSEDUTI
+Sì  No
+Non posseduto
+Non indossato
+Ehi! Non essere avido!
+Quanti ne vuoi?
+Equipaggia canna ed esca
+Equipaggia canna ed esca
+Equipaggia canna
+Equipaggia esca
+Scegli canna da equipaggiare
+Scegli esca da equipaggiare
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Dati pesca
+Tasti Direzionali: cambia pagina
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Come pescare
+Tasti Direzionali: cambia pagina
+Fondamentali
+Tasto {{COLRS,1}}{{SYM81}}{{COLRE}}: Imposta forza lancio
+Avvolgi mulinello
+Tasti Direzionali: Muovi la{{NLINE}}canna.
+Lanciare
+Premi il tasto {{COLRS,1}}{{SYM81}}{{COLRE}} per caricare,
+premi di nuovo per lanciare.
+Cambia direzione con i Tasti
+Direzionali.
+Far muovere l'esca
+Tasto {{COLRS,1}}{{SYM81}}{{COLRE}}: Avvolgi mulinello
+Tasti Direzionali:
+Alcune esche salgono o
+affondano se tirate.
+Tieni d'occhio la profondità
+e mantieni l'esca libera.
+Tecniche
+Usa le tecniche per attrarre
+i pesci.
+Usa il tasto {{COLRS,1}}{{SYM81}}{{COLRE}} ed
+i Tasti Direzionali per{{NLINE}}creare un ritmo:
+2 tocchi…
+3 tocchi…
+5 tocchi…
+7 tocchi…
+Prendere il pesce
+Muovi la barra canna     
+sul cursore a forma di
+Usa i Tasti Direzionali per
+spostare la barra.
+Usa il Tasto {{COLRS,1}}{{SYM81}}{{COLRE}} per tirare su
+il pesce.
+Lunghezza lenza = 60M
+La lenza si spezza oltre i 60M.
+Muovi la canna
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM
+Animale che nuota{{NLINE}}in superficie e{{NLINE}}facile da prendere{{NLINE}}Lung. media: 20CM

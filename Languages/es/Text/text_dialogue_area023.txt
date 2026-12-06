@@ -1,0 +1,44 @@
+{{TXTBX,81}}  {{NLINE}}     Mt. Glaus{{DURTN,48}}
+{{TXTBX,06}}Rei{{NLINE}}"Esta obscureciendo..{{NPAGE}}¿Qué tal si nos  {{NLINE}}quedamos aquí a {{NLINE}}dormir...?   
+Teepo{{NLINE}}"Hey, se hace de  {{NLINE}}noche..
+{{TXTBX,06}}Teepo{{NLINE}}"Suficiente por {{NLINE}}hoy...
+{{TXTBX,06}}Teepo{{NLINE}}"Quizá Rei esté aquí{{NLINE}}también... 
+{{TXTBX,05}}Teepo{{NLINE}}"Oh-oh...{{NLINE}}Se hace de noche..
+{{TXTBX,02}}Teepo{{NLINE}}"Me pregunto si hay {{NLINE}}una luz por ahí.  
+{{TXTBX,02}}Teepo{{NLINE}}"{{EFCTS}}¡Al... Algo se     {{NLINE}}acerca!{{EFCTE}}{{EFCTX,02}}
+{{TXTBX,02}}Teepo{{NLINE}}"{{EFCTS}}¡GUUAAA!{{EFCTE}}{{EFCTX,00}}{{PAUSE}}{{PAUSE}}{{PAUSE}}{{PAUSE}} Ryu!
+"{{EFCTS}}ZZZZ...Z{{EFCTE}}{{EFCTX,01}}{{PAUSE}}{{PAUSE}} Ryu?
+{{TXTBX,02}}Teepo{{NLINE}}"¡Hey! Esa voz... {{NLINE}}¿¡Es Rei!? 
+{{TXTBX,05}}Rei{{NLINE}}"...{{PAUSE}}...{{PAUSE}}...¿¡Qué   {{NLINE}}haces aquí!?    
+{{TXTBX,05}}Rei{{NLINE}}"¡No me asustes así!{{NLINE}}Creí que era un    {{NPAGE}}monstruo o algo  {{NLINE}}parecido... 
+Teepo{{NLINE}}¡Yo soy el que se{{NLINE}}sorprendió!{{NPAGE}}¡Dios, me asustaste!{{NPAGE}}Eres tú el que iba{{NLINE}}haciendo {{EFCTS}}GRRRRRR{{EFCTE}}{{EFCTX,06}} y  {{NLINE}}rugiendo así...      
+{{TXTBX,05}}Rei{{NLINE}}"Oye{{PAUSE}}{{PAUSE}}...{{NLINE}}Lo siento, Ryu{{NPAGE}}Descansemos un rato,{{NLINE}}de acuerdo?
+Teepo{{NLINE}}"Buena idea-- estoy{{NLINE}}rendido...   
+{{TXTBX,05}}Rei{{NLINE}}"Se esta haciendo muy{{NLINE}}tarde...{{NPAGE}}Nos ocuparemos{{NLINE}}del monstruo despues 
+Teepo{{NLINE}}"Qué bien...{{NLINE}}¡A dormir!
+Un altar para viajeros,{{NLINE}}para rezar por un{{NLINE}}viaje seguro..{{NPAGE}}¿Quieres salvar?{{CHOIC,0,0,Sí ,No}}
+Teepo{{NLINE}}"..¡Arriba, Ryu! 
+{{TXTBX,05}}Rei{{NLINE}}"Es él...{{PAUSE}}   {{NLINE}}Está cerca...   
+{{TXTBX,05}}Rei{{NLINE}}"Oh, Dios, aquí vamos{{NPAGE}}Creo que no hay {{NLINE}}opción... Salgamos ahí{{NLINE}}y atrapémoslo.   
+{{TXTBX,05}}Teepo{{NLINE}}"..{{PAUSE}}..{{PAUSE}}..Despertó{{NLINE}}temprano, ¿verdad?
+Rei{{NLINE}}"¡Andando!{{PAUSE}} ¡Tras el!
+Rei{{NLINE}}"¡Andando!{{PAUSE}} ¡Tras el!
+Rei{{NLINE}}"¡Andando!{{PAUSE}} ¡Tras el!
+{{TXTBX,04}}Bunyan{{NLINE}}"Y.. ¿cómo te sientes{{NLINE}}al trabajar en serio {{NPAGE}}para variar, mmmm?
+{{TXTBX,04}}Bunyan{{NLINE}}"Y.. ¿cómo te sientes{{NLINE}}al trabajar en serio {{NPAGE}}para variar, mmmm?
+{{TXTBX,04}}Bunyan{{NLINE}}"Y.. ¿cómo te sientes{{NLINE}}al trabajar en serio {{NPAGE}}para variar, mmmm?
+{{TXTBX,04}}Bunyan{{NLINE}}"Y.. ¿cómo te sientes{{NLINE}}al trabajar en serio {{NPAGE}}para variar, mmmm?
+{{TXTBX,04}}Bunyan{{NLINE}}"En la primavera... {{NPAGE}}Los animales van a  {{NLINE}}regresar, y la vida {{NLINE}}será mas fácil...{{NPAGE}}Habéis hecho un buen{{NLINE}}trabajo.. ¡felicidades!
+{{TXTBX,06}}Rei{{NLINE}}"Un momento...{{PAUSE}}...{{PAUSE}}{{NPAGE}}Tú sabías que el Nue{{NLINE}}cazaba para alimentar{{NLINE}}a sus cachorros...  {{NPAGE}}¿¡Y así nos dejaste{{NLINE}}matarla!?
+Bunyan{{NLINE}}"Si hubieses sabido{{NLINE}}de sus cachorros..{{NPAGE}}¿La habrías dejado{{NLINE}}vivir..?
+{{TXTBX,05}}Teepo{{NLINE}}¡Rei!
+{{TXTBX,06}}Rei{{NLINE}}"..¿Teepo?{{NPAGE}}¿Qué estás haciendo{{NLINE}}aquí?
+Teepo{{NLINE}}"¡Je! ¡Hice lo que {{NLINE}}el viejo de   {{NPAGE}}Bunyan me dijo  {{NLINE}}en poco tiempo y{{NLINE}}vine aquí por ti!{{NPAGE}}Me preocupaba que  {{NLINE}}estuvieras aquí,  {{NLINE}}tú solo...  
+{{TXTBX,06}}Rei{{NLINE}}"...Sabes qué,{{NLINE}}Teepo...{{NPAGE}}Creo que la razón de{{NLINE}}que Bunyan me enviara{{NLINE}}solo es.. Bueno, que{{NPAGE}}él estaba preocupado {{NLINE}}por ti...
+Teepo{{NLINE}}"¿¡A qué te refieres{{NLINE}}con preocupado{{NPAGE}}por nosotros!?{{NPAGE}}Es decir, dijo{{NLINE}}que éramos sus{{NLINE}}prisioneros, ¿no?
+{{TXTBX,06}}Rei{{NLINE}}"Has escuchado los{{NLINE}}rumores, ¿verdad?{{NPAGE}}Que el monstruo{{NLINE}}que ha estado atacando{{NLINE}}la aldea está aquí,{{NPAGE}}cerca de los montes..{{NLINE}}Bunyan me insinuó que{{NLINE}}lo matara.
+Teepo{{NLINE}}"¿Por qué quiere que TU{{NLINE}}seas quien lo mate?{{NPAGE}}Ese monstruo es muy{{NLINE}}grande y fuerte... 
+{{TXTBX,06}}Rei{{NLINE}}"Sí...{{NLINE}}Pero yo lo soy más..{{NPAGE}}Si estuviese solo...
+{{TXTBX,06}}Rei{{NLINE}}"Pero ahora que estás{{NLINE}}aquí...{{NPAGE}}No seré capaz de{{NLINE}}usar...Oh, mejor{{NLINE}}olvídalo...{{NPAGE}}Dios, esto sólo se{{NLINE}}complica...
+{{TXTBX,06}}Rei{{NLINE}}"Bueno, de nada sirve{{NLINE}}preocuparse por eso...{{NPAGE}}Descansemos un poco-{{NLINE}}Sería peligroso salir{{NLINE}}en la noche...
+La cama se ve bien{{NLINE}}y cómoda...       {{NPAGE}}¿Quieres descansar? {{CHOIC,1,0,Sí ,No}}

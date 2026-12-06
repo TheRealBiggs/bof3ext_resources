@@ -1,0 +1,174 @@
+"¿Has oído ese grito? 
+"¿Has oído ese grito? 
+{{TXTBX,04}}Sunder{{NLINE}}"¡Cállate! ¡Deja de{{NLINE}}llorar, mocoso! 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Es por tu culpa!{{NPAGE}}¡Si te hubieras{{NLINE}}convertido en dragón,{{NPAGE}}ahora no estaríamos{{NLINE}}aquí! 
+{{TXTBX,06}}Sunder{{NLINE}}"Nos perderemos el  {{NLINE}}concurso, tío...{{DURTN,32}}
+Nina {{NLINE}}"¡Hola! {{NLINE}}Yo soy Nina.
+Nina{{NLINE}}"Me dio pena el ver{{NLINE}}cómo te trataron...{{NPAGE}}así que he pensado en{{NLINE}}dejarte libre... 
+{{TXTBX,04}}Sunder{{NLINE}}"¡G..{{EFCTS}}Gracias!{{EFCTX,04}}{{NPAGE}}¿Oíste eso, hermano?{{NLINE}}¡Nos va a dejar{{NLINE}}marchar!
+Nina{{NLINE}}"Vosotros no... {{NPAGE}}Si os dejo libres, le{{NLINE}}maltrataréis otra vez,{{NLINE}}¿verdad?
+{{TXTBX,06}}Balio{{NLINE}}"Nunca haríamos eso, {{NLINE}}Princesa Nina...
+{{TXTBX,06}}Balio{{NLINE}}"Lo juro, no le{{NLINE}}molestaremos más.{{NPAGE}}Así que...{{PAUSE}}...{{PAUSE}}si nos{{NLINE}}dejaras marchar, por{{NLINE}}favor... 
+Nina{{NLINE}}"...{{PAUSE}}...{{PAUSE}}¿En serio?
+Nina{{NLINE}}"Entonces vale... 
+{{TXTBX,05}}Balio{{NLINE}}"Gracias, {{NLINE}}Princesa.
+{{TXTBX,06}}Nina {{NLINE}}"Y dejad en paz al {{NLINE}}chico, ¿de acuerdo?
+{{TXTBX,05}}Balio {{NLINE}}"Oh, no...  {{NPAGE}}Ya no molestaremos más{{NLINE}}a {{COLRS,2}}ese chico{{COLRE}}... 
+{{TXTBX,06}}Sunder {{NLINE}}"¡Sí, hermano! 
+{{TXTBX,06}}Balio {{NLINE}}"¿Para qué queremos{{NLINE}}a ese chico...{{PAUSE}} {{NPAGE}}cuando tenemos a{{NLINE}}una princesa? ¡Ella{{NLINE}}vale mucho más! 
+{{TXTBX,04}}Sunder {{NLINE}}"¡Hora de salir de{{NLINE}}aquí! 
+{{TXTBX,06}}Balio{{NLINE}}"Sip...{{NLINE}}Tú la llevarás...{{NPAGE}}¡Imagina el rescate{{NLINE}}que cobraremos!
+...Se han ido. 
+¡Está cerrada! {{NLINE}}¿Qué vas a hacer?{{CHOIC,0,1,Avisar al guardia ,Echar abajo la puerta}}
+Guardia {{NLINE}}"¿Eh? ¿Qué?{{NPAGE}}...{{PAUSE}}...{{PAUSE}}...Era una{{NLINE}}pesadilla.{{NLINE}}A seguir durmiendo...{{NPAGE}}{{EFCTS}}ouahh...{{EFCTE}}{{EFCTX,15}}
+...Nada   
+...Ouch
+La puerta ni siquiera{{NLINE}}se movió. Si no haces{{NLINE}}algo pronto, {{NPAGE}}se escaparán con {{NLINE}}la princesa... {{NPAGE}}¿Qué vas a hacer?{{CHOIC,1,1,Pedir auxilio ,Golpear la puerta }}
+Guardia{{NLINE}}"Hmmm..{{PAUSE}}..{{PAUSE}}..?{{NPAGE}}'Ayuda...' {{PAUSE}}¿eh?{{NLINE}}Sí, ahora mismo...
+¡El guardia está{{NLINE}}dormido!
+...¡Se abrió!
+Nina {{NLINE}}"¡Dejadme! {{NLINE}}¡Dejadme marchar!
+{{TXTBX,06}}Sunder{{NLINE}}"Lo siento, princesa...{{NPAGE}}¡Antes hay que{{NLINE}}conseguir el dinero{{NLINE}}del rescate!
+{{TXTBX,05}}Balio{{NLINE}}"¡Eres tú! 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Oh, no, otra{{NLINE}}vez él!
+Balio  {{NLINE}}"¡Ya hemos tenido {{NLINE}}suficiente con él!
+Balio {{NLINE}}"¡Eso es! ¡Ya es{{NLINE}}suficiente! {{NPAGE}}¡Esta vez vamos a{{NLINE}}matarle! 
+{{TXTBX,06}}Sunder {{NLINE}}"Pero hermano...{{NPAGE}}¿Y si se transforma{{NLINE}}en un dragón...?
+{{TXTBX,05}}Balio {{NLINE}}"¡Tenemos a la{{NLINE}}Princesa! {{NPAGE}}¡No intentará nada{{NLINE}}estúpido estando{{NLINE}}ella aquí! 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Hermano, la{{NLINE}}Princesa!
+{{TXTBX,05}}Balio{{NLINE}}"¡Déjala! ¡Antes {{NLINE}}acabaremos con él!
+¡No lo hagas! {{NLINE}}¡La Princesa podría{{NLINE}}resultar herida!
+{{TXTBX,06}}Sunder{{NLINE}}"Uh, hermano...{{NPAGE}}Creo que no fue así{{NLINE}}como lo habíamos{{NLINE}}planeado...
+{{TXTBX,05}}Balio{{NLINE}}"¡No tenemos tiempo{{NLINE}}para esto!{{NPAGE}}¡Tenemos cosas más{{NLINE}}importantes de las{{NLINE}}que preocuparnos!{{NPAGE}}¡Vamos, hay que{{NLINE}}salir de aquí! 
+{{TXTBX,06}}Sunder{{NLINE}}"¡Espera, hermano!
+{{TXTBX,06}}Nina{{NLINE}}"¿Les has vencido? 
+{{TXTBX,06}}Nina{{NLINE}}"¿Sí? ¡Guau! 
+{{TXTBX,06}}Nina {{NLINE}}"Eso es estupendo... {{NPAGE}}Creí que iban a {{NLINE}}secuestrarme...  
+{{TXTBX,06}}Nina {{NLINE}}"Muchas gracias{{NLINE}}por salvarme... {{NPAGE}}Um, ¿cual es tu{{NLINE}}nombre? 
+{{TXTBX,06}}Nina{{NLINE}}"...¿Ryu?{{NLINE}}Gracias, Ryu.
+{{TXTBX,06}}Nina {{NLINE}}"Vamos, salgamos de{{NLINE}}aquí.{{NPAGE}}Creo que este túnel{{NLINE}}nos llevará hasta {{NLINE}}la ciudad. 
+Nina se une al grupo.
+Nina   {{NLINE}}"¿Estás bien?   
+{{TXTBX,06}}Nina{{NLINE}}"Estupendo...{{NLINE}}La medicina funcionó.
+{{TXTBX,06}}Nina{{NLINE}}"Mientras luchabas{{NLINE}}con ellos...{{NPAGE}}pude encontrar un{{NLINE}}sitio donde esconderme
+{{TXTBX,06}}Nina{{NLINE}}"Gracias a tu valor...{{NPAGE}}Gracias a que luchaste{{NLINE}}contra ellos, pude{{NLINE}}escaparme... {{NPAGE}}Gracias, um,{{NLINE}}{{PAUSE}}¿cuál es tu nombre?
+Podrías descansar aquí,{{NLINE}}¡pero ahora no tienes{{NLINE}}tiempo!
+Podrías descansar aquí,{{NLINE}}¡pero ahora no tienes{{NLINE}}tiempo!
+Podrías descansar aquí,{{NLINE}}¡pero ahora no tienes{{NLINE}}tiempo!
+Podrías descansar aquí,{{NLINE}}¡pero ahora no tienes{{NLINE}}tiempo!
+Podrías descansar aquí,{{NLINE}}¡pero ahora no tienes{{NLINE}}tiempo!
+La cama está muy dura,{{NLINE}}pero podrías descansar{{NLINE}}aquí.  {{NPAGE}}¿Quieres descansar?{{CHOIC,2,0,Sí ,No}}
+"Es un faenón {{NLINE}}mantener el orden{{NLINE}}en el castillo 
+"Es un faenón {{NLINE}}mantener el orden{{NLINE}}en el castillo 
+"Es un faenón {{NLINE}}mantener el orden{{NLINE}}en el castillo 
+"Es un faenón {{NLINE}}mantener el orden{{NLINE}}en el castillo 
+"Es un faenón {{NLINE}}mantener el orden{{NLINE}}en el castillo 
+"¡Venga, te haré un{{NLINE}}descuento!    
+"Estos frutos mejorados{{NLINE}}son baratos, lo {{NLINE}}reconozco...  
+"Princesa Nina... {{NPAGE}}¿Es cierto que venciste{{NLINE}}a esos bandidos y{{NLINE}}escapaste? {{NPAGE}}Eso es increíble...  
+"¿Qué haces por aquí, {{NLINE}}Princesa Nina?   
+"Si hubiese estado {{NLINE}}más alerta... {{NPAGE}}¡Por favor, perdóneme,{{NLINE}}Princesa Nina!  
+"Princesa Nina...{{NPAGE}}¿La alimentaron{{NLINE}}mientras estaba{{NLINE}}prisionera?{{NPAGE}}Me preocupaba que{{NLINE}}no lo hicieran
+"Ese Hachio es el{{NLINE}}mejor cocinero{{NLINE}}de estos lares...{{NPAGE}}Dicen que no hay{{NLINE}}nada que no sepa{{NLINE}}cocinar
+"Tus amigos comen{{NLINE}}una barbaridad,{{NLINE}}Princesa Nina... 
+"Es un trabajo duro{{NLINE}}cocinar para todo{{NLINE}}el castillo...{{NPAGE}}¡Esos soldados comen{{NLINE}}un montón!  
+"¡Oh, está delicioso!
+"Me encantan las{{NLINE}}gallinas--{{NLINE}}¡son tan monas! {{NPAGE}}Aunque algún día{{NLINE}}todas serán pollo{{NLINE}}frito 
+"cooc 
+"cooc cooc  
+"¿cooc?
+"cooc cooc cooc   
+"iiich 
+"hip{{NLINE}}¡He muerto y llegué{{NLINE}}al Cielo!
+"¿Cómo habrá llegado{{NLINE}}aquí?  
+"¿iiich?{{CHOIC,3,0,Sí ,No}}
+"¡iiich!{{NPAGE}}¡El ratón te regala{{NLINE}}{{COLRS,4}}queso{{COLRE}}!
+"¿Eh? No, nada {{NLINE}}pasó por aquí...  
+"¿Qué? ¿Un bichito? {{NPAGE}}¿Hablas de una rata?{{NLINE}}¡No debe haber{{NLINE}}ninguna en la cocina!{{NPAGE}}¡Si la veo, la{{NLINE}}fulminaré! 
+"¿Estás buscando algo?{{NLINE}}¿Qué? ¿¡A Honey!?  {{NPAGE}}¿Eso qué es?   
+Nina{{NLINE}}"¡Honey, sabía que{{NLINE}}eras tú! 
+Nina{{NLINE}}"¡Eh! {{DURTN,32}}
+Nina{{NLINE}}"Oh no...{{NPAGE}}¡Si el cocinero{{NLINE}}la ve, pensará{{NLINE}}que es una rata {{NPAGE}}e intentará matarla!
+"Esa cosa que ha{{NLINE}}pasado corriendo...{{NPAGE}}Eso no era una rata,{{NLINE}}¿verdad?{{NPAGE}}Tampoco parecía una{{NLINE}}gallina...
+Aquí hay un diario...{{NLINE}}¿Quieres salvar? {{CHOIC,9,0,Sí ,No}}
+Hachio{{NLINE}}"Oh! Let me guess...{{NPAGE}}You've heard about{{NLINE}}me and have come{{NLINE}}to study, to be{{NPAGE}}cooks, yes?{{CHOIC,4,0,Yes,No}}
+Hachio{{NLINE}}"Oh! Let me guess...{{NPAGE}}You've heard about{{NLINE}}me and have come{{NLINE}}to study, to be{{NPAGE}}cooks, yes?{{CHOIC,4,0,Yes,No}}
+Hachio{{NLINE}}"Oh! Let me guess...{{NPAGE}}You've heard about{{NLINE}}me and have come{{NLINE}}to study, to be{{NPAGE}}cooks, yes?{{CHOIC,4,0,Yes,No}}
+Hachio{{NLINE}}"Oh! Let me guess...{{NPAGE}}You've heard about{{NLINE}}me and have come{{NLINE}}to study, to be{{NPAGE}}cooks, yes?{{CHOIC,4,0,Yes,No}}
+You've heard about{{NLINE}}me and have come{{NLINE}}to study, to be{{NPAGE}}cooks, yes?{{CHOIC,4,0,Yes,No}}
+Oh! How wonderful!{{NPAGE}}You have all the{{NLINE}}ingredients I asked{{NLINE}}for!!{{NPAGE}}All right, then, I{{NLINE}}make you my{{NLINE}}apprentice!{{NPAGE}}I'll make you into a{{NLINE}}first-rate cook in no{{NLINE}}time!
+Hmmmm...{{NLINE}}But I won't do it{{NLINE}}for free...{{NPAGE}}I'll think about it{{NLINE}}if you bring me all{{NPAGE}}the ingredients I ask{{NLINE}}for...OK?{{NPAGE}}I want {{COLRS,2}}Beef Jerky{{COLRE}},{{NLINE}}and {{COLRS,2}}Swallow Eye{{COLRE}}{{NPAGE}}And also{{NLINE}}an {{COLRS,2}}Angler{{COLRE}}, and a{{NLINE}}{{COLRS,2}}Martian Squid{{COLRE}}{{NPAGE}}Bring me these four{{NLINE}}ingredients, yes?{{NPAGE}}Come again
+Come again
+Hachio{{NLINE}}"Hello again!{{NLINE}}How are you doing?
+Does anyone want to{{NLINE}}become my apprentice,{{NLINE}}yes?{{CHOIC,5,0,Yes,No}}
+What? You are all{{NLINE}}already my apprentice
+Do any of my{{NLINE}}apprentices wish to{{NLINE}}leave my tutelage?{{CHOIC,6,0,Yes,No}}
+Hm? There is not one{{NLINE}}one of you who is{{NLINE}}my apprentice
+"So then I make{{NLINE}}{{PRMTR,0}} my apprentice
+Is there anyone else?{{CHOIC,7,0,Yes,No}}
+"Very well, {{PRMTR,0}}{{NLINE}}has failed{{NPAGE}}Young people these{{NLINE}}days, no conviction{{NPAGE}}No good, I say
+Does anyone else want{{NLINE}}to quit?{{CHOIC,8,0,Yes,No}}
+{{PRMTR,0}}, I see{{NLINE}}you are trying{{NLINE}}very hard{{NPAGE}}I'm very happy, so{{NLINE}}I will teach you{{NLINE}}my special technique!{{NPAGE}}{{PRMTR,0}} learned{{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!!
+Who shall apprentice?
+Who wants to quit?
+Is this OK?                Yes No
+Do you want to quit?       Yes No
+Está cerrado..
+Está cerrado..
+{{TXTBX,05}}Nina {{NLINE}}"Este es el sótano{{NLINE}}del castillo...  {{NPAGE}}La cocina está por{{NLINE}}ahí...  
+{{TXTBX,06}}Nina{{NLINE}}"Y el calabozo{{NLINE}}está por ahí...
+{{TXTBX,06}}Nina{{NLINE}}"Hablando del {{NLINE}}calabozo... {{NPAGE}}A Ryu le encerraron{{NLINE}}ahí, cuando era{{NLINE}}pequeño  
+Rei{{NLINE}}"Hey...¿qué es esto?{{NLINE}}Algo nos ha seguido 
+{{TXTBX,06}}Nina{{NLINE}}"¿¡Honey!?{{NPAGE}}¿Me seguiste otra{{NLINE}}vez?
+{{TXTBX,06}}Nina{{NLINE}}"Honey me siguió {{NLINE}}hasta aquí antes... 
+{{TXTBX,06}}Nina {{NLINE}}"Ella intentó huir de{{NLINE}}mí... {{NPAGE}}¡Y terminamos {{NLINE}}cayéndonos por un {{NLINE}}balcón!  
+Rei{{NLINE}}"Bueno, supongo que{{NLINE}}hasta ella tiene{{NPAGE}}miedo de algunas{{NLINE}}cosas, ¿no? Como{{NLINE}}los balcones
+{{TXTBX,06}}Nina{{NLINE}}"Puede ser...{{NPAGE}}Esta vez la recogeré,{{NLINE}}para asegurarme de{{NPAGE}}que no huya a{{NLINE}}alguna parte
+"¡Me han utilizado! {{NPAGE}}Balio...Sunder...{{NLINE}}Mikba--¡ellos lo{{NLINE}}dirigían todo! 
+"Según nuestra{{NLINE}}investigación, ellos{{NLINE}}están muertos...{{NPAGE}}Alégrese de que{{NLINE}}sólo esté arrestado,{{NLINE}}Sr. McNeil
+"Al ver al alcalde {{NLINE}}atado de esa manera, {{NPAGE}}incluso me da un  {{NLINE}}poco de pena...  
+"Estamos interrogando{{NLINE}}al Señor McNeil  
+"¡No soy culpable!{{NLINE}}¡En serio! {{NPAGE}}¡Me engañaron!{{NLINE}}¡Me tomaron el pelo!
+"¡Me gano la vida{{NLINE}}con lo que obtengo{{NLINE}}timando a la gente!
+"¡Qué asco de comida! {{NPAGE}}Pero...la comeré. {{NLINE}}Me zamparía cualquier{{NLINE}}cosa  
+"Veamos...{{NPAGE}}Tenemos aquí a{{NLINE}}un alcalde{{NLINE}}contrabandista...{{NPAGE}}A unos timadores, y{{NLINE}}a los hermanos Mac{{NPAGE}}Nada especial 
+"¿Has venido a ver{{NLINE}}al alcade que{{NLINE}}arrestaste, Princesa? 
+"Juraría haberte {{NLINE}}visto recoger una {{NLINE}}pequeña máquina... 
+"cooc cooc  
+"He tenido que estar{{NLINE}}aquí de guardia{{NLINE}}desde aquel día que{{NPAGE}}la Princesa Nina{{NLINE}}se escapó, hace{{NLINE}}algunos años... 
+"¿Te alimentas bien? {{NLINE}}¡Si no comes bien te{{NLINE}}quedarás sin energías! 
+"Nadie corta la{{NLINE}}carne como el jefe{{NLINE}}Hachio... {{NPAGE}}Si tienes tiempo,{{NLINE}}deberías pedirle que{{NLINE}}te enseñe a hacerlo...
+"crunch crunch
+"Si no comes bien{{NLINE}}y trabajas duro... {{NPAGE}}¡La Princesa Nina{{NLINE}}te dejará sin trabajo,{{NLINE}}soldado! 
+"¿A dónde han ido{{NLINE}}mis aves?{{NPAGE}}¿Será que alguien se{{NLINE}}las está zampando?
+"cooc cooc  
+"¡cooc-cocoricooo! 
+Rei{{NLINE}}"¿¡Es que va a{{NLINE}}saltar otra vez {{NPAGE}}desde el balcón!? 
+"Tranquilo, esta vez {{NLINE}}estamos en un sótano{{DURTN,48}}
+Nina{{NLINE}}"¡Venga, vayamos tras{{NLINE}}ella!  
+Nina{{NLINE}}"¿Pero qué haces?{{NLINE}}¡Date prisa! {{NPAGE}}Se acercan...{{NLINE}}¡Por aquí!
+"¿Has visto a ese {{NLINE}}pequeño soldado {{NLINE}}mecánico?   {{NPAGE}}¡Era algo asombroso!  
+¡No es el momento{{NLINE}}de ponerse a jugar{{NLINE}}con gallinas! 
+"¿Cómo, Princesa{{NLINE}}Nina? ¿Se escapa de{{NLINE}}casa otra vez? {{NPAGE}}Cuídese, y no olvide{{NLINE}}alimentarse bien 
+"Si quieres aprender{{NLINE}}a cocinar con Hachio,{{NPAGE}}regresa algún día,{{NLINE}}¿vale? 
+"crunch...¿Eh?
+"Oh, Princesa Nina.{{NLINE}}¿Se marcha otra vez? {{NPAGE}}No se preocupe. {{NLINE}}Estamos de su parte 
+"He visto algo muy{{NLINE}}pequeño corriendo{{NLINE}}hacia allí...
+Rei{{NLINE}}"Es un callejón sin{{NLINE}}salida 
+Nina{{NLINE}}"Es lo que parece,{{NLINE}}pero...{{DURTN,32}}
+{{TXTBX,05}}Nina{{NLINE}}"Siento que {{NLINE}}encontraremos{{NPAGE}}una solución 
+"¿Qué le ocurrirá{{NLINE}}a mi aldea...y a mi{{NLINE}}dinero...?
+"¿Qué le ocurrirá{{NLINE}}a mi aldea...y a mi{{NLINE}}dinero...?
+"No se trata sólo de su{{NLINE}}aldea, Sr. McNeil... 
+"Esto es lo que{{NLINE}}consigues haciendo{{NLINE}}tratos con gente{{NPAGE}}como esa
+"Ese alcalde fue{{NLINE}}arrestado por hacer{{NLINE}}contrabando...
+"Por aquí se va {{NLINE}}al calabozo   
+"No tenía ni idea de{{NLINE}}que hubiese una máquina{{NLINE}}así bajo el castillo{{NPAGE}}Estas máquinas...{{NLINE}}Son todo un misterio,{{NLINE}}¿verdad? 
+"cooc 
+"¡Algún día seré un{{NLINE}}gran cocinero, igual{{NLINE}}que Hachio!{{NPAGE}}¡Por eso debo {{NLINE}}practicar y practicar{{NLINE}}y practicar! 
+"Todos sabemos por{{NLINE}}qué se escapó la{{NLINE}}Princesa Nina...{{NPAGE}}Y todos entendemos{{NLINE}}por qué quiere estar{{NLINE}}fuera... {{NPAGE}}Por eso hacemos{{NLINE}}la vista gorda... 
+"Espero que la {{NLINE}}Princesa esté bien{{NLINE}}alimentada...  
+"Aquí todos estamos de{{NLINE}}parte de la Princesa{{NLINE}}Nina... {{NPAGE}}Excepto la Reina... 
+"cooc cooc  
+"cooc 
+Se montaría un {{NLINE}}follón si subieras{{NLINE}}ahí arriba... 

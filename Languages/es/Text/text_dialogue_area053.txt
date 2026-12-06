@@ -1,0 +1,242 @@
+{{TXTBX,06}}Momo{{NLINE}}"¿Alguien ha visto a{{NLINE}}Honey?  
+{{TXTBX,06}}Momo{{NLINE}}"¿Alguien ha visto a{{NLINE}}Honey?  
+{{TXTBX,06}}Momo{{NLINE}}"¿Dónde se habrá{{NLINE}}metido ahora? 
+{{TXTBX,06}}Momo{{NLINE}}"Honeeeeey, ¿dóooondee{{NLINE}}eeeesstáaaaass?  
+{{TXTBX,03}}Nina{{NLINE}}"...¡Ryu,{{NLINE}}Garr!
+{{TXTBX,06}}Momo{{NLINE}}"Nina,{{PAUSE}} ¿qué pasa? 
+{{TXTBX,05}}Nina{{NLINE}}"¡Momo!{{NPAGE}}Es Honey...{{PAUSE}}{{NLINE}}Ella...está... 
+Momo{{NLINE}}"Hmmmm....{{NPAGE}}Parece que se le{{NLINE}}agotó el chrysm... {{NPAGE}}¿Por qué no la traes{{NLINE}}aquí a la tienda? 
+Garr{{NLINE}}"Déjaselo a Momo{{NPAGE}}Ella sabe qué es lo{{NLINE}}mejor para Honey...
+Garr{{NLINE}}"Además...  {{NPAGE}}Hay algo que tengo{{NLINE}}que explicarte  
+Garr{{NLINE}}"Cuando lleguemos a{{NLINE}}las tierras del Este,{{NPAGE}}aprenderás cosas sobre{{NLINE}}el Brood...
+Garr{{NLINE}}"Pero...{{NPAGE}}existe la posibilidad{{NLINE}}de que mueras al poco{{NLINE}}de hacerlo...
+Nina{{NLINE}}"Morir...{{PAUSE}}¿¡Ryu {{NLINE}}podría morir...!? 
+Nina{{NLINE}}"¿¡Por qué dices{{NLINE}}algo así!? {{NPAGE}}Sólo va a aprender{{NLINE}}cosas sobre los {{NLINE}}dragones, ¿no es así? 
+Garr{{NLINE}}"Debes comprenderlo...{{NPAGE}}Cuando estás tratando{{NLINE}}con algo lo bastante{{NLINE}}poderoso como para {{NPAGE}}destruir el mundo... 
+Garr{{NLINE}}"...debes estar listo{{NLINE}}para lo que sea
+Nina{{NLINE}}"Ryu no es un dragón{{NLINE}}grande y malo...{{NPAGE}}Ryu siempre usa su{{NLINE}}poder para salvarme--{{NLINE}}¡El es un dragón bueno!
+Nina{{NLINE}}"¡Yo...{{PAUSE}}también voy!
+Nina{{NLINE}}"No quiero que Ryu{{NLINE}}muera en algún{{NPAGE}}lugar él solo...{{NLINE}}¡Solo sin mí!{{NPAGE}}¡Ryu no es un{{NLINE}}dragón malvado!
+{{TXTBX,06}}Momo{{NLINE}}"Cuando por fin{{NLINE}}llegamos, {{NPAGE}}¡resulta que no hay{{NLINE}}barcos! 
+Garr{{NLINE}}"Tampoco podemos usar{{NLINE}}la carretera...  {{NPAGE}}Estamos atascados aquí 
+{{TXTBX,06}}Momo{{NLINE}}"Tal vez si reparamos{{NLINE}}el faro...{{NPAGE}}el bote sería capaz{{NLINE}}de volver a puerto
+Garr{{NLINE}}"Dudo que el Gremio{{NLINE}}permita entrar ahí{{NPAGE}}a personas ajenas,{{NLINE}}aunque sepan mucho{{NLINE}}de maquinaria... 
+{{TXTBX,06}}Momo{{NLINE}}"¡Supongo que estamos{{NLINE}}aquí atrapados! 
+{{TXTBX,05}}Nina{{NLINE}}"¿Creéis...{{NPAGE}}que a Shadis le gusta{{NLINE}}Beyd?
+{{TXTBX,06}}Momo{{NLINE}}"Bueno...{{PAUSE}}tal vez{{NLINE}}sí... {{NPAGE}}¿Pero qué tendría{{NLINE}}eso que ver con{{NLINE}}todo esto?  
+{{TXTBX,05}}Nina{{NLINE}}"Y Beyd está enamorado{{NLINE}}de Shadis, ¿no? 
+{{TXTBX,05}}Nina{{NLINE}}"Pero es tímido y{{NLINE}}no lo dirá... 
+{{TXTBX,05}}Nina{{NLINE}}"¡Ya sé!{{NPAGE}}¡Hablaré con Beyd y le{{NLINE}}diré lo que necesita{{NLINE}}decirle a ella!{{NPAGE}}Porque si él no hace{{NLINE}}nada, no sería justo{{NLINE}}para Shadis,{{NPAGE}}¿no es así? 
+{{TXTBX,06}}Garr{{NLINE}}"Quizás no lo parezca,{{NPAGE}}Pero también soy uno{{NLINE}}de ellos...un Urkan
+{{TXTBX,06}}Garr{{NLINE}}"Los Guardianes son{{NLINE}}los seres como yo...{{NPAGE}}Los guerreros de{{NLINE}}Urkan...{{NPAGE}}Protegemos a nuestra{{NLINE}}gente del mal y el{{NLINE}}dolor
+{{TXTBX,04}}Nina{{NLINE}}"Ryu, Garr...{{NPAGE}}¿No tenéis sueño?
+{{TXTBX,06}}Garr{{NLINE}}"Sobre lo que dije...{{NPAGE}}De que podrías {{NLINE}}morir... 
+{{TXTBX,06}}Garr{{NLINE}}"Oh, no importa...{{NPAGE}}Lo entenderás cuando{{NLINE}}lleguemos allí...
+{{TXTBX,05}}Garr{{NLINE}}"¿Una pesadilla? 
+{{TXTBX,05}}Garr {{NLINE}}"Tengo que pedirte{{NLINE}}perdón, Ryu... 
+{{TXTBX,05}}Garr{{NLINE}}"No sólo por tratar de{{NLINE}}matarte, sino que... {{NPAGE}}No sé si debería{{NLINE}}llevarte conmigo... 
+Garr{{NLINE}}"Llevarte conmigo de{{NLINE}}esta forma...{{NPAGE}}buscando a mi Dios...
+Garr{{NLINE}}"Pero...¿por qué quiso{{NLINE}}Dios que elimináramos{{NPAGE}}al Brood?{{NPAGE}}Es una pregunta a la{{NLINE}}que tienes derecho a{{NLINE}}saber la respuesta 
+Garr{{NLINE}}"Tras cruzar las{{NLINE}}montañas, {{NPAGE}}iremos a Wyndia, y{{NLINE}}después hacia las{{NLINE}}tierras del Este, {{NPAGE}}a la Torre Angel...
+{{TXTBX,05}}Nina{{NLINE}}"..¿Momo?
+{{TXTBX,06}}Momo{{NLINE}}"¿Eh? ¿Qué?
+{{TXTBX,05}}Nina{{NLINE}}"Gracias por tu{{NLINE}}ayuda, Momo... {{NPAGE}}Gracias a ti pudimos{{NLINE}}encargarnos de todos {{NPAGE}}los problemas en la{{NLINE}}Planta 
+{{TXTBX,06}}Momo{{NLINE}}"Oh, ¿eso?{{NPAGE}}Bueno, parecía que{{NLINE}}mi padre estuvo{{NLINE}}relacionado con{{NPAGE}}la Planta,{{NPAGE}}así que yo hubiera{{NLINE}}tenido que hacer algo{{NLINE}}tarde o temprano...
+{{TXTBX,06}}Momo{{NLINE}}"Mi padre...{{NPAGE}}El reparó aquella{{NLINE}}máquina...e iba a{{NLINE}}utilizarla para{{NPAGE}}intentar revivir{{NLINE}}a mi difunta madre{{NPAGE}}Pero lo dejó y{{NLINE}}se puso a trabajar{{NLINE}}para crear la {{NPAGE}}cosecha mejorada
+{{TXTBX,05}}Nina{{NLINE}}"Me pregunto...{{NPAGE}}¿Por qué dejaría él{{NLINE}}sus experimentos? 
+{{TXTBX,06}}Momo{{NLINE}}"Creo que fue porque{{NLINE}}se dió cuenta...{{NPAGE}}de que no hay nada{{NLINE}}más incorrecto y{{NLINE}}antinatural que{{NPAGE}}tratar de revivir{{NLINE}}a los muertos 
+{{TXTBX,06}}Momo{{NLINE}}"El amaba las{{NLINE}}máquinas...{{NPAGE}}y quizás no sabía{{NLINE}}mucho sobre todo{{NLINE}}lo demás...{{NPAGE}}¡Pero no era un{{NLINE}}estúpido!
+{{TXTBX,05}}Nina{{NLINE}}"Bueno...en cualquier{{NLINE}}caso, te lo agradezco {{NPAGE}}Ahora el rey perdonará{{NLINE}}a Ryu y él podrá{{NLINE}}viajar al Este... 
+{{TXTBX,06}}Momo {{NLINE}}"He estado pensando... {{NPAGE}}Creo que iré al Este{{NLINE}}con Ryu y los {{NLINE}}demás...  
+{{TXTBX,06}}Momo{{NLINE}}"No tiene sentido que{{NLINE}}me quede en la Planta.{{NPAGE}}Y aún estoy deseando{{NLINE}}ver qué tipo de barcos{{NLINE}}tienen en Rhapala
+Nina{{NLINE}}"Y eso fue todo{{NLINE}}lo que pasó 
+{{TXTBX,05}}Rei{{NLINE}}"Bueno...supongo que {{NLINE}}no podremos contar  {{NPAGE}}con la ayuda del Rey{{NLINE}}de Wyndia por un {{NLINE}}buen tiempo...   
+Nina {{NLINE}}"Lo siento... {{NPAGE}}No sé en qué estaba{{NLINE}}pensando...  
+{{TXTBX,06}}Garr{{NLINE}}"No te preocupes por{{NLINE}}eso...{{NPAGE}}Lo importante ahora{{NLINE}}es llegar hasta el{{NLINE}}puente{{NPAGE}}antes que los hombres{{NLINE}}del Rey...
+ {{NLINE}}Elige miembros del{{NLINE}}grupo 
+{{TXTBX,01}}Al día siguiente...{{NLINE}}Nina fue a ver{{NLINE}}a Beyd...
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+ {{NLINE}}What do you want to do?{{CHOIC,0,2,Rest,Save,Change party members,Skill Notes,Master List,Quit}}
+Let's sleep

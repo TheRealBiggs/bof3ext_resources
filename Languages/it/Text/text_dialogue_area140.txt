@@ -1,0 +1,10 @@
+Attenzione: rilevata{{NLINE}}presenza sul blocco!{{NPAGE}}Per motivi di sicurezza{{NLINE}}si prega di non attivare il{{NLINE}}blocco mentre è in uso.
+Attenzione: rilevata{{NLINE}}presenza sul blocco!{{NPAGE}}Per motivi di sicurezza{{NLINE}}si prega di non attivare il{{NLINE}}blocco mentre è in uso.
+Robot da lavoro{{NLINE}}Pannello di controllo{{NLINE}}Remoto
+Robot da lavoro{{NLINE}}Pannello di controllo{{CHOIC,0,1,Istruzioni,Attivare,Esci}}
+Il Robot da lavoro si{{NLINE}}muove tracciando gli{{NLINE}}stessi movimenti che{{NPAGE}}effettui sulla pedana.{{NPAGE}}Quando il robot da lavoro{{NLINE}}si trova vicino ad un{{NLINE}}interruttore, premere il{{NPAGE}}Tasto {{COLRS,6}}Azione{{COLRE}} per{{NLINE}}azionarlo.{{NPAGE}}Per smettere, scendere{{NLINE}}dalla pedana o riazionare{{NLINE}}il pannello.
+Il robot da lavoro non è{{NLINE}}in grado di seguire i{{NLINE}}movimenti di persone di{{NPAGE}}grandi dimensioni.
+Fine sessione
+Un cartello sopra la{{NLINE}}porta recita:{{NLINE}}{{COLRS,2}}Uscita di emergenza{{COLRE}}{{NPAGE}}Ha una serratura{{NLINE}}elettronica che non{{NLINE}}può essere forzata…
+{{COLRS,2}}Uscita di emergenza{{COLRE}}{{NPAGE}}In caso di pericolo,{{NLINE}}rompere il pannello e{{NLINE}}ruotare l'apposita{{NPAGE}}maniglia per aprire{{NLINE}}l'{{COLRS,2}}uscita di emergenza{{COLRE}}.
+È rotto…{{NPAGE}}L'uscita di emergenza{{NLINE}}dovrebbe essere{{NLINE}}utilizzabile ora.

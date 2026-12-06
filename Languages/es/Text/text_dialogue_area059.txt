@@ -1,0 +1,26 @@
+Durandal{{NLINE}}"¿Qué deseas?{{NPAGE}}¿Yo? No, yo no sé{{NLINE}}nada...nop, nada{{NLINE}}de nada...{{NPAGE}}Soy sólo un pequeño{{NLINE}}hombre en una pequeña{{NLINE}}ciudad...{{NPAGE}}Pero si te interesa,{{NPAGE}}supongo que podría{{NLINE}}enseñarte algunas de{{NLINE}}mis técnicas inútiles{{NPAGE}}¿Te interesa?{{CHOIC,0,0,Sí ,No}}
+.{{NPAGE}}Pero si te interesa,{{NPAGE}}supongo que podría{{NLINE}}enseñarte algunas de{{NLINE}}mis técnicas inútiles{{NPAGE}}¿Te interesa?{{CHOIC,0,0,Sí ,No}}
+Parece que lo dices{{NLINE}}en serio...{{NPAGE}}No tengo mucho que{{NLINE}}enseñar, pero lo haré{{NLINE}}lo mejor que pueda 
+Hasta la próxima...   
+Hasta la próxima...   
+Durandal{{NLINE}}"¡Cuánto tiempo! {{NPAGE}}He estado practicando{{NLINE}}y ya le estoy cogiendo{{NLINE}}el tranquillo {{NPAGE}}Si pudiese tener un{{NLINE}}poco más de tiempo... 
+¿Hay alguien en tu{{NLINE}}grupo que quiera ser{{NLINE}}mi aprendiz? {{CHOIC,1,0,Sí ,No}}
+¿Eh?{{NLINE}}Ya son todos{{NLINE}}alumnos míos. 
+Lo sé: soy malísimo{{NLINE}}y quieres dejarlo,{{NLINE}}¿verdad?{{CHOIC,2,0,¡Eso! ,No }}
+¿Eh? {{NPAGE}}¡Pero si no hay{{NLINE}}nadie aquí que {{NLINE}}sea mi aprendiz! 
+"¡Bien!{{NPAGE}}¡Desde este momento,{{NLINE}}yo, Durandal,{{NPAGE}}te nombro a ti, {{PRMTR,0}},{{NLINE}}mi aprendiz!
+¿Hay alguien más {{NLINE}}aquí que quiera {{NLINE}}ser mi aprendiz?  {{CHOIC,3,0,Sí ,No}}
+"Muy bien, {{PRMTR,0}},{{NLINE}}dejas de ser mi{{NLINE}}alumno{{NPAGE}}Te dije que yo no{{NLINE}}era nada bueno...
+¿Hay alguien más que{{NLINE}}desee abandonar?  {{CHOIC,4,0,Sí ,No}}
+"Hmmm...es hora de{{NLINE}}la siguiente lección{{NLINE}}para {{PRMTR,0}}{{NPAGE}}Te enseñaré esto...{{NLINE}}no es gran cosa, pero{{NLINE}}es todo lo que sé...{{NPAGE}}¡{{PRMTR,0}} aprendió  {{NLINE}}{{COLRS,2}}{{PRMTR,1}}{{COLRE}}!
+¿Quién será aprendiz?
+¿Quién abandona? 
+¿Estás seguro?             Sí  No
+¿Quieres abandonar?        Sí  No
+{{TXTBX,05}}Nina{{NLINE}}"¿D..dónde estamos?
+{{TXTBX,05}}Nina{{NLINE}}"¿D..dónde estamos?
+{{TXTBX,05}}Nina{{NLINE}}"¿D..dónde estamos?
+Rei {{NLINE}}"Oye, Honey... {{NPAGE}}¿Qué diablos has {{NLINE}}hecho?  
+{{TXTBX,05}}Nina{{NLINE}}"Salgamos fuera{{NLINE}}de aquí{{NPAGE}}y echemos un{{NLINE}}vistazo... 
+Nina{{NLINE}}"¡Estamos en el{{NLINE}}exterior del castillo!
+{{TXTBX,05}}Rei{{NLINE}}"No hay tiempo que{{NLINE}}perder...{{NPAGE}}¡Tenemos que reunirnos{{NLINE}}con Ryu y los demás!

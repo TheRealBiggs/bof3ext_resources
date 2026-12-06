@@ -1,0 +1,34 @@
+On dirait que tu vas{{NLINE}}pouvoir te reposer ici.{{NLINE}}Que fais-tu?{{CHOIC,1,1,Prévoir une pause,Rien}}
+On dirait que tu vas{{NLINE}}pouvoir te reposer ici.{{NLINE}}Que fais-tu?{{CHOIC,1,1,Prévoir une pause,Rien}}
+Tu n'arriveras pas{{NLINE}}ici avant d'avoir{{NLINE}}regardé ça.
+Peut-être que{{NLINE}}Garr peut le{{NLINE}}pousser. On dirait{{NPAGE}}qu'on y a empilé{{NLINE}}des explosifs.
+Après la pause,{{NLINE}}on se sent fort et{{NLINE}}revigoré!
+{{TXTBX,05}}Garr{{NLINE}}"On devrait pouvoir{{NLINE}}passer, maintenant."
+{{TXTBX,81}}"Qu'est-ce{{NLINE}}donc,{{NLINE}}gardien!?"
+{{TXTBX,81}}   ...{{PAUSE}}...{{PAUSE}}...Ryu..
+Garr{{NLINE}}"Comment sais-tu le{{NLINE}}nom de Ryu?
+   ...Ryu...{{NLINE}}Pourquoi le{{NLINE}}laisses-tu vivre?{{NPAGE}}Pourquoi laisses-tu{{NLINE}}vivre notre ennemi!?
+Garr{{NLINE}}"Un dragon?"
+{{TXTBX,83}}Tu entends ça,{{NLINE}}gardien?{{NPAGE}}Tu entends le sang{{NLINE}}que nous avons perdu{{NLINE}}crier vengeance?
+{{TXTBX,05}}Dr.Zombi{{NLINE}}"Gardien, ça{{NPAGE}}fait combien de{{NLINE}}temps? 400 ans?{{NPAGE}}Toi qui as essayé{{NLINE}}de nous exterminer,{{NPAGE}}que vas-tu faire{{NLINE}}de Ryu?"
+Garr{{NLINE}}"Je vais amener{{NLINE}}Ryu à notre dieu."
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Pourquoi?{{NPAGE}}Pour l'offrir{{NLINE}}en sacrifice aux{{NLINE}}derniers dragons?"
+Garr{{NLINE}}"Pour connaître{{NPAGE}}la vérité et savoir{{NLINE}}si la guerre qui a eu{{NPAGE}}lieu il y a 400 ans{{NLINE}}était juste."
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Pouah! Tue-le,{{NPAGE}}Ryu! Venge{{NLINE}}notre peuple! Ils{{NPAGE}}nous ont anéantis.{{NLINE}}Les gardiens{{NLINE}}nous ont tous tués!"
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Pourquoi!?{{NPAGE}}Tu ne le méprises pas,{{NLINE}}tu ne le hais pas?"
+{{TXTBX,81}} {{NLINE}} {{INSTS}}Tu ne dois pas haïr!{{INSTE}}{{DURTN,48}}
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Tais-toi! Tu n'as{{NLINE}}pas le droit!"
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Pourquoi faut-il touj-{{NLINE}}ours que tu t'en mêles?"
+{{TXTBX,05}}Dr.Zombie{{NLINE}}"Pourquoi nous{{NLINE}}freines-tu toujours!?"
+Une puissance mauvaise{{NLINE}}coule en Ryu!{{NPAGE}}...{{PAUSE}}...Tu vas découvrir{{NLINE}}le pouvoir du{{NLINE}}{{COLRS,2}}gène fantôme{{COLRE}}!
+{{TXTBX,80}} {{NLINE}}Ce n'est pas un dragon.
+{{TXTBX,05}}Garr{{NLINE}}"Es-tu un membre de{{NLINE}}la race?"
+{{TXTBX,80}} {{NLINE}}Un vrai dragon!
+Un sentiment de chaleur{{NLINE}}et d'amour remplit{{NLINE}}Ryu!{{NPAGE}}...{{PAUSE}}...Tu vas découvrir{{NLINE}}le pouvoir du{{NLINE}}{{COLRS,2}}gène de fusion{{COLRE}}!
+{{TXTBX,06}}Garr{{NLINE}}"Ryu,{{NLINE}}c'était quoi?"
+Garr{{NLINE}}"Un vrai dragon...,{{NLINE}}c'est bien ça?{{NPAGE}}Qu'est-ce que ça veut{{NLINE}}dire?"
+Garr{{NLINE}}Hmmm, {{PAUSE}}tu ne sais{{NLINE}}pas non plus, hein?
+    Voici B2    {{NLINE}}Veux-tu prendre le{{NLINE}}     téléphérique?     {{CHOIC,0,1,Va à B1!,Va à B3!,Arrêt}}
+    Voici B2    {{NLINE}}Veux-tu prendre le{{NLINE}}     téléphérique?     {{CHOIC,0,1,Va à B1!,Va à B3!,Arrêt}}
+    Voici B2    {{NLINE}}Veux-tu prendre le{{NLINE}}     téléphérique?     {{CHOIC,0,1,Va à B1!,Va à B3!,Arrêt}}
+Voici un carnet.{{NLINE}}Tu veux prendre{{NLINE}}des notes?{{CHOIC,2,0,Oui,Non}}

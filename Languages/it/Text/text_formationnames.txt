@@ -1,0 +1,10 @@
+Normale
+Normale
+Attacco
+Difesa
+Normale
+Attacco
+Difesa
+Catena
+Magica
+Riparo

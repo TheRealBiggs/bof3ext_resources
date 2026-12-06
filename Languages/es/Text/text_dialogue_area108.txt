@@ -1,0 +1,34 @@
+Parece que puedes{{NLINE}}descansar aquí...{{NPAGE}}¿Quieres descansar?{{CHOIC,1,1,Sí ,No}}
+Parece que puedes{{NLINE}}descansar aquí...{{NPAGE}}¿Quieres descansar?{{CHOIC,1,1,Sí ,No}}
+No serás capaz de pasar{{NLINE}}por aquí hasta que te {{NLINE}}encargues de esto 
+Tal vez Garr sea{{NLINE}}capaz de empujarlo...{{NPAGE}}Parece que está{{NLINE}}cargado de explosivos{{NLINE}}apilados...
+Te sientes fuerte{{NLINE}}y renovado tras{{NLINE}}descansar 
+{{TXTBX,05}}Garr{{NLINE}}"Ahora deberíamos{{NLINE}}poder salir de aquí...
+{{TXTBX,81}}¿Qué crees que{{NLINE}}estás haciendo...{{NLINE}}Guardián? 
+{{TXTBX,81}}  ...{{PAUSE}}...{{PAUSE}}...Ryu...
+Garr{{NLINE}}"¿Cómo es que{{NLINE}}conoces a Ryu?
+{{TXTBX,83}}  ...Ryu...{{NLINE}}¿Por qué le dejas{{NLINE}}vivir?{{NPAGE}}¿¡Dejas vivir a{{NLINE}}nuestro enemigo!? 
+Garr{{NLINE}}"¿Un dragón? 
+{{TXTBX,83}} ¿Puedes oirla,{{NLINE}}Guardián?{{NPAGE}}¿¡Puedes oir nuestra{{NLINE}}sangre derramada{{NLINE}}clamando venganza!?
+{{TXTBX,05}}Dragón zombie{{NLINE}}"Guardián... {{NPAGE}}Han pasado ya...{{NLINE}}¿400 años? {{NPAGE}}Tú, que intentaste{{NLINE}}exterminarnos... {{NPAGE}}¿A dónde llevas a{{NLINE}}Ryu? 
+Garr{{NLINE}}"Yo...llevo a Ryu {{NPAGE}}a ver a mi Dios... 
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¿Por qué?{{NPAGE}}¿Le ofrecerás en{{NLINE}}sacrificio al último{{NLINE}}dragón?
+Garr{{NLINE}}"Para saber la{{NLINE}}verdad...{{NPAGE}}Para saber si la{{NLINE}}guerra de hace 400{{NLINE}}años fue justa... 
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¡Ja! Ryu...¡Mátale!{{NPAGE}}¡¡Venga a nuestra{{NLINE}}gente!!{{NPAGE}}¡Ellos nos destruyeron!{{NLINE}}¡Los Guardianes nos{{NLINE}}mataron!
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¿¡No!? ¿¡Por qué!?{{NPAGE}}¿Es que no le odias?{{NLINE}}¿No le aborreces?
+{{TXTBX,81}} {{NLINE}}  {{INSTS}}No debes odiar...{{INSTE}}{{DURTN,48}}
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¡Calla!{{NPAGE}}¡No tienes derecho!
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¡Maldito! {{NPAGE}}¿Por qué tienes que{{NLINE}}interferir? 
+{{TXTBX,05}}Dragón zombie{{NLINE}}"¿¡Por qué no nos{{NLINE}}dejas hacer!? 
+¡Un poder maléfico {{NLINE}}penetra en Ryu!  {{NPAGE}}...{{PAUSE}}...¡Has {{NLINE}}obtenido el poder {{NLINE}}del {{COLRS,2}}Gen Sombra{{COLRE}}! 
+{{TXTBX,80}} {{NLINE}}Eso no era un dragón 
+{{TXTBX,05}}Garr{{NLINE}}"¿Qué eres?{{NLINE}}¿Un Brood...?
+{{TXTBX,80}} {{NLINE}}Un dragón real..
+¡Una sensación de{{NLINE}}calidez y amor rodea{{NLINE}}a Ryu!{{NPAGE}}...{{PAUSE}}...¡Has{{NLINE}}conseguido el poder{{NLINE}}del {{COLRS,2}}Gen Fusión{{COLRE}}!   
+{{TXTBX,06}}Garr{{NLINE}}"Ryu...¿Qué era{{NLINE}}eso...? 
+Garr{{NLINE}}"Un dragón{{NLINE}}verdadero... {{NPAGE}}Eso es lo que{{NLINE}}dijo, ¿no?{{NLINE}}¿Qué significa? 
+Garr{{NLINE}}"Hmmm...{{PAUSE}} Tú tampoco{{NLINE}}lo sabes, ¿eh? 
+Estás en la planta B2{{NLINE}}¿Usar el ascensor?{{NLINE}}    {{CHOIC,0,1,Ir a B1 ,Ir a B3 ,Nada}}
+Estás en la planta B2{{NLINE}}¿Usar el ascensor?{{NLINE}}    {{CHOIC,0,1,Ir a B1 ,Ir a B3 ,Nada}}
+Estás en la planta B2{{NLINE}}¿Usar el ascensor?{{NLINE}}    {{CHOIC,0,1,Ir a B1 ,Ir a B3 ,Nada}}
+Aquí hay un diario...{{NLINE}}¿Salvar el juego?{{CHOIC,2,0,Sí ,No}}

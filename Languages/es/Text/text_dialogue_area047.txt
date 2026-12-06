@@ -1,0 +1,10 @@
+Nina{{NLINE}}"¡Espérame!  {{DURTN,48}}
+Nina{{NLINE}}"¡Espérame!  {{DURTN,48}}
+{{TXTBX,06}}Nina{{NLINE}}"Soy yo, Honey...{{NLINE}}¡Soy Nina!{{NLINE}}
+{{TXTBX,06}}Nina{{NLINE}}"¡¡Honey, te vas a{{NLINE}}caer!!     {{DURTN,32}}
+Nina{{NLINE}}"{{EFCTS}}¡Aaaaaaaaaahhhh!{{EFCTE}}{{EFCTX,01}}{{DURTN,16}}
+Nina{{NLINE}}"¿Qué ocurre...?  {{NLINE}}¿¡E...estamos volando!?{{DURTN,48}}
+Nina{{NLINE}}"¿Has...{{PAUSE}}has hecho{{NLINE}}tú esto, Honey? 
+Nina{{NLINE}}"¡Honey! ¿Qué te{{NLINE}}ocurre? ¿¡Honey!?
+Nina {{NLINE}}"...{{PAUSE}}...{{PAUSE}}...Ya no se{{NLINE}}mueve... 
+Nina{{NLINE}}"¿Qué debo hacer...?{{NPAGE}}No puedo repararla.{{NLINE}}Necesito la ayuda de{{NLINE}}Momo 
