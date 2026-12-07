@@ -1,0 +1,108 @@
+{
+  "effects": {
+    "0": [
+      {
+        "left": 1420,
+        "right": 1140,
+        "adsr1": 33023,
+        "adsr2": 8128
+      },
+      {
+        "left": 1160,
+        "right": 1400,
+        "adsr1": 33023,
+        "adsr2": 8128
+      }
+    ],
+    "1": [
+      {
+        "left": 1420,
+        "right": 1140,
+        "adsr1": 33023,
+        "adsr2": 8128
+      },
+      {
+        "left": 1160,
+        "right": 1400,
+        "adsr1": 33023,
+        "adsr2": 8128
+      }
+    ],
+    "2": [
+      {
+        "left": 960,
+        "right": 960,
+        "adsr1": 33023,
+        "adsr2": 8128
+      },
+      {
+        "left": 480,
+        "right": 480,
+        "adsr1": 33023,
+        "adsr2": 8128
+      }
+    ],
+    "3": [
+      {
+        "left": 960,
+        "right": 960,
+        "adsr1": 33023,
+        "adsr2": 8128
+      },
+      {
+        "left": 480,
+        "right": 480,
+        "adsr1": 33023,
+        "adsr2": 8128
+      }
+    ],
+    "4": [
+      null,
+      null
+    ],
+    "5": [
+      null,
+      null
+    ],
+    "6": [
+      null,
+      null
+    ],
+    "7": [
+      null,
+      null
+    ],
+    "8": [
+      null,
+      null
+    ],
+    "9": [
+      null,
+      null
+    ],
+    "10": [
+      null,
+      null
+    ],
+    "11": [
+      null,
+      null
+    ],
+    "12": [
+      null,
+      null
+    ],
+    "13": [
+      null,
+      null
+    ],
+    "14": [
+      null,
+      null
+    ],
+    "15": [
+      null,
+      null
+    ]
+  }
+}
