@@ -13,13 +13,13 @@ Abilities
 Tactics
 Settings
 Make Camp
-                           Yes No
+                                Yes   No
 Not available on this CD-ROM.
 You don't need any more rest.
 {{PRMTR,0}}'s status
 Use an item
 Organise items
-Discards an item
+Discard an item
 View important items
 Select a window to sort
 Choose what to sort

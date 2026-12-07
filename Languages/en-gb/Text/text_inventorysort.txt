@@ -1,0 +1,11 @@
+Sort
+Manual
+Consumables
+Combat
+Power
+Defence
+Kind
+High AP
+Low AP
+Normal
+Combat

@@ -19,7 +19,7 @@ You don't need any more rest.
 {{PRMTR,0}}'s status
 Use an item
 Organize items
-Discards an item
+Discard an item
 View important items
 Select a window to sort
 Choose what to sort

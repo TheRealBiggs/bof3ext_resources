@@ -1,0 +1,11 @@
+ORDN
+OrdnManual
+ObjsNormal
+ObjCombate
+Poder
+Defensa
+Tipo
+AltoPM 
+BajoPM
+Hab.Normal
+HabCombate

@@ -1,0 +1,11 @@
+ORDINA
+Manuale
+Consumabile
+Offensivo
+Forza
+Difesa
+Tipo
+Più PA
+Meno PA
+Normali
+Offensive
