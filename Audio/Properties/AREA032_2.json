@@ -5,13 +5,15 @@
         "left": 1600,
         "right": 1600,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 960,
         "right": 960,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       }
     ],
     "1": [
@@ -19,13 +21,15 @@
         "left": 1597,
         "right": 1282,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 1305,
         "right": 1575,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "2": [
@@ -33,13 +37,15 @@
         "left": 1280,
         "right": 1280,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 640,
         "right": 640,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       }
     ],
     "3": [
@@ -47,13 +53,15 @@
         "left": 1952,
         "right": 1567,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       },
       {
         "left": 1595,
         "right": 1925,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "4": [
@@ -61,13 +69,15 @@
         "left": 1952,
         "right": 1567,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 1595,
         "right": 1925,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "5": [
@@ -75,19 +85,22 @@
         "left": 1508,
         "right": 1211,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 580,
         "right": 700,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       },
       {
         "left": 1920,
         "right": 1920,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       }
     ],
     "6": [
@@ -95,19 +108,22 @@
         "left": 1397,
         "right": 682,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 1360,
         "right": 1360,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       },
       {
         "left": 698,
         "right": 1381,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "7": [
@@ -115,19 +131,22 @@
         "left": 1290,
         "right": 630,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       },
       {
         "left": 800,
         "right": 800,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       {
         "left": 645,
         "right": 1275,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": true
       }
     ]
   }

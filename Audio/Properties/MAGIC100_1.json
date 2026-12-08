@@ -5,14 +5,16 @@
         "left": 960,
         "right": 960,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       null,
       {
         "left": 1120,
         "right": 1120,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       },
       null
     ]

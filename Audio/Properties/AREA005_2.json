@@ -5,7 +5,8 @@
         "left": 1768,
         "right": 1768,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "1": [
@@ -13,7 +14,8 @@
         "left": 1400,
         "right": 1400,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "2": [
@@ -21,7 +23,8 @@
         "left": 1474,
         "right": 1474,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "3": [

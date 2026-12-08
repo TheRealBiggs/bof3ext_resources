@@ -5,7 +5,8 @@
         "left": 1520,
         "right": 1520,
         "adsr1": 33023,
-        "adsr2": 8128
+        "adsr2": 8128,
+        "reverb": false
       }
     ],
     "1": [
