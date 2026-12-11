@@ -1,7 +1,0 @@
-{{TXTBX,05}}Nina{{NLINE}}"Quelle chance!{{NPAGE}}Merci de m'avoir{{NLINE}}protégé, Garr!"
-{{TXTBX,06}}Garr{{NLINE}}"Mmmm, j'ai{{NPAGE}}appris que{{NLINE}}Ryu t'a sauvé{{NLINE}}plus d'une fois."
-{{TXTBX,06}}Garr{{NLINE}}"Et moi qui croyais{{NLINE}}que tu inciterais{{NPAGE}}Ryu à{{NLINE}}exercer sa force."
-{{TXTBX,04}}Garr{{NLINE}}"S'il ne peut{{NLINE}}pas utiliser sa{{NPAGE}}force, nous perdons{{NLINE}}du temps, tu{{NLINE}}comprends?"
-{{TXTBX,05}}Nina{{NLINE}}"Tu crois que {{NLINE}}Nina n'utilise{{NPAGE}}la force de la race{{NLINE}}que pour moi? Juste{{NLINE}}pour me protéger?"
-Nina{{NLINE}}"Si c'est vrai,{{NLINE}}je veux être plus{{NPAGE}}fort et apprendre{{NLINE}}à me battre!"
-Nina{{NLINE}}"Alors, tu n'as pas{{NLINE}}besoin d'utiliser tes{{NPAGE}}pouvoirs et tu n'auras{{NLINE}}plus de problèmes{{NLINE}}avec...{{PAUSE}}hein?"

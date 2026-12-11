@@ -1,7 +1,0 @@
-{{TXTBX,86}}¿¡Qué habéis hecho!?{{DURTN,48}}
-{{TXTBX,86}}¿¡Qué habéis hecho!?{{DURTN,48}}
-{{TXTBX,86}}¿Qué crees que{{NLINE}}estás haciendo! {{NLINE}}¡¡Idiota!! ¡¡Payaso!!{{DURTN,48}}
-{{TXTBX,80}}Pero...nuestro Dios{{NLINE}}dijo que eran malvados{{NLINE}}y perversos... {{DURTN,48}}
-{{TXTBX,86}}¿¡Y no pensaste{{NLINE}}que podría haberse{{NLINE}}equivocado, imbécil!?{{DURTN,48}}
-{{TXTBX,86}}¡Yo te enviaré con tu{{NLINE}}estúpido Dios!{{DURTN,48}}
-{{TXTBX,85}}¡Deis...!{{NLINE}}Muestra un respeto a {{NLINE}}nuestro Dios, o...{{DURTN,48}}

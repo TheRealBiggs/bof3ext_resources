@@ -1,5 +1,0 @@
-¡Tiene una cerradura {{NLINE}}electrónica!   {{NPAGE}}Ni siquiera Rei {{NLINE}}podría forzarla   
-¡Tiene una cerradura {{NLINE}}electrónica!   {{NPAGE}}Ni siquiera Rei {{NLINE}}podría forzarla   
-¡Es una cama! {{NLINE}}Aquí deberías poder{{NLINE}}descansar. {{NPAGE}}¿Quieres descansar? {{CHOIC,0,0,Sí ,No}}
- {{NLINE}}¿Qué quieres hacer?{{NLINE}}   {{CHOIC,1,2,Cambiar personajes,Notas de Habilidad,Ver lista de Maestros,Salvar,Nada  }}
- {{NLINE}}¿Qué quieres hacer?{{NLINE}}   {{CHOIC,1,2,Cambiar personajes,Notas de Habilidad,Ver lista de Maestros,Salvar,Nada  }}

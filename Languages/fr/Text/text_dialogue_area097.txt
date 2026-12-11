@@ -1,8 +1,0 @@
-"Tu ne peux pas{{NLINE}}emprunter cette route!{{NPAGE}}Elle est bloquée par{{NLINE}}la lave de la dernière{{NLINE}}éruption."
-"Tu ne peux pas{{NLINE}}emprunter cette route!{{NPAGE}}Elle est bloquée par{{NLINE}}la lave de la dernière{{NLINE}}éruption."
-"Si tu veux aller vers{{NLINE}}l'est, tu dois prendre{{NLINE}}un cargo au port.{{NPAGE}}Le volcan est entré{{NLINE}}en éruption il y a{{NLINE}}peu et la lave{{NPAGE}}bloque encore la{{NLINE}}route,{{NLINE}}tu comprends?"
-"Nous sommes de la{{NLINE}}guilde des transports{{NLINE}}de Rhapale. La{{NPAGE}}guilde contrôle toutes{{NLINE}}les routes et voies{{NLINE}}maritimes{{NPAGE}}de la région."
-"La grotte ici est{{NLINE}}une sorte de coffre{{NLINE}}pour Dieu, on dirait.{{NPAGE}}Nous l'avons{{NLINE}}découverte en{{NLINE}}construisant la route."
-"Hm? Une lettre du{{NLINE}}maître de la guilde?{{NPAGE}}Tu veux emprunter{{NLINE}}la route{{NLINE}}secrète de la guilde?{{NPAGE}}Ça me va, mais{{NLINE}}attention à la lave."
-"Si tu prends cette{{NLINE}}route, attention{{NLINE}}à la lave."
-"Il paraît que sur le{{NLINE}}chemin, il y a un{{NLINE}}monstre qui se nourrit{{NPAGE}}de feu. La légende dit{{NLINE}}que celui qui le battra{{NLINE}}acquerra une{{NPAGE}}grande force."

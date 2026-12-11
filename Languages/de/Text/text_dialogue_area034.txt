@@ -1,8 +1,0 @@
-  Hier ist B3.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B1,Gehe nach B2,Beenden}}
-  Hier ist B3.  {{NLINE}}Willst Du den Lift{{NLINE}}   benutzen?  {{CHOIC,0,1,Gehe nach B1,Gehe nach B2,Beenden}}
-{{TXTBX,05}}Garr:{{NLINE}}"So...{{NPAGE}}Hier mußt{{NLINE}}Du geboren{{NLINE}}sein."
-{{TXTBX,05}}Garr:{{NLINE}}"Die starke Brutaura{{NLINE}}muß Dich gerufen{{NPAGE}}haben, ne, Ryu?"
-{{TXTBX,81}} {{NLINE}}       Richtig...{{DURTN,48}}
-{{TXTBX,81}} {{NLINE}}     Ich rief ihn.{{DURTN,48}}
-Bais:{{NLINE}}"Heh, heh..{{PAUSE}}Wie hast{{NLINE}}Du mich gefunden?{{NPAGE}}Ok, ich habe verloren.{{NLINE}}Wir sehen uns in{{NLINE}}Wyndia!"
-Bais:{{NLINE}}"Heh, heh..{{PAUSE}}Wie hast{{NLINE}}Du mich gefunden?{{NPAGE}}Ok, ich habe verloren.{{NLINE}}Wir sehen uns in{{NLINE}}Wyndia!"

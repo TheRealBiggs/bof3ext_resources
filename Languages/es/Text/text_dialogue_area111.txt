@@ -1,8 +1,0 @@
-Dice:{{NLINE}}Ajuste de la Antena{{NLINE}}del Portal {{NPAGE}}¿Quieres continuar{{NLINE}}leyendo? {{CHOIC,0,0,Sí ,No}}
-Dice:{{NLINE}}Ajuste de la Antena{{NLINE}}del Portal {{NPAGE}}¿Quieres continuar{{NLINE}}leyendo? {{CHOIC,0,0,Sí ,No}}
-Cambia la orientación{{NLINE}}de la antena con el{{NLINE}}Botón Direccional{{NPAGE}}Busca el ángulo{{NLINE}}que tenga la menor{{NLINE}}cantidad de ruido{{NPAGE}}Cuando lo encuentres,{{NLINE}}pulsa el botón {{COLRS,1}}{{SYM81}}{{COLRE}}{{NLINE}}para aceptar{{NPAGE}}¿Quieres reajustar{{NLINE}}la antena?    {{CHOIC,1,0,Sí ,No}}
-¿Quieres reajustar{{NLINE}}la antena?    {{CHOIC,1,0,Sí ,No}}
-...{{PAUSE}}...{{PAUSE}}...No ocurre{{NLINE}}nada...  {{NPAGE}}Parece que ese no{{NLINE}}es el ángulo {{NLINE}}correcto... 
-Ajuste de la antena{{NLINE}}terminado...{{NPAGE}}El Portal cambia a {{NLINE}}Modo Interactivo 
-La antena funciona{{NLINE}}perfectamente...{{NPAGE}}El portal debería ser{{NLINE}}usable ahora...
-El interruptor de la{{NLINE}}puerta está en el{{NLINE}}centro de la sala {{NPAGE}}Alcánzalo usando las{{NLINE}}3 plataformas móviles

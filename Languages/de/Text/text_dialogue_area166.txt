@@ -1,5 +1,0 @@
-Sie ist mit einem{{NLINE}}elektronischen Schloß{{NPAGE}}gesichert. Selbst Rei{{NLINE}}könnt's nicht knacken!
-Sie ist mit einem{{NLINE}}elektronischen Schloß{{NPAGE}}gesichert. Selbst Rei{{NLINE}}könnt's nicht knacken!
-Da ist ein Bett!{{NLINE}}Du kannst Dich hier{{NLINE}}ausruhen.{{CHOIC,0,0,Ja,Nein}}
-Was möchtest Du{{NLINE}}tun?{{CHOIC,1,2,Mitspieler wechseln,Fähigkeitsliste sehen,Meisterliste einsehen,Speichern,Nichts davon}}
-Was möchtest Du{{NLINE}}tun?{{CHOIC,1,2,Mitspieler wechseln,Fähigkeitsliste sehen,Meisterliste einsehen,Speichern,Nichts davon}}

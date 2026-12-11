@@ -1,3 +1,0 @@
-{{TXTBX,82}} {{NLINE}} {{NLINE}}  Ryu et ses amis{{NLINE}} {{NLINE}}entrent dans la machine{{NLINE}} {{NLINE}}qu'ils n'avaient jamais{{NLINE}} {{NLINE}}    vue auparavant...{{DURTN,80}}
-{{TXTBX,82}} {{NLINE}} {{NLINE}}  Ryu et ses amis{{NLINE}} {{NLINE}}entrent dans la machine{{NLINE}} {{NLINE}}qu'ils n'avaient jamais{{NLINE}} {{NLINE}}    vue auparavant...{{DURTN,80}}
-{{TXTBX,82}} {{NLINE}} {{NLINE}} elle s'élève dans le{{NLINE}} {{NLINE}}ciel, les emmène vers{{NLINE}} {{NLINE}}  un lieu qui porte{{NLINE}} {{NLINE}}     le nom de{{NLINE}} {{NLINE}}      Dieu...   {{DURTN,64}}

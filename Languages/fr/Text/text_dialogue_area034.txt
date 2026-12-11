@@ -1,8 +1,0 @@
- Ici, on est en B3  {{NLINE}}Veux-tu utiliser{{NLINE}}   l'ascenseur?  {{CHOIC,0,1,Va en B1,Va en B2,Quitter}}
- Ici, on est en B3  {{NLINE}}Veux-tu utiliser{{NLINE}}   l'ascenseur?  {{CHOIC,0,1,Va en B1,Va en B2,Quitter}}
-{{TXTBX,05}}Garr{{NLINE}}" Bon,...{{NPAGE}}tu dois être né{{NLINE}}ici."
-{{TXTBX,05}}Garr{{NLINE}}"La puissante aura de{{NLINE}}la race a dû faire{{NPAGE}}appel à toi,{{NLINE}}pas vrai, Ryu?"
-{{TXTBX,81}}       Exact... {{DURTN,48}}
-{{TXTBX,81}}J'ai fait appel à lui.{{DURTN,48}}
-Bais{{NLINE}}"Eh, Eh..{{PAUSE}}Comment{{NLINE}}m'as-tu trouvé?{{NPAGE}}C'est bon, j'ai perdu.{{NLINE}}Rendez-vous{{NLINE}}à Vaure!"
-Bais{{NLINE}}"Eh, Eh..{{PAUSE}}Comment{{NLINE}}m'as-tu trouvé?{{NPAGE}}C'est bon, j'ai perdu.{{NLINE}}Rendez-vous{{NLINE}}à Vaure!"

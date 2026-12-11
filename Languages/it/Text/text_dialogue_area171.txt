@@ -1,6 +1,0 @@
-Tutte le ferite sono{{NLINE}}state guarite, ti senti{{NLINE}}di nuovo in forma!
-Tutte le ferite sono{{NLINE}}state guarite, ti senti{{NLINE}}di nuovo in forma!
-{{CHRTR}} è stato attaccato{{NLINE}}e ferito da una pianta{{NLINE}}bizzarra!!{{NPAGE}}La pianta sta{{NLINE}}bloccando l'entrata,{{NLINE}}non puoi entrare!
-È completamente infestata{{NLINE}}dalla pianta, neanche una{{NLINE}}spada sarebbe utile…
-C'è un diario…{{NLINE}}Vuoi salvare?{{CHOIC,0,0,Sì,No}}
-È chiusa…{{NLINE}}Forse Rei potrebbe{{NLINE}}aprirla…

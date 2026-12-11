@@ -1,7 +1,0 @@
-Attacco
-Abilità
-Usa
-Esamina
-Difesa
-Carica
-Fuga

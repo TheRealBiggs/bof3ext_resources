@@ -1,8 +1,0 @@
-"Diese Straße kannst{{NLINE}}Du nicht nehmen!{{NPAGE}}Sie ist von der Lava{{NLINE}}der letzten Eruption{{NLINE}}blockiert."
-"Diese Straße kannst{{NLINE}}Du nicht nehmen!{{NPAGE}}Sie ist von der Lava{{NLINE}}der letzten Eruption{{NLINE}}blockiert."
-"Wenn Du nach Osten{{NLINE}}willst, solltest Du am{{NLINE}}Hafen einen Frachter{{NPAGE}}nehmen. Der Vulkan{{NLINE}}ist vor kurzem ausge-{{NLINE}}brochen, und die Lava{{NPAGE}}blockiert noch die{{NLINE}}Straße, verstehst Du?"
-"Wir sind Angehörige{{NLINE}}der Transportgilde{{NLINE}}von Rhapala.{{NPAGE}}Die Gilde kontrolliert{{NLINE}}hier alle Straßen und{{NLINE}}Handelswege."
-"Die Höhle hier ist{{NLINE}}eine Art Schrein Got-{{NLINE}}tes oder sowas.{{NPAGE}}Wir haben sie hier{{NLINE}}gefunden, als wir die{{NLINE}}Straße gebaut haben."
-"Hä? Brief vom{{NLINE}}Gildemeister?{{NPAGE}}Willst Du etwa die{{NLINE}}geheime{{NLINE}}Gilderoute benutzen?{{NPAGE}}Ist mir recht, aber{{NLINE}}achte auf die{{NLINE}}Lava, ja?"
-"Wenn Du die Route{{NLINE}}benutzt, dann achte{{NLINE}}auf die Lava."
-"Es soll ein Monster,{{NLINE}}das sich von Feuer{{NLINE}}ernährt, auf dem Weg{{NPAGE}}sein. Die Legende be-{{NLINE}}sagt, daß derjenige,{{NLINE}}der es besiegt, gro-{{NPAGE}}ße Kräfte erlangt."

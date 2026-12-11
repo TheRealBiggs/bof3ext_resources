@@ -1,8 +1,0 @@
-Nut Mage
-NutArchr
-NutTroop
-Lizard
-Orc
-Gonger
-
-

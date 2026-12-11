@@ -1,6 +1,0 @@
-Questo è il P3.{{NLINE}}Vuoi prendere il{{NLINE}}montacarichi?{{CHOIC,0,1,Vai a P1,Vai a P2,Esci}}
-Questo è il P3.{{NLINE}}Vuoi prendere il{{NLINE}}montacarichi?{{CHOIC,0,1,Vai a P1,Vai a P2,Esci}}
-{{TXTBX,05}}Garr{{NLINE}}"Quindi…{{NPAGE}}Questo deve essere il{{NLINE}}luogo in cui sei nato…
-{{TXTBX,05}}Garr{{NLINE}}"La potente aura della{{NLINE}}Stirpe deve averti{{NPAGE}}richiamato, vero, Ryu?
-{{TXTBX,81}}Esatto…{{DURTN,48}}
-{{TXTBX,81}}Sono stata io a{{NLINE}}richiamarlo…{{DURTN,48}}

@@ -1,0 +1,12 @@
+ITM;0;20=Ginseng
+ITM;0;45=Mouldy Vase
+ITM;1;35=Ruby Sceptre
+ITM;2;2=LeatherArmour
+ITM;2;13=MithrilArmour
+ITM;2;15=Magma Armour
+ITM;2;21=LacquerArmour
+ITM;2;26=Royal Armour
+ITM;2;27=Force Armour
+ITM;2;30=Dragon Armour
+ITM;2;31=Life Armour
+ITM;2;32=Mist Armour

@@ -1,8 +1,0 @@
-GntCrab
-Bolt
-BoltMage
-BoltLord
-BoltArch
-Ammonite
-Ammonite
-

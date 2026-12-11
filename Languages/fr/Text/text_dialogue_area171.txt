@@ -1,6 +1,0 @@
-Tes blessures sont{{NLINE}}guéries et tu{{NLINE}}te sens très bien!
-Tes blessures sont{{NLINE}}guéries et tu{{NLINE}}te sens très bien!
-{{CHRTR}} a été attaqué {{NLINE}}et blessé par une {{NLINE}}plante bizarre.{{NPAGE}}La plante bloque{{NLINE}}l'entrée - on ne{{NLINE}}peut pas entrer!
-La plante l'a{{NLINE}}complètement enveloppé!{{NPAGE}}Même une épée ne lui{{NLINE}}servirait à rien.
-C'est un journal.{{NPAGE}}Souhaites-tu{{NLINE}}sauvegarder?{{CHOIC,0,0,Oui,Non}}
-Elle est verrouillée!{{NLINE}}Rei pourrait peut-être{{NLINE}}forcer la serrure.

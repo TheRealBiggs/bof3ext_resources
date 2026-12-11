@@ -1,8 +1,0 @@
-{{TXTBX,05}}Momo:{{NLINE}}"Ah..{{PAUSE}}..ah..{{PAUSE}}..aua!"
-{{TXTBX,05}}Momo:{{NLINE}}"Ah..{{PAUSE}}..ah..{{PAUSE}}..aua!"
-{{TXTBX,05}}Momo:{{NLINE}}"Die Landung{{NLINE}}scheint nicht so{{NPAGE}}einfach zu werden.{{PAUSE}}{{NLINE}}Was ist das?"
-{{TXTBX,05}}Momo:{{NLINE}}"Es ist die Gebrauchs-{{NLINE}}anleitung. Mal sehen!{{NPAGE}}{{PAUSE}}...{{PAUSE}}..."
-{{TXTBX,05}}Momo:{{NLINE}}"Huch!{{NPAGE}}Da steht, es ist nur{{NLINE}}für einen Passagier{{NLINE}}gedacht."
-{{TXTBX,05}}Momo:{{NLINE}}"Außerdem steht da:{{NPAGE}}Vor dem Start ist{{NLINE}}die Dachluke{{NLINE}}zu öffnen."
-{{TXTBX,05}}Momo:{{NLINE}}"Nun, hat trotzdem{{NLINE}}ganz gut geklappt, hm?{{NPAGE}}Es hat doch ziemlich{{NLINE}}{{PAUSE}}gut geklappt, oder?"
-{{TXTBX,05}}Momo:{{NLINE}}"Okay.{{PAUSE}}Los jetzt!{{NPAGE}}Wenn wir so trödeln,{{NLINE}}werden sie uns noch{{NLINE}}einholen!

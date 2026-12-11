@@ -1,0 +1,11 @@
+LOC;16;23=Mount Glaus
+LOC;33;7=McNeil's Village
+LOC;33;14=Wheat Field
+LOC;33;23=Mount Glaus
+LOC;45;51=Mount Myrneg
+LOC;45;69=Eygnock Road
+LOC;45;99=Mount Boumore
+LOC;65;71=Mount Boumore
+LOC;87;97=Mount Zublo
+LOC;87;195=Mount Zublo
+LOC;88;103=Mount Zublo

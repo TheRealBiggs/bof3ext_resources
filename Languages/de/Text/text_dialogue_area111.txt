@@ -1,8 +1,0 @@
-Es heißt:{{NPAGE}}Justierung der{{NLINE}}Portalantenne.{{NPAGE}}Möchtest Du{{NLINE}}weiterlesen?{{CHOIC,0,0,Ja,Nein}}
-Es heißt:{{NPAGE}}Justierung der{{NLINE}}Portalantenne.{{NPAGE}}Möchtest Du{{NLINE}}weiterlesen?{{CHOIC,0,0,Ja,Nein}}
-Die Ausrichtung der{{NLINE}}Antenne mit dem{{NLINE}}Steuerkreuz ändern.{{NPAGE}}Den Winkel suchen, in{{NLINE}}dem der niedrigste{{NLINE}}Lärmpegel herrscht.{{NPAGE}}Ist er gefunden, wird{{NLINE}}er mit der{{NLINE}}{{COLRS,1}}{{SYM81}}{{COLRE}}-Taste bestätigt.{{NPAGE}}Möchtest Du die{{NLINE}}Antenne justieren?{{CHOIC,1,0,Ja,Nein}}
-Möchtest Du die{{NLINE}}Antenne justieren?{{CHOIC,1,0,Ja,Nein}}
-...{{PAUSE}}...{{PAUSE}}...Es{{NLINE}}geschieht nichts.{{NPAGE}}Das scheint nicht{{NLINE}}der richtige Winkel{{NLINE}}zu sein.
-Antennenjustierung{{NLINE}}beendet.{{NPAGE}}Interaktivmodus des{{NLINE}}Portalantriebs aktiv.
-Die Antenne funktio-{{NLINE}}niert einwandfrei.{{NPAGE}}Das Portal müßte nun{{NLINE}}einsatzbereit sein.
-Der Türschalter ist{{NLINE}}an der Konsole in der{{NLINE}}Mitte des Raums.{{NPAGE}}Er ist errreichbar{{NLINE}}mit den 3 Rollplatten.

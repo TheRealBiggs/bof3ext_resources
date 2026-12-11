@@ -1,8 +1,0 @@
-{{TXTBX,05}}Momo{{NLINE}}"Ah...{{PAUSE}}...ay...{{PAUSE}}...auch
-{{TXTBX,05}}Momo{{NLINE}}"Ah...{{PAUSE}}...ay...{{PAUSE}}...auch
-{{TXTBX,05}}Momo{{NLINE}}"...parece que el{{NLINE}}aterrizaje{{NPAGE}}aún no es perfecto...{{PAUSE}}{{NLINE}}...¿Qué es esto? 
-{{TXTBX,05}}Momo{{NLINE}}"Es el manual de{{NLINE}}instrucciones... {{NPAGE}}Veamos...{{PAUSE}}...{{PAUSE}}...
-{{TXTBX,05}}Momo{{NLINE}}"¡Ooops! {{NPAGE}}¡Por lo visto, el{{NLINE}}cohete es de un{{NLINE}}solo pasajero! 
-{{TXTBX,05}}Momo{{NLINE}}"Y además... {{NPAGE}}...hay que abrir la{{NLINE}}trampilla del techo{{NLINE}}antes de despegar...
-{{TXTBX,05}}Momo{{NLINE}}"Bueno, aparte de eso,{{NLINE}}ha funcionado, ¿no? {{NPAGE}}Es decir, funcionó...{{NLINE}}{{PAUSE}}muy bien, ¿verdad? 
-{{TXTBX,05}}Momo {{NLINE}}"De acuerdo...{{PAUSE}}¡Vamos!{{NPAGE}}¡Si nos quedamos{{NLINE}}aquí sin hacer nada{{NLINE}}nos alcanzarán! 

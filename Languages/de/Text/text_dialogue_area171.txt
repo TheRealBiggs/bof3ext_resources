@@ -1,6 +1,0 @@
-Deine Wunden sind ge-{{NLINE}}heilt, und Du fühlst{{NLINE}}Dich ganz frisch!
-Deine Wunden sind ge-{{NLINE}}heilt, und Du fühlst{{NLINE}}Dich ganz frisch!
-{{CHRTR}} wurde von einer bi-{{NLINE}}zarren Pflanze ange-{{NLINE}}griffen und verwundet.{{NPAGE}}Die Pflanze blockiert{{NLINE}}den Eingang - man{{NLINE}}kann nicht rein!
-Er ist völlig über-{{NLINE}}wuchert. Selbst ein{{NLINE}}Schwert ist nutzlos!
-Da ist ein Tagebuch.{{NPAGE}}Möchtest Du speichern?{{CHOIC,0,0,Ja,Nein}}
-Sie ist verschlossen!{{NLINE}}Rei könnte das Schloß{{NLINE}}vielleicht knacken.

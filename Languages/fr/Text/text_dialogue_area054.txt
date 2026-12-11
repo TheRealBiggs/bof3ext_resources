@@ -1,8 +1,0 @@
-{{TXTBX,05}}Momo{{NLINE}}"Ah..{{PAUSE}}..ah..{{PAUSE}}..ouah!"
-{{TXTBX,05}}Momo{{NLINE}}"Ah..{{PAUSE}}..ah..{{PAUSE}}..ouah!"
-{{TXTBX,05}}Momo{{NLINE}}"L'atterrissage{{NLINE}}ne paraît pas{{NPAGE}}aussi facile.{{NLINE}}Qu'est-ce{{PAUSE}} que c'est?"
-{{TXTBX,05}}Momo{{NLINE}}"C'est le mode{{NLINE}}d'emploi.{{NPAGE}}Voyons ça! {{PAUSE}}...{{PAUSE}}..."
-{{TXTBX,05}}Momo{{NLINE}}"Oh!{{NPAGE}}Il est écrit que{{NLINE}}l'appareil est prévu{{NLINE}}pour un seul passager."
-{{TXTBX,05}}Momo{{NLINE}}"Et aussi:{{NPAGE}}Ouvrir la trappe{{NLINE}}d'accès avant de{{NLINE}}démarrer."
-{{TXTBX,05}}Momo{{NLINE}}"Tout a bien marché{{NLINE}}malgré tout, hein?{{NPAGE}}Ça s'est assez bien{{NLINE}}{{PAUSE}}passé, pas vrai?"
-{{TXTBX,05}}Momo{{NLINE}}"OK.{{PAUSE}}Allons-y!{{NPAGE}}Si on traîne comme ça,{{NLINE}}ils vont nous{{NLINE}}rattraper!"

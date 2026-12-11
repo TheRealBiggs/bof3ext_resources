@@ -1,0 +1,2 @@
+ENM;40;2=ArmourBot
+ENM;167;2=Armour

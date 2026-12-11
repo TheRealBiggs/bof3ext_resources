@@ -1,6 +1,0 @@
-Estás en la planta B3{{NLINE}}¿Usar el ascensor?{{NLINE}}    {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
-Estás en la planta B3{{NLINE}}¿Usar el ascensor?{{NLINE}}    {{CHOIC,0,1,Ir a B1 ,Ir a B2 ,Nada}}
-{{TXTBX,05}}Garr{{NLINE}}"Este debe ser {{NPAGE}}el lugar donde{{NLINE}}naciste... 
-{{TXTBX,05}}Garr{{NLINE}}"Debe ser el aura del{{NLINE}}Brood lo que te atrajo{{NPAGE}}aquí, ¿eh, Ryu?
-{{TXTBX,81}}       Así es...    {{DURTN,48}}
-{{TXTBX,81}} He sido yo quien le{{NLINE}}    ha llamado...{{DURTN,48}}

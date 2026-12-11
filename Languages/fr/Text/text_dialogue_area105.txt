@@ -1,4 +1,0 @@
-"Hé, vous là!{{NLINE}}L'eau est{{NPAGE}}entrée dans la{{NLINE}}grotte. On ne peut{{NLINE}}pas passer."
-"Hé, vous là!{{NLINE}}L'eau est{{NPAGE}}entrée dans la{{NLINE}}grotte. On ne peut{{NLINE}}pas passer."
-"Si vous attendez{{NLINE}}en guettant bien,{{NPAGE}}vous pourrez entrer et{{NLINE}}ressortir{{NLINE}}avant la marée."
-"La marée descend!{{NLINE}}Saisissez{{NLINE}}votre chance!"

@@ -1,3 +1,0 @@
-{{TXTBX,82}} {{NLINE}} {{NLINE}}Ryu ed i suoi compagni{{NLINE}} {{NLINE}}salgono a bordo di una{{NLINE}} {{NLINE}}enorme macchina, di{{NLINE}} {{NLINE}}quelle che non avevano{{NLINE}} {{NLINE}}mai visto prima…{{DURTN,80}}
-{{TXTBX,82}} {{NLINE}} {{NLINE}}Ryu ed i suoi compagni{{NLINE}} {{NLINE}}salgono a bordo di una{{NLINE}} {{NLINE}}enorme macchina, di{{NLINE}} {{NLINE}}quelle che non avevano{{NLINE}} {{NLINE}}mai visto prima…{{DURTN,80}}
-{{TXTBX,82}} {{NLINE}} {{NLINE}}La macchina li conduce{{NLINE}} {{NLINE}}in alto nel cielo…{{NLINE}} {{NLINE}}In un luogo che possiede{{NLINE}} {{NLINE}}lo stesso nome della{{NLINE}} {{NLINE}}Dea…{{DURTN,64}}

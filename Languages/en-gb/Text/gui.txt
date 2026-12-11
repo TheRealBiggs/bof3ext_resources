@@ -1,0 +1,7 @@
+GUI;0;2=ARMOUR
+GUI;2;5=Defence
+GUI;9;2=ARMOUR
+GUI;11;1=Defence
+GUI;15;3=Defence
+GUI;15;6=Defence
+GUI;16;2=ARMOUR

@@ -1,5 +1,0 @@
-SORT
-Sieh
-AP hoch
-AP niedr
-Tinte

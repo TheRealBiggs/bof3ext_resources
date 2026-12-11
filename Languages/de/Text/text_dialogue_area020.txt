@@ -1,6 +1,0 @@
-  Das ist B3.  {{NLINE}}Willst Du den Lift  {{NLINE}}  benutzen? {{CHOIC,0,1,Gehe nach B1.,Gehe nach B2.,Beenden.}}
-  Das ist B3.  {{NLINE}}Willst Du den Lift  {{NLINE}}  benutzen? {{CHOIC,0,1,Gehe nach B1.,Gehe nach B2.,Beenden.}}
-{{TXTBX,05}}Garr:{{NLINE}}"So,...{{NPAGE}}hier muß es sein, wo{{NLINE}}Du geboren{{NLINE}}wurdest..."
-{{TXTBX,05}}Garr:{{NLINE}}"Die starke Brut-Aura{{NLINE}}hat sich auf Dich{{NPAGE}}übertragen, hä, Ryu?"
-{{TXTBX,81}} {{NLINE}}     Das stimmt...{{DURTN,48}}
-{{TXTBX,81}}  Ich war es, der ihn{{NLINE}} {{NLINE}}     gerufen hat...{{DURTN,48}}

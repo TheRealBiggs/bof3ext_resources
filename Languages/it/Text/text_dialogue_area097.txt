@@ -1,8 +1,0 @@
-"Spiacente, non potete{{NLINE}}usare questa strada…{{NPAGE}}La lava della recente{{NLINE}}eruzione l'ha bloccata.
-"Spiacente, non potete{{NLINE}}usare questa strada…{{NPAGE}}La lava della recente{{NLINE}}eruzione l'ha bloccata.
-"Per andare ad est,{{NLINE}}dovrete imbarcarvi{{NLINE}}su un mercantile…{{NPAGE}}Ma il vulcano ha eruttato{{NLINE}}e la lava blocca ancora{{NLINE}}la strada.
-"Siamo membri della{{NLINE}}Gilda dei Trasportatori{{NLINE}}di Rhapala.{{NPAGE}}La gilda controlla tutte le{{NLINE}}strade e le vie commerciali{{NLINE}}dell'area.
-"Questa caverna è un{{NLINE}}santuario per qualche{{NLINE}}divinità o roba simile.{{NPAGE}}So solo che l'abbiamo{{NLINE}}scoperta quando stavamo{{NLINE}}costruendo la strada.
-"Eh?{{NLINE}}Una lettera del Capo{{NLINE}}Gilda?{{NPAGE}}Mi state dicendo di voler{{NLINE}}utilizzare il passaggio{{NLINE}}segreto della gilda?{{NPAGE}}Per me va bene, ma{{NLINE}}attenti alla lava, intesi?
-"Se intendete utilizzare il{{NLINE}}passaggio segreto, fate{{NLINE}}attenzione alla lava.
-"Si narra che ci sia una{{NLINE}}specie di mostro nel{{NLINE}}passaggio segreto{{NPAGE}}che si nutra di fuoco,{{NLINE}}la leggenda afferma che{{NLINE}}chiunque lo sconfigga{{NPAGE}}otterrà un grande{{NLINE}}potere.

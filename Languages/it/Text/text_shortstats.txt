@@ -1,4 +1,0 @@
-Pwr
-Def
-Int
-Agl

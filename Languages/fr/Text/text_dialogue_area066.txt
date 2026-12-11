@@ -1,7 +1,0 @@
-{{TXTBX,86}}Qu'as-tu fait!?{{DURTN,48}}
-{{TXTBX,86}}Qu'as-tu fait!?{{DURTN,48}}
-{{TXTBX,86}}Que crois-tu que tu{{NLINE}}fasses là!?{{NLINE}}Abruti! Idiot!{{DURTN,48}}
-{{TXTBX,80}}Mais notre déesse a{{NLINE}}dit qu'ils étaient{{NLINE}}mauvais.{{DURTN,48}}
-{{TXTBX,86}}Et tu n'as jamais pensé{{NLINE}}qu'elle pouvait se{{NLINE}}tromper!? Idiot!{{DURTN,48}}
-{{TXTBX,86}}Je t'emmènerai voir{{NLINE}}ta stupide reine!{{DURTN,48}}
-{{TXTBX,85}}Déesse...!{{NLINE}}Respecte un peu plus{{NLINE}}notre déesse.{{DURTN,48}}
