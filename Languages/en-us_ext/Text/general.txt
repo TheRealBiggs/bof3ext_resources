@@ -1,0 +1,5 @@
+GEN;2;16405=Raises user's Intellect
+GEN;2;16412=Raises Intellect
+GEN;2;16642=Attack; lowers Intellect
+GEN;210;11=Intellect rose {{PRMTR,7}} points
+GEN;210;123=Intellect rose {{PRMTR,7}} point

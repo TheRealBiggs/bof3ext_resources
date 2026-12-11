@@ -7,7 +7,6 @@ GEN;2;21=Discard an item
 GEN;2;16405=Raises user's Intellect
 GEN;2;16412=Raises Intellect
 GEN;2;16642=Attack; lowers Intellect
-GEN;2;16743=Take a practise swing
 GEN;210;8=Power     rose {{PRMTR,4}} points
 GEN;210;9=Defence   rose {{PRMTR,5}} points
 GEN;210;10=Agility   rose {{PRMTR,6}} points
